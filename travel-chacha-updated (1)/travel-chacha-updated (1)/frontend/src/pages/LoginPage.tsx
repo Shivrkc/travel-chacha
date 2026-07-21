@@ -1,0 +1,127 @@
+import React, { useState } from "react";
+import { Link, useNavigate, useLocation } from "react-router-dom";
+import { useAuth } from "../contexts/AuthContext";
+import { Compass, Sparkles, Mail, Lock, ArrowRight, Loader2 } from "lucide-react";
+
+export const LoginPage: React.FC = () => {
+  const { login } = useAuth();
+  const navigate = useNavigate();
+  const location = useLocation();
+  const redirectTo = (location.state as { from?: string } | null)?.from || "/dashboard";
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState("");
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!email) return;
+    setLoading(true);
+    setError("");
+
+    try {
+      const success = await login(email, password);
+      if (success) {
+        navigate(redirectTo);
+      } else {
+        setError("Invalid email or password. Please try again.");
+      }
+    } catch (err) {
+      setError("Something went wrong. Please try again!");
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  return (
+    <div className="min-h-screen bg-gradient-to-b from-amber-50/20 via-white to-gray-50 flex items-center justify-center p-4">
+      <div className="w-full max-w-md bg-white rounded-3xl border border-amber-100 shadow-xl p-8 relative overflow-hidden">
+        {/* Decorative circle */}
+        <div className="absolute top-0 right-0 w-32 h-32 bg-amber-500/5 rounded-full blur-2xl"></div>
+
+        <div className="text-center mb-8">
+          <Link to="/" className="inline-flex items-center space-x-2 justify-center mb-4">
+            <div className="bg-gradient-to-tr from-amber-500 to-rose-500 p-2 rounded-xl text-white">
+              <Compass className="h-5 w-5" />
+            </div>
+            <span className="font-display font-bold text-lg text-gray-900">Travel Chacha</span>
+          </Link>
+          <h2 className="font-display font-bold text-2xl text-gray-900">Welcome Back Beta!</h2>
+          <p className="text-xs text-gray-500 mt-1">Let's log in to resume your AI travel planning.</p>
+        </div>
+
+        {error && (
+          <div className="mb-4 p-3 bg-rose-50 border border-rose-100 text-rose-600 rounded-xl text-xs font-semibold text-center">
+            {error}
+          </div>
+        )}
+
+        <form onSubmit={handleSubmit} className="space-y-4">
+          <div>
+            <label className="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1.5">Email Address</label>
+            <div className="relative">
+              <span className="absolute inset-y-0 left-0 flex items-center pl-3.5 text-gray-400">
+                <Mail className="h-4 w-4" />
+              </span>
+              <input
+                type="email"
+                required
+                placeholder="you@example.com"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                className="w-full pl-10 pr-4 py-3 bg-gray-50 border border-gray-200 focus:border-amber-400 focus:bg-white focus:outline-none rounded-xl text-xs transition-all"
+              />
+            </div>
+          </div>
+
+          <div>
+            <label className="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1.5">Password</label>
+            <div className="relative">
+              <span className="absolute inset-y-0 left-0 flex items-center pl-3.5 text-gray-400">
+                <Lock className="h-4 w-4" />
+              </span>
+              <input
+                type="password"
+                required
+                placeholder="••••••••"
+                value={password}
+                onChange={(e) => setPassword(e.target.value)}
+                className="w-full pl-10 pr-4 py-3 bg-gray-50 border border-gray-200 focus:border-amber-400 focus:bg-white focus:outline-none rounded-xl text-xs transition-all"
+              />
+            </div>
+          </div>
+
+          <div className="text-right">
+            <Link to="/forgot-password" className="text-[10px] text-amber-600 hover:underline">Forgot password?</Link>
+          </div>
+
+          <button
+            type="submit"
+            disabled={loading}
+            className="w-full py-3 bg-gradient-to-r from-amber-500 to-rose-500 hover:from-amber-600 hover:to-rose-600 disabled:from-gray-250 text-white rounded-xl text-xs font-bold transition-all shadow-md shadow-rose-500/10 flex items-center justify-center space-x-2"
+          >
+            {loading ? (
+              <>
+                <Loader2 className="h-4 w-4 animate-spin" />
+                <span>Logging you in...</span>
+              </>
+            ) : (
+              <>
+                <span>Sign In Ji</span>
+                <ArrowRight className="h-4 w-4" />
+              </>
+            )}
+          </button>
+        </form>
+
+        <p className="text-center text-xs text-gray-500 mt-6">
+          Don't have an account?{" "}
+          <Link to="/signup" className="text-amber-600 font-bold hover:underline">
+            Sign up now
+          </Link>
+        </p>
+      </div>
+    </div>
+  );
+};
+export default LoginPage;
