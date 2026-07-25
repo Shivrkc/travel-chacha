@@ -1,15 +1,15 @@
-import { Request, Response } from "express";
+import { Response } from "express";
+import { AuthedRequest } from "../middleware/auth.js";
 import TravelerLive from "../models/TravelerLive.js";
 
-
 // 🟢 Go Live
-export const goLive = async (req: Request, res: Response) => {
+export const goLive = async (req: AuthedRequest, res: Response) => {
   const { locationName, lat, lng, budget, travelType, interests } = req.body;
 
   const expiresAt = new Date(Date.now() + 2 * 60 * 60 * 1000); // 2 hrs
 
   const traveler = await TravelerLive.findOneAndUpdate(
-    { userId: req.user.id },
+    { userId: req.userId },
     {
       locationName,
       lat,
@@ -27,9 +27,9 @@ export const goLive = async (req: Request, res: Response) => {
 };
 
 // 🔴 Go Offline
-export const goOffline = async (req: Request, res: Response) => {
+export const goOffline = async (req: AuthedRequest, res: Response) => {
   await TravelerLive.findOneAndUpdate(
-    { userId: req.user.id },
+    { userId: req.userId },
     { isActive: false }
   );
 
@@ -37,7 +37,7 @@ export const goOffline = async (req: Request, res: Response) => {
 };
 
 // 🔍 Get Live Travelers
-export const getLiveTravelers = async (req: Request, res: Response) => {
+export const getLiveTravelers = async (req: AuthedRequest, res: Response) => {
   const travelers = await TravelerLive.find({
     isActive: true,
     expiresAt: { $gt: new Date() },
