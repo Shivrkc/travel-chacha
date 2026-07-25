@@ -1,4 +1,6 @@
+import "dotenv/config";
 import dotenv from "dotenv";
+import "./utils/cron.js";
 dotenv.config();
 
 import { connectDB } from "./config/db.js";

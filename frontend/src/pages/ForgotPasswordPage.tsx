@@ -1,15 +1,23 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
-import { KeyRound, Mail } from "lucide-react";
+import { KeyRound, Mail, Loader2 } from "lucide-react";
+import { useAuth } from "../contexts/AuthContext";
 
-// Note: there's no email-sending backend wired up yet, so this doesn't send a
-// real reset email. It collects the address and gives the user a clear,
-// honest next step (contact support) instead of silently doing nothing like
-// the old dead "#" link did. When a real password-reset flow is built
-// (a backend route + an email provider), swap the button's action to call it.
 export const ForgotPasswordPage: React.FC = () => {
+  const { forgotPassword } = useAuth();
   const [email, setEmail] = useState("");
   const [submitted, setSubmitted] = useState(false);
+  const [loading, setLoading] = useState(false);
+  const [message, setMessage] = useState("");
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setLoading(true);
+    const result = await forgotPassword(email);
+    setMessage(result.message);
+    setSubmitted(true);
+    setLoading(false);
+  };
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-amber-50 via-white to-rose-50 flex items-center justify-center px-4 font-sans">
@@ -23,31 +31,18 @@ export const ForgotPasswordPage: React.FC = () => {
 
         {submitted ? (
           <div className="space-y-4">
-            <p className="text-sm text-gray-600 leading-relaxed">
-              Thanks! Automatic password-reset emails aren't set up yet for Travel Chacha, so beta accounts are
-              reset manually. Send an email to{" "}
-              <a
-                href={`mailto:support@travelchacha.ai?subject=Password reset request&body=Please reset the password for: ${email}`}
-                className="text-amber-600 hover:underline font-medium"
-              >
-                support@travelchacha.ai
-              </a>{" "}
-              from the address on your account and we'll help you regain access.
+            <p className="text-sm text-gray-600 leading-relaxed">{message}</p>
+            <p className="text-xs text-gray-400">
+              Didn't get an email? Check your spam folder, or make sure you entered the address you signed up with.
             </p>
             <Link to="/login" className="inline-block text-sm font-medium text-amber-600 hover:underline">
               &larr; Back to login
             </Link>
           </div>
         ) : (
-          <form
-            onSubmit={(e) => {
-              e.preventDefault();
-              setSubmitted(true);
-            }}
-            className="space-y-4"
-          >
+          <form onSubmit={handleSubmit} className="space-y-4">
             <p className="text-sm text-gray-500">
-              Enter the email on your account and we'll tell you how to regain access.
+              Enter the email on your account and we'll send you a link to reset your password.
             </p>
             <div className="relative">
               <Mail className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-gray-400" />
@@ -62,9 +57,17 @@ export const ForgotPasswordPage: React.FC = () => {
             </div>
             <button
               type="submit"
-              className="w-full py-2.5 bg-gradient-to-r from-amber-500 to-rose-500 hover:from-amber-600 hover:to-rose-600 text-white font-bold rounded-xl text-sm shadow-md shadow-rose-500/10 transition-all"
+              disabled={loading}
+              className="w-full py-2.5 bg-gradient-to-r from-amber-500 to-rose-500 hover:from-amber-600 hover:to-rose-600 disabled:from-gray-300 text-white font-bold rounded-xl text-sm shadow-md shadow-rose-500/10 transition-all flex items-center justify-center space-x-2"
             >
-              Continue
+              {loading ? (
+                <>
+                  <Loader2 className="h-4 w-4 animate-spin" />
+                  <span>Sending link...</span>
+                </>
+              ) : (
+                <span>Send Reset Link</span>
+              )}
             </button>
             <Link to="/login" className="block text-center text-xs text-gray-500 hover:underline">
               Back to login

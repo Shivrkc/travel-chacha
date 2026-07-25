@@ -5,6 +5,7 @@ import { useAuth } from "../contexts/AuthContext";
 import { Trip, Destination } from "../types";
 import { useLiveLocation } from "../hooks/useLiveLocation";
 import { useDestinationWeather } from "../hooks/useDestinationWeather";
+import { useSmartNotifications } from "../hooks/useSmartNotifications";
 import {
   Calendar,
   Sparkles,
@@ -29,12 +30,9 @@ export const DashboardPage: React.FC = () => {
   const [quickExpenseAmount, setQuickExpenseAmount] = useState("");
   const [quickExpenseDesc, setQuickExpenseDesc] = useState("");
   const [selectedTripId, setSelectedTripId] = useState("");
+  
 
-  const [notifications, setNotifications] = useState([
-    { id: 1, text: "Pack winter thermals! Kashmir temperatures are dipping to 4°C.", type: "weather" },
-    { id: 2, text: "New travel buddy request from Jenny Lin in Anjuna, Goa.", type: "buddy" },
-    { id: 3, text: "Goa trip starts in 4 months. Remember to secure your active scooter licenses." }
-  ]);
+  const { notifications } = useSmartNotifications();
   const [destinations, setDestinations] = useState<Destination[]>([]);
 
   useEffect(() => {

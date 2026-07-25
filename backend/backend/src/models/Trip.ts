@@ -19,6 +19,20 @@ const ItineraryDaySchema = new Schema(
   { _id: false }
 );
 
+// Defined as its own explicit schema (rather than an inline object shorthand)
+// because this subdocument has a field literally named "type" - Mongoose
+// treats an inline { type: String } key as a type declaration for the whole
+// object instead of a field named "type", which silently corrupts the schema.
+// Wrapping it as { type: { type: String } } here avoids that trap.
+const HotelSuggestionSchema = new Schema(
+  {
+    name: String,
+    price: Number,
+    type: { type: String },
+  },
+  { _id: false }
+);
+
 export interface ITrip extends Document {
   userId: mongoose.Types.ObjectId;
   destinationId: string;
@@ -55,7 +69,7 @@ const TripSchema = new Schema<ITrip>(
     interests: [String],
     transport: String,
     itinerary: [ItineraryDaySchema],
-    hotelSuggestions: [{ name: String, price: Number, type: String, _id: false }],
+    hotelSuggestions: [HotelSuggestionSchema],
     foodSuggestions: [{ name: String, cuisine: String, rating: Number, _id: false }],
     packingChecklist: [
       {

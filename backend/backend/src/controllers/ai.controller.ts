@@ -1,27 +1,89 @@
 import { Response } from "express";
-import { getGeminiClient } from "../utils/geminiClient.js";
+import { groqChat, hasGroqKey } from "../utils/groqClient.js";
 import { AuthedRequest } from "../middleware/auth.js";
+
+const TRIP_MODEL = "llama-3.3-70b-versatile";
+const CHAT_MODEL = "llama-3.1-8b-instant";
+
+// Simple in-memory cache so multiple tabs/accounts generating a trip with the
+// EXACT same inputs (destination, dates, budget, style, group, interests,
+// transport) get back the identical AI-generated itinerary instead of a
+// different random variation each call. Resets on server restart - fine,
+// worst case is just one extra regeneration after a deploy.
+const tripCache = new Map<string, { data: any; expiresAt: number }>();
+const TRIP_CACHE_TTL_MS = 60 * 60 * 1000; // 1 hour
+
+function buildTripCacheKey(body: any): string {
+  const { startingCity, destinationId, destinationName, budget, startDate, endDate, travelStyle, groupType, interests, transport } = body;
+  return JSON.stringify({
+    startingCity,
+    destinationId,
+    destinationName,
+    budget,
+    startDate,
+    endDate,
+    travelStyle,
+    groupType,
+    interests: [...(interests || [])].sort(),
+    transport,
+  });
+}
+
+function extractJson(text: string): string {
+  const start = text.indexOf("{");
+  const end = text.lastIndexOf("}");
+  if (start === -1 || end === -1 || end < start) return text;
+  return text.slice(start, end + 1);
+}
+
+function isCompleteTripPlan(data: any, expectedDays: number): boolean {
+  if (!data || typeof data !== "object") return false;
+  if (!Array.isArray(data.itinerary) || data.itinerary.length !== expectedDays) return false;
+  if (!data.itinerary.every((day: any) => Array.isArray(day?.schedule) && day.schedule.length > 0)) return false;
+  if (!Array.isArray(data.hotelSuggestions) || data.hotelSuggestions.length === 0) return false;
+  if (!Array.isArray(data.foodSuggestions) || data.foodSuggestions.length === 0) return false;
+  if (!Array.isArray(data.packingChecklist) || data.packingChecklist.length === 0) return false;
+  return true;
+}
 
 export async function generateTrip(req: AuthedRequest, res: Response) {
   const { startingCity, destinationId, destinationName, budget, startDate, endDate, travelStyle, groupType, interests, transport } = req.body;
 
+  const cacheKey = buildTripCacheKey(req.body);
+  const cached = tripCache.get(cacheKey);
+  if (cached && cached.expiresAt > Date.now()) {
+    return res.json(cached.data);
+  }
+
   const start = new Date(startDate);
   const end = new Date(endDate);
   const totalDays = Math.max(1, Math.ceil((end.getTime() - start.getTime()) / (1000 * 3600 * 24)) + 1);
+  const interestsList = interests && interests.length ? interests.join(", ") : "Sightseeing, Local Food";
 
-  const prompt = `You are "Travel Chacha" (Your AI Travel Companion), an expert, charming, and highly knowledgeable local travel advisor.
-Generate a comprehensive, custom-tailored, exciting travel itinerary and trip plan in valid JSON format.
-Starting City: ${startingCity}
-Destination: ${destinationName} (ID: ${destinationId})
-Travel Dates: ${startDate} to ${endDate} (${totalDays} Days)
-Budget Cap: ₹${budget}
-Travel Style: ${travelStyle}
-Group Type: ${groupType}
-Interests: ${interests ? interests.join(", ") : "Sightseeing, Local Food"}
-Preferred Transport: ${transport}
+  const prompt = `You are "Travel Chacha", an expert local travel advisor who has personally visited ${destinationName} many times and knows it like a local, not a tourist brochure.
 
-The output MUST be a single, strict JSON object. No markdown syntax like "\`\`\`json" surrounding it, just pure valid JSON text.
-The JSON must strictly conform to this TypeScript schema:
+Generate a complete, realistic, day-by-day travel itinerary in valid JSON for this trip:
+- Starting City: ${startingCity}
+- Destination: ${destinationName}
+- Travel Dates: ${startDate} to ${endDate} (${totalDays} days)
+- Total Budget Cap: ₹${budget}
+- Travel Style: ${travelStyle}
+- Group Type: ${groupType}
+- Interests: ${interestsList}
+- Preferred Transport: ${transport}
+
+CRITICAL RULES - follow every one of these, this is what separates a good plan from a generic one:
+1. The "itinerary" array MUST contain EXACTLY ${totalDays} entries, one per day, with "day" values 1 through ${totalDays} in order. Do not skip, merge, or omit any day.
+2. NEVER write vague placeholders like "a local restaurant", "a scenic spot", "a hotel". Every single activity, meal, and hotel must be a REAL, SPECIFIC, NAMED place that actually exists in or near ${destinationName} (real beach names, real restaurant names, real landmark names, real neighbourhood/area names). If you are not fully certain a specific name is real, pick the closest well-known real equivalent for that area rather than inventing a generic label.
+3. Every schedule item's "time" must be realistic and in correct chronological order across the day. Each day should have at least 4 schedule items.
+4. Every "cost" must be a realistic INR estimate for that specific activity/meal at ${destinationName}'s actual price level for a ${travelStyle} traveler. Sum of all costs across the whole trip should stay reasonably within the ₹${budget} cap.
+5. Pick activities that genuinely match the stated interests (${interestsList}).
+6. "hotelSuggestions" MUST contain at least 2 real hotel/stay names, each with the specific real area/locality reflected in the "type" field, e.g. "Boutique stay, Anjuna Beach" not just "Boutique".
+7. "foodSuggestions" MUST contain at least 2 real, specific, named restaurants/cafes/dhabas known in ${destinationName}, each with an actual cuisine style.
+8. "packingChecklist" MUST contain at least 4 relevant items.
+9. Keep text fields concise so the full JSON fits comfortably in your response - do not run out of room partway through.
+
+Respond with ONLY the JSON object below and nothing else - no markdown, no code fences, no explanation before or after it.
 {
   "itinerary": [
     {
@@ -41,32 +103,61 @@ The JSON must strictly conform to this TypeScript schema:
   "packingChecklist": [
     { "item": string, "category": "Packing" | "Booking" | "Places" | "Food" | "Shopping" | "Emergency" }
   ]
-}
+}`;
 
-Ensure all estimated costs are realistic for the travel style (${travelStyle}) and total budget Cap of ₹${budget}. Focus heavily on recommending beautiful real attractions and local hidden gems for ${destinationName}.`;
-
-  const gemini = getGeminiClient();
-  if (!gemini) {
-    console.log("No Gemini API key, using simulated planning");
-    return res.json(getSimulatedTrip(destinationName, totalDays, budget));
+  if (!hasGroqKey()) {
+    console.log("No Groq API key, using simulated planning");
+    const simulated = getSimulatedTrip(destinationName, totalDays, budget);
+    tripCache.set(cacheKey, { data: simulated, expiresAt: Date.now() + TRIP_CACHE_TTL_MS });
+    return res.json(simulated);
   }
 
   try {
-    const result = await gemini.models.generateContent({
-      model: "gemini-3.5-flash",
-      contents: prompt,
-      config: { responseMimeType: "application/json" },
+    const text = await groqChat({
+      model: TRIP_MODEL,
+      messages: [
+        {
+          role: "system",
+          content:
+            "You are a precise JSON generator. Respond with ONLY a single valid JSON object - no markdown, no code fences, no explanation, no comments, no trailing commas, all keys and strings in double quotes.",
+        },
+        { role: "user", content: prompt },
+      ],
+      jsonMode: true,
+      maxTokens: 4000,
     });
-    const parsedData = JSON.parse(result.text || "{}");
+
+    let parsedData;
+    try {
+      parsedData = JSON.parse(extractJson(text));
+    } catch (parseErr) {
+      console.error("Groq returned non-JSON or truncated output, falling back to simulated plan. Raw text length:", text?.length);
+      const simulated = getSimulatedTrip(destinationName, totalDays, budget);
+      tripCache.set(cacheKey, { data: simulated, expiresAt: Date.now() + TRIP_CACHE_TTL_MS });
+      return res.json(simulated);
+    }
+
+    if (!isCompleteTripPlan(parsedData, totalDays)) {
+      console.warn(
+        `Groq response was incomplete (expected ${totalDays} days with full hotels/food/checklist), falling back to simulated plan.`
+      );
+      const simulated = getSimulatedTrip(destinationName, totalDays, budget);
+      tripCache.set(cacheKey, { data: simulated, expiresAt: Date.now() + TRIP_CACHE_TTL_MS });
+      return res.json(simulated);
+    }
+
+    tripCache.set(cacheKey, { data: parsedData, expiresAt: Date.now() + TRIP_CACHE_TTL_MS });
     res.json(parsedData);
   } catch (err) {
-    console.error("Gemini Generation Error:", err);
-    res.json(getSimulatedTrip(destinationName, totalDays, budget));
+    console.error("Groq Generation Error:", err);
+    const simulated = getSimulatedTrip(destinationName, totalDays, budget);
+    tripCache.set(cacheKey, { data: simulated, expiresAt: Date.now() + TRIP_CACHE_TTL_MS });
+    res.json(simulated);
   }
 }
 
 export async function askChacha(req: AuthedRequest, res: Response) {
-  const { message, context } = req.body;
+  const { message, context, history } = req.body;
 
   const liveFactsLines: string[] = [];
   if (context?.userCurrentCity) {
@@ -96,22 +187,32 @@ HOW TO GUIDE PROPERLY - follow this every time:
 
 Answer the user's question now, following the above.`;
 
-  const gemini = getGeminiClient();
-  if (!gemini) {
+  if (!hasGroqKey()) {
     return res.json({
-      text: `Namaste beta! Chacha is running in simulation mode right now since the Gemini secret key isn't set. But let me tell you: for ${context?.destination || "your trip"}, always carry a sturdy sunscreen, rent a cozy local scooter, and don't miss the local roadside chai Ji! How else can Chacha guide you today?`,
+      text: `Namaste beta! Chacha is running in simulation mode right now since the Groq secret key isn't set. But let me tell you: for ${context?.destination || "your trip"}, always carry a sturdy sunscreen, rent a cozy local scooter, and don't miss the local roadside chai Ji! How else can Chacha guide you today?`,
     });
   }
 
   try {
-    const result = await gemini.models.generateContent({
-      model: "gemini-3.5-flash",
-      contents: message,
-      config: { systemInstruction },
+    const recentHistory = Array.isArray(history) ? history.slice(-10) : [];
+    const messages = [
+      { role: "system" as const, content: systemInstruction },
+      ...recentHistory.map((m: { sender: string; text: string }) => ({
+        role: (m.sender === "user" ? "user" : "assistant") as "user" | "assistant",
+        content: m.text,
+      })),
+      { role: "user" as const, content: message },
+    ];
+
+    const text = await groqChat({
+      model: CHAT_MODEL,
+      messages,
+      maxTokens: 800,
     });
-    res.json({ text: result.text || "Chacha is thinking..." });
+
+    res.json({ text: text || "Chacha is thinking..." });
   } catch (err) {
-    console.error("Gemini Chat Error:", err);
+    console.error("Groq Chat Error:", err);
     res.json({
       text: "Namaste! Chacha is facing a minor network hiccup, but don't worry. Keep exploring the beautiful destinations and plan your ultimate budget adventure!",
     });

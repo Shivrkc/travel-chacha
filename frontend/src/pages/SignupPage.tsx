@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "../contexts/AuthContext";
-import { Compass, Sparkles, Mail, User, Lock, ArrowRight, Loader2, Star } from "lucide-react";
+import { Compass, Sparkles, Mail, User, Lock, ArrowRight, Loader2, Star, Phone } from "lucide-react";
 
 export const SignupPage: React.FC = () => {
   const { signup } = useAuth();
@@ -9,6 +9,8 @@ export const SignupPage: React.FC = () => {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [name, setName] = useState("");
+  const [gender, setGender] = useState("prefer-not-to-say");
+  const [phone, setPhone] = useState("");
   const [travelStyle, setTravelStyle] = useState("Backpacker");
   const [budgetLevel, setBudgetLevel] = useState("Mid");
   const [loading, setLoading] = useState(false);
@@ -25,7 +27,7 @@ export const SignupPage: React.FC = () => {
     setError("");
 
     try {
-      const success = await signup(email, password, name, travelStyle, budgetLevel);
+      const success = await signup(email, password, name, travelStyle, budgetLevel, gender, phone);
       if (success) {
         navigate("/dashboard");
       } else {
@@ -41,7 +43,6 @@ export const SignupPage: React.FC = () => {
   return (
     <div className="min-h-screen bg-gradient-to-b from-amber-50/20 via-white to-gray-50 flex items-center justify-center p-4">
       <div className="w-full max-w-lg bg-white rounded-3xl border border-amber-100 shadow-xl p-8 relative overflow-hidden">
-        {/* Decorative circle */}
         <div className="absolute top-0 right-0 w-32 h-32 bg-amber-500/5 rounded-full blur-2xl"></div>
 
         <div className="text-center mb-6">
@@ -92,6 +93,40 @@ export const SignupPage: React.FC = () => {
                   placeholder="you@example.com"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
+                  className="w-full pl-10 pr-4 py-3 bg-gray-50 border border-gray-200 focus:border-amber-400 focus:bg-white focus:outline-none rounded-xl text-xs transition-all"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label className="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1.5">Gender</label>
+              <select
+                value={gender}
+                onChange={(e) => setGender(e.target.value)}
+                className="w-full px-3 py-3 bg-gray-50 border border-gray-200 focus:border-amber-400 focus:bg-white focus:outline-none rounded-xl text-xs transition-all"
+              >
+                <option value="prefer-not-to-say">Prefer not to say</option>
+                <option value="female">Female</option>
+                <option value="male">Male</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div>
+              <label className="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1.5">
+                Phone Number <span className="text-gray-400 normal-case font-medium">(optional)</span>
+              </label>
+              <div className="relative">
+                <span className="absolute inset-y-0 left-0 flex items-center pl-3.5 text-gray-400">
+                  <Phone className="h-4 w-4" />
+                </span>
+                <input
+                  type="tel"
+                  placeholder="+91 98765 43210"
+                  value={phone}
+                  onChange={(e) => setPhone(e.target.value)}
                   className="w-full pl-10 pr-4 py-3 bg-gray-50 border border-gray-200 focus:border-amber-400 focus:bg-white focus:outline-none rounded-xl text-xs transition-all"
                 />
               </div>

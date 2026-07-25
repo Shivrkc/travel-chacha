@@ -4,6 +4,8 @@ export interface User {
   name: string;
   avatar?: string;
   bio?: string;
+  gender?: string;
+  phone?: string;
   visitedCount: number;
   badges: string[];
   preferences: {

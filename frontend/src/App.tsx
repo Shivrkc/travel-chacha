@@ -5,6 +5,8 @@ import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import FloatingChacha from "./components/FloatingChacha";
 import ProtectedRoute from "./components/ProtectedRoute";
+import ResetPasswordPage from "./pages/ResetPasswordPage";
+import { usePresenceBeacon } from "./hooks/usePresenceBeacon";
 
 // Pages
 import LandingPage from "./pages/LandingPage";
@@ -20,15 +22,22 @@ import ProfilePage from "./pages/ProfilePage";
 import PrivacyPolicyPage from "./pages/PrivacyPolicyPage";
 import TermsOfServicePage from "./pages/TermsOfServicePage";
 import ForgotPasswordPage from "./pages/ForgotPasswordPage";
+import BookingComparePage from "./pages/BookingComparePage";
 
 const AppLayout: React.FC = () => {
   const location = useLocation();
-  const hideNavAndFooter = ["/login", "/signup", "/forgot-password"].includes(location.pathname);
+
+  // Silent background presence beacon — pings the backend with the logged-in
+  // user's location every ~60s so the Community page can show "travelers
+  // here right now". No-ops entirely when nobody is logged in.
+  usePresenceBeacon();
+
+  const hideNavAndFooter = ["/login", "/signup", "/forgot-password"].includes(location.pathname) || location.pathname.startsWith("/reset-password");
 
   return (
     <div className="flex flex-col min-h-screen bg-gray-50/50">
       {!hideNavAndFooter && <Navbar />}
-      
+
       <main className="flex-1">
         <Routes>
           <Route path="/" element={<LandingPage />} />
@@ -44,6 +53,8 @@ const AppLayout: React.FC = () => {
           <Route path="/privacy" element={<PrivacyPolicyPage />} />
           <Route path="/terms" element={<TermsOfServicePage />} />
           <Route path="/forgot-password" element={<ForgotPasswordPage />} />
+          <Route path="/reset-password/:token" element={<ResetPasswordPage />} />
+          <Route path="/book" element={<ProtectedRoute><BookingComparePage /></ProtectedRoute>} />
         </Routes>
       </main>
 

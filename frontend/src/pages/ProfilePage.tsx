@@ -12,14 +12,27 @@ import {
   Plus,
   X,
   Loader2,
-  Sparkles
+  Sparkles,
+  Phone
 } from "lucide-react";
+
+// Curated quick-add interest suggestions, tailored per gender. These are just
+// convenient starting suggestions the user can tap to add - they can still
+// type and add any custom interest of their own via the input box below.
+const INTEREST_SUGGESTIONS: Record<string, string[]> = {
+  male: ["Trekking", "Bike Trips", "Adventure Sports", "Camping", "Wildlife Safaris"],
+  female: ["Spa & Wellness", "Photography", "Cafes & Brunch", "Cultural Tours", "Shopping Streets"],
+  other: ["Photography", "Local Food Trails", "Music Festivals", "Nature Walks", "Art & Museums"],
+  "prefer-not-to-say": ["Local Food", "Photography", "Nature Walks", "Nightlife", "Hidden Gems"],
+};
 
 export const ProfilePage: React.FC = () => {
   const { user, updatePreferences, updateProfile } = useAuth();
   const [name, setName] = useState(user?.name || "Arjun Sharma");
   const [bio, setBio] = useState(user?.bio || "Avid adventurer and local guide.");
   const [avatar, setAvatar] = useState(user?.avatar || "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=150&q=80");
+  const [gender, setGender] = useState(user?.gender || "prefer-not-to-say");
+  const [phone, setPhone] = useState(user?.phone || "");
 
   const [saving, setSaving] = useState(false);
   const [success, setSuccess] = useState(false);
@@ -32,7 +45,7 @@ export const ProfilePage: React.FC = () => {
     setSaving(true);
     setSuccess(false);
     try {
-      await updateProfile(name, bio, avatar);
+      await updateProfile(name, bio, avatar, gender, phone);
       setSuccess(true);
       setTimeout(() => setSuccess(false), 3000);
     } catch (err) {
@@ -58,6 +71,13 @@ export const ProfilePage: React.FC = () => {
     setInterestInput("");
   };
 
+  const handleAddSuggestedInterest = (interest: string) => {
+    if (!user) return;
+    if (user.preferences.interests.includes(interest)) return;
+    const updated = [...user.preferences.interests, interest];
+    updatePreferences({ ...user.preferences, interests: updated });
+  };
+
   if (!user) {
     return (
       <div className="min-h-screen bg-gray-50 flex items-center justify-center p-4">
@@ -69,6 +89,9 @@ export const ProfilePage: React.FC = () => {
       </div>
     );
   }
+
+  const suggestions = INTEREST_SUGGESTIONS[gender] || INTEREST_SUGGESTIONS["prefer-not-to-say"];
+  const unaddedSuggestions = suggestions.filter((s) => !user.preferences.interests.includes(s));
 
   return (
     <div className="min-h-screen bg-gray-50/50 py-8 px-4 sm:px-6 lg:px-8 font-sans text-left">
@@ -141,6 +164,37 @@ export const ProfilePage: React.FC = () => {
                       onChange={(e) => setAvatar(e.target.value)}
                       className="w-full px-3 py-2.5 bg-gray-50 border border-gray-200 rounded-xl text-xs focus:outline-none font-mono"
                     />
+                  </div>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label className="block text-[10px] font-bold text-gray-700 uppercase mb-1.5">Gender</label>
+                    <select
+                      value={gender}
+                      onChange={(e) => setGender(e.target.value)}
+                      className="w-full px-3 py-2.5 bg-gray-50 border border-gray-200 rounded-xl text-xs focus:outline-none"
+                    >
+                      <option value="prefer-not-to-say">Prefer not to say</option>
+                      <option value="female">Female</option>
+                      <option value="male">Male</option>
+                      <option value="other">Other</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label className="block text-[10px] font-bold text-gray-700 uppercase mb-1.5">Phone Number</label>
+                    <div className="relative">
+                      <span className="absolute inset-y-0 left-0 flex items-center pl-3 text-gray-400">
+                        <Phone className="h-3.5 w-3.5" />
+                      </span>
+                      <input
+                        type="tel"
+                        placeholder="+91 98765 43210"
+                        value={phone}
+                        onChange={(e) => setPhone(e.target.value)}
+                        className="w-full pl-8 pr-3 py-2.5 bg-gray-50 border border-gray-200 rounded-xl text-xs focus:outline-none"
+                      />
+                    </div>
                   </div>
                 </div>
 
@@ -239,6 +293,25 @@ export const ProfilePage: React.FC = () => {
                   <Plus className="h-4 w-4" />
                 </button>
               </form>
+
+              {unaddedSuggestions.length > 0 && (
+                <div className="pt-2 border-t border-gray-100 space-y-2">
+                  <p className="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Suggested for you</p>
+                  <div className="flex flex-wrap gap-1.5">
+                    {unaddedSuggestions.map((s) => (
+                      <button
+                        key={s}
+                        type="button"
+                        onClick={() => handleAddSuggestedInterest(s)}
+                        className="flex items-center space-x-1 px-2.5 py-1.5 bg-gray-50 hover:bg-amber-50 text-gray-600 hover:text-amber-600 border border-gray-150 hover:border-amber-200 rounded-lg text-[11px] font-semibold transition-all"
+                      >
+                        <Plus className="h-3 w-3" />
+                        <span>{s}</span>
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              )}
             </div>
 
             {/* Achievements and Badges */}

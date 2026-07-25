@@ -1,6 +1,6 @@
 import { apiFetch } from "../lib/api";
 import React, { useState, useRef, useEffect } from "react";
-import { MessageSquare, X, Send, Sparkles, Loader2, ArrowRight } from "lucide-react";
+import { MessageSquare, X, Send, Sparkles, Loader2, ArrowRight, RotateCcw } from "lucide-react";
 import { useLocation } from "react-router-dom";
 import { useAuth } from "../contexts/AuthContext";
 import { useLiveLocation } from "../hooks/useLiveLocation";
@@ -38,6 +38,21 @@ export const FloatingChacha: React.FC = () => {
     "How to pack for Ladakh in winter?"
   ];
 
+  const followUpPrompts = [
+    "Tell me more about that",
+    "What's the budget breakdown?",
+    "Any hidden gems for this?"
+  ];
+
+  const handleReset = () => {
+    setMessages([
+      {
+        sender: "chacha",
+        text: "Namaste beta! 🙏 Chacha is here to guide you. Ask me anything: 'Plan a budget Goa trip', 'Suggest hidden places in Kashmir', or 'How should I pack for Ladakh?' Ji!"
+      }
+    ]);
+  };
+
   const handleSend = async (textToSend: string) => {
     if (!textToSend.trim()) return;
 
@@ -52,6 +67,7 @@ export const FloatingChacha: React.FC = () => {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           message: userMsg,
+          history: messages,
           context: {
             currentPage: location.pathname,
             userPreferredStyle: user?.preferences?.travelStyle || "Backpacker",
@@ -149,12 +165,21 @@ export const FloatingChacha: React.FC = () => {
                 </p>
               </div>
             </div>
-            <button
-              onClick={() => setIsOpen(false)}
-              className="p-1.5 bg-white/10 hover:bg-white/20 rounded-xl transition-all"
-            >
-              <X className="h-4 w-4" />
-            </button>
+            <div className="flex items-center space-x-1.5">
+              <button
+                onClick={handleReset}
+                title="Start a new chat"
+                className="p-1.5 bg-white/10 hover:bg-white/20 rounded-xl transition-all"
+              >
+                <RotateCcw className="h-4 w-4" />
+              </button>
+              <button
+                onClick={() => setIsOpen(false)}
+                className="p-1.5 bg-white/10 hover:bg-white/20 rounded-xl transition-all"
+              >
+                <X className="h-4 w-4" />
+              </button>
+            </div>
           </div>
 
           {/* Messages list */}
@@ -194,11 +219,13 @@ export const FloatingChacha: React.FC = () => {
           </div>
 
           {/* Quick suggestions */}
-          {messages.length === 1 && (
+          {!loading && messages[messages.length - 1]?.sender === "chacha" && (
             <div className="px-4 py-2 bg-amber-50/50 border-t border-b border-amber-100/50">
-              <p className="text-[10px] font-semibold text-amber-700 mb-1.5 uppercase tracking-wider">Try asking Chacha:</p>
+              <p className="text-[10px] font-semibold text-amber-700 mb-1.5 uppercase tracking-wider">
+                {messages.length === 1 ? "Try asking Chacha:" : "Keep going:"}
+              </p>
               <div className="flex flex-wrap gap-1.5">
-                {quickPrompts.map((q, i) => (
+                {(messages.length === 1 ? quickPrompts : followUpPrompts).map((q, i) => (
                   <button
                     key={i}
                     onClick={() => handleSend(q)}

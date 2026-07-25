@@ -9,7 +9,12 @@ import postsRoutes from "./routes/posts.routes.js";
 import buddiesRoutes from "./routes/buddies.routes.js";
 import chatRoutes from "./routes/chat.routes.js";
 import aiRoutes from "./routes/ai.routes.js";
+import redditRoutes from "./routes/reddit.routes.js";
+import communityRoutes from "./routes/community.routes.js";
 import { errorHandler } from "./middleware/errorHandler.js";
+import travelerRoutes from "./routes/traveler.routes.js";
+import bookingRoutes from "./routes/booking.routes.js";
+
 
 export function createApp() {
   const app = express();
@@ -33,7 +38,10 @@ export function createApp() {
   app.use("/api/posts", postsRoutes);
   app.use("/api/buddies", buddiesRoutes);
   app.use("/api/chats", chatRoutes);
-
+  app.use("/api/reddit", redditRoutes);
+  app.use("/api/travelers", travelerRoutes);
+  app.use("/api/community", communityRoutes);
+  app.use("/api/booking", bookingRoutes); // live travelers / presence-based discovery
   // Wrap every route handler so thrown/rejected errors reach errorHandler
   // (done by wrapping controllers below in each router, or catch-all here for anything unhandled)
   app.use(errorHandler);

@@ -1,18 +1,15 @@
 import React, { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { useAuth } from "../contexts/AuthContext";
-import { Compass, Map, Users, Wallet, LogIn, LogOut, User as UserIcon, Menu, X, Sparkles, Bell, MapPin } from "lucide-react";
+import { useSmartNotifications } from "../hooks/useSmartNotifications";
+import { Compass, Map, Users, Wallet, LogIn, LogOut, User as UserIcon, Menu, X, Sparkles, Bell, MapPin, Plane } from "lucide-react";
 
 export const Navbar: React.FC = () => {
   const { user, logout } = useAuth();
   const location = useLocation();
   const [isOpen, setIsOpen] = useState(false);
   const [notifOpen, setNotifOpen] = useState(false);
-  const [notifications, setNotifications] = useState([
-    { id: 1, text: "Pack winter thermals! Kashmir temperatures are dipping to 4°C.", read: false },
-    { id: 2, text: "New travel buddy request from Jenny Lin in Anjuna, Goa.", read: false },
-    { id: 3, text: "Your trip budget tracker was just updated.", read: false },
-  ]);
+  const { notifications, setNotifications } = useSmartNotifications();
   const unreadCount = notifications.filter((n) => !n.read).length;
 
   const navigation = [
@@ -20,6 +17,7 @@ export const Navbar: React.FC = () => {
     { name: "Trip Planner", href: "/planner", icon: Sparkles, badge: "AI" },
     { name: "Budget", href: "/budget", icon: Wallet },
     { name: "Community", href: "/community", icon: Users },
+    { name: "Compare & Book", href: "/book", icon: Plane },
     { name: "Local Connect", href: "/local-connect", icon: MapPin },
   ];
 

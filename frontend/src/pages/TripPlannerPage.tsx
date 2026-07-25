@@ -13,7 +13,8 @@ import {
   MapPin,
   Map,
   ShoppingBag,
-  Utensils
+  Utensils,
+  CheckSquare
 } from "lucide-react";
 import { Trip } from "../types";
 
@@ -33,6 +34,7 @@ export const TripPlannerPage: React.FC = () => {
   const [loading, setLoading] = useState(false);
   const [generatedTrip, setGeneratedTrip] = useState<any | null>(null);
   const [activeTab, setActiveTab] = useState<"itinerary" | "hotels" | "checklist">("itinerary");
+  const [previewChecked, setPreviewChecked] = useState<Set<number>>(new Set());
 
   // Populated from GET /api/destinations so every seeded destination shows up
   // here automatically - no hardcoding needed when new destinations are added.
@@ -93,6 +95,7 @@ export const TripPlannerPage: React.FC = () => {
       if (res.ok) {
         const data = await res.json();
         setGeneratedTrip(data);
+        setPreviewChecked(new Set());
       }
     } catch (err) {
       console.error(err);
@@ -116,10 +119,10 @@ export const TripPlannerPage: React.FC = () => {
         groupType,
         interests: selectedInterests,
         transport,
-        itinerary: generatedTrip.itinerary,
-        hotelSuggestions: generatedTrip.hotelSuggestions,
-        foodSuggestions: generatedTrip.foodSuggestions,
-        packingChecklist: generatedTrip.packingChecklist.map((item: any, i: number) => ({
+        itinerary: generatedTrip.itinerary || [],
+        hotelSuggestions: generatedTrip.hotelSuggestions || [],
+        foodSuggestions: generatedTrip.foodSuggestions || [],
+        packingChecklist: (generatedTrip.packingChecklist || []).map((item: any, i: number) => ({
           id: `item_${Date.now()}_${i}`,
           item: item.item,
           category: item.category || "Packing",
@@ -128,7 +131,6 @@ export const TripPlannerPage: React.FC = () => {
         saved: true,
         status: "upcoming",
       };
-
       const res = await apiFetch("/api/trips", {
         method: "POST",
         body: JSON.stringify(tripToSave),
@@ -437,14 +439,40 @@ export const TripPlannerPage: React.FC = () => {
                         <span>Chacha's Custom Packing list</span>
                       </h4>
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                        {generatedTrip.packingChecklist.map((item: any, idx: number) => (
-                          <div key={idx} className="p-3 bg-gray-50 border border-gray-100 rounded-2xl flex justify-between items-center">
-                            <span className="text-xs font-semibold text-gray-700">{item.item}</span>
-                            <span className="text-[9px] bg-gray-100 border px-1.5 py-0.5 rounded text-gray-500 capitalize">
-                              {item.category || "Packing"}
-                            </span>
-                          </div>
-                        ))}
+                        {generatedTrip.packingChecklist.map((item: any, idx: number) => {
+                          const isChecked = previewChecked.has(idx);
+                          return (
+                            <button
+                              key={idx}
+                              type="button"
+                              onClick={() =>
+                                setPreviewChecked((prev) => {
+                                  const next = new Set(prev);
+                                  if (next.has(idx)) next.delete(idx);
+                                  else next.add(idx);
+                                  return next;
+                                })
+                              }
+                              className={`p-3 border rounded-2xl flex justify-between items-center text-left transition-all ${
+                                isChecked
+                                  ? "bg-amber-500/5 border-amber-500/20"
+                                  : "bg-gray-50 border-gray-100 hover:bg-white hover:border-gray-300"
+                              }`}
+                            >
+                              <span className="flex items-center gap-2">
+                                <CheckSquare
+                                  className={`h-4 w-4 transition-colors ${isChecked ? "text-amber-500 fill-amber-500/10" : "text-gray-300"}`}
+                                />
+                                <span className={`text-xs font-semibold ${isChecked ? "line-through text-gray-400" : "text-gray-700"}`}>
+                                  {item.item}
+                                </span>
+                              </span>
+                              <span className="text-[9px] bg-gray-100 border px-1.5 py-0.5 rounded text-gray-500 capitalize flex-shrink-0 ml-2">
+                                {item.category || "Packing"}
+                              </span>
+                            </button>
+                          );
+                        })}
                       </div>
                     </div>
                   )}
