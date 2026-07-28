@@ -18,18 +18,27 @@ export const FloatingChacha: React.FC = () => {
   const [messages, setMessages] = useState<Message[]>([
     {
       sender: "chacha",
-      text: "Namaste beta! 🙏 Chacha is here to guide you. Ask me anything: 'Plan a budget Goa trip', 'Suggest hidden places in Kashmir', or 'How should I pack for Ladakh?' Ji!"
+      text: "🙏 Namaste!\n\nI'm Travel Chacha, your AI Travel Buddy.\n\nWhere would you like to travel today?"
     }
   ]);
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
   const scrollRef = useRef<HTMLDivElement>(null);
+  const inputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
     if (scrollRef.current) {
       scrollRef.current.scrollTop = scrollRef.current.scrollHeight;
     }
   }, [messages, isOpen]);
+
+  // Auto-focus input when chat opens
+  useEffect(() => {
+    if (isOpen) {
+      const t = setTimeout(() => inputRef.current?.focus(), 300);
+      return () => clearTimeout(t);
+    }
+  }, [isOpen]);
 
   const quickPrompts = [
     "Plan a 5-day Kashmir trip under ₹30k",
@@ -48,7 +57,7 @@ export const FloatingChacha: React.FC = () => {
     setMessages([
       {
         sender: "chacha",
-        text: "Namaste beta! 🙏 Chacha is here to guide you. Ask me anything: 'Plan a budget Goa trip', 'Suggest hidden places in Kashmir', or 'How should I pack for Ladakh?' Ji!"
+        text: "🙏 Namaste!\n\nI'm Travel Chacha, your AI Travel Buddy.\n\nWhere would you like to travel today?"
       }
     ]);
   };
@@ -148,88 +157,130 @@ export const FloatingChacha: React.FC = () => {
 
   return (
     <div className="fixed bottom-6 right-6 z-50 flex flex-col items-end font-sans">
-      {/* Chat Window */}
+
+      {/* ── Chat Window ─────────────────────────────────────────────────── */}
       {isOpen && (
-        <div className="w-[360px] sm:w-[400px] h-[550px] bg-white rounded-3xl shadow-2xl border border-amber-100 flex flex-col overflow-hidden mb-4 animate-in slide-in-from-bottom duration-300">
-          {/* Header */}
-          <div className="bg-gradient-to-r from-amber-500 via-amber-600 to-rose-500 p-4 text-white flex items-center justify-between shadow-md">
-            <div className="flex items-center space-x-3">
-              <div className="bg-white/20 p-2 rounded-2xl">
-                <Sparkles className="h-5 w-5 text-white animate-pulse" />
+        <div
+          className={[
+            // Mobile: fixed full-screen (covers entire viewport)
+            "fixed inset-0 z-[60] rounded-none",
+            // Desktop md+: floating popup, relative to parent
+            "md:relative md:inset-auto md:z-auto md:w-[400px] md:h-[550px] md:rounded-3xl md:mb-4",
+            // Shared base styles
+            "bg-white shadow-2xl border border-amber-100 flex flex-col overflow-hidden",
+            "animate-in slide-in-from-bottom duration-300",
+          ].join(" ")}
+        >
+          {/* ── Header ────────────────────────────────────────────────── */}
+          <div
+            className="flex-shrink-0 bg-gradient-to-r from-amber-500 via-amber-600 to-rose-500 px-4 pb-3 text-white flex items-center justify-between shadow-md"
+            style={{ paddingTop: "max(12px, env(safe-area-inset-top))" }}
+          >
+            <div className="flex items-center gap-3">
+              {/* Avatar with green online dot */}
+              <div className="relative">
+                <div className="bg-white/20 p-2 rounded-2xl">
+                  <Sparkles className="h-5 w-5 text-white animate-pulse" />
+                </div>
+                <span className="absolute -bottom-0.5 -right-0.5 h-3 w-3 bg-green-400 rounded-full border-2 border-white" />
               </div>
               <div>
-                <h3 className="font-display font-bold text-sm">Ask Travel Chacha</h3>
-                <p className="text-[10px] text-amber-100 flex items-center">
-                  <span className="h-1.5 w-1.5 bg-green-400 rounded-full mr-1.5 animate-ping"></span>
-                  Your AI Travel Buddy is Online
+                <h3 className="font-display font-bold text-sm leading-tight">Travel Chacha</h3>
+                <p className="text-[10px] text-amber-100 flex items-center gap-1.5 mt-0.5">
+                  <span className="relative flex h-1.5 w-1.5">
+                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-300 opacity-75" />
+                    <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-green-400" />
+                  </span>
+                  AI Travel Buddy · Online
                 </p>
               </div>
             </div>
-            <div className="flex items-center space-x-1.5">
+            <div className="flex items-center gap-1.5">
               <button
                 onClick={handleReset}
                 title="Start a new chat"
-                className="p-1.5 bg-white/10 hover:bg-white/20 rounded-xl transition-all"
+                aria-label="Reset chat"
+                className="p-2 bg-white/10 hover:bg-white/25 rounded-xl transition-all"
               >
                 <RotateCcw className="h-4 w-4" />
               </button>
               <button
                 onClick={() => setIsOpen(false)}
-                className="p-1.5 bg-white/10 hover:bg-white/20 rounded-xl transition-all"
+                aria-label="Close chat"
+                className="p-2 bg-white/10 hover:bg-white/25 rounded-xl transition-all"
               >
                 <X className="h-4 w-4" />
               </button>
             </div>
           </div>
 
-          {/* Messages list */}
+          {/* ── Message list ──────────────────────────────────────────── */}
           <div
             ref={scrollRef}
-            className="flex-1 p-4 overflow-y-auto space-y-4 bg-gradient-to-b from-amber-50/20 to-white"
+            className="flex-1 overflow-y-auto px-4 py-4 space-y-3 bg-gradient-to-b from-amber-50/20 to-white"
           >
             {messages.map((msg, i) => (
               <div
                 key={i}
-                className={`flex ${msg.sender === "user" ? "justify-end" : "justify-start"}`}
+                className={`flex items-end gap-2 animate-in fade-in duration-200 ${
+                  msg.sender === "user" ? "justify-end" : "justify-start"
+                }`}
               >
+                {/* Chacha avatar */}
+                {msg.sender === "chacha" && (
+                  <div className="flex-shrink-0 h-7 w-7 bg-gradient-to-br from-amber-400 to-rose-500 rounded-full flex items-center justify-center mb-0.5 shadow-sm">
+                    <Sparkles className="h-3.5 w-3.5 text-white" />
+                  </div>
+                )}
                 <div
-                  className={`max-w-[85%] rounded-2xl px-4 py-2.5 shadow-sm text-sm ${
+                  className={`max-w-[80%] rounded-2xl px-4 py-2.5 shadow-sm ${
                     msg.sender === "user"
-                      ? "bg-amber-500 text-white rounded-tr-none"
-                      : "bg-white border border-gray-100 text-gray-800 rounded-tl-none"
+                      ? "bg-gradient-to-br from-amber-500 to-amber-600 text-white rounded-br-sm"
+                      : "bg-white border border-gray-100 text-gray-800 rounded-bl-sm"
                   }`}
                 >
                   {msg.sender === "chacha" ? (
-                    <div className="space-y-1">{formatMessageText(msg.text)}</div>
+                    <div className="space-y-0.5">{formatMessageText(msg.text)}</div>
                   ) : (
-                    <p className="text-xs leading-relaxed">{msg.text}</p>
+                    <p className="text-[13px] leading-relaxed">{msg.text}</p>
                   )}
                 </div>
               </div>
             ))}
 
+            {/* Typing indicator — bouncing dots */}
             {loading && (
-              <div className="flex justify-start">
-                <div className="bg-white border border-gray-100 rounded-2xl rounded-tl-none px-4 py-3 shadow-sm flex items-center space-x-2">
-                  <Loader2 className="h-4 w-4 text-amber-500 animate-spin" />
-                  <span className="text-xs text-gray-500">Chacha is drafting a master plan...</span>
+              <div className="flex items-end gap-2 justify-start animate-in fade-in duration-200">
+                <div className="flex-shrink-0 h-7 w-7 bg-gradient-to-br from-amber-400 to-rose-500 rounded-full flex items-center justify-center shadow-sm">
+                  <Sparkles className="h-3.5 w-3.5 text-white" />
+                </div>
+                <div className="bg-white border border-gray-100 rounded-2xl rounded-bl-sm px-4 py-3 shadow-sm flex items-center gap-2">
+                  <div className="flex items-center gap-1">
+                    <span className="h-2 w-2 bg-amber-400 rounded-full animate-bounce" style={{ animationDelay: "0ms" }} />
+                    <span className="h-2 w-2 bg-amber-400 rounded-full animate-bounce" style={{ animationDelay: "150ms" }} />
+                    <span className="h-2 w-2 bg-amber-400 rounded-full animate-bounce" style={{ animationDelay: "300ms" }} />
+                  </div>
+                  <span className="text-xs text-gray-400">Chacha is thinking...</span>
                 </div>
               </div>
             )}
           </div>
 
-          {/* Quick suggestions */}
+          {/* ── Suggestion chips (horizontal scroll, no scrollbar) ─────── */}
           {!loading && messages[messages.length - 1]?.sender === "chacha" && (
-            <div className="px-4 py-2 bg-amber-50/50 border-t border-b border-amber-100/50">
-              <p className="text-[10px] font-semibold text-amber-700 mb-1.5 uppercase tracking-wider">
-                {messages.length === 1 ? "Try asking Chacha:" : "Keep going:"}
+            <div className="flex-shrink-0 px-4 pt-2.5 pb-2 bg-amber-50/60 border-t border-amber-100/60">
+              <p className="text-[9px] font-bold text-amber-600 uppercase tracking-widest mb-2">
+                {messages.length === 1 ? "Try asking:" : "Continue:"}
               </p>
-              <div className="flex flex-wrap gap-1.5">
+              <div
+                className="flex gap-2 overflow-x-auto pb-1"
+                style={{ scrollbarWidth: "none", msOverflowStyle: "none" } as React.CSSProperties}
+              >
                 {(messages.length === 1 ? quickPrompts : followUpPrompts).map((q, i) => (
                   <button
                     key={i}
                     onClick={() => handleSend(q)}
-                    className="text-[11px] bg-white hover:bg-amber-500 hover:text-white text-gray-600 px-2.5 py-1 rounded-lg border border-gray-100 transition-all text-left"
+                    className="flex-shrink-0 text-[11px] font-medium bg-white hover:bg-amber-500 hover:text-white text-gray-600 px-3 py-1.5 rounded-full border border-amber-200 transition-all whitespace-nowrap shadow-sm"
                   >
                     {q}
                   </button>
@@ -238,25 +289,29 @@ export const FloatingChacha: React.FC = () => {
             </div>
           )}
 
-          {/* Input form */}
+          {/* ── Input bar ─────────────────────────────────────────────── */}
           <form
             onSubmit={(e) => {
               e.preventDefault();
               handleSend(input);
             }}
-            className="p-3 bg-white border-t border-gray-100 flex items-center space-x-2"
+            className="flex-shrink-0 bg-white border-t border-gray-100 flex items-center gap-2 px-3 pt-3"
+            style={{ paddingBottom: "max(12px, env(safe-area-inset-bottom))" }}
           >
             <input
+              ref={inputRef}
               type="text"
               value={input}
               onChange={(e) => setInput(e.target.value)}
               placeholder="Ask Chacha... 'Goa hidden gems'"
-              className="flex-1 px-4 py-2 bg-gray-50 border border-gray-200 rounded-xl text-xs focus:outline-none focus:border-amber-400 focus:bg-white transition-all"
+              aria-label="Message input"
+              className="flex-1 px-4 py-3 bg-gray-50 border border-gray-200 rounded-2xl text-sm focus:outline-none focus:border-amber-400 focus:bg-white transition-all"
             />
             <button
               type="submit"
               disabled={!input.trim() || loading}
-              className="p-2.5 bg-amber-500 hover:bg-amber-600 disabled:bg-gray-200 text-white rounded-xl transition-all shadow-md shadow-amber-500/10"
+              aria-label="Send message"
+              className="flex-shrink-0 p-3 bg-gradient-to-r from-amber-500 to-rose-500 hover:from-amber-600 hover:to-rose-600 disabled:from-gray-200 disabled:to-gray-200 text-white rounded-2xl transition-all shadow-md shadow-amber-500/20 disabled:shadow-none active:scale-95"
             >
               <Send className="h-4 w-4" />
             </button>
@@ -264,18 +319,21 @@ export const FloatingChacha: React.FC = () => {
         </div>
       )}
 
-      {/* Floating launcher Button */}
+      {/* ── Floating launcher — hidden on mobile while chat is open ──── */}
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="flex items-center space-x-2 bg-gradient-to-r from-amber-500 to-rose-500 text-white px-4 py-3.5 rounded-full shadow-lg hover:shadow-xl shadow-rose-500/20 hover:scale-105 active:scale-95 transition-all group border-2 border-white"
+        className={`relative flex items-center space-x-2 bg-gradient-to-r from-amber-500 to-rose-500 text-white px-4 py-3.5 rounded-full shadow-lg hover:shadow-xl shadow-rose-500/20 hover:scale-105 active:scale-95 transition-all group border-2 border-white ${
+          isOpen ? "hidden md:flex" : "flex"
+        }`}
       >
         <MessageSquare className="h-5 w-5 animate-bounce group-hover:animate-none" />
         <span className="font-display font-bold text-sm tracking-wide hidden sm:inline">Ask Chacha</span>
         <span className="absolute -top-1 -right-1 flex h-3 w-3">
-          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-rose-400 opacity-75"></span>
-          <span className="relative inline-flex rounded-full h-3 w-3 bg-rose-500"></span>
+          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-rose-400 opacity-75" />
+          <span className="relative inline-flex rounded-full h-3 w-3 bg-rose-500" />
         </span>
       </button>
+
     </div>
   );
 };
