@@ -1,104 +1,74 @@
-import nodemailer from "nodemailer";
+import { Resend } from "resend";
 
-let transporter: nodemailer.Transporter | null = null;
+const resend = new Resend(process.env.RESEND_API_KEY);
 
-function getMailer(): nodemailer.Transporter | null {
-  if (transporter) return transporter;
+const FROM_EMAIL =
+  process.env.EMAIL_FROM || "Travel Chacha <hello@travell-chacha.in>";
 
-  const { EMAIL_USER, EMAIL_PASS } = process.env;
-
-  if (!EMAIL_USER || !EMAIL_PASS) {
-    console.warn(
-      "EMAIL_USER or EMAIL_PASS is missing. Emails will not be sent."
-    );
-    return null;
-  }
-
-  transporter = nodemailer.createTransport({
-    service: "gmail",
-    auth: {
-      user: EMAIL_USER,
-      pass: EMAIL_PASS, // Gmail App Password (16 characters)
-    },
-  });
-
-  return transporter;
-}
-
-export async function sendResetPasswordEmail(
+export const sendResetPasswordEmail = async (
   to: string,
   resetUrl: string
-): Promise<void> {
-  const mailer = getMailer();
-
-  if (!mailer) {
-    console.log(
-      `[DEV MODE] Password reset link for ${to}: ${resetUrl}`
-    );
-    return;
-  }
-
-  const html = `
-  <div style="font-family:Arial,sans-serif;max-width:500px;margin:auto;padding:20px">
-    <h2 style="color:#b45309">Reset your Travel Chacha password</h2>
-
-    <p>
-      We received a request to reset your password.
-      Click the button below to choose a new password.
-      This link expires in 1 hour.
-    </p>
-
-    <a
-      href="${resetUrl}"
-      style="
-        display:inline-block;
-        padding:12px 22px;
-        background:#f59e0b;
-        color:white;
-        text-decoration:none;
-        border-radius:8px;
-        font-weight:bold;
-      "
-    >
-      Reset Password
-    </a>
-
-    <p style="margin-top:20px">
-      If you didn't request this password reset,
-      simply ignore this email.
-    </p>
-
-    <hr>
-
-    <small>
-      If the button doesn't work, copy this URL into your browser:
-      <br><br>
-      ${resetUrl}
-    </small>
-  </div>
-  `;
-
+) => {
   try {
-    console.log("======================================");
-    console.log("Sending password reset email...");
-    console.log("To:", to);
-
-    const info = await mailer.sendMail({
-      from: process.env.EMAIL_FROM || process.env.EMAIL_USER,
+    await resend.emails.send({
+      from: FROM_EMAIL,
       to,
       subject: "Reset your Travel Chacha password",
-      html,
+      html: `
+        <div style="font-family: Arial, sans-serif; max-width: 600px; margin: auto;">
+          <h2 style="color:#2563eb;">Travel Chacha</h2>
+
+          <p>Hello,</p>
+
+          <p>We received a request to reset your password.</p>
+
+          <p>
+            Click the button below to reset your password:
+          </p>
+
+          <p style="margin:30px 0;">
+            <a
+              href="${resetUrl}"
+              style="
+                background:#2563eb;
+                color:white;
+                text-decoration:none;
+                padding:12px 24px;
+                border-radius:6px;
+                display:inline-block;
+                font-weight:bold;
+              "
+            >
+              Reset Password
+            </a>
+          </p>
+
+          <p>
+            Or copy and paste this link into your browser:
+          </p>
+
+          <p>
+            <a href="${resetUrl}">
+              ${resetUrl}
+            </a>
+          </p>
+
+          <hr />
+
+          <p style="font-size:13px;color:#666;">
+            If you didn't request a password reset, you can safely ignore this email.
+          </p>
+
+          <p style="font-size:13px;color:#666;">
+            © ${new Date().getFullYear()} Travel Chacha
+          </p>
+        </div>
+      `,
     });
 
-    console.log("Email sent successfully.");
-    console.log("Message ID:", info.messageId);
-    console.log("======================================");
-  } catch (err) {
-    console.error("======================================");
-    console.error("Failed to send email.");
-    console.error(err);
-    console.error("======================================");
-
-    throw err;
+    console.log("✅ Password reset email sent successfully.");
+  } catch (error) {
+    console.error("❌ Failed to send email:", error);
+    throw error;
   }
-}
+};
