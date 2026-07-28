@@ -37,7 +37,10 @@ export const goOffline = async (req: AuthedRequest, res: Response) => {
 };
 
 // 🔍 Get Live Travelers
-export const getLiveTravelers = async (req: AuthedRequest, res: Response) => {
+export const getLiveTravelers = async (
+  req: AuthedRequest,
+  res: Response
+) => {
   const travelers = await TravelerLive.find({
     isActive: true,
     expiresAt: { $gt: new Date() },
