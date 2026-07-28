@@ -2,15 +2,14 @@ import nodemailer from "nodemailer";
 
 let transporter: nodemailer.Transporter | null = null;
 
-// Lazily creates (and caches) the SMTP transporter. If EMAIL_USER/EMAIL_PASS
-// aren't set in .env, we return null so the caller can fall back to just
-// logging the link - keeps local dev working even before email is configured.
 function getMailer(): nodemailer.Transporter | null {
   if (transporter) return transporter;
 
-  if (!process.env.EMAIL_USER || !process.env.EMAIL_PASS) {
+  const { EMAIL_USER, EMAIL_PASS } = process.env;
+
+  if (!EMAIL_USER || !EMAIL_PASS) {
     console.warn(
-      "EMAIL_USER / EMAIL_PASS not set in .env - password reset emails will only be logged to the console, not actually sent."
+      "EMAIL_USER or EMAIL_PASS is missing. Emails will not be sent."
     );
     return null;
   }
@@ -18,47 +17,88 @@ function getMailer(): nodemailer.Transporter | null {
   transporter = nodemailer.createTransport({
     service: "gmail",
     auth: {
-      user: process.env.EMAIL_USER,
-      pass: process.env.EMAIL_PASS, // must be a Gmail App Password, not your normal password
+      user: EMAIL_USER,
+      pass: EMAIL_PASS, // Gmail App Password (16 characters)
     },
   });
 
   return transporter;
 }
 
-export async function sendResetPasswordEmail(to: string, resetUrl: string) {
+export async function sendResetPasswordEmail(
+  to: string,
+  resetUrl: string
+): Promise<void> {
   const mailer = getMailer();
 
-  const html = `
-    <div style="font-family: Arial, sans-serif; max-width: 480px; margin: 0 auto; padding: 24px;">
-      <h2 style="color: #b45309;">Reset your Travel Chacha password</h2>
-      <p style="color: #374151; font-size: 14px; line-height: 1.6;">
-        Namaste! We received a request to reset your password. Click the button below to choose a new one.
-        This link will expire in 1 hour.
-      </p>
-      <a href="${resetUrl}"
-         style="display: inline-block; margin: 16px 0; padding: 12px 24px; background: linear-gradient(to right, #f59e0b, #f43f5e); color: white; text-decoration: none; border-radius: 12px; font-weight: bold; font-size: 14px;">
-        Reset Password
-      </a>
-      <p style="color: #6b7280; font-size: 12px;">
-        If you didn't request this, you can safely ignore this email - your password will remain unchanged.
-      </p>
-      <p style="color: #9ca3af; font-size: 11px; margin-top: 24px;">
-        If the button doesn't work, copy and paste this link into your browser:<br/>
-        ${resetUrl}
-      </p>
-    </div>
-  `;
-
   if (!mailer) {
-    console.log(`[DEV MODE - no email configured] Password reset link for ${to}:\n${resetUrl}`);
+    console.log(
+      `[DEV MODE] Password reset link for ${to}: ${resetUrl}`
+    );
     return;
   }
 
-  await mailer.sendMail({
-    from: process.env.EMAIL_FROM || process.env.EMAIL_USER,
-    to,
-    subject: "Reset your Travel Chacha password",
-    html,
-  });
+  const html = `
+  <div style="font-family:Arial,sans-serif;max-width:500px;margin:auto;padding:20px">
+    <h2 style="color:#b45309">Reset your Travel Chacha password</h2>
+
+    <p>
+      We received a request to reset your password.
+      Click the button below to choose a new password.
+      This link expires in 1 hour.
+    </p>
+
+    <a
+      href="${resetUrl}"
+      style="
+        display:inline-block;
+        padding:12px 22px;
+        background:#f59e0b;
+        color:white;
+        text-decoration:none;
+        border-radius:8px;
+        font-weight:bold;
+      "
+    >
+      Reset Password
+    </a>
+
+    <p style="margin-top:20px">
+      If you didn't request this password reset,
+      simply ignore this email.
+    </p>
+
+    <hr>
+
+    <small>
+      If the button doesn't work, copy this URL into your browser:
+      <br><br>
+      ${resetUrl}
+    </small>
+  </div>
+  `;
+
+  try {
+    console.log("======================================");
+    console.log("Sending password reset email...");
+    console.log("To:", to);
+
+    const info = await mailer.sendMail({
+      from: process.env.EMAIL_FROM || process.env.EMAIL_USER,
+      to,
+      subject: "Reset your Travel Chacha password",
+      html,
+    });
+
+    console.log("Email sent successfully.");
+    console.log("Message ID:", info.messageId);
+    console.log("======================================");
+  } catch (err) {
+    console.error("======================================");
+    console.error("Failed to send email.");
+    console.error(err);
+    console.error("======================================");
+
+    throw err;
+  }
 }
