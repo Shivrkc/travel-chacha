@@ -12,10 +12,15 @@ export const LoginPage: React.FC = () => {
   const [password, setPassword] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
+  const [emailError, setEmailError] = useState("");
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!email) return;
+    if (!email.toLowerCase().endsWith("@gmail.com")) {
+      setError("Only Gmail addresses are accepted (e.g. you@gmail.com).");
+      return;
+    }
     setLoading(true);
     setError("");
 
@@ -68,9 +73,19 @@ export const LoginPage: React.FC = () => {
                 required
                 placeholder="you@example.com"
                 value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                className="w-full pl-10 pr-4 py-3 bg-gray-50 border border-gray-200 focus:border-amber-400 focus:bg-white focus:outline-none rounded-xl text-xs transition-all"
+                onChange={(e) => {
+                  setEmail(e.target.value);
+                  if (e.target.value && !e.target.value.toLowerCase().endsWith("@gmail.com")) {
+                    setEmailError("Only Gmail addresses are accepted.");
+                  } else {
+                    setEmailError("");
+                  }
+                }}
+                className={`w-full pl-10 pr-4 py-3 bg-gray-50 border focus:bg-white focus:outline-none rounded-xl text-xs transition-all ${emailError ? "border-rose-400 focus:border-rose-400" : "border-gray-200 focus:border-amber-400"}`}
               />
+              {emailError && (
+                <p className="mt-1 text-[10px] text-rose-500 font-medium">{emailError}</p>
+              )}
             </div>
           </div>
 
