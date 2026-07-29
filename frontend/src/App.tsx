@@ -4,7 +4,7 @@ import { AuthProvider } from "./contexts/AuthContext";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import FloatingChacha from "./components/FloatingChacha";
-import ProtectedRoute from "./components/ProtectedRoute";
+import ProtectedRoute, { AdminRoute } from "./components/ProtectedRoute";
 import ResetPasswordPage from "./pages/ResetPasswordPage";
 import { usePresenceBeacon } from "./hooks/usePresenceBeacon";
 
@@ -23,6 +23,7 @@ import PrivacyPolicyPage from "./pages/PrivacyPolicyPage";
 import TermsOfServicePage from "./pages/TermsOfServicePage";
 import ForgotPasswordPage from "./pages/ForgotPasswordPage";
 import BookingComparePage from "./pages/BookingComparePage";
+import AdminPage from "./pages/AdminPage";
 
 const AppLayout: React.FC = () => {
   const location = useLocation();
@@ -55,6 +56,7 @@ const AppLayout: React.FC = () => {
           <Route path="/forgot-password" element={<ForgotPasswordPage />} />
           <Route path="/reset-password/:token" element={<ResetPasswordPage />} />
           <Route path="/book" element={<ProtectedRoute><BookingComparePage /></ProtectedRoute>} />
+          <Route path="/admin" element={<AdminRoute><AdminPage /></AdminRoute>} />
         </Routes>
       </main>
 
