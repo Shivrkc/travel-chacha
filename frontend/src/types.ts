@@ -8,6 +8,7 @@ export interface User {
   phone?: string;
   visitedCount: number;
   badges: string[];
+  isAdmin?: boolean;
   preferences: {
     travelStyle: string;
     budgetLevel: string;
