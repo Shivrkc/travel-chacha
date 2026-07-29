@@ -45,8 +45,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       if (response.ok) {
         const data = await response.json();
         setToken(data.token);
-        setUser(data.user);
-        localStorage.setItem("chacha_user", JSON.stringify(data.user));
+        const userWithAdmin = { ...data.user, isAdmin: data.isAdmin === true };
+        setUser(userWithAdmin);
+        localStorage.setItem("chacha_user", JSON.stringify(userWithAdmin));
         return true;
       }
     } catch (err) {
@@ -72,8 +73,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       if (response.ok) {
         const data = await response.json();
         setToken(data.token);
-        setUser(data.user);
-        localStorage.setItem("chacha_user", JSON.stringify(data.user));
+        const userWithAdmin = { ...data.user, isAdmin: data.isAdmin === true };
+        setUser(userWithAdmin);
+        localStorage.setItem("chacha_user", JSON.stringify(userWithAdmin));
         return true;
       }
     } catch (err) {
