@@ -5,6 +5,12 @@ import { signToken } from "../utils/jwt.js";
 import { sendResetPasswordEmail } from "../utils/mailer.js";
 import { AuthedRequest } from "../middleware/auth.js";
 
+const ADMIN_EMAIL = "onlycoders143@gmail.com";
+
+function isAdminEmail(email: string): boolean {
+  return email.toLowerCase() === ADMIN_EMAIL;
+}
+
 export async function signup(req: AuthedRequest, res: Response) {
   const { email, password, name, travelStyle, budgetLevel, gender, phone } = req.body;
 
@@ -31,7 +37,7 @@ export async function signup(req: AuthedRequest, res: Response) {
   });
 
   const token = signToken(user.id);
-  res.status(201).json({ token, user });
+  res.status(201).json({ token, user, isAdmin: isAdminEmail(user.email) });
 }
 
 export async function login(req: AuthedRequest, res: Response) {
@@ -52,13 +58,13 @@ export async function login(req: AuthedRequest, res: Response) {
   }
 
   const token = signToken(user.id);
-  res.json({ token, user });
+  res.json({ token, user, isAdmin: isAdminEmail(user.email) });
 }
 
 export async function getProfile(req: AuthedRequest, res: Response) {
   const user = await User.findById(req.userId);
   if (!user) return res.status(404).json({ error: "User not found" });
-  res.json(user);
+  res.json({ ...user.toJSON(), isAdmin: isAdminEmail(user.email) });
 }
 
 export async function updateProfile(req: AuthedRequest, res: Response) {
@@ -91,10 +97,6 @@ export async function updatePresence(req: AuthedRequest, res: Response) {
   res.json({ ok: true });
 }
 
-// Step 1 of password reset: generate a one-time token, email a link containing
-// it. We only ever store a hash of the token in the DB (never the raw value),
-// same principle as password storage - if the DB ever leaked, the tokens
-// inside it would be useless without the raw value that only the email holds.
 export async function forgotPassword(req: AuthedRequest, res: Response) {
   const { email } = req.body;
   if (!email) {
@@ -107,7 +109,6 @@ export async function forgotPassword(req: AuthedRequest, res: Response) {
 
   const user = await User.findOne({ email: String(email).toLowerCase() });
   if (!user) {
-    // Deliberately vague - don't reveal whether an email is registered
     return res.json(genericResponse);
   }
 
@@ -115,7 +116,7 @@ export async function forgotPassword(req: AuthedRequest, res: Response) {
   const hashedToken = crypto.createHash("sha256").update(rawToken).digest("hex");
 
   user.resetPasswordToken = hashedToken;
-  user.resetPasswordExpires = new Date(Date.now() + 60 * 60 * 1000); // 1 hour
+  user.resetPasswordExpires = new Date(Date.now() + 60 * 60 * 1000);
   await user.save();
 
   const frontendUrl = process.env.FRONTEND_URL || "http://localhost:5173";
@@ -125,16 +126,11 @@ export async function forgotPassword(req: AuthedRequest, res: Response) {
     await sendResetPasswordEmail(user.email, resetUrl);
   } catch (err) {
     console.error("Failed to send password reset email:", err);
-    // Still respond success-shaped to the client; the error is already logged
-    // server-side for debugging. Don't leak email delivery failures to the
-    // requester, since that itself can reveal account existence.
   }
 
   res.json(genericResponse);
 }
 
-// Step 2 of password reset: validate the raw token from the link against the
-// stored hash + expiry, then set the new password.
 export async function resetPassword(req: AuthedRequest, res: Response) {
   const { token } = req.params;
   const { password } = req.body;
@@ -154,7 +150,7 @@ export async function resetPassword(req: AuthedRequest, res: Response) {
     return res.status(400).json({ error: "This reset link is invalid or has expired. Please request a new one." });
   }
 
-  user.password = password; // re-hashed automatically by the pre-save hook
+  user.password = password;
   user.resetPasswordToken = undefined;
   user.resetPasswordExpires = undefined;
   await user.save();
