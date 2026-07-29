@@ -14,6 +14,7 @@ import communityRoutes from "./routes/community.routes.js";
 import { errorHandler } from "./middleware/errorHandler.js";
 import travelerRoutes from "./routes/traveler.routes.js";
 import bookingRoutes from "./routes/booking.routes.js";
+import adminRoutes from "./routes/admin.routes.js";
 
 
 export function createApp() {
@@ -42,6 +43,7 @@ export function createApp() {
   app.use("/api/travelers", travelerRoutes);
   app.use("/api/community", communityRoutes);
   app.use("/api/booking", bookingRoutes); // live travelers / presence-based discovery
+  app.use("/api/admin", adminRoutes);    // admin-only endpoints — protected by requireAdmin middleware
   // Wrap every route handler so thrown/rejected errors reach errorHandler
   // (done by wrapping controllers below in each router, or catch-all here for anything unhandled)
   app.use(errorHandler);
