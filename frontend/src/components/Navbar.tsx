@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { useAuth } from "../contexts/AuthContext";
 import { useSmartNotifications } from "../hooks/useSmartNotifications";
-import { Compass, Map, Users, Wallet, LogIn, LogOut, User as UserIcon, Menu, X, Sparkles, Bell, MapPin, Plane } from "lucide-react";
+import { Compass, Map, Users, Wallet, LogIn, LogOut, User as UserIcon, Menu, X, Sparkles, Bell, MapPin, Plane, Shield } from "lucide-react";
 
 export const Navbar: React.FC = () => {
   const { user, logout } = useAuth();
@@ -51,6 +51,20 @@ export const Navbar: React.FC = () => {
                 }`}
               >
                 Dashboard
+              </Link>
+            )}
+
+            {user?.isAdmin && (
+              <Link
+                to="/admin"
+                className={`flex items-center space-x-1 px-3 py-2 rounded-xl text-sm font-medium transition-all ${
+                  isActive("/admin")
+                    ? "bg-purple-50 text-purple-700 font-semibold"
+                    : "text-purple-600 hover:bg-purple-50 hover:text-purple-800"
+                }`}
+              >
+                <Shield className="h-4 w-4" />
+                <span>Admin Panel</span>
               </Link>
             )}
 
@@ -195,6 +209,16 @@ export const Navbar: React.FC = () => {
               className="block px-3 py-2 rounded-xl text-base font-medium text-gray-700 hover:bg-gray-50"
             >
               Dashboard
+            </Link>
+          )}
+          {user?.isAdmin && (
+            <Link
+              to="/admin"
+              onClick={() => setIsOpen(false)}
+              className="flex items-center space-x-2 px-3 py-2 rounded-xl text-base font-medium text-purple-600 hover:bg-purple-50"
+            >
+              <Shield className="h-5 w-5" />
+              <span>Admin Panel</span>
             </Link>
           )}
           {navigation.map((item) => (
