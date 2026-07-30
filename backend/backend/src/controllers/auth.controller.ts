@@ -79,6 +79,11 @@ export async function login(req: AuthedRequest, res: Response) {
     return res.status(401).json({ error: "Invalid email or password" });
   }
 
+  // isActive defaults true for existing docs that predate the field
+  if (user.isActive === false) {
+    return res.status(403).json({ error: "Your account has been deactivated. Please contact support." });
+  }
+
   const token = signToken(user.id);
   res.json({ token, user, isAdmin: isAdminEmail(user.email) });
 }
