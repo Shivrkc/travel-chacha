@@ -7,6 +7,7 @@ export interface IComment extends Document {
   userUsername?: string;
   userAvatar?: string;
   content: string;
+  isHidden: boolean;
 }
 
 const CommentSchema = new Schema<IComment>(
@@ -17,6 +18,7 @@ const CommentSchema = new Schema<IComment>(
     userUsername: { type: String, default: null },
     userAvatar: { type: String, default: "" },
     content: { type: String, required: true },
+    isHidden: { type: Boolean, default: false },
   },
   { timestamps: { createdAt: "createdAt", updatedAt: false } }
 );
