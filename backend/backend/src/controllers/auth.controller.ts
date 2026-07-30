@@ -7,15 +7,29 @@ import { AuthedRequest } from "../middleware/auth.js";
 
 const ADMIN_EMAIL = "onlycoders143@gmail.com";
 
+const USERNAME_REGEX = /^[a-z0-9_]{3,20}$/;
+
 function isAdminEmail(email: string): boolean {
   return email.toLowerCase() === ADMIN_EMAIL;
 }
 
 export async function signup(req: AuthedRequest, res: Response) {
-  const { email, password, name, travelStyle, budgetLevel, gender, phone } = req.body;
+  const { email, password, name, username, travelStyle, budgetLevel, gender, phone } = req.body;
 
   if (!email || !password) {
     return res.status(400).json({ error: "Email and password are required" });
+  }
+
+  if (!username) {
+    return res.status(400).json({ error: "Username is required" });
+  }
+
+  const normalizedUsername = String(username).trim().toLowerCase();
+
+  if (!USERNAME_REGEX.test(normalizedUsername)) {
+    return res.status(400).json({
+      error: "Username must be 3–20 characters and may only contain letters, numbers, and underscores",
+    });
   }
 
   const existing = await User.findOne({ email: email.toLowerCase() });
@@ -23,10 +37,18 @@ export async function signup(req: AuthedRequest, res: Response) {
     return res.status(409).json({ error: "An account with this email already exists" });
   }
 
+  const existingUsername = await User.findOne({ username: normalizedUsername });
+  if (existingUsername) {
+    return res.status(409).json({ error: "Username is already taken" });
+  }
+
   const user = await User.create({
     email,
     password,
     name: name || email.split("@")[0],
+    username: normalizedUsername,
+    avatar: "",
+    bio: "",
     gender: gender || "prefer-not-to-say",
     phone: phone || "",
     preferences: {
@@ -79,10 +101,6 @@ export async function updateProfile(req: AuthedRequest, res: Response) {
   res.json(user);
 }
 
-// Called periodically by the frontend while a logged-in user browses the
-// site (using their already-granted browser geolocation) so other users
-// planning trips to the same destination can see "who's here right now"
-// on the Community page.
 export async function updatePresence(req: AuthedRequest, res: Response) {
   const { lat, lng, city } = req.body;
   if (typeof lat !== "number" || typeof lng !== "number") {
@@ -147,7 +165,9 @@ export async function resetPassword(req: AuthedRequest, res: Response) {
   }).select("+resetPasswordToken +resetPasswordExpires");
 
   if (!user) {
-    return res.status(400).json({ error: "This reset link is invalid or has expired. Please request a new one." });
+    return res
+      .status(400)
+      .json({ error: "This reset link is invalid or has expired. Please request a new one." });
   }
 
   user.password = password;
