@@ -10,6 +10,7 @@ export interface IUser extends Document {
   bio: string;
   gender?: string;
   phone?: string;
+  isActive: boolean;
   visitedCount: number;
   badges: string[];
   preferences: {
@@ -19,11 +20,7 @@ export interface IUser extends Document {
   };
   resetPasswordToken?: string;
   resetPasswordExpires?: Date;
-  lastActiveLocation?: {
-    lat: number;
-    lng: number;
-    city?: string;
-  };
+  lastActiveLocation?: { lat: number; lng: number; city?: string };
   lastActiveAt?: Date;
   checkedInDestinationId?: string;
   checkedInPlaceName?: string;
@@ -37,20 +34,14 @@ const UserSchema = new Schema<IUser>(
     email: { type: String, required: true, unique: true, lowercase: true, trim: true },
     password: { type: String, required: true, select: false },
     name: { type: String, required: true },
-    // username: optional for existing users, unique+sparse so old docs without it are fine
-    username: {
-      type: String,
-      unique: true,
-      sparse: true,
-      trim: true,
-      lowercase: true,
-      minlength: 3,
-      maxlength: 20,
-    },
+    username: { type: String, unique: true, sparse: true, trim: true, lowercase: true, minlength: 3, maxlength: 20 },
     avatar: { type: String, default: "" },
     bio: { type: String, default: "" },
     gender: { type: String, enum: ["male", "female", "other", "prefer-not-to-say"], default: "prefer-not-to-say" },
     phone: { type: String, default: "" },
+    // isActive defaults true — existing docs without this field are treated as active
+    // by the sparse default. Using $or [true, null, undefined] check in login.
+    isActive: { type: Boolean, default: true },
     visitedCount: { type: Number, default: 0 },
     badges: { type: [String], default: ["Explorer"] },
     preferences: {
@@ -60,11 +51,7 @@ const UserSchema = new Schema<IUser>(
     },
     resetPasswordToken: { type: String, select: false },
     resetPasswordExpires: { type: Date, select: false },
-    lastActiveLocation: {
-      lat: Number,
-      lng: Number,
-      city: String,
-    },
+    lastActiveLocation: { lat: Number, lng: Number, city: String },
     lastActiveAt: Date,
     checkedInDestinationId: String,
     checkedInPlaceName: String,
