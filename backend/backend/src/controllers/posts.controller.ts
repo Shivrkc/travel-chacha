@@ -26,7 +26,8 @@ export async function createPost(req: AuthedRequest, res: Response) {
     destinationName: destinationName || "General",
     userId: user.id,
     userName: user.name,
-    userAvatar: user.avatar,
+    userUsername: user.username || null,
+    userAvatar: user.avatar || "",
     userBadge: user.badges[0] || "Explorer",
     title,
     content,
@@ -70,7 +71,8 @@ export async function addComment(req: AuthedRequest, res: Response) {
     postId: post.id,
     userId: user.id,
     userName: user.name,
-    userAvatar: user.avatar,
+    userUsername: user.username || null,
+    userAvatar: user.avatar || "",
     content: req.body.content,
   });
 
