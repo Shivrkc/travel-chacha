@@ -1,55 +1,83 @@
-import express from "express";
-import cors from "cors";
+import { Response } from "express";
+import { Post } from "../models/Post.js";
+import { Comment } from "../models/Comment.js";
+import { User } from "../models/User.js";
+import { AuthedRequest } from "../middleware/auth.js";
 
-import authRoutes from "./routes/auth.routes.js";
-import destinationsRoutes from "./routes/destinations.routes.js";
-import tripsRoutes from "./routes/trips.routes.js";
-import expensesRoutes from "./routes/expenses.routes.js";
-import postsRoutes from "./routes/posts.routes.js";
-import buddiesRoutes from "./routes/buddies.routes.js";
-import chatRoutes from "./routes/chat.routes.js";
-import aiRoutes from "./routes/ai.routes.js";
-import redditRoutes from "./routes/reddit.routes.js";
-import communityRoutes from "./routes/community.routes.js";
-import { errorHandler } from "./middleware/errorHandler.js";
-import travelerRoutes from "./routes/traveler.routes.js";
-import bookingRoutes from "./routes/booking.routes.js";
-import adminRoutes from "./routes/admin.routes.js";
-import uploadRoutes from "./routes/upload.routes.js";
-import usersRoutes from "./routes/users.routes.js";
+export async function listPosts(req: AuthedRequest, res: Response) {
+  const posts = await Post.find().sort({ createdAt: -1 });
+  const json = posts.map((p) => {
+    const obj: any = p.toJSON();
+    if (req.userId) {
+      obj.isLikedByUser = p.likedBy.some((id) => id.toString() === req.userId);
+    }
+    return obj;
+  });
+  res.json(json);
+}
 
-export function createApp() {
-  const app = express();
+export async function createPost(req: AuthedRequest, res: Response) {
+  const user = await User.findById(req.userId);
+  if (!user) return res.status(404).json({ error: "User not found" });
 
-  const allowedOrigins = (process.env.CORS_ORIGIN || "").split(",").map((o) => o.trim()).filter(Boolean);
-  app.use(
-    cors({
-      origin: allowedOrigins.length ? allowedOrigins : true,
-      credentials: true,
-    })
-  );
-  app.use(express.json());
+  const { title, content, destinationId, destinationName, tags } = req.body;
+  const post = await Post.create({
+    destinationId: destinationId || "general",
+    destinationName: destinationName || "General",
+    userId: user.id,
+    userName: user.name,
+    userUsername: user.username || null,
+    userAvatar: user.avatar || "",
+    userBadge: user.badges[0] || "Explorer",
+    title,
+    content,
+    tags: tags || [],
+  });
+  res.status(201).json(post);
+}
 
-  app.get("/api/health", (_req, res) => res.json({ ok: true }));
+export async function likePost(req: AuthedRequest, res: Response) {
+  const post = await Post.findById(req.params.id);
+  if (!post) return res.status(404).json({ error: "Post not found" });
 
-  app.use("/api/auth", authRoutes);
-  app.use("/api/destinations", destinationsRoutes);
-  // /api/trips/generate and /api/chat/ask — must come BEFORE tripsRoutes
-  app.use("/api", aiRoutes);
-  app.use("/api/trips", tripsRoutes);
-  app.use("/api/expenses", expensesRoutes);
-  app.use("/api/posts", postsRoutes);
-  app.use("/api/buddies", buddiesRoutes);
-  app.use("/api/chats", chatRoutes);
-  app.use("/api/reddit", redditRoutes);
-  app.use("/api/travelers", travelerRoutes);
-  app.use("/api/community", communityRoutes);
-  app.use("/api/booking", bookingRoutes);
-  app.use("/api/admin", adminRoutes);
-  app.use("/api/upload", uploadRoutes);
-  app.use("/api/users", usersRoutes);
+  const already = post.likedBy.some((id) => id.toString() === req.userId);
+  if (already) {
+    post.likedBy = post.likedBy.filter((id) => id.toString() !== req.userId);
+    post.likes = Math.max(0, post.likes - 1);
+  } else {
+    post.likedBy.push(req.userId as any);
+    post.likes += 1;
+  }
+  await post.save();
 
-  app.use(errorHandler);
+  const obj: any = post.toJSON();
+  obj.isLikedByUser = !already;
+  res.json(obj);
+}
 
-  return app;
+export async function listComments(req: AuthedRequest, res: Response) {
+  const comments = await Comment.find({ postId: req.params.postId }).sort({ createdAt: 1 });
+  res.json(comments);
+}
+
+export async function addComment(req: AuthedRequest, res: Response) {
+  const user = await User.findById(req.userId);
+  if (!user) return res.status(404).json({ error: "User not found" });
+
+  const post = await Post.findById(req.params.postId);
+  if (!post) return res.status(404).json({ error: "Post not found" });
+
+  const comment = await Comment.create({
+    postId: post.id,
+    userId: user.id,
+    userName: user.name,
+    userUsername: user.username || null,
+    userAvatar: user.avatar || "",
+    content: req.body.content,
+  });
+
+  post.commentsCount += 1;
+  await post.save();
+
+  res.status(201).json(comment);
 }
