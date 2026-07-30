@@ -1,4 +1,5 @@
 import { apiFetch } from "../lib/api";
+import { Link } from "react-router-dom";
 import React, { useState, useEffect } from "react";
 import {
   Users,
@@ -769,10 +770,17 @@ export const CommunityPage: React.FC = () => {
             <div key={post.id} className="bg-white rounded-3xl border border-gray-150 shadow-sm p-6 space-y-4">
               <div className="flex items-center justify-between">
                 <div className="flex items-center space-x-3">
-                  <img src={post.userAvatar || "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=100&q=80"} alt={post.userName} className="h-10 w-10 rounded-full object-cover border" />
+                  <img src={post.userAvatar || `https://ui-avatars.com/api/?name=${encodeURIComponent(post.userName || "U")}&background=f59e0b&color=fff`} alt={post.userName} className="h-10 w-10 rounded-full object-cover border" />
                   <div className="text-left">
                     <div className="flex items-center space-x-1.5">
-                      <p className="text-xs font-bold text-gray-900">{post.userName}</p>
+                      {post.userUsername ? (
+                          <a href={`/user/${post.userUsername}`} className="text-xs font-bold text-gray-900 hover:text-amber-600 transition-colors">
+                            {post.userName}
+                            <span className="text-gray-400 font-normal ml-1">@{post.userUsername}</span>
+                          </a>
+                        ) : (
+                          <p className="text-xs font-bold text-gray-900">{post.userName}</p>
+                        )}
                       {post.userBadge && (
                         <span className="text-[8px] bg-amber-50 text-amber-600 font-bold px-1.5 py-0.5 rounded-full">
                           {post.userBadge}
@@ -930,10 +938,17 @@ export const CommunityPage: React.FC = () => {
             <div className="flex-1 overflow-y-auto space-y-4 mb-4 pr-1">
               {threadComments.map((comment) => (
                 <div key={comment.id} className="bg-gray-50 border border-gray-100 p-4 rounded-2xl flex space-x-3 text-xs items-start">
-                  <img src={comment.userAvatar || "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=100&q=80"} alt={comment.userName} className="h-8 w-8 rounded-full border" />
+                  <img src={comment.userAvatar || `https://ui-avatars.com/api/?name=${encodeURIComponent(comment.userName || "U")}&background=f59e0b&color=fff`} alt={comment.userName} className="h-8 w-8 rounded-full border" />
                   <div className="space-y-1 text-left">
                     <div className="flex items-center space-x-2">
-                      <p className="font-bold text-gray-900">{comment.userName}</p>
+                      {comment.userUsername ? (
+                          <a href={`/user/${comment.userUsername}`} className="font-bold text-gray-900 hover:text-amber-600 transition-colors">
+                            {comment.userName}
+                            <span className="text-gray-400 font-normal text-xs ml-1">@{comment.userUsername}</span>
+                          </a>
+                        ) : (
+                          <p className="font-bold text-gray-900">{comment.userName}</p>
+                        )}
                       <span className="text-[9px] text-gray-400 font-mono">{comment.createdAt.split("T")[0]}</span>
                     </div>
                     <p className="text-gray-600 leading-relaxed font-sans">{comment.content}</p>
