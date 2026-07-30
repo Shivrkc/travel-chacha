@@ -2,8 +2,9 @@ export interface User {
   id: string;
   email: string;
   name: string;
-  avatar?: string;
-  bio?: string;
+  username?: string;
+  avatar: string;
+  bio: string;
   gender?: string;
   phone?: string;
   visitedCount: number;
@@ -94,6 +95,7 @@ export interface CommunityPost {
   destinationName: string;
   userId: string;
   userName: string;
+  userUsername?: string;
   userAvatar?: string;
   userBadge?: string;
   title: string;
@@ -112,6 +114,7 @@ export interface Comment {
   postId: string;
   userId: string;
   userName: string;
+  userUsername?: string;
   userAvatar?: string;
   content: string;
   createdAt: string;
@@ -147,4 +150,24 @@ export interface ChatSession {
   buddyIsLocal: boolean;
   lastMessage?: string;
   lastTimestamp?: string;
+}
+
+export interface PublicProfile {
+  id: string;
+  username: string;
+  name: string;
+  avatar: string;
+  bio: string;
+  badges: string[];
+  memberSince: string;
+  totalTrips: number;
+  communityPosts: number;
+}
+
+export interface UserSearchResult {
+  id: string;
+  username: string | null;
+  name: string;
+  avatar: string;
+  bio: string;
 }
