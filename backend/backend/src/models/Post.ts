@@ -15,6 +15,7 @@ export interface IPost extends Document {
   upvotes: number;
   commentsCount: number;
   tags: string[];
+  isHidden: boolean;
 }
 
 const PostSchema = new Schema<IPost>(
@@ -33,6 +34,7 @@ const PostSchema = new Schema<IPost>(
     upvotes: { type: Number, default: 0 },
     commentsCount: { type: Number, default: 0 },
     tags: { type: [String], default: [] },
+    isHidden: { type: Boolean, default: false },
   },
   { timestamps: { createdAt: "createdAt", updatedAt: false } }
 );
