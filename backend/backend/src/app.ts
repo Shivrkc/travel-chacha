@@ -15,7 +15,8 @@ import { errorHandler } from "./middleware/errorHandler.js";
 import travelerRoutes from "./routes/traveler.routes.js";
 import bookingRoutes from "./routes/booking.routes.js";
 import adminRoutes from "./routes/admin.routes.js";
-
+import uploadRoutes from "./routes/upload.routes.js";
+import usersRoutes from "./routes/users.routes.js";
 
 export function createApp() {
   const app = express();
@@ -33,7 +34,8 @@ export function createApp() {
 
   app.use("/api/auth", authRoutes);
   app.use("/api/destinations", destinationsRoutes);
-  app.use("/api", aiRoutes); // exposes /api/trips/generate and /api/chat/ask - must come BEFORE tripsRoutes so requireAuth on /api/trips doesn't intercept the public /api/trips/generate path
+  // /api/trips/generate and /api/chat/ask — must come BEFORE tripsRoutes
+  app.use("/api", aiRoutes);
   app.use("/api/trips", tripsRoutes);
   app.use("/api/expenses", expensesRoutes);
   app.use("/api/posts", postsRoutes);
@@ -42,10 +44,11 @@ export function createApp() {
   app.use("/api/reddit", redditRoutes);
   app.use("/api/travelers", travelerRoutes);
   app.use("/api/community", communityRoutes);
-  app.use("/api/booking", bookingRoutes); // live travelers / presence-based discovery
-  app.use("/api/admin", adminRoutes);    // admin-only endpoints — protected by requireAdmin middleware
-  // Wrap every route handler so thrown/rejected errors reach errorHandler
-  // (done by wrapping controllers below in each router, or catch-all here for anything unhandled)
+  app.use("/api/booking", bookingRoutes);
+  app.use("/api/admin", adminRoutes);
+  app.use("/api/upload", uploadRoutes);
+  app.use("/api/users", usersRoutes);
+
   app.use(errorHandler);
 
   return app;
