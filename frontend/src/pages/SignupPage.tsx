@@ -1,7 +1,9 @@
 import React, { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "../contexts/AuthContext";
-import { Compass, Sparkles, Mail, User, Lock, ArrowRight, Loader2, Star, Phone } from "lucide-react";
+import { Compass, Mail, User, Lock, ArrowRight, Loader2, Phone, AtSign } from "lucide-react";
+
+const USERNAME_REGEX = /^[a-z0-9_]{3,20}$/;
 
 export const SignupPage: React.FC = () => {
   const { signup } = useAuth();
@@ -9,6 +11,8 @@ export const SignupPage: React.FC = () => {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [name, setName] = useState("");
+  const [username, setUsername] = useState("");
+  const [usernameError, setUsernameError] = useState("");
   const [gender, setGender] = useState("prefer-not-to-say");
   const [phone, setPhone] = useState("");
   const [travelStyle, setTravelStyle] = useState("Backpacker");
@@ -17,9 +21,24 @@ export const SignupPage: React.FC = () => {
   const [error, setError] = useState("");
   const [emailError, setEmailError] = useState("");
 
+  const validateUsername = (val: string) => {
+    const normalized = val.toLowerCase();
+    if (!normalized) return "Username is required";
+    if (!USERNAME_REGEX.test(normalized)) {
+      return "3–20 chars: letters, numbers, underscores only";
+    }
+    return "";
+  };
+
+  const handleUsernameChange = (val: string) => {
+    setUsername(val);
+    setUsernameError(validateUsername(val));
+  };
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!email || !name || !password) return;
+    if (!email || !name || !password || !username) return;
+
     if (!email.toLowerCase().endsWith("@gmail.com")) {
       setError("Only Gmail addresses are accepted (e.g. you@gmail.com).");
       return;
@@ -28,21 +47,22 @@ export const SignupPage: React.FC = () => {
       setError("Password must be at least 8 characters.");
       return;
     }
+    const uErr = validateUsername(username);
+    if (uErr) {
+      setUsernameError(uErr);
+      return;
+    }
+
     setLoading(true);
     setError("");
 
-    try {
-      const success = await signup(email, password, name, travelStyle, budgetLevel, gender, phone);
-      if (success) {
-        navigate("/dashboard");
-      } else {
-        setError("Sign up failed. Please try again!");
-      }
-    } catch (err) {
-      setError("Something went wrong!");
-    } finally {
-      setLoading(false);
+    const result = await signup(email, password, name, username.toLowerCase(), travelStyle, budgetLevel, gender, phone);
+    if (result.success) {
+      navigate("/dashboard");
+    } else {
+      setError(result.error || "Sign up failed. Please try again!");
     }
+    setLoading(false);
   };
 
   return (
@@ -87,30 +107,46 @@ export const SignupPage: React.FC = () => {
             </div>
 
             <div>
-              <label className="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1.5">Email Address</label>
+              <label className="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1.5">Username</label>
               <div className="relative">
                 <span className="absolute inset-y-0 left-0 flex items-center pl-3.5 text-gray-400">
-                  <Mail className="h-4 w-4" />
+                  <AtSign className="h-4 w-4" />
                 </span>
                 <input
-                  type="email"
+                  type="text"
                   required
-                  placeholder="you@example.com"
-                  value={email}
-                  onChange={(e) => {
-                    setEmail(e.target.value);
-                    if (e.target.value && !e.target.value.toLowerCase().endsWith("@gmail.com")) {
-                      setEmailError("Only Gmail addresses are accepted.");
-                    } else {
-                      setEmailError("");
-                    }
-                  }}
-                  className={`w-full pl-10 pr-4 py-3 bg-gray-50 border focus:bg-white focus:outline-none rounded-xl text-xs transition-all ${emailError ? "border-rose-400 focus:border-rose-400" : "border-gray-200 focus:border-amber-400"}`}
+                  placeholder="arjun_travels"
+                  value={username}
+                  onChange={(e) => handleUsernameChange(e.target.value)}
+                  className={`w-full pl-10 pr-4 py-3 bg-gray-50 border focus:bg-white focus:outline-none rounded-xl text-xs transition-all ${usernameError ? "border-rose-400 focus:border-rose-400" : "border-gray-200 focus:border-amber-400"}`}
                 />
-                {emailError && (
-                  <p className="mt-1 text-[10px] text-rose-500 font-medium">{emailError}</p>
-                )}
               </div>
+              {usernameError && <p className="mt-1 text-[10px] text-rose-500 font-medium">{usernameError}</p>}
+            </div>
+          </div>
+
+          <div>
+            <label className="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1.5">Email Address</label>
+            <div className="relative">
+              <span className="absolute inset-y-0 left-0 flex items-center pl-3.5 text-gray-400">
+                <Mail className="h-4 w-4" />
+              </span>
+              <input
+                type="email"
+                required
+                placeholder="you@gmail.com"
+                value={email}
+                onChange={(e) => {
+                  setEmail(e.target.value);
+                  if (e.target.value && !e.target.value.toLowerCase().endsWith("@gmail.com")) {
+                    setEmailError("Only Gmail addresses are accepted.");
+                  } else {
+                    setEmailError("");
+                  }
+                }}
+                className={`w-full pl-10 pr-4 py-3 bg-gray-50 border focus:bg-white focus:outline-none rounded-xl text-xs transition-all ${emailError ? "border-rose-400 focus:border-rose-400" : "border-gray-200 focus:border-amber-400"}`}
+              />
+              {emailError && <p className="mt-1 text-[10px] text-rose-500 font-medium">{emailError}</p>}
             </div>
           </div>
 
@@ -131,7 +167,7 @@ export const SignupPage: React.FC = () => {
 
             <div>
               <label className="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1.5">
-                Phone Number <span className="text-gray-400 normal-case font-medium">(optional)</span>
+                Phone <span className="text-gray-400 normal-case font-medium">(optional)</span>
               </label>
               <div className="relative">
                 <span className="absolute inset-y-0 left-0 flex items-center pl-3.5 text-gray-400">
@@ -198,7 +234,7 @@ export const SignupPage: React.FC = () => {
           <button
             type="submit"
             disabled={loading}
-            className="w-full py-3.5 bg-gradient-to-r from-amber-500 to-rose-500 hover:from-amber-600 hover:to-rose-600 disabled:from-gray-250 text-white rounded-xl text-xs font-bold transition-all shadow-md shadow-rose-500/10 flex items-center justify-center space-x-2"
+            className="w-full py-3.5 bg-gradient-to-r from-amber-500 to-rose-500 hover:from-amber-600 hover:to-rose-600 disabled:opacity-60 text-white rounded-xl text-xs font-bold transition-all shadow-md shadow-rose-500/10 flex items-center justify-center space-x-2"
           >
             {loading ? (
               <>
