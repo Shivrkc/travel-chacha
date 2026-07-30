@@ -19,6 +19,7 @@ export const Navbar: React.FC = () => {
     { name: "Community", href: "/community", icon: Users },
     { name: "Compare & Book", href: "/book", icon: Plane },
     { name: "Local Connect", href: "/local-connect", icon: MapPin },
+    { name: "Find Travelers", href: "/search-users", icon: UserIcon },
   ];
 
   const isActive = (path: string) => location.pathname === path;
@@ -150,13 +151,13 @@ export const Navbar: React.FC = () => {
                   className="flex items-center space-x-2 p-1.5 rounded-xl hover:bg-gray-50 transition-all border border-transparent hover:border-gray-100"
                 >
                   <img
-                    src={user.avatar || "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=150&q=80"}
+                    src={user.avatar || `https://ui-avatars.com/api/?name=${encodeURIComponent(user.name)}&background=f59e0b&color=fff`}
                     alt={user.name}
                     className="h-8 w-8 rounded-full border border-gray-200"
                   />
                   <div className="text-left hidden lg:block">
                     <p className="text-xs font-semibold text-gray-900">{user.name}</p>
-                    <p className="text-[10px] text-gray-500 capitalize">{user.preferences.travelStyle}</p>
+                    <p className="text-[10px] text-gray-500">{user.username ? `@${user.username}` : user.preferences.travelStyle}</p>
                   </div>
                 </Link>
 
@@ -241,7 +242,7 @@ export const Navbar: React.FC = () => {
                 className="flex items-center space-x-3"
               >
                 <img
-                  src={user.avatar}
+                  src={user.avatar || `https://ui-avatars.com/api/?name=${encodeURIComponent(user.name)}&background=f59e0b&color=fff`}
                   alt={user.name}
                   className="h-10 w-10 rounded-full"
                 />
