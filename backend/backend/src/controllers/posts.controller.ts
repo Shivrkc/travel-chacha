@@ -5,7 +5,7 @@ import { User } from "../models/User.js";
 import { AuthedRequest } from "../middleware/auth.js";
 
 export async function listPosts(req: AuthedRequest, res: Response) {
-  const posts = await Post.find().sort({ createdAt: -1 });
+  const posts = await Post.find({ isHidden: { $ne: true } }).sort({ createdAt: -1 });
   const json = posts.map((p) => {
     const obj: any = p.toJSON();
     if (req.userId) {
@@ -56,7 +56,7 @@ export async function likePost(req: AuthedRequest, res: Response) {
 }
 
 export async function listComments(req: AuthedRequest, res: Response) {
-  const comments = await Comment.find({ postId: req.params.postId }).sort({ createdAt: 1 });
+  const comments = await Comment.find({ postId: req.params.postId, isHidden: { $ne: true } }).sort({ createdAt: 1 });
   res.json(comments);
 }
 
