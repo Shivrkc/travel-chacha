@@ -171,3 +171,4 @@ export interface UserSearchResult {
   avatar: string;
   bio: string;
 }
+ 
