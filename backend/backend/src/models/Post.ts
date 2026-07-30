@@ -5,6 +5,7 @@ export interface IPost extends Document {
   destinationName: string;
   userId: mongoose.Types.ObjectId;
   userName: string;
+  userUsername?: string;
   userAvatar?: string;
   userBadge?: string;
   title: string;
@@ -22,7 +23,8 @@ const PostSchema = new Schema<IPost>(
     destinationName: { type: String, default: "General" },
     userId: { type: Schema.Types.ObjectId, ref: "User", required: true },
     userName: String,
-    userAvatar: String,
+    userUsername: { type: String, default: null },
+    userAvatar: { type: String, default: "" },
     userBadge: String,
     title: { type: String, required: true },
     content: { type: String, required: true },
