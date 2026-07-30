@@ -24,6 +24,8 @@ import TermsOfServicePage from "./pages/TermsOfServicePage";
 import ForgotPasswordPage from "./pages/ForgotPasswordPage";
 import BookingComparePage from "./pages/BookingComparePage";
 import AdminPage from "./pages/AdminPage";
+import PublicProfilePage from "./pages/PublicProfilePage";
+import UserSearchPage from "./pages/UserSearchPage";
 
 const AppLayout: React.FC = () => {
   const location = useLocation();
@@ -57,6 +59,8 @@ const AppLayout: React.FC = () => {
           <Route path="/reset-password/:token" element={<ResetPasswordPage />} />
           <Route path="/book" element={<ProtectedRoute><BookingComparePage /></ProtectedRoute>} />
           <Route path="/admin" element={<AdminRoute><AdminPage /></AdminRoute>} />
+          <Route path="/user/:username" element={<PublicProfilePage />} />
+          <Route path="/search-users" element={<UserSearchPage />} />
         </Routes>
       </main>
 
