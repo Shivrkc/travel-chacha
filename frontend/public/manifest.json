@@ -1,0 +1,257 @@
+{
+  "id": "https://travell-chacha.in/",
+  "name": "Travell Chacha — AI Trip Planner for India",
+  "short_name": "Travell Chacha",
+  "description": "Travell Chacha is India's most trusted free AI-powered travel planner and trip planning app for 2025. Discover personalised day-by-day travel itineraries, smart trip budget calculators, hotel comparisons, flight deals, packing checklists, and in-depth travel guides for top destinations including Goa, Kashmir, Ladakh, Manali, Rajasthan, Kerala, Himachal Pradesh, Uttarakhand, Andaman, Spiti Valley, Coorg, Rishikesh, Varanasi, Jaisalmer, Ooty, Munnar, and international spots like Bali, Thailand, Dubai, Singapore, Europe, and Southeast Asia. Whether you are planning a solo trip, family holiday, honeymoon getaway, weekend escape, road trip, backpacking adventure, budget travel, luxury vacation, eco trip, adventure tour, pilgrimage journey, hill station retreat, beach vacation, wildlife safari, or corporate travel — Travell Chacha builds your complete trip plan in seconds. Compare hotels, track travel expenses, manage your travel budget, get restaurant recommendations, explore hidden gems, find travel companions, and join a thriving community of Indian travellers sharing real experiences, local tips, and travel inspiration. The smartest AI travel assistant for India, built for every kind of traveller.",
+  "start_url": "/?source=pwa&utm_source=pwa&utm_medium=install",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone",
+    "minimal-ui",
+    "browser"
+  ],
+  "orientation": "portrait-primary",
+  "lang": "en-IN",
+  "dir": "ltr",
+  "background_color": "#ffffff",
+  "theme_color": "#f59e0b",
+  "categories": [
+    "travel",
+    "navigation",
+    "lifestyle",
+    "social",
+    "productivity",
+    "education",
+    "utilities"
+  ],
+  "keywords": "AI trip planner India, travel planner India 2025, free itinerary planner, India travel guide, Goa trip planner, Kashmir itinerary, Ladakh travel, Manali trip, Rajasthan tour, Kerala travel guide, budget travel India, solo travel India, family trip planner, honeymoon destinations India, road trip planner India, backpacking India, travel budget tracker, hotel comparison India, travel community India, weekend getaways India, hill stations India, beach vacations India, adventure travel India, travel expense tracker, trip planning app, travel companion finder, hidden gems India, travel tips 2025, travel inspiration India, international trip planner",
+  "iarc_rating_id": "e84b072d-71b3-4d3e-86ae-31a8ce4e53b7",
+  "prefer_related_applications": false,
+  "related_applications": [],
+  "launch_handler": {
+    "client_mode": ["navigate-existing", "auto"]
+  },
+  "handle_links": "preferred",
+  "edge_side_panel": {
+    "preferred_width": 420
+  },
+  "share_target": {
+    "action": "/community",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  },
+  "icons": [
+    {
+      "src": "/favicon-16x16.png",
+      "sizes": "16x16",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Explore Destinations",
+      "short_name": "Explore",
+      "description": "Discover top travel destinations across India and the world — Goa, Kashmir, Ladakh, Manali, Rajasthan, Kerala, Bali and hundreds more with AI travel guides",
+      "url": "/explore?source=pwa-shortcut&utm_source=pwa&utm_medium=shortcut&utm_campaign=explore",
+      "icons": [
+        {
+          "src": "/android-chrome-192x192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Plan a Trip with AI",
+      "short_name": "AI Planner",
+      "description": "Generate a complete personalised travel itinerary with hotels, budget, packing list and local tips in seconds using Travell Chacha AI",
+      "url": "/planner?source=pwa-shortcut&utm_source=pwa&utm_medium=shortcut&utm_campaign=planner",
+      "icons": [
+        {
+          "src": "/android-chrome-192x192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Travel Community",
+      "short_name": "Community",
+      "description": "Connect with fellow Indian travellers, share real trip experiences, post local tips, discover hidden gems and get travel advice",
+      "url": "/community?source=pwa-shortcut&utm_source=pwa&utm_medium=shortcut&utm_campaign=community",
+      "icons": [
+        {
+          "src": "/android-chrome-192x192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "My Travel Dashboard",
+      "short_name": "Dashboard",
+      "description": "View and manage all your saved trips, upcoming travel plans, travel budget summaries and adventure history",
+      "url": "/dashboard?source=pwa-shortcut&utm_source=pwa&utm_medium=shortcut&utm_campaign=dashboard",
+      "icons": [
+        {
+          "src": "/android-chrome-192x192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Trip Budget Tracker",
+      "short_name": "Budget",
+      "description": "Track all your travel expenses by category — hotels, food, transport, shopping — and stay within your trip budget in real time",
+      "url": "/budget?source=pwa-shortcut&utm_source=pwa&utm_medium=shortcut&utm_campaign=budget",
+      "icons": [
+        {
+          "src": "/android-chrome-192x192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Compare Hotels & Flights",
+      "short_name": "Book",
+      "description": "Compare the best hotel and flight deals for your trip and find the most affordable travel options tailored to your budget",
+      "url": "/book?source=pwa-shortcut&utm_source=pwa&utm_medium=shortcut&utm_campaign=booking",
+      "icons": [
+        {
+          "src": "/android-chrome-192x192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Find Travel Companions",
+      "short_name": "Find People",
+      "description": "Search and connect with fellow travellers planning similar trips — find your perfect travel companion or local guide",
+      "url": "/search-users?source=pwa-shortcut&utm_source=pwa&utm_medium=shortcut&utm_campaign=search",
+      "icons": [
+        {
+          "src": "/android-chrome-192x192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "My Profile",
+      "short_name": "Profile",
+      "description": "Manage your Travell Chacha traveller profile, travel preferences, profile photo, badges and account settings",
+      "url": "/profile?source=pwa-shortcut&utm_source=pwa&utm_medium=shortcut&utm_campaign=profile",
+      "icons": [
+        {
+          "src": "/android-chrome-192x192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshots/desktop-home.jpg",
+      "sizes": "1280x720",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "Travell Chacha homepage — India's best free AI trip planner for 2025"
+    },
+    {
+      "src": "/screenshots/desktop-explore.jpg",
+      "sizes": "1280x720",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "Explore top travel destinations in India — Goa, Kashmir, Ladakh, Rajasthan and more"
+    },
+    {
+      "src": "/screenshots/desktop-planner.jpg",
+      "sizes": "1280x720",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "AI trip planner — personalised day-by-day travel itinerary with hotels and budget"
+    },
+    {
+      "src": "/screenshots/desktop-community.jpg",
+      "sizes": "1280x720",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "Travel community — share trip experiences, tips and travel stories with Indian travellers"
+    },
+    {
+      "src": "/screenshots/mobile-home.jpg",
+      "sizes": "390x844",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "Travell Chacha on mobile — plan your perfect trip anywhere, anytime"
+    },
+    {
+      "src": "/screenshots/mobile-planner.jpg",
+      "sizes": "390x844",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "Mobile AI trip planner — complete travel itinerary generated in seconds"
+    },
+    {
+      "src": "/screenshots/mobile-explore.jpg",
+      "sizes": "390x844",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "Browse destinations on mobile — India travel guides and international trip inspiration"
+    },
+    {
+      "src": "/screenshots/mobile-community.jpg",
+      "sizes": "390x844",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "Travel community on mobile — connect with travellers, share tips, discover hidden gems"
+    }
+  ]
+}

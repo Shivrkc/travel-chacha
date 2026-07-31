@@ -1,0 +1,23 @@
+User-agent: *
+Allow: /
+Allow: /explore
+Allow: /community
+Allow: /user/
+Allow: /search-users
+Allow: /privacy
+Allow: /terms
+
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /planner
+Disallow: /budget
+Disallow: /profile
+Disallow: /book
+Disallow: /local-connect
+Disallow: /login
+Disallow: /signup
+Disallow: /forgot-password
+Disallow: /reset-password/
+Disallow: /api/
+
+Sitemap: https://travell-chacha.in/sitemap.xml
