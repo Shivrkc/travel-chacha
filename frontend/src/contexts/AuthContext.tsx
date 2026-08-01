@@ -5,7 +5,7 @@ import { apiFetch, setToken, clearToken } from "../lib/api";
 interface AuthContextType {
   user: User | null;
   loading: boolean;
-  login: (email: string, password: string) => Promise<boolean>;
+  login: (email: string, password: string) => Promise<{ success: boolean; requiresVerification?: boolean; email?: string }>;
   signup: (
     email: string,
     password: string,
@@ -15,7 +15,9 @@ interface AuthContextType {
     budgetLevel: string,
     gender?: string,
     phone?: string
-  ) => Promise<{ success: boolean; error?: string }>;
+  ) => Promise<{ success: boolean; error?: string; requiresVerification?: boolean; email?: string }>;
+  verifyEmail: (email: string, otp: string) => Promise<{ success: boolean; error?: string }>;
+  resendVerification: (email: string) => Promise<{ success: boolean; error?: string; message?: string }>;
   logout: () => void;
   updatePreferences: (preferences: User["preferences"]) => Promise<void>;
   updateProfile: (updates: Partial<Pick<User, "name" | "bio" | "avatar" | "gender" | "phone">>) => Promise<void>;
@@ -60,22 +62,25 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     return u;
   };
 
-  const login = async (email: string, password: string): Promise<boolean> => {
+  const login = async (email: string, password: string): Promise<{ success: boolean; requiresVerification?: boolean; email?: string }> => {
     try {
       const response = await apiFetch("/api/auth/login", {
         method: "POST",
         body: JSON.stringify({ email, password }),
       });
+      const data = await response.json();
       if (response.ok) {
-        const data = await response.json();
         setToken(data.token);
         persistUser(data.user, data.isAdmin);
-        return true;
+        return { success: true };
+      }
+      if (response.status === 403 && data.requiresVerification) {
+        return { success: false, requiresVerification: true, email: data.email };
       }
     } catch (err) {
       console.error("Login failed", err);
     }
-    return false;
+    return { success: false };
   };
 
   const signup = async (
@@ -87,13 +92,16 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     budgetLevel: string,
     gender?: string,
     phone?: string
-  ): Promise<{ success: boolean; error?: string }> => {
+  ): Promise<{ success: boolean; error?: string; requiresVerification?: boolean; email?: string }> => {
     try {
       const response = await apiFetch("/api/auth/signup", {
         method: "POST",
         body: JSON.stringify({ email, password, name, username, travelStyle, budgetLevel, gender, phone }),
       });
       const data = await response.json();
+      if (response.ok && data.requiresVerification) {
+        return { success: true, requiresVerification: true, email: data.email };
+      }
       if (response.ok) {
         setToken(data.token);
         persistUser(data.user, data.isAdmin);
@@ -102,6 +110,40 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       return { success: false, error: data.error || "Sign up failed. Please try again." };
     } catch (err) {
       console.error("Signup failed", err);
+      return { success: false, error: "Something went wrong. Please try again." };
+    }
+  };
+
+  const verifyEmail = async (email: string, otp: string): Promise<{ success: boolean; error?: string }> => {
+    try {
+      const response = await apiFetch("/api/auth/verify-email", {
+        method: "POST",
+        body: JSON.stringify({ email, otp }),
+      });
+      const data = await response.json();
+      if (response.ok) {
+        setToken(data.token);
+        persistUser(data.user, data.isAdmin);
+        return { success: true };
+      }
+      return { success: false, error: data.error || "Verification failed. Please try again." };
+    } catch (err) {
+      console.error("Email verification failed", err);
+      return { success: false, error: "Something went wrong. Please try again." };
+    }
+  };
+
+  const resendVerification = async (email: string): Promise<{ success: boolean; error?: string; message?: string }> => {
+    try {
+      const response = await apiFetch("/api/auth/resend-verification", {
+        method: "POST",
+        body: JSON.stringify({ email }),
+      });
+      const data = await response.json();
+      if (response.ok) return { success: true, message: data.message };
+      return { success: false, error: data.error || "Failed to resend. Please try again." };
+    } catch (err) {
+      console.error("Resend verification failed", err);
       return { success: false, error: "Something went wrong. Please try again." };
     }
   };
@@ -176,7 +218,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
   return (
     <AuthContext.Provider
-      value={{ user, loading, login, signup, logout, updatePreferences, updateProfile, refreshUser, forgotPassword, resetPassword }}
+      value={{ user, loading, login, signup, verifyEmail, resendVerification, logout, updatePreferences, updateProfile, refreshUser, forgotPassword, resetPassword }}
     >
       {children}
     </AuthContext.Provider>
