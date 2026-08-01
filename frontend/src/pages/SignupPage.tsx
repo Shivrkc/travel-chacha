@@ -57,7 +57,9 @@ export const SignupPage: React.FC = () => {
     setError("");
 
     const result = await signup(email, password, name, username.toLowerCase(), travelStyle, budgetLevel, gender, phone);
-    if (result.success) {
+    if (result.success && result.requiresVerification) {
+      navigate("/verify-email", { state: { email: result.email } });
+    } else if (result.success) {
       navigate("/dashboard");
     } else {
       setError(result.error || "Sign up failed. Please try again!");
