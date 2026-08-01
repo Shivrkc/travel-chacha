@@ -55,7 +55,7 @@ export const Footer: React.FC = () => {
               </li>
               <li className="flex items-center space-x-2">
                 <MapPin className="h-4 w-4 text-amber-500" />
-                <span>Hauz Khas, New Delhi, India</span>
+                <span>Kandivali(E) Mumbai , Maharashtra-400101 </span>
               </li>
             </ul>
           </div>
