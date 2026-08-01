@@ -18,6 +18,10 @@ export interface IUser extends Document {
     budgetLevel: string;
     interests: string[];
   };
+  emailVerified: boolean;
+  emailVerificationOTP?: string;
+  emailVerificationOTPExpires?: Date;
+  emailVerificationAttempts?: number;
   resetPasswordToken?: string;
   resetPasswordExpires?: Date;
   lastActiveLocation?: { lat: number; lng: number; city?: string };
@@ -49,6 +53,10 @@ const UserSchema = new Schema<IUser>(
       budgetLevel: { type: String, default: "Mid" },
       interests: { type: [String], default: [] },
     },
+    emailVerified: { type: Boolean, default: false },
+    emailVerificationOTP: { type: String, select: false },
+    emailVerificationOTPExpires: { type: Date, select: false },
+    emailVerificationAttempts: { type: Number, default: 0, select: false },
     resetPasswordToken: { type: String, select: false },
     resetPasswordExpires: { type: Date, select: false },
     lastActiveLocation: { lat: Number, lng: Number, city: String },
