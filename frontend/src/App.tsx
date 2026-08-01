@@ -22,6 +22,7 @@ import ProfilePage from "./pages/ProfilePage";
 import PrivacyPolicyPage from "./pages/PrivacyPolicyPage";
 import TermsOfServicePage from "./pages/TermsOfServicePage";
 import ForgotPasswordPage from "./pages/ForgotPasswordPage";
+import VerifyEmailPage from "./pages/VerifyEmailPage";
 import BookingComparePage from "./pages/BookingComparePage";
 import AdminPage from "./pages/AdminPage";
 import PublicProfilePage from "./pages/PublicProfilePage";
@@ -35,7 +36,7 @@ const AppLayout: React.FC = () => {
   // here right now". No-ops entirely when nobody is logged in.
   usePresenceBeacon();
 
-  const hideNavAndFooter = ["/login", "/signup", "/forgot-password"].includes(location.pathname) || location.pathname.startsWith("/reset-password");
+  const hideNavAndFooter = ["/login", "/signup", "/forgot-password", "/verify-email"].includes(location.pathname) || location.pathname.startsWith("/reset-password");
 
   return (
     <div className="flex flex-col min-h-screen bg-gray-50/50">
@@ -56,6 +57,7 @@ const AppLayout: React.FC = () => {
           <Route path="/privacy" element={<PrivacyPolicyPage />} />
           <Route path="/terms" element={<TermsOfServicePage />} />
           <Route path="/forgot-password" element={<ForgotPasswordPage />} />
+          <Route path="/verify-email" element={<VerifyEmailPage />} />
           <Route path="/reset-password/:token" element={<ResetPasswordPage />} />
           <Route path="/book" element={<ProtectedRoute><BookingComparePage /></ProtectedRoute>} />
           <Route path="/admin" element={<AdminRoute><AdminPage /></AdminRoute>} />
