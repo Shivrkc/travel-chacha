@@ -25,9 +25,11 @@ export const LoginPage: React.FC = () => {
     setError("");
 
     try {
-      const success = await login(email, password);
-      if (success) {
+      const result = await login(email, password);
+      if (result.success) {
         navigate(redirectTo);
+      } else if (result.requiresVerification) {
+        navigate("/verify-email", { state: { email: result.email } });
       } else {
         setError("Invalid email or password. Please try again.");
       }
