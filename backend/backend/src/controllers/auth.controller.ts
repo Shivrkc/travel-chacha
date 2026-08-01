@@ -42,14 +42,23 @@ export async function signup(req: AuthedRequest, res: Response) {
     return res.status(409).json({ error: "Username is already taken" });
   }
 
+  const frontendUrl = process.env.FRONTEND_URL || "http://localhost:5173";
+  const normalizedGender = (gender || "prefer-not-to-say").toLowerCase();
+  const defaultAvatarMap: Record<string, string> = {
+    male: `${frontendUrl}/assets/avatars/male-default.png`,
+    female: `${frontendUrl}/assets/avatars/female-default.png`,
+    other: `${frontendUrl}/assets/avatars/default-user.png`,
+  };
+  const defaultAvatar = defaultAvatarMap[normalizedGender] ?? `${frontendUrl}/assets/avatars/default-user.png`;
+
   const user = await User.create({
     email,
     password,
     name: name || email.split("@")[0],
     username: normalizedUsername,
-    avatar: "",
+    avatar: defaultAvatar,
     bio: "",
-    gender: gender || "prefer-not-to-say",
+    gender: normalizedGender,
     phone: phone || "",
     preferences: {
       travelStyle: travelStyle || "Backpacker",
