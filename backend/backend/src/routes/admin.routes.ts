@@ -18,6 +18,12 @@ import {
   toggleCommentHidden,
   deleteComment,
 } from "../controllers/admin.controller.js";
+import {
+  adminGetFollows,
+  adminRemoveFollow,
+  adminApproveFollow,
+  adminRejectFollow,
+} from "../controllers/follow.controller.js";
 
 const router = Router();
 
@@ -45,5 +51,11 @@ router.delete("/posts/:id", requireAdmin, asyncHandler(deletePost));
 router.get("/comments", requireAdmin, asyncHandler(getComments));
 router.patch("/comments/:id/toggle-hidden", requireAdmin, asyncHandler(toggleCommentHidden));
 router.delete("/comments/:id", requireAdmin, asyncHandler(deleteComment));
+
+// Follow Management
+router.get("/follows", requireAdmin, asyncHandler(adminGetFollows));
+router.delete("/follows/:id", requireAdmin, asyncHandler(adminRemoveFollow));
+router.patch("/follows/:id/approve", requireAdmin, asyncHandler(adminApproveFollow));
+router.patch("/follows/:id/reject", requireAdmin, asyncHandler(adminRejectFollow));
 
 export default router;
