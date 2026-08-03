@@ -7,6 +7,10 @@ export interface SmartNotification {
   text: string;
   type: "weather" | "trip" | "community" | "connect";
   read: boolean;
+  // Follow-request specific fields
+  requestId?: string;
+  requesterAvatar?: string;
+  requesterName?: string;
 }
 
 // Weather conditions worth actually alerting someone about - anything past
@@ -25,8 +29,8 @@ function isNoteworthyWeather(condition: string, tempC: number): boolean {
 
 // Builds real notifications from the user's actual data - upcoming trip
 // countdowns, live weather alerts for trip destinations, recent community
-// posts, and pending connect requests. Replaces the old hardcoded fake
-// notification list.
+// posts, pending follow requests, and pending connect requests. Replaces
+// the old hardcoded fake notification list.
 export function useSmartNotifications() {
   const [notifications, setNotifications] = useState<SmartNotification[]>([]);
   const [loading, setLoading] = useState(true);
@@ -38,17 +42,33 @@ export function useSmartNotifications() {
       const items: SmartNotification[] = [];
 
       try {
-        const [tripsRes, destRes, postsRes, connectRes] = await Promise.all([
+        const [tripsRes, destRes, postsRes, connectRes, followReqRes] = await Promise.all([
           apiFetch("/api/trips"),
           apiFetch("/api/destinations"),
           apiFetch("/api/posts"),
           apiFetch("/api/community/connect/pending"),
+          apiFetch("/api/follow/requests"),
         ]);
 
         const trips = tripsRes.ok ? await tripsRes.json() : [];
         const destinations = destRes.ok ? await destRes.json() : [];
         const posts = postsRes.ok ? await postsRes.json() : [];
         const pendingConnects = connectRes.ok ? await connectRes.json() : [];
+        const pendingFollowReqs = followReqRes.ok ? await followReqRes.json() : [];
+
+        // Follow requests (from private account followers)
+        for (const req of pendingFollowReqs) {
+          const displayName = req.name + (req.username ? ` (@${req.username})` : "");
+          items.push({
+            id: `follow-req-${req.requestId}`,
+            text: `${displayName} wants to follow you.`,
+            type: "connect",
+            read: false,
+            requestId: req.requestId,
+            requesterAvatar: req.avatar || "",
+            requesterName: req.name,
+          });
+        }
 
         for (const req of pendingConnects) {
           items.push({
