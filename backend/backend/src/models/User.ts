@@ -30,6 +30,7 @@ export interface IUser extends Document {
   checkedInPlaceName?: string;
   checkedInAt?: Date;
   blockedUserIds?: string[];
+  isPrivate?: boolean;
   comparePassword(candidate: string): Promise<boolean>;
 }
 
@@ -65,6 +66,7 @@ const UserSchema = new Schema<IUser>(
     checkedInPlaceName: String,
     checkedInAt: Date,
     blockedUserIds: { type: [String], default: [] },
+    isPrivate: { type: Boolean, default: false },
   },
   { timestamps: true }
 );
