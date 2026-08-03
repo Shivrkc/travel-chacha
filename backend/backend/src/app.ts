@@ -17,6 +17,8 @@ import bookingRoutes from "./routes/booking.routes.js";
 import adminRoutes from "./routes/admin.routes.js";
 import uploadRoutes from "./routes/upload.routes.js";
 import usersRoutes from "./routes/users.routes.js";
+import followRoutes from "./routes/follow.routes.js";
+import followersRoutes from "./routes/followers.routes.js";
 
 export function createApp() {
   const app = express();
@@ -48,6 +50,8 @@ export function createApp() {
   app.use("/api/admin", adminRoutes);
   app.use("/api/upload", uploadRoutes);
   app.use("/api/users", usersRoutes);
+  app.use("/api/follow", followRoutes);
+  app.use("/api", followersRoutes);
 
   app.use(errorHandler);
 
