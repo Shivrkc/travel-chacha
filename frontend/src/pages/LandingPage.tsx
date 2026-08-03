@@ -89,20 +89,20 @@ export const LandingPage: React.FC = () => {
           {/* Social Proof Stats */}
           <div className="mt-16 pt-10 border-t border-gray-200/50 grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl mx-auto text-center">
             <div>
-              <p className="font-display font-extrabold text-3xl text-gray-900">4.9★</p>
-              <p className="text-xs text-gray-500">AI Accuracy Rating</p>
+              <p className="font-display font-extrabold text-3xl text-gray-900">🤝</p>
+              <p className="text-xs text-gray-500">Connect with Travelers</p>
             </div>
             <div>
-              <p className="font-display font-extrabold text-3xl text-gray-900">20k+</p>
-              <p className="text-xs text-gray-500">Trips Generated</p>
+              <p className="font-display font-extrabold text-3xl text-gray-900">🤖</p>
+              <p className="text-xs text-gray-500">AI Trip Planner</p>
             </div>
             <div>
-              <p className="font-display font-extrabold text-3xl text-gray-900">80%</p>
-              <p className="text-xs text-gray-500">Budget Saving Ratio</p>
+              <p className="font-display font-extrabold text-3xl text-gray-900">💰</p>
+              <p className="text-xs text-gray-500">Smart Budget Calculator</p>
             </div>
             <div>
-              <p className="font-display font-extrabold text-3xl text-gray-900">12k+</p>
-              <p className="text-xs text-gray-500">Verified Locals Connected</p>
+              <p className="font-display font-extrabold text-3xl text-gray-900">🌍</p>
+              <p className="text-xs text-gray-500">Explore Popular Destinations</p>
             </div>
           </div>
         </div>
