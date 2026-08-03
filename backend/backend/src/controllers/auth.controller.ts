@@ -145,7 +145,7 @@ export async function getProfile(req: AuthedRequest, res: Response) {
 }
 
 export async function updateProfile(req: AuthedRequest, res: Response) {
-  const allowedFields = ["name", "bio", "avatar", "preferences", "gender", "phone"];
+  const allowedFields = ["name", "bio", "avatar", "preferences", "gender", "phone", "isPrivate"];
   const updates: Record<string, unknown> = {};
   for (const field of allowedFields) {
     if (field in req.body) updates[field] = req.body[field];
