@@ -100,7 +100,19 @@ export const PublicProfilePage: React.FC = () => {
               </div>
               <div className="flex flex-wrap gap-1 mt-12 items-center">
                 {profile.badges.map((b) => (
-                  <span key={b} className="px-2 py-0.5 bg-amber-50 text-amber-700 text-[10px] font-bold rounded-full border border-amber-100">
+                  <span
+                    key={b}
+                    className={
+                      b === "Admin"
+                        ? "px-2 py-0.5 text-[10px] font-bold rounded-full border"
+                        : "px-2 py-0.5 bg-amber-50 text-amber-700 text-[10px] font-bold rounded-full border border-amber-100"
+                    }
+                    style={
+                      b === "Admin"
+                        ? { color: "#39FF14", borderColor: "#39FF14", textShadow: "0 0 6px #39FF14" }
+                        : undefined
+                    }
+                  >
                     {b}
                   </span>
                 ))}
@@ -195,7 +207,12 @@ export const PublicProfilePage: React.FC = () => {
               {profile.badges.map((badge) => (
                 <div key={badge} className="flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-amber-50 to-rose-50 border border-amber-100 rounded-xl">
                   <Award className="h-4 w-4 text-amber-500" />
-                  <span className="text-sm font-semibold text-gray-800">{badge}</span>
+                  <span
+                    className={badge === "Admin" ? "text-sm font-semibold" : "text-sm font-semibold text-gray-800"}
+                    style={badge === "Admin" ? { color: "#39FF14", textShadow: "0 0 6px #39FF14" } : undefined}
+                  >
+                    {badge}
+                  </span>
                 </div>
               ))}
             </div>
