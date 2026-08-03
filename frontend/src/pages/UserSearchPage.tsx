@@ -2,7 +2,7 @@ import React, { useState, useCallback } from "react";
 import { Link } from "react-router-dom";
 import { apiFetch } from "../lib/api";
 import { UserSearchResult } from "../types";
-import { Search, AtSign, Loader2, Users } from "lucide-react";
+import { Search, AtSign, Loader2, Users, MapPin, Award } from "lucide-react";
 
 const DEFAULT_AVATAR = "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=150&q=80";
 
@@ -34,7 +34,6 @@ export const UserSearchPage: React.FC = () => {
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const val = e.target.value;
     setQuery(val);
-    // Debounce via a simple timeout on each keystroke (clear previous)
     clearTimeout((window as any)._searchTimer);
     (window as any)._searchTimer = setTimeout(() => handleSearch(val), 400);
   };
@@ -74,15 +73,14 @@ export const UserSearchPage: React.FC = () => {
 
         <div className="space-y-3">
           {results.map((u) => (
-            <Link
+            <div
               key={u.id}
-              to={u.username ? `/user/${u.username}` : "#"}
               className="flex items-center gap-4 p-4 bg-white rounded-2xl border border-gray-100 shadow-sm hover:border-amber-200 hover:shadow-md transition-all"
             >
               <img
                 src={u.avatar || DEFAULT_AVATAR}
                 alt={u.name}
-                className="w-12 h-12 rounded-full object-cover border border-gray-100"
+                className="w-12 h-12 rounded-full object-cover border border-gray-100 flex-shrink-0"
                 onError={(e) => { (e.target as HTMLImageElement).src = DEFAULT_AVATAR; }}
               />
               <div className="min-w-0 flex-1">
@@ -93,11 +91,36 @@ export const UserSearchPage: React.FC = () => {
                     {u.username}
                   </p>
                 )}
-                {u.bio && (
-                  <p className="text-xs text-gray-500 mt-1 truncate">{u.bio}</p>
-                )}
+                <div className="flex flex-wrap items-center gap-x-3 gap-y-0.5 mt-1">
+                  {u.city && (
+                    <span className="text-xs text-gray-400 flex items-center gap-1">
+                      <MapPin className="h-3 w-3" />
+                      {u.city}
+                    </span>
+                  )}
+                  {u.travelerLevel && (
+                    <span className="text-xs text-amber-600 flex items-center gap-1">
+                      <Award className="h-3 w-3" />
+                      {u.travelerLevel}
+                    </span>
+                  )}
+                  {typeof u.followersCount === "number" && (
+                    <span className="text-xs text-gray-400 flex items-center gap-1">
+                      <Users className="h-3 w-3" />
+                      {u.followersCount} followers
+                    </span>
+                  )}
+                </div>
               </div>
-            </Link>
+              {u.username && (
+                <Link
+                  to={`/user/${u.username}`}
+                  className="flex-shrink-0 px-3 py-1.5 text-xs font-bold bg-amber-50 text-amber-700 border border-amber-200 rounded-xl hover:bg-amber-100 transition-colors"
+                >
+                  View Profile
+                </Link>
+              )}
+            </div>
           ))}
         </div>
       </div>
