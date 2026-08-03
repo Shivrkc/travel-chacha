@@ -1,4 +1,4 @@
-import React, { useState, useRef } from "react";
+import React, { useState, useRef, useEffect } from "react";
 import { useAuth } from "../contexts/AuthContext";
 import { apiFetch, getToken } from "../lib/api";
 import {
@@ -15,7 +15,11 @@ import {
   Calendar,
   Phone,
   AlertCircle,
+  Lock,
+  Globe,
+  Users,
 } from "lucide-react";
+import { FollowListModal } from "../components/FollowListModal";
 
 const INTEREST_SUGGESTIONS: Record<string, string[]> = {
   male: ["Trekking", "Bike Trips", "Adventure Sports", "Camping", "Wildlife Safaris"],
@@ -37,6 +41,21 @@ export const ProfilePage: React.FC = () => {
   const [saving, setSaving] = useState(false);
   const [success, setSuccess] = useState(false);
   const [profileError, setProfileError] = useState("");
+
+  const [followersCount, setFollowersCount] = useState(0);
+  const [followingCount, setFollowingCount] = useState(0);
+  const [followModal, setFollowModal] = useState<"followers" | "following" | null>(null);
+
+  useEffect(() => {
+    if (!user?.id) return;
+    apiFetch(`/api/users/${encodeURIComponent(user.username || user.id)}`)
+      .then((r) => r.json())
+      .then((d) => {
+        setFollowersCount(d.followersCount ?? 0);
+        setFollowingCount(d.followingCount ?? 0);
+      })
+      .catch(() => {});
+  }, [user?.id, user?.username]);
 
   const [uploading, setUploading] = useState(false);
   const [uploadProgress, setUploadProgress] = useState(0);
@@ -220,6 +239,24 @@ export const ProfilePage: React.FC = () => {
                 </p>
               )}
               {user.bio && <p className="text-sm text-gray-600 mt-2">{user.bio}</p>}
+
+              {/* Followers / Following stats */}
+              <div className="flex gap-4 mt-3">
+                <button
+                  onClick={() => setFollowModal("followers")}
+                  className="flex flex-col items-center px-4 py-2 rounded-xl bg-gray-50 hover:bg-amber-50 border border-gray-100 hover:border-amber-200 transition-all"
+                >
+                  <span className="text-lg font-bold text-gray-900 leading-none">{followersCount}</span>
+                  <span className="text-xs text-gray-500 mt-0.5">Followers</span>
+                </button>
+                <button
+                  onClick={() => setFollowModal("following")}
+                  className="flex flex-col items-center px-4 py-2 rounded-xl bg-gray-50 hover:bg-amber-50 border border-gray-100 hover:border-amber-200 transition-all"
+                >
+                  <span className="text-lg font-bold text-gray-900 leading-none">{followingCount}</span>
+                  <span className="text-xs text-gray-500 mt-0.5">Following</span>
+                </button>
+              </div>
             </div>
 
             {uploadError && (
@@ -448,9 +485,81 @@ export const ProfilePage: React.FC = () => {
             ))}
           </div>
         </div>
+
+        {/* Privacy Settings */}
+        <PrivacySettings />
+      </div>
+
+      {/* Followers / Following Modal */}
+      {followModal && user?.id && (
+        <FollowListModal
+          userId={user.id}
+          mode={followModal}
+          onClose={() => setFollowModal(null)}
+        />
+      )}
+    </div>
+  );
+};
+// ─── Privacy Settings ─────────────────────────────────────────────────────────
+
+const PrivacySettings: React.FC = () => {
+  const { user, updateProfile } = useAuth();
+  const [isPrivate, setIsPrivate] = React.useState<boolean>((user as any)?.isPrivate ?? false);
+  const [saving, setSaving] = React.useState(false);
+
+  const toggle = async (val: boolean) => {
+    setSaving(true);
+    try {
+      await updateProfile({ isPrivate: val } as any);
+      setIsPrivate(val);
+    } catch {
+      // revert
+    } finally {
+      setSaving(false);
+    }
+  };
+
+  return (
+    <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-6">
+      <h2 className="flex items-center gap-2 text-base font-bold text-gray-900 mb-4">
+        <Lock className="h-4 w-4 text-amber-500" />
+        Account Privacy
+      </h2>
+      <p className="text-xs text-gray-500 mb-4">
+        Control who can follow you. Private accounts require you to approve each follow request.
+      </p>
+      <div className="flex flex-col gap-3">
+        {[
+          { value: false, label: "Public", desc: "Anyone can follow you instantly.", Icon: Globe },
+          { value: true, label: "Private", desc: "You approve each follow request.", Icon: Lock },
+        ].map(({ value, label, desc, Icon }) => (
+          <button
+            key={label}
+            disabled={saving}
+            onClick={() => toggle(value)}
+            className={`flex items-center gap-3 p-3 rounded-xl border-2 text-left transition-all ${
+              isPrivate === value
+                ? "border-amber-400 bg-amber-50"
+                : "border-gray-100 hover:border-gray-200"
+            }`}
+          >
+            <div className={`w-9 h-9 rounded-full flex items-center justify-center ${isPrivate === value ? "bg-amber-400 text-white" : "bg-gray-100 text-gray-400"}`}>
+              <Icon className="h-4 w-4" />
+            </div>
+            <div>
+              <p className="text-sm font-bold text-gray-900">{label}</p>
+              <p className="text-xs text-gray-500">{desc}</p>
+            </div>
+            {isPrivate === value && (
+              <CheckCircle className="h-5 w-5 text-amber-500 ml-auto flex-shrink-0" />
+            )}
+          </button>
+        ))}
       </div>
     </div>
   );
 };
+
 export default ProfilePage;
  
