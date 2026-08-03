@@ -12,7 +12,10 @@ import {
   ArrowLeft,
   Loader2,
   UserX,
+  Lock,
 } from "lucide-react";
+import { FollowButton } from "../components/FollowButton";
+import { FollowListModal } from "../components/FollowListModal";
 
 const DEFAULT_AVATAR = "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=150&q=80";
 
@@ -21,18 +24,20 @@ export const PublicProfilePage: React.FC = () => {
   const [profile, setProfile] = useState<PublicProfile | null>(null);
   const [loading, setLoading] = useState(true);
   const [notFound, setNotFound] = useState(false);
+  const [followersCount, setFollowersCount] = useState(0);
+  const [followingCount, setFollowingCount] = useState(0);
+  const [followModal, setFollowModal] = useState<"followers" | "following" | null>(null);
 
   useEffect(() => {
     if (!username) return;
     setLoading(true);
     apiFetch(`/api/users/${encodeURIComponent(username.toLowerCase())}`)
       .then(async (res) => {
-        if (res.status === 404) {
-          setNotFound(true);
-          return;
-        }
+        if (res.status === 404) { setNotFound(true); return; }
         const data = await res.json();
         setProfile(data);
+        setFollowersCount(data.followersCount ?? 0);
+        setFollowingCount(data.followingCount ?? 0);
       })
       .catch(() => setNotFound(true))
       .finally(() => setLoading(false));
@@ -93,7 +98,7 @@ export const PublicProfilePage: React.FC = () => {
                   onError={(e) => { (e.target as HTMLImageElement).src = DEFAULT_AVATAR; }}
                 />
               </div>
-              <div className="flex flex-wrap gap-1 mt-12">
+              <div className="flex flex-wrap gap-1 mt-12 items-center">
                 {profile.badges.map((b) => (
                   <span key={b} className="px-2 py-0.5 bg-amber-50 text-amber-700 text-[10px] font-bold rounded-full border border-amber-100">
                     {b}
@@ -102,21 +107,64 @@ export const PublicProfilePage: React.FC = () => {
               </div>
             </div>
 
-            <h1 className="text-xl font-bold text-gray-900">{profile.name}</h1>
-            <p className="text-sm text-gray-500 flex items-center gap-1 mt-0.5">
-              <AtSign className="h-3.5 w-3.5" />
-              {profile.username}
-            </p>
+            <div className="flex items-start justify-between gap-4">
+              <div className="min-w-0">
+                <div className="flex items-center gap-2">
+                  <h1 className="text-xl font-bold text-gray-900">{profile.name}</h1>
+                  {profile.isPrivate && (
+                    <span className="flex items-center gap-1 text-xs text-gray-400 bg-gray-100 px-2 py-0.5 rounded-full">
+                      <Lock className="h-3 w-3" />
+                      Private
+                    </span>
+                  )}
+                </div>
+                <p className="text-sm text-gray-500 flex items-center gap-1 mt-0.5">
+                  <AtSign className="h-3.5 w-3.5" />
+                  {profile.username}
+                </p>
+              </div>
+              <FollowButton
+                targetUserId={profile.id}
+                onStatusChange={(newStatus) => {
+                  if (newStatus === "accepted") setFollowersCount((c) => c + 1);
+                  else if (newStatus === "none") setFollowersCount((c) => Math.max(0, c - 1));
+                }}
+              />
+            </div>
 
             {profile.bio && (
               <p className="text-sm text-gray-600 mt-3 leading-relaxed">{profile.bio}</p>
             )}
+
+            {/* Followers / Following counts */}
+            <div className="flex items-center gap-6 mt-4">
+              <button
+                onClick={() => setFollowModal("followers")}
+                className="text-center hover:opacity-75 transition-opacity"
+              >
+                <span className="block text-lg font-bold text-gray-900">{followersCount}</span>
+                <span className="text-xs text-gray-500">Followers</span>
+              </button>
+              <button
+                onClick={() => setFollowModal("following")}
+                className="text-center hover:opacity-75 transition-opacity"
+              >
+                <span className="block text-lg font-bold text-gray-900">{followingCount}</span>
+                <span className="text-xs text-gray-500">Following</span>
+              </button>
+            </div>
 
             <div className="flex flex-wrap items-center gap-x-4 gap-y-2 mt-4 text-xs text-gray-500">
               <span className="flex items-center gap-1.5">
                 <Calendar className="h-3.5 w-3.5 text-amber-500" />
                 Joined {memberSince}
               </span>
+              {profile.city && (
+                <span className="flex items-center gap-1.5">
+                  <MapPin className="h-3.5 w-3.5 text-amber-500" />
+                  {profile.city}
+                </span>
+              )}
             </div>
           </div>
         </div>
@@ -154,6 +202,15 @@ export const PublicProfilePage: React.FC = () => {
           </div>
         )}
       </div>
+
+      {/* Follow list modals */}
+      {followModal && (
+        <FollowListModal
+          userId={profile.id}
+          mode={followModal}
+          onClose={() => setFollowModal(null)}
+        />
+      )}
     </div>
   );
 };
