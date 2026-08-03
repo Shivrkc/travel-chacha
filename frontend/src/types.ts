@@ -10,6 +10,7 @@ export interface User {
   visitedCount: number;
   badges: string[];
   isAdmin?: boolean;
+  isPrivate?: boolean;
   preferences: {
     travelStyle: string;
     budgetLevel: string;
@@ -162,6 +163,10 @@ export interface PublicProfile {
   memberSince: string;
   totalTrips: number;
   communityPosts: number;
+  city?: string;
+  isPrivate?: boolean;
+  followersCount?: number;
+  followingCount?: number;
 }
 
 export interface UserSearchResult {
@@ -170,5 +175,22 @@ export interface UserSearchResult {
   name: string;
   avatar: string;
   bio: string;
+  city?: string;
+  travelerLevel?: string | null;
+  followersCount?: number;
+}
+
+export type FollowStatus = "none" | "pending" | "accepted" | "self";
+
+export interface FollowUser {
+  id: string;
+  name: string;
+  username: string | null;
+  avatar: string;
+  city?: string;
+}
+
+export interface PendingFollowRequest extends FollowUser {
+  requestId: string;
 }
  
