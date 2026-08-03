@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { useAuth } from "../contexts/AuthContext";
 import { useSmartNotifications } from "../hooks/useSmartNotifications";
+import { apiFetch } from "../lib/api";
 import { Compass, Map, Users, Wallet, LogIn, LogOut, User as UserIcon, Menu, X, Sparkles, Bell, MapPin, Plane, Shield } from "lucide-react";
 
 export const Navbar: React.FC = () => {
@@ -11,6 +12,24 @@ export const Navbar: React.FC = () => {
   const [notifOpen, setNotifOpen] = useState(false);
   const { notifications, setNotifications } = useSmartNotifications();
   const unreadCount = notifications.filter((n) => !n.read).length;
+
+  async function handleFollowAccept(notifId: string, requestId: string) {
+    try {
+      await apiFetch(`/api/follow/${requestId}/accept`, { method: "PATCH" });
+      setNotifications((ns) => ns.filter((n) => n.id !== notifId));
+    } catch {
+      // silently ignore; user can retry
+    }
+  }
+
+  async function handleFollowReject(notifId: string, requestId: string) {
+    try {
+      await apiFetch(`/api/follow/${requestId}/reject`, { method: "PATCH" });
+      setNotifications((ns) => ns.filter((n) => n.id !== notifId));
+    } catch {
+      // silently ignore; user can retry
+    }
+  }
 
   const navigation = [
     { name: "Explore", href: "/explore", icon: Compass },
@@ -123,23 +142,60 @@ export const Navbar: React.FC = () => {
                             </button>
                           )}
                         </div>
-                        <div className="max-h-72 overflow-y-auto">
-                          {notifications.map((n) => (
-                            <button
-                              key={n.id}
-                              onClick={() =>
-                                setNotifications((ns) => ns.map((x) => (x.id === n.id ? { ...x, read: true } : x)))
-                              }
-                              className="w-full text-left flex items-start gap-2 px-4 py-3 hover:bg-gray-50 border-b border-gray-50 last:border-0"
-                            >
-                              <span
-                                className={`h-1.5 w-1.5 rounded-full mt-1.5 flex-shrink-0 ${n.read ? "bg-gray-200" : "bg-amber-500"}`}
-                              />
-                              <p className={`text-xs leading-relaxed ${n.read ? "text-gray-400" : "text-gray-700"}`}>
-                                {n.text}
-                              </p>
-                            </button>
-                          ))}
+                        <div className="max-h-80 overflow-y-auto">
+                          {notifications.map((n) => {
+                            const isFollowReq = n.id.startsWith("follow-req-") && !!n.requestId;
+                            if (isFollowReq) {
+                              return (
+                                <div
+                                  key={n.id}
+                                  className="flex flex-col gap-2 px-4 py-3 border-b border-gray-50 last:border-0 bg-amber-50/40"
+                                >
+                                  <div className="flex items-center gap-2">
+                                    <img
+                                      src={
+                                        n.requesterAvatar ||
+                                        `https://ui-avatars.com/api/?name=${encodeURIComponent(n.requesterName || "User")}&background=f59e0b&color=fff`
+                                      }
+                                      alt={n.requesterName}
+                                      className="h-8 w-8 rounded-full border border-amber-200 flex-shrink-0"
+                                    />
+                                    <p className="text-xs leading-relaxed text-gray-700 flex-1">{n.text}</p>
+                                  </div>
+                                  <div className="flex gap-2 pl-10">
+                                    <button
+                                      onClick={() => handleFollowAccept(n.id, n.requestId!)}
+                                      className="flex-1 py-1 text-xs font-semibold rounded-lg bg-amber-500 hover:bg-amber-600 text-white transition-colors"
+                                    >
+                                      Accept
+                                    </button>
+                                    <button
+                                      onClick={() => handleFollowReject(n.id, n.requestId!)}
+                                      className="flex-1 py-1 text-xs font-semibold rounded-lg bg-gray-100 hover:bg-gray-200 text-gray-600 transition-colors"
+                                    >
+                                      Decline
+                                    </button>
+                                  </div>
+                                </div>
+                              );
+                            }
+                            return (
+                              <button
+                                key={n.id}
+                                onClick={() =>
+                                  setNotifications((ns) => ns.map((x) => (x.id === n.id ? { ...x, read: true } : x)))
+                                }
+                                className="w-full text-left flex items-start gap-2 px-4 py-3 hover:bg-gray-50 border-b border-gray-50 last:border-0"
+                              >
+                                <span
+                                  className={`h-1.5 w-1.5 rounded-full mt-1.5 flex-shrink-0 ${n.read ? "bg-gray-200" : "bg-amber-500"}`}
+                                />
+                                <p className={`text-xs leading-relaxed ${n.read ? "text-gray-400" : "text-gray-700"}`}>
+                                  {n.text}
+                                </p>
+                              </button>
+                            );
+                          })}
                         </div>
                       </div>
                     </>
