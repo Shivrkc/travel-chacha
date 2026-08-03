@@ -226,7 +226,7 @@ export const ProfilePage: React.FC = () => {
                     }
                     style={
                       b === "Admin"
-                        ? { color: "#39FF14", borderColor: "#39FF14", textShadow: "0 0 6px #39FF14" }
+                        ? { color: "#39FF14", backgroundColor: "#0a0a0a", borderColor: "#39FF14" }
                         : undefined
                     }
                   >
@@ -490,11 +490,19 @@ export const ProfilePage: React.FC = () => {
           </h2>
           <div className="flex flex-wrap gap-2">
             {user.badges.map((badge) => (
-              <div key={badge} className="flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-amber-50 to-rose-50 border border-amber-100 rounded-xl">
-                <Award className="h-4 w-4 text-amber-500" />
+              <div
+                key={badge}
+                className={
+                  badge === "Admin"
+                    ? "flex items-center gap-2 px-4 py-2 border rounded-xl"
+                    : "flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-amber-50 to-rose-50 border border-amber-100 rounded-xl"
+                }
+                style={badge === "Admin" ? { backgroundColor: "#0a0a0a", borderColor: "#39FF14" } : undefined}
+              >
+                <Award className={badge === "Admin" ? "h-4 w-4" : "h-4 w-4 text-amber-500"} style={badge === "Admin" ? { color: "#39FF14" } : undefined} />
                 <span
-                  className={badge === "Admin" ? "text-sm font-semibold" : "text-sm font-semibold text-gray-800"}
-                  style={badge === "Admin" ? { color: "#39FF14", textShadow: "0 0 6px #39FF14" } : undefined}
+                  className={badge === "Admin" ? "text-sm font-bold" : "text-sm font-semibold text-gray-800"}
+                  style={badge === "Admin" ? { color: "#39FF14" } : undefined}
                 >
                   {badge}
                 </span>
