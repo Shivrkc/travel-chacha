@@ -5,6 +5,7 @@ import {
   Shield, RefreshCw, ChevronLeft, ChevronRight, AlertTriangle,
   Eye, EyeOff, Search, UserCheck, UserX, Camera, AtSign, Phone,
   Calendar, Info, Filter, ToggleLeft, ToggleRight, Loader2,
+  CheckCircle, XCircle,
 } from "lucide-react";
 
 // ─── Types ────────────────────────────────────────────────────────────────────
@@ -22,7 +23,7 @@ interface AdminUser {
   isActive?: boolean;
   createdAt: string;
   updatedAt?: string;
-  preferences?: { travelStyle: string; budgetLevel: string };
+  preferences?: { travelStyle: string; budgetLevel: string; interests?: string[] };
   tripCount?: number;
   postCount?: number;
 }
@@ -474,7 +475,7 @@ function EditPostModal({ post, onClose, onSave }: { post: AdminPost; onClose: ()
 
 // ─── Main AdminPage ───────────────────────────────────────────────────────────
 
-type Tab = "overview" | "users" | "trips" | "posts" | "comments";
+type Tab = "overview" | "users" | "trips" | "posts" | "comments" | "follows";
 
 const AdminPage: React.FC = () => {
   const { toasts, show: toast } = useToast();
@@ -597,9 +598,9 @@ const AdminPage: React.FC = () => {
   }, [commentSearch]);
 
   // Debounced search
-  const userSearchTimer = useRef<ReturnType<typeof setTimeout>>();
-  const postSearchTimer = useRef<ReturnType<typeof setTimeout>>();
-  const commentSearchTimer = useRef<ReturnType<typeof setTimeout>>();
+  const userSearchTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const postSearchTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const commentSearchTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   useEffect(() => { fetchStats(); }, [fetchStats]);
   useEffect(() => { if (tab === "users") fetchUsers(1, userSearch, userFilter); }, [tab, userFilter]);
@@ -698,6 +699,7 @@ const AdminPage: React.FC = () => {
     { key: "trips", label: "Trips", icon: Map },
     { key: "posts", label: "Posts", icon: FileText },
     { key: "comments", label: "Comments", icon: MessageSquare },
+    { key: "follows", label: "Follows", icon: Users },
   ];
 
   const USER_FILTERS = [
