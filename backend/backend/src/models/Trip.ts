@@ -26,11 +26,29 @@ const ItineraryDaySchema = new Schema(
 // Wrapping it as { type: { type: String } } here avoids that trap.
 const HotelSuggestionSchema = new Schema(
   {
+    // Keep the common fields explicit while allowing the dataset to retain
+    // additional recommendation fields (amenities, address, category, etc.).
     name: String,
     price: Number,
     type: { type: String },
+    category: String,
+    rating: Number,
+    amenities: String,
+    address: String,
   },
-  { _id: false }
+  { _id: false, strict: false }
+);
+
+const FoodSuggestionSchema = new Schema(
+  {
+    name: String,
+    cuisine: String,
+    rating: Number,
+    avgCostPerPerson: Number,
+    mustTry: String,
+    address: String,
+  },
+  { _id: false, strict: false }
 );
 
 export interface ITrip extends Document {
@@ -46,9 +64,17 @@ export interface ITrip extends Document {
   groupType: string;
   interests: string[];
   transport: string;
+  transportDetails?: Record<string, unknown> | null;
+  tripSummary?: Record<string, unknown> | null;
   itinerary: any[];
-  hotelSuggestions: { name: string; price: number; type: string }[];
-  foodSuggestions: { name: string; cuisine: string; rating: number }[];
+  hotelSuggestions: Record<string, unknown>[];
+  foodSuggestions: Record<string, unknown>[];
+  localFood?: Record<string, unknown>[];
+  hiddenGems?: Record<string, unknown>[];
+  shoppingGuide?: Record<string, unknown> | null;
+  festivalInfo?: Record<string, unknown>[];
+  travelTips?: Record<string, unknown>[];
+  costSummary?: Record<string, unknown> | null;
   packingChecklist: { id: string; item: string; category: string; checked: boolean }[];
   saved: boolean;
   status: "upcoming" | "completed" | "draft";
@@ -67,10 +93,20 @@ const TripSchema = new Schema<ITrip>(
     travelStyle: String,
     groupType: String,
     interests: [String],
+    // Keep the existing transport string for compatibility and persist the
+    // generated route/price object separately.
     transport: String,
+    transportDetails: { type: Schema.Types.Mixed, default: null },
+    tripSummary: { type: Schema.Types.Mixed, default: null },
     itinerary: [ItineraryDaySchema],
     hotelSuggestions: [HotelSuggestionSchema],
-    foodSuggestions: [{ name: String, cuisine: String, rating: Number, _id: false }],
+    foodSuggestions: [FoodSuggestionSchema],
+    localFood: [{ type: Schema.Types.Mixed }],
+    hiddenGems: [{ type: Schema.Types.Mixed }],
+    shoppingGuide: { type: Schema.Types.Mixed, default: null },
+    festivalInfo: [{ type: Schema.Types.Mixed }],
+    travelTips: [{ type: Schema.Types.Mixed }],
+    costSummary: { type: Schema.Types.Mixed, default: null },
     packingChecklist: [
       {
         id: String,
