@@ -4,7 +4,7 @@ const ScheduleItemSchema = new Schema(
   {
     time: String,
     activity: String,
-    type: { type: String, enum: ["sightseeing", "food", "travel", "rest"] },
+    type: { type: String, enum: ["sightseeing", "food", "travel", "activity", "rest"] },
     cost: Number,
   },
   { _id: false }
