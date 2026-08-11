@@ -473,7 +473,11 @@ export const TripPlannerPage: React.FC = () => {
                                     </span>
                                   )}
                                 </div>
-                                {slot.cost > 0 ? (
+                                {slot.type?.toLowerCase() === "travel" && Number(slot.cost ?? 0) <= 0 ? (
+                                  <span className="text-gray-400 font-mono text-[10px] whitespace-nowrap ml-2">
+                                    Price unavailable
+                                  </span>
+                                ) : slot.cost > 0 ? (
                                   <span className="text-amber-600 font-bold font-mono text-[11px] whitespace-nowrap ml-2">
                                     {fmt(slot.cost)}
                                   </span>
