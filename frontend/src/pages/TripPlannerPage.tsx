@@ -14,9 +14,65 @@ import {
   Map,
   ShoppingBag,
   Utensils,
-  CheckSquare
+  CheckSquare,
+  Gem,
+  UtensilsCrossed,
+  Store,
+  PartyPopper,
+  HelpCircle,
+  TrendingUp,
+  Plane,
+  AlertTriangle,
+  CheckCheck,
+  MinusCircle,
 } from "lucide-react";
 import { Trip } from "../types";
+
+// ── Types ────────────────────────────────────────────────────────────────────
+
+interface CostSummary {
+  transport: number;
+  hotel: number;
+  food: number;
+  activities: number;
+  attractions: number;
+  localTransport: number;
+  shoppingOptional: number;
+  essentialTotal: number;
+  totalWithOptionalShopping: number;
+  budgetLimit: number;
+  remainingBudget: number;
+  budgetStatus: "within_budget" | "near_budget" | "over_budget";
+}
+
+// ── Helpers ──────────────────────────────────────────────────────────────────
+
+function fmt(n: number | undefined | null): string {
+  if (n == null || isNaN(Number(n))) return "—";
+  return `₹${Number(n).toLocaleString("en-IN")}`;
+}
+
+function BudgetStatusBadge({ status }: { status: string }) {
+  if (status === "within_budget")
+    return (
+      <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-green-100 text-green-700 text-[10px] font-bold">
+        <CheckCheck className="h-3 w-3" /> Within Budget
+      </span>
+    );
+  if (status === "near_budget")
+    return (
+      <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-amber-100 text-amber-700 text-[10px] font-bold">
+        <AlertTriangle className="h-3 w-3" /> Near Budget
+      </span>
+    );
+  return (
+    <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-100 text-red-700 text-[10px] font-bold">
+      <MinusCircle className="h-3 w-3" /> Over Budget
+    </span>
+  );
+}
+
+// ── Main Component ────────────────────────────────────────────────────────────
 
 export const TripPlannerPage: React.FC = () => {
   const navigate = useNavigate();
@@ -33,11 +89,11 @@ export const TripPlannerPage: React.FC = () => {
 
   const [loading, setLoading] = useState(false);
   const [generatedTrip, setGeneratedTrip] = useState<any | null>(null);
-  const [activeTab, setActiveTab] = useState<"itinerary" | "hotels" | "checklist">("itinerary");
+
+  type Tab = "itinerary" | "hotels" | "checklist" | "extras" | "costs";
+  const [activeTab, setActiveTab] = useState<Tab>("itinerary");
   const [previewChecked, setPreviewChecked] = useState<Set<number>>(new Set());
 
-  // Populated from GET /api/destinations so every seeded destination shows up
-  // here automatically - no hardcoding needed when new destinations are added.
   const [destinationsList, setDestinationsList] = useState<{ id: string; name: string }[]>([
     { id: "goa", name: "Goa" },
   ]);
@@ -69,6 +125,7 @@ export const TripPlannerPage: React.FC = () => {
     e.preventDefault();
     setLoading(true);
     setGeneratedTrip(null);
+    setActiveTab("itinerary");
 
     const destObj = destinationsList.find((d) => d.id === destination);
     const destName = destObj ? destObj.name : "Goa";
@@ -143,6 +200,14 @@ export const TripPlannerPage: React.FC = () => {
       console.error(err);
     }
   };
+
+  const TABS: { key: Tab; label: string }[] = [
+    { key: "itinerary", label: "Itinerary" },
+    { key: "hotels", label: "Hotels & Food" },
+    { key: "checklist", label: "Packing" },
+    { key: "extras", label: "Tips & More" },
+    { key: "costs", label: "Cost Summary" },
+  ];
 
   return (
     <div className="min-h-screen bg-gray-50/50 py-8 px-4 sm:px-6 lg:px-8 font-sans">
@@ -317,7 +382,7 @@ export const TripPlannerPage: React.FC = () => {
           {/* Results Side */}
           <div className="lg:col-span-2">
             {generatedTrip ? (
-              <div className="bg-white rounded-3xl border border-gray-150 overflow-hidden shadow-sm flex flex-col h-full min-h-[500px]">
+              <div className="bg-white rounded-3xl border border-gray-150 overflow-hidden shadow-sm flex flex-col min-h-[500px]">
                 {/* Result header */}
                 <div className="bg-gray-900 text-white p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
                   <div>
@@ -327,6 +392,11 @@ export const TripPlannerPage: React.FC = () => {
                     <h3 className="font-display font-extrabold text-xl mt-1.5 capitalize">
                       {startingCity} to {destinationName} Itinerary
                     </h3>
+                    {generatedTrip.tripSummary && (
+                      <p className="text-gray-400 text-[11px] mt-0.5">
+                        {generatedTrip.tripSummary.days} days · {generatedTrip.tripSummary.nights} nights · {travelStyle} · {groupType}
+                      </p>
+                    )}
                   </div>
                   <button
                     onClick={handleSaveTrip}
@@ -337,25 +407,50 @@ export const TripPlannerPage: React.FC = () => {
                   </button>
                 </div>
 
+                {/* Transport banner */}
+                {generatedTrip.transport && (
+                  <div className={`px-6 py-3 flex items-center gap-3 text-xs border-b ${generatedTrip.transport.available ? "bg-sky-50 border-sky-100" : "bg-gray-50 border-gray-100"}`}>
+                    <Plane className={`h-4 w-4 flex-shrink-0 ${generatedTrip.transport.available ? "text-sky-500" : "text-gray-400"}`} />
+                    <div className="flex-1 min-w-0">
+                      <span className="font-bold text-gray-700">{generatedTrip.transport.from} → {generatedTrip.transport.to}</span>
+                      <span className="mx-2 text-gray-400">·</span>
+                      <span className="text-gray-600">{generatedTrip.transport.mode}</span>
+                      {generatedTrip.transport.travelTime && (
+                        <span className="mx-2 text-gray-400">· {generatedTrip.transport.travelTime}</span>
+                      )}
+                    </div>
+                    {generatedTrip.transport.available ? (
+                      <span className="font-bold text-sky-700 font-mono whitespace-nowrap">
+                        Est. {fmt(generatedTrip.transport.estimatedCost)}
+                        <span className="ml-1 text-[9px] bg-sky-100 text-sky-600 px-1.5 py-0.5 rounded font-sans">dataset estimate</span>
+                      </span>
+                    ) : (
+                      <span className="text-gray-400 italic text-[10px]">Route not in dataset</span>
+                    )}
+                  </div>
+                )}
+
                 {/* Tab controls */}
-                <div className="flex border-b border-gray-100">
-                  {(["itinerary", "hotels", "checklist"] as const).map((tab) => (
+                <div className="flex border-b border-gray-100 overflow-x-auto">
+                  {TABS.map((tab) => (
                     <button
-                      key={tab}
-                      onClick={() => setActiveTab(tab)}
-                      className={`flex-1 py-3 text-xs font-bold uppercase tracking-wider border-b-2 transition-all ${
-                        activeTab === tab
+                      key={tab.key}
+                      onClick={() => setActiveTab(tab.key)}
+                      className={`flex-shrink-0 px-4 py-3 text-xs font-bold uppercase tracking-wider border-b-2 transition-all whitespace-nowrap ${
+                        activeTab === tab.key
                           ? "border-amber-500 text-amber-600"
                           : "border-transparent text-gray-400 hover:text-gray-600"
                       }`}
                     >
-                      {tab}
+                      {tab.label}
                     </button>
                   ))}
                 </div>
 
                 {/* Tab Contents */}
                 <div className="flex-1 p-6 overflow-y-auto">
+
+                  {/* ── ITINERARY TAB ── */}
                   {activeTab === "itinerary" && (
                     <div className="space-y-4">
                       {generatedTrip.itinerary.map((day: any) => (
@@ -372,13 +467,18 @@ export const TripPlannerPage: React.FC = () => {
                                 <div className="space-y-0.5">
                                   <p className="font-mono text-[10px] text-gray-400">{slot.time}</p>
                                   <p className="font-semibold text-gray-700">{slot.activity}</p>
+                                  {slot.type && (
+                                    <span className="text-[9px] text-gray-400 capitalize bg-gray-100 px-1.5 py-0.5 rounded">
+                                      {slot.type}
+                                    </span>
+                                  )}
                                 </div>
-                                {slot.cost ? (
-                                  <span className="text-amber-600 font-bold font-mono text-[11px]">
-                                    ₹{slot.cost}
+                                {slot.cost > 0 ? (
+                                  <span className="text-amber-600 font-bold font-mono text-[11px] whitespace-nowrap ml-2">
+                                    {fmt(slot.cost)}
                                   </span>
                                 ) : (
-                                  <span className="text-gray-400 font-mono text-[10px]">Free</span>
+                                  <span className="text-gray-400 font-mono text-[10px] whitespace-nowrap ml-2">Free</span>
                                 )}
                               </div>
                             ))}
@@ -388,55 +488,96 @@ export const TripPlannerPage: React.FC = () => {
                     </div>
                   )}
 
+                  {/* ── HOTELS & FOOD TAB ── */}
                   {activeTab === "hotels" && (
                     <div className="space-y-6">
                       {/* Hotels */}
                       <div className="space-y-3">
                         <h4 className="font-display font-bold text-xs text-gray-500 uppercase tracking-widest flex items-center gap-1.5">
                           <MapPin className="h-4 w-4 text-amber-500" />
-                          <span>Suggested Lodgings Stays</span>
+                          <span>Suggested Lodging</span>
                         </h4>
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                           {generatedTrip.hotelSuggestions.map((h: any, idx: number) => (
                             <div key={idx} className="bg-gray-50 rounded-2xl p-4 border border-gray-100 text-left">
                               <p className="text-[10px] text-amber-600 font-bold uppercase tracking-wider">{h.type}</p>
                               <h5 className="font-semibold text-sm text-gray-900 mt-1">{h.name}</h5>
+                              {h.rating > 0 && (
+                                <p className="text-[10px] text-yellow-500 font-bold mt-0.5">★ {h.rating}</p>
+                              )}
                               <p className="font-mono text-xs text-gray-500 mt-2 font-bold">
-                                Est: ₹{h.price}/night
+                                {fmt(h.price)}/night
                               </p>
+                              {h.amenities && (
+                                <p className="text-[10px] text-gray-400 mt-1 line-clamp-2">{h.amenities}</p>
+                              )}
                             </div>
                           ))}
                         </div>
                       </div>
 
-                      {/* Foods */}
+                      {/* Restaurants */}
                       <div className="space-y-3">
                         <h4 className="font-display font-bold text-xs text-gray-500 uppercase tracking-widest flex items-center gap-1.5">
                           <Utensils className="h-4 w-4 text-rose-500" />
-                          <span>Delicacy suggestions</span>
+                          <span>Restaurant Recommendations</span>
                         </h4>
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                           {generatedTrip.foodSuggestions.map((f: any, idx: number) => (
                             <div key={idx} className="bg-gray-50 rounded-2xl p-4 border border-gray-100 text-left">
                               <div className="flex justify-between items-start">
                                 <h5 className="font-semibold text-xs text-gray-900">{f.name}</h5>
-                                <span className="text-[10px] bg-amber-50 text-amber-600 font-bold px-1.5 py-0.5 rounded">
-                                  ★ {f.rating}
-                                </span>
+                                {f.rating > 0 && (
+                                  <span className="text-[10px] bg-amber-50 text-amber-600 font-bold px-1.5 py-0.5 rounded">
+                                    ★ {f.rating}
+                                  </span>
+                                )}
                               </div>
                               <p className="text-[10px] text-gray-500 mt-1 capitalize">Cuisine: {f.cuisine}</p>
+                              {f.avgCostPerPerson > 0 && (
+                                <p className="font-mono text-[10px] text-gray-400 mt-1">Avg {fmt(f.avgCostPerPerson)}/person</p>
+                              )}
+                              {f.mustTry && (
+                                <p className="text-[10px] text-rose-500 mt-1 font-semibold">Must try: {f.mustTry}</p>
+                              )}
                             </div>
                           ))}
                         </div>
                       </div>
+
+                      {/* Local Food */}
+                      {generatedTrip.localFood && generatedTrip.localFood.length > 0 && (
+                        <div className="space-y-3">
+                          <h4 className="font-display font-bold text-xs text-gray-500 uppercase tracking-widest flex items-center gap-1.5">
+                            <UtensilsCrossed className="h-4 w-4 text-orange-500" />
+                            <span>Local Food To Try</span>
+                          </h4>
+                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            {generatedTrip.localFood.map((lf: any, idx: number) => (
+                              <div key={idx} className="bg-orange-50/50 rounded-xl p-3 border border-orange-100">
+                                <div className="flex items-center justify-between mb-1">
+                                  <p className="font-bold text-xs text-gray-800">{lf.foodName}</p>
+                                  <span className={`text-[9px] px-1.5 py-0.5 rounded font-bold ${lf.type === "street_food" ? "bg-orange-100 text-orange-600" : "bg-amber-100 text-amber-700"}`}>
+                                    {lf.type === "street_food" ? "Street Food" : "Traditional"}
+                                  </span>
+                                </div>
+                                {lf.where && <p className="text-[10px] text-gray-500">{lf.where}</p>}
+                                {lf.description && <p className="text-[10px] text-gray-500 mt-0.5 line-clamp-2">{lf.description}</p>}
+                                {lf.estimatedCost > 0 && <p className="font-mono text-[10px] text-amber-600 font-bold mt-1">{fmt(lf.estimatedCost)}</p>}
+                              </div>
+                            ))}
+                          </div>
+                        </div>
+                      )}
                     </div>
                   )}
 
+                  {/* ── PACKING CHECKLIST TAB ── */}
                   {activeTab === "checklist" && (
                     <div className="space-y-3">
                       <h4 className="font-display font-bold text-xs text-gray-500 uppercase tracking-widest flex items-center gap-1.5">
                         <ShoppingBag className="h-4 w-4 text-amber-500" />
-                        <span>Chacha's Custom Packing list</span>
+                        <span>Chacha's Packing List</span>
                       </h4>
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                         {generatedTrip.packingChecklist.map((item: any, idx: number) => {
@@ -474,6 +615,224 @@ export const TripPlannerPage: React.FC = () => {
                           );
                         })}
                       </div>
+                    </div>
+                  )}
+
+                  {/* ── EXTRAS TAB — Hidden Gems, Shopping, Festivals, FAQs ── */}
+                  {activeTab === "extras" && (
+                    <div className="space-y-6">
+                      {/* Hidden Gems */}
+                      {generatedTrip.hiddenGems && generatedTrip.hiddenGems.length > 0 && (
+                        <div className="space-y-3">
+                          <h4 className="font-display font-bold text-xs text-gray-500 uppercase tracking-widest flex items-center gap-1.5">
+                            <Gem className="h-4 w-4 text-purple-500" />
+                            <span>Hidden Gems</span>
+                          </h4>
+                          <div className="space-y-3">
+                            {generatedTrip.hiddenGems.map((g: any, idx: number) => (
+                              <div key={idx} className="bg-purple-50/50 rounded-2xl p-4 border border-purple-100">
+                                <div className="flex items-center gap-2 mb-1">
+                                  <span className="text-[9px] bg-purple-100 text-purple-600 font-bold px-2 py-0.5 rounded-full uppercase tracking-wide">
+                                    🔮 Hidden Gem
+                                  </span>
+                                  <h5 className="font-bold text-sm text-gray-800">{g.name}</h5>
+                                </div>
+                                {g.description && <p className="text-[11px] text-gray-600 mt-1">{g.description}</p>}
+                                <div className="flex gap-3 mt-2 flex-wrap">
+                                  {g.bestTime && <span className="text-[10px] text-gray-400">Best time: {g.bestTime}</span>}
+                                  {g.approximateCost && <span className="text-[10px] font-mono text-amber-600 font-semibold">{g.approximateCost}</span>}
+                                </div>
+                              </div>
+                            ))}
+                          </div>
+                        </div>
+                      )}
+
+                      {/* Shopping */}
+                      {generatedTrip.shoppingGuide && generatedTrip.shoppingGuide.recommended && generatedTrip.shoppingGuide.recommended.length > 0 && (
+                        <div className="space-y-3">
+                          <h4 className="font-display font-bold text-xs text-gray-500 uppercase tracking-widest flex items-center gap-1.5">
+                            <Store className="h-4 w-4 text-emerald-500" />
+                            <span>Shopping Guide</span>
+                            <span className="text-[9px] bg-emerald-100 text-emerald-600 px-2 py-0.5 rounded-full font-bold">OPTIONAL</span>
+                          </h4>
+                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            {generatedTrip.shoppingGuide.recommended.map((m: any, idx: number) => (
+                              <div key={idx} className="bg-emerald-50/50 rounded-xl p-3 border border-emerald-100">
+                                <p className="font-bold text-xs text-gray-800">{m.name}</p>
+                                <p className="text-[10px] text-emerald-600 font-semibold">{m.type}</p>
+                                {m.day && m.timings && <p className="text-[10px] text-gray-500 mt-0.5">{m.day} · {m.timings}</p>}
+                                {m.bestFor && <p className="text-[10px] text-gray-500 mt-1">{m.bestFor}</p>}
+                              </div>
+                            ))}
+                          </div>
+                          {generatedTrip.shoppingGuide.bestBuys && generatedTrip.shoppingGuide.bestBuys.length > 0 && (
+                            <div className="bg-gray-50 rounded-xl p-3 border border-gray-100 mt-2">
+                              <p className="text-[10px] font-bold text-gray-600 mb-2">Best Buys:</p>
+                              <div className="flex flex-wrap gap-1.5">
+                                {generatedTrip.shoppingGuide.bestBuys.map((b: string, i: number) => (
+                                  <span key={i} className="text-[10px] bg-white border border-gray-200 px-2 py-0.5 rounded text-gray-600">{b}</span>
+                                ))}
+                              </div>
+                            </div>
+                          )}
+                          {generatedTrip.shoppingGuide.estimatedBudget > 0 && (
+                            <p className="text-[11px] text-gray-500 mt-1">
+                              Optional shopping budget: <span className="font-mono font-bold text-emerald-600">{fmt(generatedTrip.shoppingGuide.estimatedBudget)}</span> (not included in essential cost)
+                            </p>
+                          )}
+                        </div>
+                      )}
+
+                      {/* Festivals */}
+                      <div className="space-y-3">
+                        <h4 className="font-display font-bold text-xs text-gray-500 uppercase tracking-widest flex items-center gap-1.5">
+                          <PartyPopper className="h-4 w-4 text-pink-500" />
+                          <span>Festivals During Your Trip</span>
+                        </h4>
+                        {generatedTrip.festivalInfo && generatedTrip.festivalInfo.length > 0 ? (
+                          <div className="space-y-3">
+                            {generatedTrip.festivalInfo.map((f: any, idx: number) => (
+                              <div key={idx} className="bg-pink-50/50 rounded-xl p-3 border border-pink-100">
+                                <div className="flex items-center gap-2 mb-1">
+                                  <span className="font-bold text-sm text-gray-800">{f.name}</span>
+                                  {f.isPublicHoliday && (
+                                    <span className="text-[9px] bg-pink-100 text-pink-600 px-1.5 py-0.5 rounded font-bold">Public Holiday</span>
+                                  )}
+                                </div>
+                                <p className="text-[10px] text-gray-500">{f.month} {f.duration && `· ${f.duration}`}</p>
+                                {f.description && <p className="text-[11px] text-gray-600 mt-1">{f.description}</p>}
+                                {f.touristImpact && <p className="text-[10px] text-amber-600 font-semibold mt-1">Impact: {f.touristImpact}</p>}
+                              </div>
+                            ))}
+                          </div>
+                        ) : (
+                          <p className="text-[11px] text-gray-400 italic bg-gray-50 rounded-xl p-3 border border-dashed border-gray-200">
+                            No major festivals in the dataset during your selected travel dates.
+                          </p>
+                        )}
+                      </div>
+
+                      {/* Travel Tips / FAQs */}
+                      {generatedTrip.travelTips && generatedTrip.travelTips.length > 0 && (
+                        <div className="space-y-3">
+                          <h4 className="font-display font-bold text-xs text-gray-500 uppercase tracking-widest flex items-center gap-1.5">
+                            <HelpCircle className="h-4 w-4 text-sky-500" />
+                            <span>Travel Tips & FAQs</span>
+                          </h4>
+                          <div className="space-y-2">
+                            {generatedTrip.travelTips.map((tip: any, idx: number) => (
+                              <details key={idx} className="bg-sky-50/50 rounded-xl border border-sky-100 group">
+                                <summary className="p-3 cursor-pointer text-xs font-semibold text-gray-700 list-none flex justify-between items-center">
+                                  {tip.question}
+                                  <ArrowRight className="h-3 w-3 text-gray-400 group-open:rotate-90 transition-transform flex-shrink-0 ml-2" />
+                                </summary>
+                                <p className="px-3 pb-3 text-[11px] text-gray-600">{tip.answer}</p>
+                              </details>
+                            ))}
+                          </div>
+                        </div>
+                      )}
+                    </div>
+                  )}
+
+                  {/* ── COST SUMMARY TAB ── */}
+                  {activeTab === "costs" && generatedTrip.costSummary && (
+                    <div className="space-y-5">
+                      <div className="flex items-center gap-2">
+                        <TrendingUp className="h-5 w-5 text-amber-500" />
+                        <h4 className="font-display font-bold text-sm text-gray-800">Trip Cost Summary</h4>
+                        <span className="text-[9px] bg-amber-100 text-amber-700 px-2 py-0.5 rounded-full font-bold">Dataset Calculated</span>
+                      </div>
+
+                      <p className="text-[10px] text-gray-400">
+                        All prices are dataset estimates. Transport prices are never live prices.
+                      </p>
+
+                      {/* Cost Breakdown */}
+                      <div className="bg-gray-50 rounded-2xl border border-gray-100 overflow-hidden">
+                        {[
+                          { label: "Transport", key: "transport", icon: "✈️" },
+                          { label: "Hotels", key: "hotel", icon: "🏨", note: `(${generatedTrip.tripSummary?.nights ?? 0} nights)` },
+                          { label: "Food", key: "food", icon: "🍽️" },
+                          { label: "Activities", key: "activities", icon: "🏄" },
+                          { label: "Attractions", key: "attractions", icon: "🏛️" },
+                          { label: "Local Transport", key: "localTransport", icon: "🛵" },
+                        ].map(({ label, key, icon, note }) => {
+                          const cost = (generatedTrip.costSummary as CostSummary)[key as keyof CostSummary] as number;
+                          return (
+                            <div key={key} className="flex items-center justify-between px-4 py-3 border-b border-gray-100 last:border-0">
+                              <span className="text-xs text-gray-600 flex items-center gap-2">
+                                <span>{icon}</span>
+                                {label}
+                                {note && <span className="text-gray-400 text-[10px]">{note}</span>}
+                              </span>
+                              <span className={`font-mono text-xs font-bold ${cost > 0 ? "text-gray-800" : "text-gray-400"}`}>
+                                {cost > 0 ? fmt(cost) : <span className="text-[10px] font-sans font-normal italic">Currently Not available</span>}
+                              </span>
+                            </div>
+                          );
+                        })}
+                      </div>
+
+                      {/* Essential Total */}
+                      <div className="bg-amber-500 text-white rounded-2xl p-4 flex justify-between items-center">
+                        <div>
+                          <p className="text-[10px] font-bold uppercase tracking-widest opacity-80">Essential Trip Cost</p>
+                          <p className="text-[11px] opacity-70 mt-0.5">Transport + Hotels + Food + Activities + Attractions + Local Transport</p>
+                        </div>
+                        <p className="font-mono font-extrabold text-xl">{fmt(generatedTrip.costSummary.essentialTotal)}</p>
+                      </div>
+
+                      {/* Optional Shopping */}
+                      <div className="bg-emerald-50 rounded-2xl p-4 border border-emerald-100 flex justify-between items-center">
+                        <div>
+                          <p className="text-xs font-bold text-emerald-700 flex items-center gap-1">
+                            Optional Shopping
+                            <span className="text-[9px] bg-emerald-100 px-1.5 py-0.5 rounded">NOT essential</span>
+                          </p>
+                          <p className="text-[10px] text-emerald-600 mt-0.5">Add only if you plan to shop</p>
+                        </div>
+                        <p className="font-mono font-bold text-emerald-700">{fmt(generatedTrip.costSummary.shoppingOptional)}</p>
+                      </div>
+
+                      {/* Total with shopping */}
+                      <div className="bg-gray-900 text-white rounded-2xl p-4 flex justify-between items-center">
+                        <p className="text-xs font-bold opacity-80">Total With Optional Shopping</p>
+                        <p className="font-mono font-extrabold text-lg">{fmt(generatedTrip.costSummary.totalWithOptionalShopping)}</p>
+                      </div>
+
+                      {/* Budget vs Actual */}
+                      <div className="grid grid-cols-3 gap-3">
+                        <div className="bg-gray-50 rounded-xl p-3 border border-gray-100 text-center">
+                          <p className="text-[10px] text-gray-500 font-bold uppercase">Your Budget</p>
+                          <p className="font-mono font-bold text-sm text-gray-800 mt-1">{fmt(generatedTrip.costSummary.budgetLimit)}</p>
+                        </div>
+                        <div className={`rounded-xl p-3 border text-center ${generatedTrip.costSummary.remainingBudget >= 0 ? "bg-green-50 border-green-100" : "bg-red-50 border-red-100"}`}>
+                          <p className="text-[10px] text-gray-500 font-bold uppercase">
+                            {generatedTrip.costSummary.remainingBudget >= 0 ? "Remaining" : "Over By"}
+                          </p>
+                          <p className={`font-mono font-bold text-sm mt-1 ${generatedTrip.costSummary.remainingBudget >= 0 ? "text-green-700" : "text-red-700"}`}>
+                            {fmt(Math.abs(generatedTrip.costSummary.remainingBudget))}
+                          </p>
+                        </div>
+                        <div className="bg-gray-50 rounded-xl p-3 border border-gray-100 text-center flex flex-col items-center justify-center">
+                          <p className="text-[10px] text-gray-500 font-bold uppercase mb-1">Status</p>
+                          <BudgetStatusBadge status={generatedTrip.costSummary.budgetStatus} />
+                        </div>
+                      </div>
+
+                      {generatedTrip.costSummary.budgetStatus === "over_budget" && (
+                        <div className="bg-red-50 border border-red-100 rounded-xl p-3 text-[11px] text-red-600">
+                          <p className="font-bold mb-1">Budget Exceeded — Chacha Suggests:</p>
+                          <ul className="space-y-0.5 list-disc list-inside">
+                            <li>Consider budget-category hotels from the Hotels tab</li>
+                            <li>Skip optional shopping entirely</li>
+                            <li>Choose train or bus instead of flight</li>
+                            <li>Reduce trip duration by 1–2 days</li>
+                          </ul>
+                        </div>
+                      )}
                     </div>
                   )}
                 </div>
