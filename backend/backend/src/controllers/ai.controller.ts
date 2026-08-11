@@ -61,8 +61,8 @@ function resolveBudgetCategory(budget: number): "budget" | "mid_range" | "luxury
 function getRouteEstimatedCost(
   routeRecord: any,
   transport: string
-): { cost: number; available: boolean; note?: string } {
-  if (!routeRecord) return { cost: 0, available: false };
+): { cost: number | null; available: boolean; note?: string } {
+  if (!routeRecord) return { cost: null, available: false };
   const mode = transport.toLowerCase();
   let costData: any = null;
   if (mode.includes("flight") || mode.includes("fly") || mode.includes("air")) {
@@ -75,7 +75,7 @@ function getRouteEstimatedCost(
     // Try flight first, then train, then bus
     costData = routeRecord.flight_cost_estimate ?? routeRecord.train_cost_estimate ?? routeRecord.bus_cost_estimate;
   }
-  if (!costData) return { cost: 0, available: false };
+  if (!costData) return { cost: null, available: false };
   const mid = Math.round(((costData.min ?? 0) + (costData.max ?? 0)) / 2);
   return { cost: mid, available: true, note: costData.note };
 }
@@ -826,7 +826,7 @@ function buildDatasetDrivenPlan(
     const schedule: any[] = [];
 
     if (isArrivalDay) {
-      schedule.push({ time: "06:00 AM", activity: `Depart from ${startingCity} by ${transportLabel}`, type: "travel", cost: routeCostInfo.available ? routeCostInfo.cost : 0 });
+      schedule.push({ time: "06:00 AM", activity: `Depart from ${startingCity} by ${transportLabel}`, type: "travel", cost: routeCostInfo.available ? routeCostInfo.cost : null });
       schedule.push({ time: "10:00 AM", activity: `Arrive in ${destinationName} — Hotel Check-in`, type: "travel", cost: 0 });
       schedule.push({ time: "01:00 PM", activity: `Lunch at ${lunch.name}`, type: "food", cost: lunch.cost });
       if (afternoon) {
