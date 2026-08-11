@@ -44,6 +44,109 @@ export interface Destination {
   lng?: number;
 }
 
+export interface TripSummary {
+  days?: number;
+  nights?: number;
+  destination?: string;
+  startingCity?: string;
+  travelStyle?: string;
+  groupType?: string;
+}
+
+export interface TransportDetails {
+  from?: string;
+  to?: string;
+  mode?: string;
+  travelTime?: string;
+  estimatedCost?: number;
+  available?: boolean;
+  [key: string]: unknown;
+}
+
+export interface HotelSuggestion {
+  name: string;
+  price: number;
+  type: string;
+  category?: string;
+  rating?: number;
+  amenities?: string;
+  address?: string;
+  [key: string]: unknown;
+}
+
+export interface FoodSuggestion {
+  name: string;
+  cuisine: string;
+  rating: number;
+  avgCostPerPerson?: number;
+  mustTry?: string;
+  address?: string;
+  [key: string]: unknown;
+}
+
+export interface LocalFoodItem {
+  foodName: string;
+  type?: string;
+  where?: string;
+  description?: string;
+  estimatedCost?: number;
+  [key: string]: unknown;
+}
+
+export interface HiddenGem {
+  name: string;
+  description?: string;
+  bestTime?: string;
+  approximateCost?: string | number;
+  [key: string]: unknown;
+}
+
+export interface ShoppingGuide {
+  recommended?: {
+    name: string;
+    type?: string;
+    day?: string;
+    timings?: string;
+    bestFor?: string;
+    [key: string]: unknown;
+  }[];
+  bestBuys?: string[];
+  estimatedBudget?: number;
+  [key: string]: unknown;
+}
+
+export interface FestivalInfo {
+  name: string;
+  month?: string;
+  duration?: string;
+  description?: string;
+  isPublicHoliday?: boolean;
+  touristImpact?: string;
+  [key: string]: unknown;
+}
+
+export interface TravelTip {
+  question: string;
+  answer: string;
+  [key: string]: unknown;
+}
+
+export interface CostSummary {
+  transport?: number;
+  hotel?: number;
+  food?: number;
+  activities?: number;
+  attractions?: number;
+  localTransport?: number;
+  shoppingOptional?: number;
+  essentialTotal?: number;
+  totalWithOptionalShopping?: number;
+  budgetLimit?: number;
+  remainingBudget?: number;
+  budgetStatus?: 'within_budget' | 'near_budget' | 'over_budget' | string;
+  [key: string]: unknown;
+}
+
 export interface Trip {
   id: string;
   userId: string;
@@ -58,18 +161,26 @@ export interface Trip {
   groupType: string;
   interests: string[];
   transport: string;
+  transportDetails?: TransportDetails | null;
+  tripSummary?: TripSummary | null;
   itinerary: {
     day: number;
     title: string;
     schedule: {
       time: string;
       activity: string;
-      type: 'sightseeing' | 'food' | 'travel' | 'rest';
+      type: 'sightseeing' | 'food' | 'travel' | 'activity' | 'rest';
       cost?: number;
     }[];
   }[];
-  hotelSuggestions: { name: string; price: number; type: string }[];
-  foodSuggestions: { name: string; cuisine: string; rating: number }[];
+  hotelSuggestions: HotelSuggestion[];
+  foodSuggestions: FoodSuggestion[];
+  localFood?: LocalFoodItem[];
+  hiddenGems?: HiddenGem[];
+  shoppingGuide?: ShoppingGuide | null;
+  festivalInfo?: FestivalInfo[];
+  travelTips?: TravelTip[];
+  costSummary?: CostSummary | null;
   packingChecklist: { id: string; item: string; category: string; checked: boolean }[];
   saved: boolean;
   status: 'upcoming' | 'completed' | 'draft';
@@ -193,4 +304,3 @@ export interface FollowUser {
 export interface PendingFollowRequest extends FollowUser {
   requestId: string;
 }
- 
