@@ -22,6 +22,17 @@ import {
   MessageSquare
 } from "lucide-react";
 
+const dashboardFmt = (value: unknown): string => {
+  const n = Number(value);
+  if (!Number.isFinite(n)) return "—";
+  return `₹${n.toLocaleString("en-IN")}`;
+};
+
+const dashboardText = (value: unknown): string => {
+  if (value === null || value === undefined || value === "") return "";
+  return String(value);
+};
+
 export const DashboardPage: React.FC = () => {
   const { user } = useAuth();
   const navigate = useNavigate();
@@ -232,10 +243,15 @@ export const DashboardPage: React.FC = () => {
                   </div>
                 </div>
 
-                {/* Day 1 Quick View Itinerary list */}
-                <div className="p-6 space-y-4">
+                {/* Complete activated AI Master Plan */}
+                <div className="p-6 space-y-6">
                   <div className="flex items-center justify-between">
-                    <h3 className="font-display font-bold text-sm text-gray-900">Itinerary Preview</h3>
+                    <div>
+                      <h3 className="font-display font-bold text-sm text-gray-900">Itinerary Preview</h3>
+                      <p className="text-[10px] text-gray-500">
+                        Your activated AI Master Plan, saved from the Planner.
+                      </p>
+                    </div>
                     <Link
                       to="/planner"
                       className="text-xs font-semibold text-rose-500 hover:text-rose-600 flex items-center space-x-1"
@@ -245,6 +261,39 @@ export const DashboardPage: React.FC = () => {
                     </Link>
                   </div>
 
+                  {/* Transport */}
+                  {activeTrip.transportDetails && (
+                    <div className="rounded-2xl border border-sky-100 bg-sky-50 p-4">
+                      <div className="flex items-center justify-between gap-3">
+                        <div>
+                          <p className="text-[9px] font-bold uppercase tracking-widest text-sky-600">Transport</p>
+                          <p className="text-sm font-bold text-gray-900 mt-1">
+                            {dashboardText(activeTrip.transportDetails.from) || activeTrip.startingCity}
+                            {" → "}
+                            {dashboardText(activeTrip.transportDetails.to) || activeTrip.destinationName}
+                          </p>
+                          <p className="text-[10px] text-gray-500 mt-1">
+                            {dashboardText(activeTrip.transportDetails.mode) || activeTrip.transport}
+                            {activeTrip.transportDetails.travelTime
+                              ? ` · ${dashboardText(activeTrip.transportDetails.travelTime)}`
+                              : ""}
+                          </p>
+                        </div>
+                        <div className="text-right">
+                          {activeTrip.transportDetails.available === false ? (
+                            <span className="text-[10px] text-gray-400 italic">Route not in dataset</span>
+                          ) : (
+                            <p className="font-mono font-bold text-sky-700">
+                              {dashboardFmt(activeTrip.transportDetails.estimatedCost)}
+                            </p>
+                          )}
+                          <span className="text-[9px] text-sky-600">Dataset estimate</span>
+                        </div>
+                      </div>
+                    </div>
+                  )}
+
+                  {/* Full itinerary */}
                   <div className="space-y-3.5">
                     {activeTrip.itinerary.map((day) => (
                       <div key={day.day} className="bg-gray-50 rounded-2xl p-4 border border-gray-100">
@@ -254,16 +303,25 @@ export const DashboardPage: React.FC = () => {
                           </span>
                           <span className="text-xs font-bold text-gray-900">{day.title}</span>
                         </div>
-                        <div className="space-y-2">
+                        <div className="space-y-2.5">
                           {day.schedule.map((slot, index) => (
-                            <div key={index} className="flex justify-between items-start text-xs">
-                              <div className="flex items-start space-x-2 text-gray-600">
-                                <span className="font-mono text-[10px] text-gray-400 mt-0.5">{slot.time}</span>
-                                <span>{slot.activity}</span>
+                            <div key={index} className="flex justify-between items-start gap-3 text-xs">
+                              <div className="flex items-start space-x-2 text-gray-600 min-w-0">
+                                <span className="font-mono text-[10px] text-gray-400 mt-0.5 whitespace-nowrap">
+                                  {slot.time}
+                                </span>
+                                <div className="min-w-0">
+                                  <p className="font-semibold text-gray-700">{slot.activity}</p>
+                                  <span className="text-[9px] text-gray-400 capitalize">{slot.type}</span>
+                                </div>
                               </div>
-                              {slot.cost ? (
-                                <span className="text-amber-600 font-semibold font-mono text-[11px]">
-                                  ₹{slot.cost}
+                              {slot.cost !== undefined && slot.cost !== null ? (
+                                <span className="text-amber-600 font-semibold font-mono text-[11px] whitespace-nowrap">
+                                  {slot.cost > 0 ? dashboardFmt(slot.cost) : "Free"}
+                                </span>
+                              ) : slot.type === "travel" ? (
+                                <span className="text-gray-400 font-mono text-[10px] whitespace-nowrap">
+                                  Price unavailable
                                 </span>
                               ) : null}
                             </div>
@@ -272,6 +330,266 @@ export const DashboardPage: React.FC = () => {
                       </div>
                     ))}
                   </div>
+
+                  {/* Hotels & Food */}
+                  <div className="grid grid-cols-1 xl:grid-cols-2 gap-5">
+                    <section className="rounded-2xl border border-amber-100 bg-amber-50/30 p-4">
+                      <h4 className="font-display font-bold text-xs text-gray-700 uppercase tracking-widest mb-3">
+                        Suggested Lodging
+                      </h4>
+                      <div className="space-y-3">
+                        {activeTrip.hotelSuggestions?.length ? activeTrip.hotelSuggestions.map((hotel, index) => (
+                          <div key={index} className="bg-white rounded-xl border border-gray-100 p-3">
+                            <div className="flex justify-between gap-3">
+                              <div className="min-w-0">
+                                <p className="text-[9px] uppercase font-bold text-amber-600">
+                                  {hotel.type || hotel.category || "Hotel"}
+                                </p>
+                                <p className="text-xs font-bold text-gray-900 mt-1">{hotel.name}</p>
+                                {hotel.rating !== undefined && (
+                                  <p className="text-[10px] text-yellow-500 font-bold mt-0.5">★ {hotel.rating}</p>
+                                )}
+                              </div>
+                              <p className="font-mono text-[10px] font-bold text-gray-600 whitespace-nowrap">
+                                {dashboardFmt(hotel.price)}/night
+                              </p>
+                            </div>
+                            {hotel.address && (
+                              <p className="text-[10px] text-gray-500 mt-1">{hotel.address}</p>
+                            )}
+                            {hotel.amenities && (
+                              <p className="text-[10px] text-gray-400 mt-1">{hotel.amenities}</p>
+                            )}
+                          </div>
+                        )) : (
+                          <p className="text-[10px] text-gray-400 italic">No lodging recommendations saved.</p>
+                        )}
+                      </div>
+                    </section>
+
+                    <section className="rounded-2xl border border-rose-100 bg-rose-50/30 p-4">
+                      <h4 className="font-display font-bold text-xs text-gray-700 uppercase tracking-widest mb-3">
+                        Restaurant Recommendations
+                      </h4>
+                      <div className="space-y-3">
+                        {activeTrip.foodSuggestions?.length ? activeTrip.foodSuggestions.map((food, index) => (
+                          <div key={index} className="bg-white rounded-xl border border-gray-100 p-3">
+                            <div className="flex justify-between gap-3">
+                              <p className="text-xs font-bold text-gray-900">{food.name}</p>
+                              {food.rating !== undefined && (
+                                <span className="text-[10px] bg-amber-50 text-amber-600 font-bold px-1.5 py-0.5 rounded whitespace-nowrap">
+                                  ★ {food.rating}
+                                </span>
+                              )}
+                            </div>
+                            {food.cuisine && (
+                              <p className="text-[10px] text-gray-500 mt-1">Cuisine: {food.cuisine}</p>
+                            )}
+                            {food.avgCostPerPerson !== undefined && (
+                              <p className="text-[10px] font-mono text-gray-400 mt-1">
+                                Avg {dashboardFmt(food.avgCostPerPerson)}/person
+                              </p>
+                            )}
+                            {food.mustTry && (
+                              <p className="text-[10px] text-rose-500 font-semibold mt-1">Must try: {food.mustTry}</p>
+                            )}
+                          </div>
+                        )) : (
+                          <p className="text-[10px] text-gray-400 italic">No restaurant recommendations saved.</p>
+                        )}
+                      </div>
+                    </section>
+                  </div>
+
+                  {/* Local Food */}
+                  {!!activeTrip.localFood?.length && (
+                    <section className="rounded-2xl border border-orange-100 bg-orange-50/30 p-4">
+                      <h4 className="font-display font-bold text-xs text-gray-700 uppercase tracking-widest mb-3">
+                        Local Food To Try
+                      </h4>
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        {activeTrip.localFood.map((food, index) => (
+                          <div key={index} className="bg-white rounded-xl border border-orange-100 p-3">
+                            <div className="flex justify-between gap-2">
+                              <p className="text-xs font-bold text-gray-900">{food.foodName}</p>
+                              {food.type && <span className="text-[9px] bg-orange-100 text-orange-600 px-1.5 py-0.5 rounded font-bold">{food.type}</span>}
+                            </div>
+                            {food.where && <p className="text-[10px] text-gray-500 mt-1">{food.where}</p>}
+                            {food.description && <p className="text-[10px] text-gray-500 mt-1">{food.description}</p>}
+                            {food.estimatedCost !== undefined && (
+                              <p className="font-mono text-[10px] text-amber-600 font-bold mt-1">{dashboardFmt(food.estimatedCost)}</p>
+                            )}
+                          </div>
+                        ))}
+                      </div>
+                    </section>
+                  )}
+
+                  {/* Tips & More */}
+                  <div className="space-y-5">
+                    {!!activeTrip.hiddenGems?.length && (
+                      <section className="rounded-2xl border border-purple-100 bg-purple-50/30 p-4">
+                        <h4 className="font-display font-bold text-xs text-gray-700 uppercase tracking-widest mb-3">
+                          Hidden Gems
+                        </h4>
+                        <div className="space-y-3">
+                          {activeTrip.hiddenGems.map((gem, index) => (
+                            <div key={index} className="bg-white rounded-xl border border-purple-100 p-3">
+                              <p className="text-xs font-bold text-gray-900">{gem.name}</p>
+                              {gem.description && <p className="text-[10px] text-gray-600 mt-1">{gem.description}</p>}
+                              <div className="flex flex-wrap gap-3 mt-2">
+                                {gem.bestTime && <span className="text-[10px] text-gray-400">Best time: {gem.bestTime}</span>}
+                                {gem.approximateCost !== undefined && <span className="text-[10px] font-mono text-amber-600">{gem.approximateCost}</span>}
+                              </div>
+                            </div>
+                          ))}
+                        </div>
+                      </section>
+                    )}
+
+                    {activeTrip.shoppingGuide && (
+                      <section className="rounded-2xl border border-emerald-100 bg-emerald-50/30 p-4">
+                        <div className="flex items-center justify-between gap-2 mb-3">
+                          <h4 className="font-display font-bold text-xs text-gray-700 uppercase tracking-widest">Shopping Guide</h4>
+                          <span className="text-[9px] bg-emerald-100 text-emerald-600 px-2 py-0.5 rounded-full font-bold">OPTIONAL</span>
+                        </div>
+                        {!!activeTrip.shoppingGuide.recommended?.length && (
+                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            {activeTrip.shoppingGuide.recommended.map((item, index) => (
+                              <div key={index} className="bg-white rounded-xl border border-emerald-100 p-3">
+                                <p className="text-xs font-bold text-gray-900">{item.name}</p>
+                                {item.type && <p className="text-[10px] text-emerald-600 font-semibold mt-0.5">{item.type}</p>}
+                                {(item.day || item.timings) && (
+                                  <p className="text-[10px] text-gray-500 mt-1">{[item.day, item.timings].filter(Boolean).join(" · ")}</p>
+                                )}
+                                {item.bestFor && <p className="text-[10px] text-gray-500 mt-1">{item.bestFor}</p>}
+                              </div>
+                            ))}
+                          </div>
+                        )}
+                        {!!activeTrip.shoppingGuide.bestBuys?.length && (
+                          <div className="mt-3">
+                            <p className="text-[10px] font-bold text-gray-600 mb-2">Best Buys</p>
+                            <div className="flex flex-wrap gap-1.5">
+                              {activeTrip.shoppingGuide.bestBuys.map((item, index) => (
+                                <span key={index} className="text-[10px] bg-white border border-gray-200 px-2 py-1 rounded text-gray-600">{item}</span>
+                              ))}
+                            </div>
+                          </div>
+                        )}
+                        {activeTrip.shoppingGuide.estimatedBudget !== undefined && (
+                          <p className="text-[10px] text-emerald-700 mt-3">
+                            Estimated optional shopping: <span className="font-mono font-bold">{dashboardFmt(activeTrip.shoppingGuide.estimatedBudget)}</span>
+                          </p>
+                        )}
+                      </section>
+                    )}
+
+                    <section className="rounded-2xl border border-pink-100 bg-pink-50/30 p-4">
+                      <h4 className="font-display font-bold text-xs text-gray-700 uppercase tracking-widest mb-3">
+                        Festivals During Your Trip
+                      </h4>
+                      {activeTrip.festivalInfo?.length ? (
+                        <div className="space-y-3">
+                          {activeTrip.festivalInfo.map((festival, index) => (
+                            <div key={index} className="bg-white rounded-xl border border-pink-100 p-3">
+                              <div className="flex items-center gap-2">
+                                <p className="text-xs font-bold text-gray-900">{festival.name}</p>
+                                {festival.isPublicHoliday && (
+                                  <span className="text-[9px] bg-pink-100 text-pink-600 px-1.5 py-0.5 rounded font-bold">Public Holiday</span>
+                                )}
+                              </div>
+                              {(festival.month || festival.duration) && (
+                                <p className="text-[10px] text-gray-500 mt-1">{[festival.month, festival.duration].filter(Boolean).join(" · ")}</p>
+                              )}
+                              {festival.description && <p className="text-[10px] text-gray-600 mt-1">{festival.description}</p>}
+                              {festival.touristImpact && <p className="text-[10px] text-amber-600 font-semibold mt-1">Impact: {festival.touristImpact}</p>}
+                            </div>
+                          ))}
+                        </div>
+                      ) : (
+                        <p className="text-[10px] text-gray-400 italic">No major festivals in the dataset during your selected travel dates.</p>
+                      )}
+                    </section>
+
+                    {!!activeTrip.travelTips?.length && (
+                      <section className="rounded-2xl border border-sky-100 bg-sky-50/30 p-4">
+                        <h4 className="font-display font-bold text-xs text-gray-700 uppercase tracking-widest mb-3">
+                          Travel Tips & FAQs
+                        </h4>
+                        <div className="space-y-2">
+                          {activeTrip.travelTips.map((tip, index) => (
+                            <details key={index} className="bg-white rounded-xl border border-sky-100 group">
+                              <summary className="p-3 cursor-pointer text-xs font-semibold text-gray-700 list-none">
+                                {tip.question}
+                              </summary>
+                              <p className="px-3 pb-3 text-[10px] text-gray-600">{tip.answer}</p>
+                            </details>
+                          ))}
+                        </div>
+                      </section>
+                    )}
+                  </div>
+
+                  {/* Cost Summary */}
+                  {activeTrip.costSummary && (
+                    <section className="rounded-2xl border border-gray-200 overflow-hidden">
+                      <div className="bg-gray-900 text-white px-4 py-3 flex items-center justify-between">
+                        <div>
+                          <h4 className="font-display font-bold text-sm">Trip Cost Summary</h4>
+                          <p className="text-[9px] text-gray-400">Dataset calculated estimates · transport is not live pricing</p>
+                        </div>
+                        <span className="font-mono font-extrabold">
+                          {dashboardFmt(activeTrip.costSummary.essentialTotal)}
+                        </span>
+                      </div>
+                      <div className="grid grid-cols-2 sm:grid-cols-3 gap-px bg-gray-100">
+                        {[
+                          ["Transport", activeTrip.costSummary.transport],
+                          ["Hotels", activeTrip.costSummary.hotel],
+                          ["Food", activeTrip.costSummary.food],
+                          ["Activities", activeTrip.costSummary.activities],
+                          ["Attractions", activeTrip.costSummary.attractions],
+                          ["Local Transport", activeTrip.costSummary.localTransport],
+                        ].map(([label, value]) => (
+                          <div key={label as string} className="bg-white p-3">
+                            <p className="text-[9px] uppercase tracking-wider font-bold text-gray-400">{label}</p>
+                            <p className="font-mono font-bold text-xs text-gray-800 mt-1">{dashboardFmt(value)}</p>
+                          </div>
+                        ))}
+                      </div>
+                      <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 p-4 bg-gray-50">
+                        <div>
+                          <p className="text-[9px] uppercase font-bold text-gray-400">Optional Shopping</p>
+                          <p className="font-mono font-bold text-sm text-emerald-700 mt-1">
+                            {dashboardFmt(activeTrip.costSummary.shoppingOptional)}
+                          </p>
+                        </div>
+                        <div>
+                          <p className="text-[9px] uppercase font-bold text-gray-400">Total With Shopping</p>
+                          <p className="font-mono font-bold text-sm text-gray-900 mt-1">
+                            {dashboardFmt(activeTrip.costSummary.totalWithOptionalShopping)}
+                          </p>
+                        </div>
+                        <div>
+                          <p className="text-[9px] uppercase font-bold text-gray-400">Budget Status</p>
+                          <p className={`text-xs font-bold mt-1 ${
+                            activeTrip.costSummary.budgetStatus === "over_budget"
+                              ? "text-red-600"
+                              : activeTrip.costSummary.budgetStatus === "near_budget"
+                                ? "text-amber-600"
+                                : "text-green-600"
+                          }`}>
+                            {activeTrip.costSummary.budgetStatus === "over_budget"
+                              ? `Over by ${dashboardFmt(Math.abs(Number(activeTrip.costSummary.remainingBudget || 0)))}`
+                              : activeTrip.costSummary.budgetStatus === "near_budget"
+                                ? "Near Budget"
+                                : "Within Budget"}
+                          </p>
+                        </div>
+                      </div>
+                    </section>
+                  )}
                 </div>
               </div>
             ) : (
@@ -313,9 +631,11 @@ export const DashboardPage: React.FC = () => {
                     className="h-full bg-gradient-to-r from-amber-500 to-rose-500 rounded-full transition-all duration-300"
                     style={{
                       width: `${
-                        (activeTrip.packingChecklist.filter((item) => item.checked).length /
-                          activeTrip.packingChecklist.length) *
-                        100
+                        activeTrip.packingChecklist.length > 0
+                          ? (activeTrip.packingChecklist.filter((item) => item.checked).length /
+                              activeTrip.packingChecklist.length) *
+                            100
+                          : 0
                       }%`,
                     }}
                   ></div>
