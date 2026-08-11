@@ -188,10 +188,23 @@ export const TripPlannerPage: React.FC = () => {
         travelStyle,
         groupType,
         interests: selectedInterests,
+        // Keep the user's selected transport mode for existing app logic.
         transport,
+        // Preserve the complete generated transport object separately so the
+        // Dashboard can show the same route/cost details as the Planner.
+        transportDetails: generatedTrip.transport || null,
+        tripSummary: generatedTrip.tripSummary || null,
         itinerary: generatedTrip.itinerary || [],
+        // Save the complete dataset-backed recommendation objects instead of
+        // reducing them to a smaller shape.
         hotelSuggestions: generatedTrip.hotelSuggestions || [],
         foodSuggestions: generatedTrip.foodSuggestions || [],
+        localFood: generatedTrip.localFood || [],
+        hiddenGems: generatedTrip.hiddenGems || [],
+        shoppingGuide: generatedTrip.shoppingGuide || null,
+        festivalInfo: generatedTrip.festivalInfo || [],
+        travelTips: generatedTrip.travelTips || [],
+        costSummary: generatedTrip.costSummary || null,
         packingChecklist: (generatedTrip.packingChecklist || []).map((item: any, i: number) => ({
           id: `item_${Date.now()}_${i}`,
           item: item.item,
