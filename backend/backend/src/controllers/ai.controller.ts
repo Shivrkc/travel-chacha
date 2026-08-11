@@ -77,6 +77,7 @@ function getRouteEstimatedCost(
   }
   if (!costData) return { cost: null, available: false };
   const mid = Math.round(((costData.min ?? 0) + (costData.max ?? 0)) / 2);
+  if (mid <= 0) return { cost: null, available: false, note: costData.note };
   return { cost: mid, available: true, note: costData.note };
 }
 
@@ -277,9 +278,9 @@ function enrichWithDatasets(
         to: dest?.name ?? destinationId,
         mode: transport,
         available: false,
-        estimatedCost: 0,
+        estimatedCost: null,
         priceType: "estimated" as const,
-        message: "Exact route estimate is not available in the current dataset.",
+        message: "Price unavailable",
       };
 
   // 2. Hotels from hotels.csv
@@ -405,7 +406,7 @@ function enrichWithDatasets(
 
   // 11. Cost Summary — mathematically calculated from dataset values
   const costSummary = calculateCostSummary(
-    routeCostInfo.available ? routeCostInfo.cost : 0,
+    routeCostInfo.cost ?? 0,
     primaryHotelCost,
     nights,
     itinerary,
@@ -624,9 +625,9 @@ function buildDatasetDrivenPlan(
         to: dest?.name ?? destinationId,
         mode: transport,
         available: false,
-        estimatedCost: 0,
+        estimatedCost: null,
         priceType: "estimated" as const,
-        message: "Exact route estimate is not available in the current dataset.",
+        message: "Price unavailable",
       };
 
   // ── 2. Hotels (hotels.csv) ──
@@ -862,7 +863,7 @@ function buildDatasetDrivenPlan(
 
   // ── Cost Summary ──
   const costSummary = calculateCostSummary(
-    routeCostInfo.available ? routeCostInfo.cost : 0,
+    routeCostInfo.cost ?? 0,
     primaryHotelCost,
     nights,
     itinerary,
