@@ -1,0 +1,548 @@
+[
+  {
+    "id": "route_mumbai_goa",
+    "from_city": "Mumbai",
+    "to_city": "Goa",
+    "flight_cost_estimate": {
+      "min": 2500,
+      "max": 9000,
+      "currency": "INR",
+      "note": "1.5 hrs. SpiceJet, IndiGo, Air India. Book 3+ weeks ahead for best fares."
+    },
+    "train_cost_estimate": {
+      "min": 400,
+      "max": 2800,
+      "trains": [
+        "Konkan Kanya Express",
+        "Mandovi Express",
+        "Jan Shatabdi"
+      ],
+      "duration_hrs": 8.5,
+      "note": "Sleeper to AC-2. Konkan Railway is scenic."
+    },
+    "bus_cost_estimate": {
+      "min": 600,
+      "max": 1800,
+      "operators": [
+        "Paulo Travels",
+        "VRL Travels",
+        "KSRTC"
+      ],
+      "duration_hrs": 10,
+      "note": "Overnight Volvo AC buses. Very comfortable."
+    },
+    "road_distance_km": 590,
+    "approximate_travel_time": "1.5 hrs by air / 9 hrs by train / 10 hrs by bus",
+    "last_updated": "2025-01"
+  },
+  {
+    "id": "route_delhi_goa",
+    "from_city": "Delhi",
+    "to_city": "Goa",
+    "flight_cost_estimate": {
+      "min": 3000,
+      "max": 12000,
+      "currency": "INR",
+      "note": "2.5 hrs. All major carriers. Highly variable pricing."
+    },
+    "train_cost_estimate": {
+      "min": 700,
+      "max": 4000,
+      "trains": [
+        "Goa Express",
+        "Rajdhani Express"
+      ],
+      "duration_hrs": 28,
+      "note": "28–40 hrs depending on route. Long but scenic."
+    },
+    "bus_cost_estimate": {
+      "min": 1800,
+      "max": 3500,
+      "operators": [
+        "SRS Travels",
+        "VRL Travels"
+      ],
+      "duration_hrs": 24,
+      "note": "24-26 hrs. Not recommended; fly or train instead."
+    },
+    "road_distance_km": 1890,
+    "approximate_travel_time": "2.5 hrs by air / 28 hrs by train",
+    "last_updated": "2025-01"
+  },
+  {
+    "id": "route_delhi_manali",
+    "from_city": "Delhi",
+    "to_city": "Manali",
+    "flight_cost_estimate": {
+      "min": 4000,
+      "max": 11000,
+      "currency": "INR",
+      "note": "Fly to Kullu (Bhuntar) Airport; limited flights. 1.5 hrs flight + 50 km taxi (Rs 1,000)."
+    },
+    "train_cost_estimate": {
+      "min": 300,
+      "max": 1800,
+      "trains": [
+        "Kalka Shatabdi to Chandigarh, then bus"
+      ],
+      "duration_hrs": 13,
+      "note": "Train to Chandigarh (3 hrs), then overnight Volvo to Manali (10 hrs)."
+    },
+    "bus_cost_estimate": {
+      "min": 800,
+      "max": 1800,
+      "operators": [
+        "HRTC Volvo",
+        "RedBus operators"
+      ],
+      "duration_hrs": 12,
+      "note": "Overnight Volvo from ISBT Kashmere Gate, Delhi to Manali Bus Stand."
+    },
+    "road_distance_km": 545,
+    "approximate_travel_time": "12–14 hrs by bus (most common) / 13 hrs train+bus",
+    "last_updated": "2025-01"
+  },
+  {
+    "id": "route_delhi_jaipur",
+    "from_city": "Delhi",
+    "to_city": "Jaipur",
+    "flight_cost_estimate": {
+      "min": 2000,
+      "max": 7000,
+      "currency": "INR",
+      "note": "55 min. IndiGo, SpiceJet. Often not worth it vs train given airport time."
+    },
+    "train_cost_estimate": {
+      "min": 200,
+      "max": 1200,
+      "trains": [
+        "Ajmer Shatabdi",
+        "Jaipur Double Decker",
+        "Intercity"
+      ],
+      "duration_hrs": 5,
+      "note": "5 hrs by Shatabdi. Very comfortable. Recommended over flying."
+    },
+    "bus_cost_estimate": {
+      "min": 300,
+      "max": 800,
+      "operators": [
+        "RSRTC",
+        "Private Volvos"
+      ],
+      "duration_hrs": 5.5,
+      "note": "5–6 hrs. Buses from ISBT Kashmere Gate. Frequent departures."
+    },
+    "road_distance_km": 280,
+    "approximate_travel_time": "5 hrs by train (recommended)",
+    "last_updated": "2025-01"
+  },
+  {
+    "id": "route_delhi_varanasi",
+    "from_city": "Delhi",
+    "to_city": "Varanasi",
+    "flight_cost_estimate": {
+      "min": 2500,
+      "max": 9000,
+      "currency": "INR",
+      "note": "1.5 hrs. All carriers. Worth it to avoid long train journey."
+    },
+    "train_cost_estimate": {
+      "min": 400,
+      "max": 2800,
+      "trains": [
+        "Shiv Ganga Express",
+        "Kashi Vishwanath Express",
+        "Vande Bharat"
+      ],
+      "duration_hrs": 12,
+      "note": "12–14 hrs. Overnight preferred. Vande Bharat is fastest (8 hrs)."
+    },
+    "bus_cost_estimate": {
+      "min": 600,
+      "max": 1200,
+      "operators": [
+        "UPSRTC",
+        "Private operators"
+      ],
+      "duration_hrs": 13,
+      "note": "12–14 hrs. Not recommended over train."
+    },
+    "road_distance_km": 820,
+    "approximate_travel_time": "1.5 hrs by air / 12 hrs by train",
+    "last_updated": "2025-01"
+  },
+  {
+    "id": "route_delhi_leh",
+    "from_city": "Delhi",
+    "to_city": "Leh",
+    "flight_cost_estimate": {
+      "min": 4000,
+      "max": 18000,
+      "currency": "INR",
+      "note": "1.5 hrs. Air India, IndiGo, SpiceJet, GoFirst. Book early — seats limited. Most common way in."
+    },
+    "train_cost_estimate": {
+      "min": 0,
+      "max": 0,
+      "trains": [],
+      "duration_hrs": 0,
+      "note": "No railway to Leh. Nearest railhead is Jammu (690 km) or Chandigarh (740 km)."
+    },
+    "bus_cost_estimate": {
+      "min": 600,
+      "max": 1200,
+      "operators": [
+        "HRTC (seasonal)",
+        "J&K SRTC"
+      ],
+      "duration_hrs": 48,
+      "note": "Via Manali or Srinagar. 2-day journey. Only June-October when roads are open."
+    },
+    "road_distance_km": 1100,
+    "approximate_travel_time": "1.5 hrs by air (recommended) / 2 days by road (Manali-Leh Highway)",
+    "last_updated": "2025-01"
+  },
+  {
+    "id": "route_delhi_agra",
+    "from_city": "Delhi",
+    "to_city": "Agra",
+    "flight_cost_estimate": {
+      "min": 3000,
+      "max": 8000,
+      "currency": "INR",
+      "note": "Not recommended — Agra airport has very limited flights; Delhi-Agra train is far more efficient."
+    },
+    "train_cost_estimate": {
+      "min": 200,
+      "max": 800,
+      "trains": [
+        "Gatimaan Express (2 hrs)",
+        "Taj Express",
+        "Intercity"
+      ],
+      "duration_hrs": 2,
+      "note": "Gatimaan Express is fastest (2 hrs) and best. Shatabdi also good."
+    },
+    "bus_cost_estimate": {
+      "min": 200,
+      "max": 600,
+      "operators": [
+        "UPSRTC",
+        "Private Volvos"
+      ],
+      "duration_hrs": 4,
+      "note": "3.5–4.5 hrs via Yamuna Expressway. Convenient but slower than Gatimaan."
+    },
+    "road_distance_km": 200,
+    "approximate_travel_time": "2 hrs by Gatimaan Express (best option) / 3.5 hrs by road",
+    "last_updated": "2025-01"
+  },
+  {
+    "id": "route_mumbai_manali",
+    "from_city": "Mumbai",
+    "to_city": "Manali",
+    "flight_cost_estimate": {
+      "min": 5000,
+      "max": 15000,
+      "currency": "INR",
+      "note": "Fly to Delhi (2 hrs, Rs 3,000–8,000) then overnight bus/taxi to Manali (12 hrs). Total 15+ hrs."
+    },
+    "train_cost_estimate": {
+      "min": 700,
+      "max": 3000,
+      "trains": [
+        "Train to Delhi/Chandigarh, then bus"
+      ],
+      "duration_hrs": 30,
+      "note": "Train from Mumbai to Chandigarh (22 hrs) + bus to Manali (8 hrs)."
+    },
+    "bus_cost_estimate": {
+      "min": 1500,
+      "max": 3500,
+      "operators": [
+        "Via Delhi change"
+      ],
+      "duration_hrs": 36,
+      "note": "Not direct; change at Delhi or Chandigarh. Very long journey."
+    },
+    "road_distance_km": 2050,
+    "approximate_travel_time": "15+ hrs via Delhi flight+bus",
+    "last_updated": "2025-01"
+  },
+  {
+    "id": "route_kochi_munnar",
+    "from_city": "Kochi",
+    "to_city": "Munnar",
+    "flight_cost_estimate": {
+      "min": 0,
+      "max": 0,
+      "currency": "INR",
+      "note": "No flights. Road journey only."
+    },
+    "train_cost_estimate": {
+      "min": 0,
+      "max": 0,
+      "trains": [],
+      "duration_hrs": 0,
+      "note": "No direct train to Munnar. Nearest station is Aluva (110 km) then taxi/bus."
+    },
+    "bus_cost_estimate": {
+      "min": 150,
+      "max": 300,
+      "operators": [
+        "KSRTC",
+        "Private buses"
+      ],
+      "duration_hrs": 4.5,
+      "note": "Direct KSRTC buses from Ernakulam (Kochi) to Munnar. 4–5 hrs."
+    },
+    "road_distance_km": 130,
+    "approximate_travel_time": "4.5 hrs by road/bus (only option)",
+    "last_updated": "2025-01"
+  },
+  {
+    "id": "route_delhi_rishikesh",
+    "from_city": "Delhi",
+    "to_city": "Rishikesh",
+    "flight_cost_estimate": {
+      "min": 2500,
+      "max": 7000,
+      "currency": "INR",
+      "note": "Fly to Dehradun (Jolly Grant Airport, 35 km from Rishikesh). 1 hr flight."
+    },
+    "train_cost_estimate": {
+      "min": 200,
+      "max": 1000,
+      "trains": [
+        "Dehradun Shatabdi to Haridwar/Dehradun, then bus"
+      ],
+      "duration_hrs": 6,
+      "note": "Train to Haridwar (5 hrs by Shatabdi) then local bus/taxi to Rishikesh (40 min)."
+    },
+    "bus_cost_estimate": {
+      "min": 300,
+      "max": 700,
+      "operators": [
+        "UPSRTC",
+        "Uttarakhand Roadways",
+        "Private"
+      ],
+      "duration_hrs": 6,
+      "note": "Direct buses from ISBT Delhi to Rishikesh ISBT. 6–7 hrs."
+    },
+    "road_distance_km": 240,
+    "approximate_travel_time": "6 hrs by train+bus / 6 hrs by direct bus",
+    "last_updated": "2025-01"
+  },
+  {
+    "id": "route_jaipur_udaipur",
+    "from_city": "Jaipur",
+    "to_city": "Udaipur",
+    "flight_cost_estimate": {
+      "min": 2500,
+      "max": 8000,
+      "currency": "INR",
+      "note": "55 min. IndiGo, SpiceJet. Limited daily flights."
+    },
+    "train_cost_estimate": {
+      "min": 200,
+      "max": 1200,
+      "trains": [
+        "Mewar Express",
+        "Chetak Express"
+      ],
+      "duration_hrs": 5,
+      "note": "5–7 hrs depending on train. Chetak Express is scenic through Aravalli Hills."
+    },
+    "bus_cost_estimate": {
+      "min": 300,
+      "max": 800,
+      "operators": [
+        "RSRTC",
+        "Private Volvos"
+      ],
+      "duration_hrs": 7,
+      "note": "6–8 hrs via NH48. Volvo bus is comfortable."
+    },
+    "road_distance_km": 395,
+    "approximate_travel_time": "5–7 hrs by train / 6 hrs by road",
+    "last_updated": "2025-01"
+  },
+  {
+    "id": "route_agra_jaipur",
+    "from_city": "Agra",
+    "to_city": "Jaipur",
+    "flight_cost_estimate": {
+      "min": 0,
+      "max": 0,
+      "currency": "INR",
+      "note": "No direct flights. Road or train preferred."
+    },
+    "train_cost_estimate": {
+      "min": 150,
+      "max": 800,
+      "trains": [
+        "Intercity trains via Bharatpur"
+      ],
+      "duration_hrs": 4,
+      "note": "4–5 hrs via Bharatpur."
+    },
+    "bus_cost_estimate": {
+      "min": 200,
+      "max": 500,
+      "operators": [
+        "RSRTC",
+        "Private Volvos"
+      ],
+      "duration_hrs": 4.5,
+      "note": "4–5 hrs via Fatehpur Sikri (consider stopping en route)."
+    },
+    "road_distance_km": 235,
+    "approximate_travel_time": "4 hrs by road (Golden Triangle route)",
+    "last_updated": "2025-01"
+  },
+  {
+    "id": "route_del_darj",
+    "from_city": "Delhi",
+    "to_city": "Darjeeling",
+    "flight_cost_estimate": 5500,
+    "train_cost_estimate": 800,
+    "bus_cost_estimate": null,
+    "road_distance_km": 1460,
+    "approximate_travel_time": "2.5 hrs (flight) | 22 hrs (train via NJP)",
+    "last_updated": "2025-08"
+  },
+  {
+    "id": "route_del_mys",
+    "from_city": "Delhi",
+    "to_city": "Mysore",
+    "flight_cost_estimate": 5200,
+    "train_cost_estimate": 1100,
+    "bus_cost_estimate": null,
+    "road_distance_km": 2100,
+    "approximate_travel_time": "2.5 hrs (flight) | 36 hrs (train)",
+    "last_updated": "2025-08"
+  },
+  {
+    "id": "route_bang_mys",
+    "from_city": "Bengaluru",
+    "to_city": "Mysore",
+    "flight_cost_estimate": null,
+    "train_cost_estimate": 260,
+    "bus_cost_estimate": 350,
+    "road_distance_km": 140,
+    "approximate_travel_time": "2 hrs (Shatabdi) | 3 hrs (bus/road)",
+    "last_updated": "2025-08"
+  },
+  {
+    "id": "route_bang_coorg",
+    "from_city": "Bengaluru",
+    "to_city": "Coorg",
+    "flight_cost_estimate": null,
+    "train_cost_estimate": null,
+    "bus_cost_estimate": 450,
+    "road_distance_km": 250,
+    "approximate_travel_time": "5 hrs (bus/road)",
+    "last_updated": "2025-08"
+  },
+  {
+    "id": "route_bang_hampi",
+    "from_city": "Bengaluru",
+    "to_city": "Hampi",
+    "flight_cost_estimate": null,
+    "train_cost_estimate": 500,
+    "bus_cost_estimate": 600,
+    "road_distance_km": 350,
+    "approximate_travel_time": "9 hrs (overnight train) | 6 hrs (bus)",
+    "last_updated": "2025-08"
+  },
+  {
+    "id": "route_del_spiti",
+    "from_city": "Delhi",
+    "to_city": "Spiti Valley",
+    "flight_cost_estimate": 3800,
+    "train_cost_estimate": 700,
+    "bus_cost_estimate": 800,
+    "road_distance_km": 700,
+    "approximate_travel_time": "2 hrs to Shimla (flight) + 10 hrs road | 7 hrs train to Shimla + 10 hrs road",
+    "last_updated": "2025-08"
+  },
+  {
+    "id": "route_del_andaman",
+    "from_city": "Delhi",
+    "to_city": "Andaman Islands",
+    "flight_cost_estimate": 8500,
+    "train_cost_estimate": null,
+    "bus_cost_estimate": null,
+    "road_distance_km": null,
+    "approximate_travel_time": "3.5 hrs (flight to Port Blair)",
+    "last_updated": "2025-08"
+  },
+  {
+    "id": "route_chen_andaman",
+    "from_city": "Chennai",
+    "to_city": "Andaman Islands",
+    "flight_cost_estimate": 6500,
+    "train_cost_estimate": null,
+    "bus_cost_estimate": null,
+    "road_distance_km": null,
+    "approximate_travel_time": "2 hrs (flight) | 60 hrs (ship)",
+    "last_updated": "2025-08"
+  },
+  {
+    "id": "route_coim_ooty",
+    "from_city": "Coimbatore",
+    "to_city": "Ooty",
+    "flight_cost_estimate": null,
+    "train_cost_estimate": 200,
+    "bus_cost_estimate": 80,
+    "road_distance_km": 90,
+    "approximate_travel_time": "5 hrs (Nilgiri Mountain Railway) | 2.5 hrs (bus/road)",
+    "last_updated": "2025-08"
+  },
+  {
+    "id": "route_ahm_rann",
+    "from_city": "Ahmedabad",
+    "to_city": "Rann of Kutch",
+    "flight_cost_estimate": 4200,
+    "train_cost_estimate": 500,
+    "bus_cost_estimate": 600,
+    "road_distance_km": 400,
+    "approximate_travel_time": "1 hr (flight to Bhuj) + 1.5 hrs road | 7 hrs train + 1.5 hrs road",
+    "last_updated": "2025-08"
+  },
+  {
+    "id": "route_del_amritsar",
+    "from_city": "Delhi",
+    "to_city": "Amritsar",
+    "flight_cost_estimate": 4500,
+    "train_cost_estimate": 700,
+    "bus_cost_estimate": 650,
+    "road_distance_km": 449,
+    "approximate_travel_time": "1 hr (flight) | 6 hrs (Shatabdi train) | 8 hrs (bus)",
+    "last_updated": "2025-08"
+  },
+  {
+    "id": "route_kochi_backwaters",
+    "from_city": "Kochi",
+    "to_city": "Kerala Backwaters",
+    "flight_cost_estimate": null,
+    "train_cost_estimate": 100,
+    "bus_cost_estimate": 80,
+    "road_distance_km": 85,
+    "approximate_travel_time": "1.5 hrs (train/bus to Alleppey)",
+    "last_updated": "2025-08"
+  },
+  {
+    "id": "route_mum_goa_darj",
+    "from_city": "Mumbai",
+    "to_city": "Darjeeling",
+    "flight_cost_estimate": 7500,
+    "train_cost_estimate": 1200,
+    "bus_cost_estimate": null,
+    "road_distance_km": 2100,
+    "approximate_travel_time": "3 hrs (flight to Bagdogra) | 36 hrs (train to NJP)",
+    "last_updated": "2025-08"
+  }
+]

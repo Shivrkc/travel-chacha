@@ -1,0 +1,798 @@
+[
+  {
+    "destination_id": "goa",
+    "markets": [
+      {
+        "name": "Anjuna Flea Market",
+        "type": "Flea Market",
+        "day": "Wednesday",
+        "timings": "08:00–18:00",
+        "description": "Goa's most famous market — 2,000+ stalls with clothes, jewellery, antiques, and spices; attracts tourists and expats; great for bargaining.",
+        "best_for": "Boho fashion, silver jewellery, Tibetan trinkets, hippie clothing"
+      },
+      {
+        "name": "Mapusa Friday Market",
+        "type": "Local Market",
+        "day": "Friday",
+        "timings": "06:00–14:00",
+        "description": "Goa's oldest and most authentic market — vegetables, spices, Goan sausages, cashews, and local produce sold by village women.",
+        "best_for": "Authentic Goan products, cashews, kokum, spices, chorizo"
+      },
+      {
+        "name": "Calangute Market Square",
+        "type": "Tourist Market",
+        "day": "Daily",
+        "timings": "10:00–22:00",
+        "description": "Commercial tourist market in North Goa — clothes, beachwear, souvenirs, and handicrafts; fixed price mostly.",
+        "best_for": "Beachwear, beach accessories, Goa-branded souvenirs"
+      }
+    ],
+    "best_buys": [
+      "Feni (cashew or coconut spirit) — genuine Goa product",
+      "Cashew nuts (roasted, salted, flavoured)",
+      "Azulejos (hand-painted Portuguese tiles)",
+      "Goan spice mixes",
+      "Seashell jewellery",
+      "Handmade pottery from Bicholim",
+      "Catholic religious art and crucifixes"
+    ],
+    "handicrafts": [
+      "Terracotta pottery",
+      "Bamboo furniture",
+      "Cane and rattan items",
+      "Handloom cotton (Goa's Curchorem area)"
+    ],
+    "shopping_tips": [
+      "Anjuna market prices are NOT fixed — bargain to 50-60% of opening price",
+      "Mapusa market only runs until early afternoon — arrive before 10 AM",
+      "Feni must be certified by Goa government to be exported — buy at licensed shops",
+      "Cashew nuts are best bought at Mapusa market or Panjim stores, not beach shacks"
+    ],
+    "suggested_budget_per_day_inr": {
+      "budget": 300,
+      "mid_range": 700,
+      "luxury": 2000
+    }
+  },
+  {
+    "destination_id": "jaipur",
+    "markets": [
+      {
+        "name": "Johari Bazaar",
+        "type": "Jewellery Market",
+        "day": "Daily (closed Sunday)",
+        "timings": "10:00–20:00",
+        "description": "400-year-old jewellery street — kundan, meenakari, and polki jewellery made by hereditary craftsmen; also precious and semi-precious gemstones.",
+        "best_for": "Jewellery, gemstones, precious stones"
+      },
+      {
+        "name": "Bapu Bazaar",
+        "type": "Textile Market",
+        "day": "Daily (closed Sunday)",
+        "timings": "10:00–20:00",
+        "description": "Jaipur's largest textile street — saris, salwar suits, block-printed fabric, and Rajasthani dress at wholesale prices.",
+        "best_for": "Fabrics, Rajasthani dress, block prints, mojdi shoes"
+      },
+      {
+        "name": "Nehru Bazaar",
+        "type": "Mixed Market",
+        "day": "Daily (closed Sunday)",
+        "timings": "10:00–20:00",
+        "description": "Popular street for juttis (Rajasthani shoes), bangles, and local gifts at better prices than tourist shops.",
+        "best_for": "Juttis (mojdis), bangles, local gifts"
+      },
+      {
+        "name": "Tripolia Bazaar",
+        "type": "Metalwork Market",
+        "day": "Daily",
+        "timings": "10:00–20:00",
+        "description": "Jaipur's metalwork and lac bangle market — brass and copper ware, traditional Rajasthani jewellery at artisan-direct prices.",
+        "best_for": "Brass items, copper, lac bangles"
+      },
+      {
+        "name": "Sanganer Village",
+        "type": "Artisan Village",
+        "day": "Daily",
+        "timings": "09:00–18:00",
+        "description": "16 km from Jaipur — the block printing capital; watch printers at work and buy fabric at source.",
+        "best_for": "Block-printed fabric, handmade paper, cotton garments"
+      }
+    ],
+    "best_buys": [
+      "Gemstone jewellery (Jaipur is world's #1 gem-cutting city)",
+      "Bandhani and block-printed textiles",
+      "Blue pottery (a Jaipur specialty — Persian-influenced)",
+      "Mojdi / jutti shoes",
+      "Marble sculptures and handicrafts",
+      "Rajasthani miniature paintings",
+      "Meenakari jewellery"
+    ],
+    "handicrafts": [
+      "Blue pottery",
+      "Meenakari (enamel on gold)",
+      "Kundan jewellery",
+      "Lacquered furniture",
+      "Camel leather goods",
+      "Marble inlay work"
+    ],
+    "shopping_tips": [
+      "Government-certified gem labs can certify stones — avoid uncertified gem dealers",
+      "Fixed-price shops: Rajasthali (government emporium) for reliable quality",
+      "Blue pottery: Kripal Kumbh workshop in Bani Park is the best source",
+      "Bargaining is standard in bazaars — offer 60% of opening price"
+    ],
+    "suggested_budget_per_day_inr": {
+      "budget": 500,
+      "mid_range": 1000,
+      "luxury": 3000
+    }
+  },
+  {
+    "destination_id": "delhi",
+    "markets": [
+      {
+        "name": "Khan Market",
+        "type": "Upmarket",
+        "day": "Daily (closed Sunday)",
+        "timings": "10:30–20:00",
+        "description": "Delhi's most expensive market — boutique fashion, bookstores, organic food, and high-end restaurants in a leafy enclave near Lodhi Garden.",
+        "best_for": "Books, designer wear, specialty food"
+      },
+      {
+        "name": "Connaught Place",
+        "type": "Central Commercial",
+        "day": "Daily",
+        "timings": "10:00–21:00",
+        "description": "Delhi's commercial heart — branded stores, underground Palika Bazaar, and government emporiums surrounding a circular British-era plaza.",
+        "best_for": "Branded goods, government handicraft emporiums"
+      },
+      {
+        "name": "Chandni Chowk",
+        "type": "Old Market",
+        "day": "Daily (closed Sunday)",
+        "timings": "09:00–21:00",
+        "description": "One of Asia's oldest markets — specialised lanes for specific goods: Dariba Kalan (silver), Kinari Bazaar (zardosi), Paranthewali Gali (food).",
+        "best_for": "Silver jewellery, bridal wear, spices, electronics"
+      },
+      {
+        "name": "Lajpat Nagar Central Market",
+        "type": "Middle-class Market",
+        "day": "Daily",
+        "timings": "10:00–21:00",
+        "description": "Delhi's most popular middle-class market — clothes, home furnishings, street food, and the best selection of party wear.",
+        "best_for": "Clothes, home furnishings, ethnic wear"
+      },
+      {
+        "name": "Dilli Haat (INA)",
+        "type": "Craft Market",
+        "day": "Daily",
+        "timings": "10:00–22:00",
+        "description": "Rotating craft fair with artisans from all Indian states — different crafts every 15 days; state food stalls, performances, and workshops.",
+        "best_for": "Authentic handicrafts from all states, state food"
+      },
+      {
+        "name": "Sarojini Nagar Market",
+        "type": "Budget Fashion",
+        "day": "Daily (closed Monday)",
+        "timings": "10:00–21:00",
+        "description": "Delhi's most famous export surplus and factory outlet market — branded clothes at 80-90% discount; extremely crowded on weekends.",
+        "best_for": "Budget fashion, export surplus, branded clothes"
+      }
+    ],
+    "best_buys": [
+      "Pashmina shawls (verify authenticity)",
+      "Silver jewellery from Dariba Kalan",
+      "Kashmiri carpets",
+      "Madhubani paintings",
+      "Sarojini Nagar fashion bargains",
+      "Books at Darya Ganj Sunday market",
+      "Spices from Chandni Chowk wholesale area"
+    ],
+    "handicrafts": [
+      "Madhubani paintings",
+      "Warli art",
+      "Leather goods",
+      "Brass and bronze items",
+      "Handloom textiles from state emporiums"
+    ],
+    "shopping_tips": [
+      "Government emporiums (Cottage Emporium, Rajasthali) on Janpath: fixed price, reliable quality",
+      "Pashmina authentication: real pashmina has a certificate; conduct ring test (should pass through a ring)",
+      "Bargain in all non-branded local markets; starting price is usually double the fair price",
+      "Chandni Chowk is best explored on weekdays — weekend crowds are intense"
+    ],
+    "suggested_budget_per_day_inr": {
+      "budget": 400,
+      "mid_range": 1000,
+      "luxury": 3000
+    }
+  },
+  {
+    "destination_id": "agra",
+    "markets": [
+      {
+        "name": "Sadar Bazaar",
+        "type": "Local Market",
+        "day": "Daily (closed Tuesday)",
+        "timings": "09:00–21:00",
+        "description": "Agra's main local market — petha shops, dalmoth, leather goods, and marble inlay souvenirs at better prices than tourist shops.",
+        "best_for": "Petha sweets, dalmoth, local food items"
+      },
+      {
+        "name": "Kinari Bazaar",
+        "type": "Old City Market",
+        "day": "Daily",
+        "timings": "10:00–20:00",
+        "description": "Old Agra's traditional market near Jama Masjid — zardosi embroidery, bridal wear, and traditional Agra crafts.",
+        "best_for": "Embroidered fabric, traditional crafts"
+      },
+      {
+        "name": "Munro Road (Marble Shops)",
+        "type": "Craft Shops",
+        "day": "Daily",
+        "timings": "09:00–20:00",
+        "description": "Street of marble inlay shops near the Taj — same pietra dura technique used in the Taj Mahal applied to plates, boxes, and decorative items.",
+        "best_for": "Marble inlay souvenirs"
+      }
+    ],
+    "best_buys": [
+      "Petha sweet (Panchhi brand — most authentic)",
+      "Marble inlay work (pietra dura)",
+      "Dalmoth (savoury snack mix)",
+      "Zardosi embroidery",
+      "Leather goods (Agra is India's shoe capital)"
+    ],
+    "handicrafts": [
+      "Marble inlay (pietra dura)",
+      "Zardosi (gold thread embroidery)",
+      "Leather shoes (Agra produces 65% of India's footwear)",
+      "Carpet weaving"
+    ],
+    "shopping_tips": [
+      "Buy petha only at Panchhi Petha Store (Sadar Bazaar) — most authentic with the widest variety",
+      "Marble inlay: watch how craftsmen work before buying — real pietra dura uses semi-precious stones, not paint",
+      "Leather shoes: Agra's shoe factories sell export quality at fraction of retail prices",
+      "Avoid touts near the Taj gates — they lead you to overpriced shops"
+    ],
+    "suggested_budget_per_day_inr": {
+      "budget": 300,
+      "mid_range": 700,
+      "luxury": 2000
+    }
+  },
+  {
+    "destination_id": "varanasi",
+    "markets": [
+      {
+        "name": "Vishwanath Gali",
+        "type": "Temple Market",
+        "day": "Daily",
+        "timings": "06:00–20:00",
+        "description": "Lane leading to Kashi Vishwanath — religious items, rudraksha beads, prasad, and brass puja items sold by devout shopkeepers.",
+        "best_for": "Rudraksha, brass items, religious goods"
+      },
+      {
+        "name": "Thatheri Bazaar",
+        "type": "Brass Market",
+        "day": "Daily",
+        "timings": "09:00–20:00",
+        "description": "Varanasi's 400-year-old brass and copper utensils market — the same families have worked here for generations; hammered brass made on-site.",
+        "best_for": "Brass and copper items, traditional vessels"
+      },
+      {
+        "name": "Godowlia Chowk Textile Street",
+        "type": "Silk Market",
+        "day": "Daily",
+        "timings": "10:00–21:00",
+        "description": "Heart of Banarasi silk shopping — showrooms selling saris and fabric; verify authenticity (GI tag) to avoid synthetic imitations.",
+        "best_for": "Banarasi silk saris"
+      }
+    ],
+    "best_buys": [
+      "Banarasi silk saris (GI-tagged)",
+      "Rudraksha beads (certified)",
+      "Brass and copper ware",
+      "Hand-woven brocade fabric",
+      "Wooden toys (Varanasi tradition)",
+      "Sandalwood incense"
+    ],
+    "handicrafts": [
+      "Banarasi silk weaving",
+      "Brass casting",
+      "Wooden toy making",
+      "Carpet weaving"
+    ],
+    "shopping_tips": [
+      "Genuine Banarasi silk has a GI (Geographical Indication) tag — demand to see it",
+      "Negotiate firmly — prices in tourist areas start at 3x fair value",
+      "Visit silk weavers directly in Bengali Tola for factory-direct prices",
+      "Rudraksha authenticity: soak in water — genuine rudraksha sinks, fake floats"
+    ],
+    "suggested_budget_per_day_inr": {
+      "budget": 300,
+      "mid_range": 700,
+      "luxury": 1500
+    }
+  },
+  {
+    "destination_id": "udaipur",
+    "markets": [
+      {
+        "name": "Hathi Pol Bazaar",
+        "type": "Handicraft Market",
+        "day": "Daily (closed Sunday)",
+        "timings": "10:00–20:00",
+        "description": "Udaipur's best handicraft street near City Palace — puppets, miniature paintings, leather goods, and tie-dye fabrics.",
+        "best_for": "Rajasthani handicrafts, leather puppets"
+      },
+      {
+        "name": "Bapu Bazaar Udaipur",
+        "type": "Textile Market",
+        "day": "Daily",
+        "timings": "10:00–20:00",
+        "description": "Udaipur's textile and clothing market — block-printed fabrics, Rajasthani dress, and lahariya tie-dye.",
+        "best_for": "Fabrics, lahariya tie-dye, Rajasthani clothing"
+      },
+      {
+        "name": "Ghanta Ghar Market",
+        "type": "Local Bazaar",
+        "day": "Daily",
+        "timings": "09:00–20:00",
+        "description": "Old city market around the clock tower — silver jewellery, local sweets, and everyday Rajasthani goods at local prices.",
+        "best_for": "Silver jewellery, local goods, better pricing"
+      }
+    ],
+    "best_buys": [
+      "Miniature paintings (Mewar school is the most refined in Rajasthan)",
+      "Silver jewellery",
+      "Leather puppets (kathputli)",
+      "Lahariya tie-dye fabric",
+      "Rajasthani blue pottery"
+    ],
+    "handicrafts": [
+      "Miniature Mewar paintings",
+      "Leather puppetry",
+      "Phad paintings",
+      "Molela terracotta",
+      "Tie-dye (bandhani and lahariya)"
+    ],
+    "shopping_tips": [
+      "Miniature paintings: price based on size, pigment quality (stone vs chemical), and detail; budget Rs 500–50,000",
+      "Leather puppets are a Rajasthani specialty — good workshop: Mrignayanee Emporium",
+      "Artist workshops near Bagore Ki Haveli for direct-from-artist purchases",
+      "Bargain everywhere except government-run Rajasthali emporium"
+    ],
+    "suggested_budget_per_day_inr": {
+      "budget": 400,
+      "mid_range": 800,
+      "luxury": 2500
+    }
+  },
+  {
+    "destination_id": "rishikesh",
+    "markets": [
+      {
+        "name": "Laxman Jhula Market",
+        "type": "Spiritual/Tourist Market",
+        "day": "Daily",
+        "timings": "09:00–21:00",
+        "description": "Rambling market on both sides of Laxman Jhula — yoga wear, spiritual books, rudraksha, Ayurvedic herbs, and Himalayan handicrafts.",
+        "best_for": "Yoga gear, spiritual items, Ayurvedic products"
+      },
+      {
+        "name": "Ram Jhula Market",
+        "type": "Spiritual Market",
+        "day": "Daily",
+        "timings": "09:00–21:00",
+        "description": "Continuation of the bazaar near Ram Jhula — more concentrated spiritual goods and less tourist clutter than Laxman Jhula.",
+        "best_for": "Rudraksha, ritual items, mala beads"
+      }
+    ],
+    "best_buys": [
+      "Rudraksha malas (certified)",
+      "Yoga mats and clothing",
+      "Ayurvedic oils and herbs",
+      "Ganga water in sealed copper bottles",
+      "Himalayan rock salt",
+      "Hand-carved wooden deities"
+    ],
+    "handicrafts": [
+      "Copper and brass spiritual items",
+      "Hand-carved wood",
+      "Himalayan crystal and mineral specimens"
+    ],
+    "shopping_tips": [
+      "Rudraksha certification: ask for authentication card — many are plastic fakes",
+      "Ayurvedic products: buy at licensed Ayurvedic stores, not roadside stalls",
+      "Rishikesh is excellent for yoga gear — international brands at half the Western price",
+      "Fixed price at most government Ayurvedic pharmacies — no bargaining needed there"
+    ],
+    "suggested_budget_per_day_inr": {
+      "budget": 200,
+      "mid_range": 400,
+      "luxury": 800
+    }
+  },
+  {
+    "destination_id": "munnar",
+    "markets": [
+      {
+        "name": "Munnar Main Bazaar",
+        "type": "Local Market",
+        "day": "Daily (closed Friday)",
+        "timings": "08:00–20:00",
+        "description": "Munnar's main street market — tea, spices, cardamom, banana chips, and Ayurvedic products sold by local shops.",
+        "best_for": "Tea, spices, cardamom, banana chips"
+      }
+    ],
+    "best_buys": [
+      "Kanan Devan tea (buy from KTDC or factory shop for best quality)",
+      "Cardamom (Munnar produces 60% of India's cardamom)",
+      "Black pepper",
+      "Homemade eucalyptus and lemongrass oils",
+      "Banana chips in coconut oil",
+      "Honey (tribal wildflower honey)"
+    ],
+    "handicrafts": [
+      "Bamboo and cane items",
+      "Tribal jewellery",
+      "Handmade paper products"
+    ],
+    "shopping_tips": [
+      "Buy tea directly from the Tea Museum or KTDC plantation shops — best quality and price",
+      "Cardamom: green cardamom from Munnar is among the world's finest — buy sealed packets",
+      "Spices markets are far better value than spice shops near hotels"
+    ],
+    "suggested_budget_per_day_inr": {
+      "budget": 200,
+      "mid_range": 400,
+      "luxury": 800
+    }
+  },
+  {
+    "destination_id": "leh-ladakh",
+    "markets": [
+      {
+        "name": "Leh Main Bazaar",
+        "type": "Local/Tourist Market",
+        "day": "Daily (some close Sunday)",
+        "timings": "09:00–21:00",
+        "description": "The central market of Leh — Pashmina, Ladakhi jewellery, thangka paintings, prayer flags, and dried apricots sold side by side.",
+        "best_for": "Pashmina, thangkas, apricots, prayer wheels"
+      },
+      {
+        "name": "Chokhang Vihara Market",
+        "type": "Tibetan Craft Market",
+        "day": "Daily",
+        "timings": "09:00–19:00",
+        "description": "Smaller market near the Tibetan colony — genuine Tibetan handicrafts at slightly better prices than Main Bazaar.",
+        "best_for": "Tibetan handicrafts, turquoise jewellery"
+      }
+    ],
+    "best_buys": [
+      "Pashmina shawls (verify authenticity)",
+      "Dried Ladakhi apricots (organic, sun-dried)",
+      "Thangka paintings",
+      "Turquoise and coral jewellery",
+      "Prayer flags and prayer wheels",
+      "Apricot oil (skincare)",
+      "Ladakhi raksi (local spirit)"
+    ],
+    "handicrafts": [
+      "Thangka paintings",
+      "Silver and turquoise jewellery",
+      "Handwoven Ladakhi woollens",
+      "Prayer items"
+    ],
+    "shopping_tips": [
+      "Pashmina authentication: ring test (passes through ring), burn test (smells like hair)",
+      "Thangkas: traditional ones take weeks to paint — very cheap ones are machine-printed; check closely",
+      "Buy apricots and apricot products from the Leh Nutrition Project (supports local farmers)",
+      "Government Handicrafts Emporium (near Main Bazaar) for certified, authentic products"
+    ],
+    "suggested_budget_per_day_inr": {
+      "budget": 200,
+      "mid_range": 500,
+      "luxury": 1000
+    }
+  },
+  {
+    "destination_id": "manali",
+    "markets": [
+      {
+        "name": "Mall Road Market",
+        "type": "Tourist Market",
+        "day": "Daily",
+        "timings": "09:00–22:00",
+        "description": "Main tourist street — Himachali caps, woolens, dried fruits, adventure gear, and souvenirs all clustered together.",
+        "best_for": "Woollens, dried fruits, Himachali handicrafts"
+      },
+      {
+        "name": "Old Manali Market",
+        "type": "Backpacker Market",
+        "day": "Daily",
+        "timings": "09:00–20:00",
+        "description": "Small organic cafes and shops selling Himalayan products — better for authentic local items than Mall Road.",
+        "best_for": "Organic products, local food items"
+      }
+    ],
+    "best_buys": [
+      "Kullu shawls (hand-woven wool with geometric patterns)",
+      "Himachali topi (traditional cap)",
+      "Dried fruits (apricots, walnuts, almonds)",
+      "Apple and apricot jam",
+      "Hemp products (legal in Himachal)",
+      "Pashmina from higher-altitude areas"
+    ],
+    "handicrafts": [
+      "Kullu shawls (traditional geometric woollen shawls — GI tagged)",
+      "Thanka paintings",
+      "Wooden items",
+      "Silver jewellery from Kinnaur"
+    ],
+    "shopping_tips": [
+      "Kullu shawl GI tag is your guarantee of authenticity — look for the certification label",
+      "Best prices for dried fruits at the Tibetan Market near Manali Bus Stand",
+      "Hemp products are legally sold in Manali — but check import regulations for your country"
+    ],
+    "suggested_budget_per_day_inr": {
+      "budget": 200,
+      "mid_range": 500,
+      "luxury": 1000
+    }
+  },
+  {
+    "destination_id": "darjeeling",
+    "markets": [
+      "Chowk Bazaar",
+      "Nehru Road (The Mall)",
+      "Bhutia Busty Market",
+      "Darjeeling Ropeway Market"
+    ],
+    "best_buys": [
+      "Darjeeling First Flush Tea",
+      "Handmade Tibetan Thangka paintings",
+      "Singing bowls",
+      "Nepali Khukri knives",
+      "Pashmina shawls",
+      "Wooden crafts",
+      "Organic cardamom"
+    ],
+    "handicrafts": [
+      "Thangka paintings (Tibetan Buddhist scroll paintings)",
+      "Brass singing bowls",
+      "Traditional Nepali Dhaka weave fabric",
+      "Hand-knotted Tibetan rugs",
+      "Bamboo crafts",
+      "Yak wool products"
+    ],
+    "shopping_tips": "Buy tea directly from estate shops (Happy Valley, Makaibari) for certified authentic first-flush. Avoid shops on The Mall for tea — prices 2x estate shop. For thangkas, buy from registered artisans at Tibetan Refugee Self-Help Centre. Bargaining is not customary at fixed-price estate shops but accepted at Chowk Bazaar.",
+    "suggested_budget_per_day_inr": 1500
+  },
+  {
+    "destination_id": "mysore",
+    "markets": [
+      "Devaraja Market",
+      "Sayyaji Rao Road",
+      "Mysore Silk Factory Outlet",
+      "Government Sandalwood Oil Factory",
+      "JLB Road Antique Market"
+    ],
+    "best_buys": [
+      "Mysore Silk Sarees (Pure Silk)",
+      "Mysore Sandalwood Soap and oil",
+      "Mysore Pak sweet",
+      "Rosewood inlay work (furniture, boxes)",
+      "Agarbatti (incense sticks)",
+      "Bronze and brass idols"
+    ],
+    "handicrafts": [
+      "Pure Mysore silk sarees — GI-tagged, buy only from government factory outlet to avoid polyester blends",
+      "Rosewood/sandalwood inlay furniture and gift boxes",
+      "Bronze and brass Ganesha and Nataraja statues",
+      "Mysore paintings (distinctive local miniature painting style)",
+      "Bidriware (silver inlay on dark alloy)"
+    ],
+    "shopping_tips": "For authentic Mysore silk, visit the Government Silk Weaving Factory outlet at Mananthody Road — fixed prices, guaranteed purity. Sandalwood oil at Government Sandal Oil Factory. Devaraja Market is best for fresh flower garlands, spices, and local colour — bargain here freely.",
+    "suggested_budget_per_day_inr": 2000
+  },
+  {
+    "destination_id": "coorg",
+    "markets": [
+      "Madikeri Municipal Market",
+      "Coorg Spice Shop (Abbey Road)",
+      "Estate factory outlets",
+      "Honey & Coffee cooperative stalls"
+    ],
+    "best_buys": [
+      "Coorg Estate Coffee (fresh roasted arabica)",
+      "Wild Coorg Honey",
+      "Cardamom and pepper (direct from estates)",
+      "Coorg Pandi Curry masala powder",
+      "Bamboo products",
+      "Kodagu handloom fabric"
+    ],
+    "handicrafts": [
+      "Bamboo and cane crafts from tribal artisans",
+      "Kodagu hand-loomed cotton textiles",
+      "Kachampuli (Coorg vinegar) — the cooking acid unique to Kodava cuisine",
+      "Coorg coffee body scrubs and soaps (estate-made)"
+    ],
+    "shopping_tips": "Buy coffee directly from estate factory outlets (Tata Coffee, The Planter's Daughter, or individual homestay estates) — much fresher and cheaper than Bengaluru. Spice shops on Abbey Road are good but negotiate. The best honey is sold at village co-ops, not tourist shops.",
+    "suggested_budget_per_day_inr": 1200
+  },
+  {
+    "destination_id": "hampi",
+    "markets": [
+      "Hampi Bazaar",
+      "Anegundi Village crafts",
+      "Karnataka Handicraft stalls near Vittala Temple"
+    ],
+    "best_buys": [
+      "Bidriware (Bidar — 1 hr from Hampi)",
+      "Stone carvings (Hampi-style replicas)",
+      "Banana products (chips, halwa)",
+      "Karnataka cotton textiles",
+      "Local jaggery and groundnuts"
+    ],
+    "handicrafts": [
+      "Stone miniature carvings of Vittala Temple's Stone Chariot — made by local sculptors",
+      "Traditional Karnataka Kasuti embroidery",
+      "Lambani tribal silver jewellery (from vendors near Vittala)",
+      "Banana-leaf craft products"
+    ],
+    "shopping_tips": "Hampi has very limited shopping — the main items are souvenirs from stalls near Vittala and Virupaksha temples. For genuine handicrafts, visit Anegundi village across the river. Bidar (90 km) is worth the trip for authentic bidriware. Do not purchase ancient-looking stone artefacts — they may be original and illegal to export.",
+    "suggested_budget_per_day_inr": 600
+  },
+  {
+    "destination_id": "spiti",
+    "markets": [
+      "Kaza Main Market",
+      "Key Monastery shop",
+      "Tabo Monastery bookshop",
+      "Village cooperative stalls (seasonal)"
+    ],
+    "best_buys": [
+      "Spiti Sea Buckthorn juice and products",
+      "Wild Spitian apricots and apricot jam",
+      "Tibetan Buddhist prayer flags",
+      "Thangka paintings (monk-painted)",
+      "Hand-spun pashmina wool products",
+      "Spitian barley products"
+    ],
+    "handicrafts": [
+      "Hand-painted thangkas at Key Monastery — small ones start Rs 500",
+      "Traditional Tibetan butter lamps and ritual objects",
+      "Hand-spun and hand-woven woollen shawls from village women",
+      "Carved mani stones (Om mani padme hum prayer stones)"
+    ],
+    "shopping_tips": "Shopping is extremely limited in Spiti — bring everything you need from Shimla or Manali. Key and Tabo monastery shops sell genuine thangkas and ritual items. Buy sea buckthorn products (health drinks) at Kaza market — they are far cheaper here than in cities. Support local SHG (self-help group) stalls at village cooperatives.",
+    "suggested_budget_per_day_inr": 500
+  },
+  {
+    "destination_id": "andaman",
+    "markets": [
+      "Aberdeen Bazaar Port Blair",
+      "Sagarika Government Emporium",
+      "Haddo Market",
+      "Havelock Island Market"
+    ],
+    "best_buys": [
+      "Shell and coral jewellery (from legal farmed sources only)",
+      "Andaman Wood products (padauk, gurjan)",
+      "Coconut shell crafts",
+      "Sea glass jewellery",
+      "Red skin Andaman potatoes",
+      "Andaman coconut oil"
+    ],
+    "handicrafts": [
+      "Andaman padauk wood carvings and furniture",
+      "Coconut shell bowls, frames, and lamps",
+      "Tribal-inspired jewellery (Nicobarese patterns)",
+      "Handmade paper from Andaman forest leaves"
+    ],
+    "shopping_tips": "Buy shell products ONLY from Sagarika Government Emporium — shells taken from nature are illegal to export. Do not purchase live corals, turtle products, or protected bird feathers — customs will confiscate them. Andaman wood products (padauk) are beautiful but verify legality before purchase. Coconut oil pressed locally is excellent value.",
+    "suggested_budget_per_day_inr": 800
+  },
+  {
+    "destination_id": "ooty",
+    "markets": [
+      "Commercial Street",
+      "Municipal Market Ooty",
+      "Tea factory outlets",
+      "Charing Cross area shops"
+    ],
+    "best_buys": [
+      "Ooty homemade chocolate",
+      "Nilgiri tea (CTC and orthodox)",
+      "Fresh organic vegetables and fruit",
+      "Eucalyptus oil",
+      "Ooty varkey biscuits and shortbread",
+      "Handmade candles"
+    ],
+    "handicrafts": [
+      "Toda embroidery (traditional geometric tribal embroidery of the Toda people — GI-tagged)",
+      "Nilgiri shawls and woollen stoles",
+      "Tribal honey (from Irula tribal cooperatives)",
+      "Wax candles from Ooty's Tibetan candle shops"
+    ],
+    "shopping_tips": "Ooty chocolate shops (King Star, Amrose) are the best — sample before buying, as quality varies. For Toda embroidery, buy from the Ooty Tribal Welfare Centre (not tourist shops) — genuine pieces are pricier but authentic GI-tagged artisanship. Tea is best purchased at factory outlets near the Nilgiri Mountain Railway station.",
+    "suggested_budget_per_day_inr": 1000
+  },
+  {
+    "destination_id": "rann-of-kutch",
+    "markets": [
+      "Rann Utsav Craft Bazaar (seasonal)",
+      "Bhuj Old City Craft Lanes",
+      "Hodka Village market",
+      "Ajrakhpur artisan village"
+    ],
+    "best_buys": [
+      "Kutchi embroidery (shisha mirror work)",
+      "Rogan art (unique lacquer painting on fabric — only 2 families in the world make it)",
+      "Bandhani (tie-dye) fabric and dupattas",
+      "Ajrakh block-printed fabric",
+      "Copper bells (Kutchi cowbells)",
+      "Handmade leather jootis (footwear)"
+    ],
+    "handicrafts": [
+      "Kutchi embroidery — 16 distinct embroidery styles; buy from village artisan collectives not resellers",
+      "Rogan Art — Abdul Gafur Khatri's family in Nirona village are the last practitioners of this ancient Persian craft",
+      "Ajrakh block printing — buy from Ajrakhpur village near Bhuj (dedicated artisan village)",
+      "Patola silk sari weaving (Patan, 100 km from Bhuj)"
+    ],
+    "shopping_tips": "The Rann Utsav craft bazaar is convenient but prices are 30% higher than villages. For genuine Rogan art, go to Nirona village and buy directly from the Khatri family (the only custodians). For embroidery, visit Sumrasar Sheikh or Bhirandiyara village — you pay artisan prices directly. Never buy 'antique' Kutchi items — most are reproductions but some genuine antiques cannot legally be exported.",
+    "suggested_budget_per_day_inr": 3000
+  },
+  {
+    "destination_id": "amritsar",
+    "markets": [
+      "Hall Bazaar",
+      "Katra Jaimal Singh Market",
+      "Lawrence Road",
+      "Company Bagh Market",
+      "Golden Temple area shops"
+    ],
+    "best_buys": [
+      "Phulkari embroidery (Punjabi embroidered shawl/dupatta)",
+      "Punjabi Jutti (traditional hand-embroidered footwear)",
+      "Amritsari Papad and Warian (dried lentil drops)",
+      "Golden Temple Kada Prasad boxes",
+      "Khes (cotton chequered weave blankets)",
+      "Namkeen (Punjabi savoury snacks)"
+    ],
+    "handicrafts": [
+      "Phulkari — traditional Punjabi needlework in bright silk thread on khadi; best from Hall Bazaar certified shops",
+      "Hand-embroidered Punjabi jutti (shoes) with mirror and silk threadwork — Katra Jaimal Singh market is best",
+      "Tamba work (copperware) from old Amritsar craftsmen",
+      "Carved ivory alternatives (bone and resin) crafted as Mughal miniatures"
+    ],
+    "shopping_tips": "Hall Bazaar is the main shopping street — crowded but full of authentic products. For phulkari, buy from Punjab Handlooms outlet (government) for certified genuine work. Juttis at Lawrence Road are excellent quality. Bring extra baggage allowance — Amritsari namkeen, papad, and sweets are irresistible souvenirs and make excellent gifts.",
+    "suggested_budget_per_day_inr": 1500
+  },
+  {
+    "destination_id": "kerala-backwaters",
+    "markets": [
+      "Mullakkal Market Alleppey",
+      "Komala Road shops",
+      "Government Handicraft Emporium, Alleppey",
+      "Coir Village cooperative stalls"
+    ],
+    "best_buys": [
+      "Coir (coconut fibre) products — mats, bags, doormats",
+      "Kerala coconut oil (cold-pressed)",
+      "Banana chips (Alleppey banana chips are famous)",
+      "Kasavu sarees (cream with gold border)",
+      "Spices (cardamom, black pepper, cloves)",
+      "Handmade bell metal (aranmula kannadi — heritage mirror)"
+    ],
+    "handicrafts": [
+      "Aranmula Kannadi (metal alloy mirror from Aranmula temple artisans — GI-tagged; only from certified Aranmula workshops)",
+      "Bamboo and cane wicker baskets and furniture",
+      "Coir products — Kerala is the world's largest producer; buy at cooperative price",
+      "Kasavu hand-woven sarees from handloom cooperatives"
+    ],
+    "shopping_tips": "Banana chips from Alleppey are the most famous souvenir — buy freshly fried from local shops, not sealed packets. Kasavu sarees should be purchased from handloom cooperative societies for authentic woven (not printed) borders. Spices are cheapest at the municipal market — avoid tourist shops. Coir products are extremely good value in Alleppey compared to cities.",
+    "suggested_budget_per_day_inr": 800
+  }
+]

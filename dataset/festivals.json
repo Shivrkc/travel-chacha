@@ -1,0 +1,620 @@
+[
+  {
+    "destination_id": "goa",
+    "festivals": [
+      {
+        "name": "Carnival of Goa",
+        "month": "February-March",
+        "duration": "4 days",
+        "description": "Goa's most vibrant festival — a Portuguese legacy of street parades, floats, music, dance, and costumes. King Momo's float leads the procession through Panaji and Margao. One of Asia's most colourful carnivals.",
+        "is_public_holiday": true,
+        "tourist_impact": "Very high — book hotels months in advance"
+      },
+      {
+        "name": "Shigmo (Goa Holi)",
+        "month": "March",
+        "duration": "2 weeks",
+        "description": "Goa's spring festival — elaborate folk parades through town centres with traditional dances (dekhni, fugdi), street performances, and colourful tableaux depicting Hindu mythology.",
+        "is_public_holiday": true,
+        "tourist_impact": "Moderate"
+      },
+      {
+        "name": "Feast of St Francis Xavier",
+        "month": "December 3",
+        "duration": "1 day (main feast)",
+        "description": "The relics of St Francis Xavier are displayed for public veneration at Basilica of Bom Jesus — hundreds of thousands of pilgrims from around the world attend. Exposition of the body every 10 years.",
+        "is_public_holiday": false,
+        "tourist_impact": "Very high"
+      },
+      {
+        "name": "Christmas in Goa",
+        "month": "December 24-25",
+        "duration": "2-3 days",
+        "description": "Goa's largest celebration — midnight mass at Basilica of Bom Jesus, carolling in Fontainhas, Portuguese-Goan crib traditions, and beaches packed with revellers from across India.",
+        "is_public_holiday": true,
+        "tourist_impact": "Extremely high — most expensive hotel rates of the year"
+      },
+      {
+        "name": "New Year's Eve Goa",
+        "month": "December 31",
+        "duration": "1 night",
+        "description": "The biggest New Year's celebration in India — North Goa beaches, clubs, and beach shacks host massive parties. Hotel rates peak at 3-5x normal.",
+        "is_public_holiday": true,
+        "tourist_impact": "Highest of the year"
+      },
+      {
+        "name": "Sunburn Music Festival",
+        "month": "December (varies)",
+        "duration": "3 days",
+        "description": "Asia's largest electronic music festival — held near Pune but Goa also hosts multiple EDM events; global DJs perform. Attracts 100,000+ attendees.",
+        "is_public_holiday": false,
+        "tourist_impact": "High"
+      }
+    ]
+  },
+  {
+    "destination_id": "jaipur",
+    "festivals": [
+      {
+        "name": "Jaipur Literature Festival",
+        "month": "January",
+        "duration": "5 days",
+        "description": "The world's largest free literary festival — held at Diggi Palace, featuring 400+ international and Indian authors. A meeting of global minds in a heritage setting.",
+        "is_public_holiday": false,
+        "tourist_impact": "Very high"
+      },
+      {
+        "name": "Makar Sankranti Kite Festival",
+        "month": "January 14",
+        "duration": "1 day",
+        "description": "Jaipur's sky turns into a sea of kites — the Jaipur Kite Festival is one of the most spectacular in India, held around Nahargarh Fort and the city rooftops.",
+        "is_public_holiday": true,
+        "tourist_impact": "Moderate"
+      },
+      {
+        "name": "Jaipur Heritage International Festival",
+        "month": "February-March",
+        "duration": "3 days",
+        "description": "International folk music and dance festival at heritage venues — artists from 20+ countries perform at Amber Fort, City Palace, and Nahargarh.",
+        "is_public_holiday": false,
+        "tourist_impact": "Moderate"
+      },
+      {
+        "name": "Elephant Festival",
+        "month": "Holi (March)",
+        "duration": "1 day",
+        "description": "Decorated elephants parade through the city on Holi — an increasingly ethically debated event. The elephant polo has been largely discontinued.",
+        "is_public_holiday": true,
+        "tourist_impact": "High"
+      },
+      {
+        "name": "Teej",
+        "month": "July-August (monsoon)",
+        "duration": "2 days",
+        "description": "Women's festival celebrating the monsoon and the goddess Teej — processions of women in green and red saris, folk songs, and swings hung from trees across the city.",
+        "is_public_holiday": true,
+        "tourist_impact": "Moderate"
+      },
+      {
+        "name": "Gangaur",
+        "month": "March-April",
+        "duration": "18 days",
+        "description": "Jaipur's most beloved festival celebrating the goddess Gauri — women carry clay idols in procession to the lake; culminates with a royal procession from City Palace.",
+        "is_public_holiday": true,
+        "tourist_impact": "Moderate"
+      }
+    ]
+  },
+  {
+    "destination_id": "varanasi",
+    "festivals": [
+      {
+        "name": "Dev Deepawali",
+        "month": "November (Kartik Purnima full moon)",
+        "duration": "1 night",
+        "description": "A million oil lamps are lit across all 88 ghats of the Ganges simultaneously — one of India's most spectacular visual experiences. Boats are the best viewing position.",
+        "is_public_holiday": false,
+        "tourist_impact": "Very high — book ghats-view hotels 6 months ahead"
+      },
+      {
+        "name": "Ganga Mahotsav",
+        "month": "November (5 days leading to Dev Deepawali)",
+        "duration": "5 days",
+        "description": "Classical music and cultural festival on the Ganga — artists perform on floating stages on the river. Combines with Dev Deepawali for an incredible week.",
+        "is_public_holiday": false,
+        "tourist_impact": "High"
+      },
+      {
+        "name": "Mahashivratri",
+        "month": "February-March",
+        "duration": "1 night",
+        "description": "Varanasi is the spiritual capital for this most important Shiva festival — the Kashi Vishwanath Temple is visited by millions; all-night rituals, fire sacrifices, and processions.",
+        "is_public_holiday": true,
+        "tourist_impact": "Very high"
+      },
+      {
+        "name": "Diwali in Varanasi",
+        "month": "October-November",
+        "duration": "5 days",
+        "description": "Varanasi's Diwali is uniquely spiritual — the Ghats are lit with earthen lamps, Lakshmi puja on the riverbank, and the city transforms into a sea of light.",
+        "is_public_holiday": true,
+        "tourist_impact": "High"
+      },
+      {
+        "name": "Holi (Barsana and Kashi)",
+        "month": "March",
+        "duration": "2 days",
+        "description": "Varanasi's Holi is famously intense — celebrated with ash, flower petals, and colours; the celebrations at Manikarnika Ghat include 'Holi with the ashes of the dead.'",
+        "is_public_holiday": true,
+        "tourist_impact": "Moderate"
+      }
+    ]
+  },
+  {
+    "destination_id": "leh-ladakh",
+    "festivals": [
+      {
+        "name": "Hemis Festival",
+        "month": "June-July (Guru Padmasambhava's birthday — lunar calendar)",
+        "duration": "2 days",
+        "description": "Ladakh's largest and most colourful festival — masked Cham dances by monks at Hemis Monastery; thangka paintings displayed; traditional Ladakhi costumes and music.",
+        "is_public_holiday": true,
+        "tourist_impact": "Very high"
+      },
+      {
+        "name": "Losar (Ladakhi New Year)",
+        "month": "January (2 months before Tibetan New Year)",
+        "duration": "3 days",
+        "description": "Ladakh's most important cultural festival — Losar is celebrated with family gatherings, traditional food (khapse cookies), prayers at monasteries, and folk dances.",
+        "is_public_holiday": true,
+        "tourist_impact": "Low (very few tourists in January)"
+      },
+      {
+        "name": "Ladakh Festival",
+        "month": "September",
+        "duration": "15 days",
+        "description": "Government-organised festival showcasing Ladakhi culture — polo matches, archery competitions, traditional music, and cultural performances from across the Himalayan region.",
+        "is_public_holiday": false,
+        "tourist_impact": "High"
+      },
+      {
+        "name": "Dosmoche Festival",
+        "month": "February (Leh Palace)",
+        "duration": "2 days",
+        "description": "Ritual Cham dances at Leh Palace and Thiksey Monastery to drive away evil spirits — one of Leh's most atmospheric festivals in the middle of winter.",
+        "is_public_holiday": false,
+        "tourist_impact": "Low"
+      }
+    ]
+  },
+  {
+    "destination_id": "delhi",
+    "festivals": [
+      {
+        "name": "Republic Day Parade",
+        "month": "January 26",
+        "duration": "1 day",
+        "description": "India's most spectacular national event — military pageantry, cultural floats from all states, and the President of India on Kartavya Path; tickets in high demand.",
+        "is_public_holiday": true,
+        "tourist_impact": "Very high"
+      },
+      {
+        "name": "Diwali in Delhi",
+        "month": "October-November",
+        "duration": "5 days",
+        "description": "Delhi's Diwali is spectacular — Chandni Chowk and Lajpat Nagar are decorated with millions of lights; however, the fireworks contribute severely to winter smog.",
+        "is_public_holiday": true,
+        "tourist_impact": "High"
+      },
+      {
+        "name": "Qutub Festival",
+        "month": "October-November",
+        "duration": "3 days",
+        "description": "Classical music and dance performances at the floodlit Qutub Minar complex — one of Delhi's most atmospheric cultural events with the UNESCO monument as backdrop.",
+        "is_public_holiday": false,
+        "tourist_impact": "Moderate"
+      },
+      {
+        "name": "India International Trade Fair",
+        "month": "November",
+        "duration": "14 days",
+        "description": "Asia's largest trade fair at Pragati Maidan — 100+ countries exhibit; Indian states showcase handicrafts, food, and cultural products.",
+        "is_public_holiday": false,
+        "tourist_impact": "Low-Moderate"
+      }
+    ]
+  },
+  {
+    "destination_id": "rishikesh",
+    "festivals": [
+      {
+        "name": "International Yoga Festival",
+        "month": "March 1-7",
+        "duration": "7 days",
+        "description": "The world's largest yoga festival — held at Parmarth Niketan with 1,000+ international participants; 100+ yoga masters from across traditions teach simultaneously on the Ganga banks.",
+        "is_public_holiday": false,
+        "tourist_impact": "Very high — Rishikesh fully booked"
+      },
+      {
+        "name": "Shivratri at Neelkanth Temple",
+        "month": "February-March",
+        "duration": "1 day",
+        "description": "Massive pilgrimage to Neelkanth Mahadev Temple — hundreds of thousands of devotees walk 33 km through forest to the temple; a deeply atmospheric night procession.",
+        "is_public_holiday": true,
+        "tourist_impact": "High (very crowded)"
+      },
+      {
+        "name": "Ganga Dussehra",
+        "month": "May-June",
+        "duration": "1 day",
+        "description": "Celebration of the Ganges descending to earth — the Ganges water level begins to rise; special Ganga Aarti and prayers at Triveni Ghat.",
+        "is_public_holiday": false,
+        "tourist_impact": "Moderate"
+      }
+    ]
+  },
+  {
+    "destination_id": "udaipur",
+    "festivals": [
+      {
+        "name": "Mewar Festival",
+        "month": "March-April (Gangaur)",
+        "duration": "3 days",
+        "description": "Rajasthan Tourism's signature festival — procession of decorated boats on Lake Pichola, traditional dances, and fireworks; the festival celebrating Gangaur is Udaipur's most atmospheric event.",
+        "is_public_holiday": false,
+        "tourist_impact": "High"
+      },
+      {
+        "name": "Shilpgram Crafts Fair",
+        "month": "December",
+        "duration": "10 days",
+        "description": "Annual tribal crafts and culture fair at Shilpgram — artisans from five states demonstrate traditional crafts, tribal dances, and folk music.",
+        "is_public_holiday": false,
+        "tourist_impact": "Moderate"
+      },
+      {
+        "name": "Hariyali Amavasya Fair",
+        "month": "July-August",
+        "duration": "1 day",
+        "description": "Local Rajasthani fair during the monsoon — traditional folk performances and markets around Fateh Sagar Lake; popular with local families.",
+        "is_public_holiday": false,
+        "tourist_impact": "Low"
+      }
+    ]
+  },
+  {
+    "destination_id": "munnar",
+    "festivals": [
+      {
+        "name": "Onam",
+        "month": "August-September (10 days)",
+        "duration": "10 days",
+        "description": "Kerala's biggest harvest festival — even in Munnar's tea estates, workers celebrate with floral carpets (pookalam), snake boat races in nearby backwaters, and traditional sadya feast.",
+        "is_public_holiday": true,
+        "tourist_impact": "Moderate"
+      },
+      {
+        "name": "Vishu",
+        "month": "April 14-15",
+        "duration": "1-2 days",
+        "description": "Kerala New Year — temple visits at dawn, Vishu Kaineettam (giving money to children), and elaborate spreads of seasonal foods and fruits.",
+        "is_public_holiday": true,
+        "tourist_impact": "Low"
+      },
+      {
+        "name": "Christmas in Kerala",
+        "month": "December 24-25",
+        "duration": "2 days",
+        "description": "Kerala's large Christian community celebrates Christmas with star lanterns (paappanji) decorating homes and streets — Munnar's plantation areas have active Catholic communities.",
+        "is_public_holiday": true,
+        "tourist_impact": "Low-Moderate"
+      }
+    ]
+  },
+  {
+    "destination_id": "agra",
+    "festivals": [
+      {
+        "name": "Taj Mahotsav",
+        "month": "February 18-27",
+        "duration": "10 days",
+        "description": "India's largest crafts and cultural festival at Shilpagram near the Taj Mahal — 400 artisans from 20 states display crafts, food, and perform; classical music and dance nightly.",
+        "is_public_holiday": false,
+        "tourist_impact": "High"
+      },
+      {
+        "name": "Bateshwar Fair",
+        "month": "October-November",
+        "duration": "5 days",
+        "description": "One of North India's oldest fairs at Bateshwar village (70 km from Agra) — thousands of livestock traded; one of India's largest cattle fairs with folk music and religious celebrations.",
+        "is_public_holiday": false,
+        "tourist_impact": "Low (very local)"
+      },
+      {
+        "name": "Ram Barat (Agra)",
+        "month": "March (before Diwali)",
+        "duration": "1 night",
+        "description": "Lord Ram's wedding procession — elaborate re-enactment through Agra's old city streets with decorated chariots, fireworks, and thousands of participants.",
+        "is_public_holiday": false,
+        "tourist_impact": "Moderate"
+      }
+    ]
+  },
+  {
+    "destination_id": "manali",
+    "festivals": [
+      {
+        "name": "Doongri (Hadimba) Festival",
+        "month": "May 14-15",
+        "duration": "3 days",
+        "description": "Festival at Hadimba Devi Temple — traditional Himachali costumes, folk dances (nati), and religious rituals; the temple deity is taken in a ceremonial procession through the cedar forest.",
+        "is_public_holiday": false,
+        "tourist_impact": "Moderate"
+      },
+      {
+        "name": "Kullu Dussehra",
+        "month": "October (7 days after national Dussehra)",
+        "duration": "7 days",
+        "description": "UNESCO-intangible-heritage festival — 300 local deities are brought to Kullu in palanquins to pay tribute to Raghunathji; one of the most unique Dussehra celebrations in India.",
+        "is_public_holiday": true,
+        "tourist_impact": "High"
+      },
+      {
+        "name": "Winter Carnival Manali",
+        "month": "January",
+        "duration": "5 days",
+        "description": "Himachal Tourism's snow festival — ski competitions, snow sculpture, folk music, and cultural performances during peak snow season.",
+        "is_public_holiday": false,
+        "tourist_impact": "Moderate"
+      }
+    ]
+  },
+  {
+    "destination_id": "darjeeling",
+    "festivals": [
+      {
+        "name": "Dasain (Dashain)",
+        "month": "October",
+        "description": "The biggest Nepali festival — 15 days of goddess worship, family reunions, kite flying, and tika (vermilion blessing). The hills come alive with new clothes and festive food.",
+        "type": "Religious/Cultural"
+      },
+      {
+        "name": "Tihar (Diwali of the Hills)",
+        "month": "October-November",
+        "description": "Five-day Nepali festival of lights — lamps illuminate every home, dogs and crows are worshipped, and the city glows. Different from plains Diwali.",
+        "type": "Religious/Cultural"
+      },
+      {
+        "name": "Losar (Tibetan New Year)",
+        "month": "February-March",
+        "description": "Tibetan Buddhist New Year celebrated at Ghoom and other monasteries — masked Cham dances, butter sculptures, khapse sweets, and new thangka unfurlings.",
+        "type": "Religious"
+      },
+      {
+        "name": "Tea Festival (Darjeeling Tea Festival)",
+        "month": "April",
+        "description": "Annual first-flush festival at Happy Valley and Makaibari estates — tea plucking competitions, tasting sessions, and cultural performances celebrating Darjeeling's tea heritage.",
+        "type": "Cultural/Food"
+      }
+    ]
+  },
+  {
+    "destination_id": "mysore",
+    "festivals": [
+      {
+        "name": "Mysuru Dasara",
+        "month": "October",
+        "description": "India's most spectacular state festival — 10-day celebration culminating in a grand procession of decorated elephants, tableaux, and the illuminated palace. Half a million spectators attend the finale. UNESCO intangible heritage.",
+        "type": "Royal/Cultural"
+      },
+      {
+        "name": "Vairamudi Festival",
+        "month": "March",
+        "description": "The diamond crown of Lord Cheluvarayaswamy (Vishnu) is brought from the palace and adorned on the deity at Melkote temple — a once-a-year ritual drawing 400,000 pilgrims.",
+        "type": "Religious"
+      },
+      {
+        "name": "Mysore Literature Festival",
+        "month": "January",
+        "description": "Annual multi-day literary festival featuring Kannada and English authors, book launches, and cultural events at various heritage venues in Mysore.",
+        "type": "Cultural/Literary"
+      }
+    ]
+  },
+  {
+    "destination_id": "coorg",
+    "festivals": [
+      {
+        "name": "Kailpodh (Coorg Weapon Festival)",
+        "month": "October",
+        "description": "Unique Kodava festival where weapons — swords, rifles, and spears — are worshipped. Traditional Kodava martial dance (Kolata) performances. A rare insight into warrior culture.",
+        "type": "Cultural/Traditional"
+      },
+      {
+        "name": "Puthari (Rice Harvest Festival)",
+        "month": "November-December",
+        "description": "Kodava rice harvest celebration — the first rice cut from the field is worshipped with Kodava traditional dances, music, and a community feast. A deeply authentic experience.",
+        "type": "Agricultural/Cultural"
+      },
+      {
+        "name": "Kaveri Sankramana",
+        "month": "October",
+        "description": "Sacred bathing day at Talacauvery — the source of the Cauvery River. At a specific auspicious moment, water bubbles up from the spring and pilgrims take a holy dip. Dramatic and unique.",
+        "type": "Religious/Natural"
+      }
+    ]
+  },
+  {
+    "destination_id": "hampi",
+    "festivals": [
+      {
+        "name": "Hampi Utsav (Vijayanagara Festival)",
+        "month": "November",
+        "description": "3-day state government festival celebrating Vijayanagara Empire heritage — classical music, dance (Bharatanatyam, Kuchipudi), puppet shows, and light-and-sound at Vittala Temple.",
+        "type": "Cultural/Heritage"
+      },
+      {
+        "name": "Virupaksha Temple Car Festival",
+        "month": "January-February",
+        "description": "Annual chariot procession at the Virupaksha Temple — a massive wooden temple chariot pulled through Hampi Bazaar by thousands of devotees. One of Karnataka's oldest religious processions.",
+        "type": "Religious"
+      },
+      {
+        "name": "Purandaradasa Aradhane",
+        "month": "January",
+        "description": "Music festival honouring Purandaradasa (Father of Carnatic Music) who composed in Hampi's shadow — classical vocal concerts at temple venues.",
+        "type": "Music/Cultural"
+      }
+    ]
+  },
+  {
+    "destination_id": "spiti",
+    "festivals": [
+      {
+        "name": "Losar (Spiti New Year)",
+        "month": "January-February",
+        "description": "The most important festival in Spiti — Tibetan Buddhist New Year with Cham masked dances at Key and Tabo monasteries, butter lamp offerings, and communal feasts. Very few tourists witness this.",
+        "type": "Religious/Cultural"
+      },
+      {
+        "name": "Fagli Festival",
+        "month": "February-March",
+        "description": "Ancient Spitian spring festival to ward off evil spirits — villagers wear demon masks, dance around bonfires, and drive away winter demons. Pre-Buddhist roots, now blended with Tibetan Buddhism.",
+        "type": "Cultural/Traditional"
+      },
+      {
+        "name": "Key Monastery Annual Festival",
+        "month": "June",
+        "description": "2-day festival at Key Gompa with Cham dances performed by monks in elaborate costumes and masks — a profound Buddhist ceremony open to visitors.",
+        "type": "Religious"
+      }
+    ]
+  },
+  {
+    "destination_id": "andaman",
+    "festivals": [
+      {
+        "name": "Island Tourism Festival",
+        "month": "January",
+        "description": "Annual tourism festival at Port Blair — cultural performances by island communities (Nicobarese, Bengali, Tamil, Telugu), water sports competitions, and handicraft exhibition.",
+        "type": "Cultural/Tourism"
+      },
+      {
+        "name": "Subhash Mela (Netaji Birthday)",
+        "month": "January 23",
+        "description": "Celebration of Netaji Subhash Chandra Bose's birthday — the Andaman Islands hold special significance as Japan handed them to Netaji's INA government in 1943. Patriotic events at Cellular Jail.",
+        "type": "Patriotic/Historical"
+      },
+      {
+        "name": "Monsoon Festival of Music",
+        "month": "August",
+        "description": "Open-air music festival at beaches and heritage venues — fusion of island folk music, classical Indian music, and contemporary performances. Unique to Andaman.",
+        "type": "Cultural/Music"
+      }
+    ]
+  },
+  {
+    "destination_id": "ooty",
+    "festivals": [
+      {
+        "name": "Ooty Flower Show",
+        "month": "May",
+        "description": "Annual 3-day horticultural exhibition at the Botanical Gardens — millions of flowers, prize-winning vegetable sculptures, and live plant sales. One of the largest flower shows in Asia.",
+        "type": "Horticultural/Cultural"
+      },
+      {
+        "name": "Summer Festival Ooty",
+        "month": "May",
+        "description": "Tamil Nadu government's annual festival — boat races on Ooty Lake, rose show, dog show, folk dances, and musical programs. The peak tourist season event.",
+        "type": "Cultural/Tourism"
+      },
+      {
+        "name": "Tea and Tourism Festival",
+        "month": "January",
+        "description": "Nilgiri District festival celebrating tea culture — estate tours, tea blending competitions, plantation walks, and a fair showcasing Nilgiri tea varieties.",
+        "type": "Cultural/Agricultural"
+      }
+    ]
+  },
+  {
+    "destination_id": "rann-of-kutch",
+    "festivals": [
+      {
+        "name": "Rann Utsav",
+        "month": "November to February",
+        "description": "Gujarat Tourism's flagship festival — 3-month cultural extravaganza on the edge of the White Rann with luxury tent city, folk music (garba, bhavai, Kutchi), handicraft bazaar, camel safaris, and full-moon nights on the salt flats. India's most unique tourism festival.",
+        "type": "Cultural/Tourism"
+      },
+      {
+        "name": "Kutch Mahotsav",
+        "month": "January",
+        "description": "Cultural festival in Bhuj showcasing Kutch's 18 distinct craft traditions — embroidery, rogan art, bandhani, ajrakh printing, copper bell making. Master artisan demonstrations.",
+        "type": "Cultural/Craft"
+      },
+      {
+        "name": "Bhuj Navratri",
+        "month": "October",
+        "description": "Kutch's own Navratri — 9 nights of garba in traditional Kutchi dress with distinct regional music and dance styles different from mainstream Gujarat garba.",
+        "type": "Religious/Cultural"
+      }
+    ]
+  },
+  {
+    "destination_id": "amritsar",
+    "festivals": [
+      {
+        "name": "Baisakhi at Golden Temple",
+        "month": "April 13-14",
+        "description": "The most important Sikh festival — birth of the Khalsa in 1699 and Punjabi harvest celebration. Golden Temple illuminated, massive langar, nagar kirtan procession through Amritsar streets. 300,000+ gather.",
+        "type": "Religious/Cultural"
+      },
+      {
+        "name": "Guru Nanak Jayanti (Gurpurab)",
+        "month": "November",
+        "description": "Birthday of Guru Nanak Dev Ji — 3 days of continuous kirtan at the Golden Temple, massive nagar kirtan, midnight celebrations. The most spiritually significant event at Harmandir Sahib.",
+        "type": "Religious"
+      },
+      {
+        "name": "Diwali at Golden Temple",
+        "month": "October-November",
+        "description": "Called Bandi Chhor Divas (Prisoner Liberation Day) in Sikhism — the Golden Temple is lit with thousands of diyas (lamps) and fireworks. Spectacular and deeply moving.",
+        "type": "Religious/Cultural"
+      },
+      {
+        "name": "Lohri",
+        "month": "January 13",
+        "description": "Punjab's harvest and winter solstice festival — bonfires, bhangra and gidda dances, rewri sweets, and peanuts thrown into flames. Celebrated joyously across Amritsar.",
+        "type": "Cultural/Harvest"
+      }
+    ]
+  },
+  {
+    "destination_id": "kerala-backwaters",
+    "festivals": [
+      {
+        "name": "Nehru Trophy Boat Race",
+        "month": "August (2nd Saturday)",
+        "description": "Kerala's most iconic festival — over 100-oarsmen snake boats (chundan vallams) race on Punnamada Lake, Alleppey. Massive crowds, thunderous drum beats, and extraordinary team coordination. Book viewing seats months ahead.",
+        "type": "Cultural/Sport"
+      },
+      {
+        "name": "Onam",
+        "month": "August-September",
+        "description": "Kerala's harvest festival and cultural high point — 10 days celebrating the return of mythical King Mahabali. Pookalam (flower carpet), sadya (28-dish feast), vallam kali (boat races), Thiruvathira dance. The entire backwater region celebrates.",
+        "type": "Cultural/Harvest"
+      },
+      {
+        "name": "Champakulam Boat Race",
+        "month": "July",
+        "description": "The oldest traditional boat race in Kerala, held at Champakulam on Punnamada Lake — starts with a sacred procession from the Champakulam church. More intimate than the Nehru Trophy.",
+        "type": "Cultural/Religious"
+      },
+      {
+        "name": "Alleppey Beach Festival",
+        "month": "January",
+        "description": "Annual beach festival at Alleppey — cultural programs, folk dances, food stalls, and a Keralan craft fair on the beachfront. A relaxed local celebration.",
+        "type": "Cultural/Tourism"
+      }
+    ]
+  }
+]

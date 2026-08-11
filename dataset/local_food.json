@@ -1,0 +1,1407 @@
+[
+  {
+    "destination_id": "goa",
+    "traditional_dishes": [
+      {
+        "name": "Fish Curry Rice",
+        "description": "Goa's defining dish — a tangy coconut-based curry with kokum or tamarind, served with red Goan rice. Every family has its own recipe.",
+        "must_try": true
+      },
+      {
+        "name": "Prawn Balchão",
+        "description": "Fiery pickled prawn dish cooked with vinegar, chillies, and spices — Portuguese influence meets Goan heat. Served with steamed rice or bread.",
+        "must_try": true
+      },
+      {
+        "name": "Pork Vindaloo",
+        "description": "Originally 'carne de vinha d'alhos' (meat in wine and garlic) — Goa's most internationally known dish, now made with pork, vinegar, and fierce red chillies.",
+        "must_try": true
+      },
+      {
+        "name": "Chicken Cafreal",
+        "description": "Whole chicken marinated in a green herb paste (coriander, mint, ginger) and pan-roasted — an African-Portuguese influence brought by Goa's African soldiers.",
+        "must_try": true
+      },
+      {
+        "name": "Bebinca",
+        "description": "Goa's most beloved dessert — a 16-layer coconut and egg-yolk pudding baked slowly; every layer is prepared individually. A Christmas staple.",
+        "must_try": true
+      },
+      {
+        "name": "Sorpotel",
+        "description": "Tangy pork offal curry slow-cooked in vinegar — a Christmas and feast dish that tastes better reheated over days.",
+        "must_try": false
+      },
+      {
+        "name": "Xacuti",
+        "description": "Rich Goan curry with roasted coconut, poppy seeds, and whole spices — used with chicken or lamb; deeply complex flavour.",
+        "must_try": false
+      }
+    ],
+    "street_food": [
+      {
+        "name": "Ros Omelette",
+        "where": "Roji Rozi Ros Omelette, Calangute",
+        "description": "A Goan street staple — fluffy omelette dipped in spiced gravy (ros) served with pav; a breakfast or late-night snack.",
+        "avg_cost_inr": 50
+      },
+      {
+        "name": "Choris Pão",
+        "where": "Any Goa market",
+        "description": "Spicy Goan chorizo sausage cooked and stuffed into crusty Goan bread — a market staple.",
+        "avg_cost_inr": 30
+      },
+      {
+        "name": "Crab Curry (Beach Shack)",
+        "where": "Any North Goa beach shack",
+        "description": "Fresh crab cooked to order in coconut curry at beach shacks — best eaten with your hands.",
+        "avg_cost_inr": 300
+      }
+    ],
+    "regional_sweets": [
+      {
+        "name": "Bebinca",
+        "description": "Multi-layered coconut and egg pudding — Goa's most famous sweet."
+      },
+      {
+        "name": "Dodol",
+        "description": "Dense, sticky toffee made from jaggery, coconut milk, and rice flour — a Christmas must."
+      },
+      {
+        "name": "Neureos",
+        "description": "Half-moon pastry filled with coconut and jaggery, deep fried — similar to Maharashtrian karanji."
+      },
+      {
+        "name": "Bolinhas",
+        "description": "Semolina and coconut cookies flavoured with cardamom — Portuguese-Goan bakery staple."
+      }
+    ],
+    "best_food_experiences": [
+      "Breakfast fish curry rice at Vinayak Family Restaurant, Assagao",
+      "Sunset seafood at any South Goa beach shack at Palolem",
+      "Goan thali at Martin's Corner, Betalbatim",
+      "Choris pão at Mapusa Friday Market",
+      "Bebinca at Confeitaria 31 de Janeiro, Panaji (since 1871)"
+    ]
+  },
+  {
+    "destination_id": "jaipur",
+    "traditional_dishes": [
+      {
+        "name": "Dal Baati Churma",
+        "description": "Rajasthan's most iconic meal — hard wheat dumplings (baati) baked in a wood fire, soaked in ghee, served with lentil dal and sweet crumbled churma. A complete meal.",
+        "must_try": true
+      },
+      {
+        "name": "Laal Maas",
+        "description": "Fiery Rajput mutton curry made with Mathania chillies — blood-red, intensely spiced, traditionally cooked in an iron pot. Rajasthan's most celebrated non-vegetarian dish.",
+        "must_try": true
+      },
+      {
+        "name": "Gatte Ki Sabzi",
+        "description": "Chickpea flour dumplings cooked in a tangy yoghurt-based curry — a staple Rajasthani vegetarian dish.",
+        "must_try": true
+      },
+      {
+        "name": "Ker Sangri",
+        "description": "Wild desert berry (ker) and sangri bean curry — a unique Rajasthani dish made from plants that survive in the Thar Desert.",
+        "must_try": true
+      },
+      {
+        "name": "Pyaaz Kachori",
+        "description": "Deep-fried flaky pastry stuffed with spiced onion — Jaipur's definitive street snack, best at Rawat Mishthan Bhandar.",
+        "must_try": true
+      },
+      {
+        "name": "Ghewar",
+        "description": "Disc-shaped latticed sweet made from flour fried in ghee, soaked in sugar syrup, and topped with rabri — a Teej and Gangaur festival specialty.",
+        "must_try": false
+      }
+    ],
+    "street_food": [
+      {
+        "name": "Pyaaz Kachori",
+        "where": "Rawat Mishthan Bhandar, Station Road",
+        "description": "Jaipur's street food king — crispy onion-stuffed pastry.",
+        "avg_cost_inr": 25
+      },
+      {
+        "name": "Mawa Kachori",
+        "where": "Laxmi Mishthan Bhandar (LMB), Johari Bazaar",
+        "description": "Sweet kachori stuffed with mawa (reduced milk) and dry fruits — a dessert kachori unique to Jaipur.",
+        "avg_cost_inr": 30
+      },
+      {
+        "name": "Chai at Tapri",
+        "where": "Tapri Central, Rambagh Circle",
+        "description": "Masala chai in clay cups in an outdoor courtyard — the Jaipur experience in a cup.",
+        "avg_cost_inr": 25
+      }
+    ],
+    "regional_sweets": [
+      {
+        "name": "Ghewar",
+        "description": "Rajasthan's festival sweet — latticed ghee-fried disc with rabri topping."
+      },
+      {
+        "name": "Mawa Kachori",
+        "description": "Sweet stuffed pastry — unique to Jaipur."
+      },
+      {
+        "name": "Feeni",
+        "description": "Thin vermicelli-like sweet fried in ghee and soaked in sugar — a Rajasthani Eid specialty."
+      },
+      {
+        "name": "Balushahi",
+        "description": "Flaky, glazed doughnut-shaped sweet — softer and less sweet than jalebi."
+      }
+    ],
+    "best_food_experiences": [
+      "Dal baati churma thali at Chokhi Dhani (authentic village setting)",
+      "Pyaaz kachori at Rawat Mishthan Bhandar (open since 1974)",
+      "Laal maas dinner at a heritage hotel (Rambagh or ITC Rajputana)",
+      "Mawa kachori at LMB, Johari Bazaar",
+      "Cutting chai at Tapri Central, C-Scheme"
+    ]
+  },
+  {
+    "destination_id": "varanasi",
+    "traditional_dishes": [
+      {
+        "name": "Kachori Sabzi",
+        "description": "Banarasi morning staple — flaky deep-fried kachoris with aloo-tamatar sabzi; eaten at dawn at ghats and old city dhabas.",
+        "must_try": true
+      },
+      {
+        "name": "Banarasi Tamatar Chaat",
+        "description": "Unique Varanasi street dish — tamarind-based tomato chaat with crunchy elements; unlike any other chaat in India.",
+        "must_try": true
+      },
+      {
+        "name": "Thandai",
+        "description": "Chilled spiced milk drink with almonds, rose, cardamom, and fennel — especially popular during Holi and Shivratri festivals.",
+        "must_try": true
+      },
+      {
+        "name": "Banarasi Paan",
+        "description": "Betel leaf stuffed with gulkand (rose petal jam), fennel, mukhwas, and dry fruits — ending a Varanasi meal with paan is mandatory.",
+        "must_try": true
+      },
+      {
+        "name": "Malaiyo",
+        "description": "Winter-only seasonal sweet — an ethereal whipped milk foam dessert prepared only from November to February, when the morning dew is right.",
+        "must_try": true
+      },
+      {
+        "name": "Chena Dahi Vada",
+        "description": "Soft lentil dumplings topped with hung yoghurt, chutneys, and spices — Varanasi's version of a North Indian classic, lighter and tangier.",
+        "must_try": false
+      }
+    ],
+    "street_food": [
+      {
+        "name": "Tamatar Chaat",
+        "where": "Kashi Chaat Bhandar, Godowlia",
+        "description": "Varanasi's most famous chaat — tangy, spicy, and totally unique to Banaras.",
+        "avg_cost_inr": 40
+      },
+      {
+        "name": "Banarasi Paan",
+        "where": "Godowlia Chowk area",
+        "description": "The city's most iconic paan — sweet, fragrant, wrapped in precise folds.",
+        "avg_cost_inr": 20
+      },
+      {
+        "name": "Jalebi at Kachori Gali",
+        "where": "Vishwanath Gali, Godowlia",
+        "description": "Fresh hot jalebis with kachori at dawn — a Banarasi breakfast ritual.",
+        "avg_cost_inr": 30
+      }
+    ],
+    "regional_sweets": [
+      {
+        "name": "Malaiyo",
+        "description": "Winter-only whipped milk foam — the most ethereal dessert in India, available only Nov-Feb."
+      },
+      {
+        "name": "Banarasi Peda",
+        "description": "Soft milk fudge sweet with saffron — Banarasi pedas are famous across North India."
+      },
+      {
+        "name": "Laaee",
+        "description": "Puffed rice ladoo with jaggery and sesame — a traditional fair sweet."
+      }
+    ],
+    "best_food_experiences": [
+      "Kachori sabzi breakfast at Keshari Restaurant (dawn, before the crowds)",
+      "Tamatar chaat at Kashi Chaat Bhandar, Godowlia",
+      "Malaiyo in winter at Thatheri Bazaar (November–February only)",
+      "Banarasi paan at Godowlia after an evening ghat walk",
+      "Thandai at Blue Lassi shop (famous since 1925)"
+    ]
+  },
+  {
+    "destination_id": "delhi",
+    "traditional_dishes": [
+      {
+        "name": "Butter Chicken",
+        "description": "Invented in Delhi by Moti Mahal restaurant around 1950 — tender tandoori chicken in a creamy tomato-butter sauce. The world's most ordered Indian dish.",
+        "must_try": true
+      },
+      {
+        "name": "Dal Makhani",
+        "description": "Also invented at Moti Mahal — whole black lentils slow-cooked overnight with butter and cream. Rich, smoky, and deeply satisfying.",
+        "must_try": true
+      },
+      {
+        "name": "Chole Bhature",
+        "description": "Delhi's unofficial breakfast — spiced chickpeas served with huge fried bread (bhatura); the version at Bengali Market (Nathu's) is legendary.",
+        "must_try": true
+      },
+      {
+        "name": "Stuffed Paratha",
+        "description": "Paranthe Wali Gali in Chandni Chowk offers 50+ varieties of stuffed parathas — aloo, mooli, gobhi, paneer — each hand-rolled and cooked on iron tavas.",
+        "must_try": true
+      },
+      {
+        "name": "Seekh Kebab",
+        "description": "Minced meat mixed with spices and grilled on skewers over charcoal — Old Delhi's Mughal kebab tradition is among the world's great street-food cultures.",
+        "must_try": true
+      },
+      {
+        "name": "Nihari",
+        "description": "Slow-cooked mutton shank stew with bone marrow — a Mughal-era breakfast dish eaten at dawn in Old Delhi; best at Karim's or Al Jawahar.",
+        "must_try": true
+      }
+    ],
+    "street_food": [
+      {
+        "name": "Gol Gappa / Pani Puri",
+        "where": "Lajpat Nagar, Khan Market, everywhere",
+        "description": "Hollow crispy puri filled with tangy water, tamarind, and spiced chickpeas — an interactive street-food experience.",
+        "avg_cost_inr": 30
+      },
+      {
+        "name": "Chole Bhature",
+        "where": "Bengali Market, Paranthe Wali Gali",
+        "description": "The definitive Delhi breakfast — always eaten standing at a dhaba.",
+        "avg_cost_inr": 60
+      },
+      {
+        "name": "Momos",
+        "where": "Lajpat Nagar, Majnu Ka Tilla, everywhere",
+        "description": "Tibetan steamed dumplings — ubiquitous in Delhi, best in Tibetan colonies.",
+        "avg_cost_inr": 50
+      }
+    ],
+    "regional_sweets": [
+      {
+        "name": "Jalebi",
+        "description": "Deep-fried pretzel-shaped sweet soaked in sugar syrup — best hot at Old Delhi's Dariba Kalan."
+      },
+      {
+        "name": "Gajar Ka Halwa",
+        "description": "Slow-cooked carrot halwa with ghee and milk — a winter Delhi classic."
+      },
+      {
+        "name": "Kulfi",
+        "description": "Dense, slow-churned Indian ice cream — best at Kulfi Mahall, Chandni Chowk."
+      }
+    ],
+    "best_food_experiences": [
+      "Butter chicken at the original Moti Mahal, Daryaganj",
+      "Dal Bukhara at ITC Maurya's Bukhara (a 4-hour dining experience)",
+      "Stuffed parathas at Paranthe Wali Gali, Chandni Chowk",
+      "Nihari and seekh kebabs at Karim's, Jama Masjid (since 1913)",
+      "Chole bhature at Nathu's, Bengali Market"
+    ]
+  },
+  {
+    "destination_id": "munnar",
+    "traditional_dishes": [
+      {
+        "name": "Kerala Fish Curry (Meen Curry)",
+        "description": "Coconut milk and kodampuli (Malabar tamarind)-based fish curry — the essential Kerala dish; served with red parboiled rice.",
+        "must_try": true
+      },
+      {
+        "name": "Appam with Stew",
+        "description": "Lacy fermented rice hoppers with a light coconut milk stew of vegetables or chicken — a traditional Kerala breakfast.",
+        "must_try": true
+      },
+      {
+        "name": "Puttu with Kadala Curry",
+        "description": "Steamed rice flour cylinders with black chickpea curry — another Munnar/Kerala breakfast staple.",
+        "must_try": true
+      },
+      {
+        "name": "Kerala Sadya",
+        "description": "Vegetarian feast served on a banana leaf — 26+ dishes including sambar, rasam, avial, payasam, and pickle on rice; traditionally served at Onam.",
+        "must_try": true
+      },
+      {
+        "name": "Parotta with Beef Curry",
+        "description": "Flaky layered flatbread with spiced beef curry — a Kerala roadside staple beloved across the state.",
+        "must_try": false
+      },
+      {
+        "name": "Malabar Biryani",
+        "description": "Fragrant Malabar-style rice biryani cooked with spices, rose water, and cashews — lighter and more aromatic than Hyderabadi biryani.",
+        "must_try": false
+      }
+    ],
+    "street_food": [
+      {
+        "name": "Banana Chips",
+        "where": "Any Munnar market shop",
+        "description": "Thick-cut Kerala banana chips fried in coconut oil — a Kerala obsession and the best chips you will ever eat.",
+        "avg_cost_inr": 80
+      },
+      {
+        "name": "Tea and Snacks (Chai Kada)",
+        "where": "Any roadside tea stall, Munnar",
+        "description": "Freshly brewed Kanan Devan tea with neyyappam (rice and jaggery fritter) at a roadside tea shop.",
+        "avg_cost_inr": 20
+      }
+    ],
+    "regional_sweets": [
+      {
+        "name": "Payasam",
+        "description": "Kerala's rice pudding — made with milk, jaggery, cardamom, and coconut milk. Dozens of varieties exist."
+      },
+      {
+        "name": "Neyyappam",
+        "description": "Deep-fried rice and jaggery sweet — traditional temple offering in Kerala."
+      },
+      {
+        "name": "Ada Pradhaman",
+        "description": "Flat rice flakes cooked in jaggery and coconut milk — one of Kerala's most beloved payasam varieties."
+      }
+    ],
+    "best_food_experiences": [
+      "Kerala sadya on banana leaf at a local restaurant in Munnar town",
+      "Fresh Kanan Devan tea tasting at the Tea Museum",
+      "Appam with stew at your guesthouse (most serve it for breakfast)",
+      "Banana chips shopping at Munnar Main Bazaar",
+      "Beef parotta at a local toddy shop (Kerala experience)"
+    ]
+  },
+  {
+    "destination_id": "agra",
+    "traditional_dishes": [
+      {
+        "name": "Petha",
+        "description": "Agra's most famous product — a translucent, jellylike sweet made from ash gourd, cooked in sugar syrup and available in 40+ flavours including kesar, angoori, and pan.",
+        "must_try": true
+      },
+      {
+        "name": "Mughal Biryani",
+        "description": "Agra's Mughal-heritage biryani — fragrant, layered, with whole spices, saffron, and slow-cooked meat. Different from Lucknowi or Hyderabadi style.",
+        "must_try": true
+      },
+      {
+        "name": "Bedai Sabzi",
+        "description": "Agra's beloved breakfast — thick flaky puri (bedai) made with urad dal, served with spiced potato curry (aloo sabzi) and jalebi.",
+        "must_try": true
+      },
+      {
+        "name": "Dalmoth",
+        "description": "Savory fried lentil snack mix with dried fruits and spices — Agra's famous snack, packaged and sold at every sweet shop. A great take-home gift.",
+        "must_try": true
+      },
+      {
+        "name": "Mutton Nihari",
+        "description": "Slow-cooked mutton leg with bone marrow — an Agra Mughal-era dawn dish eaten at Old Agra eateries.",
+        "must_try": false
+      }
+    ],
+    "street_food": [
+      {
+        "name": "Bedai Sabzi",
+        "where": "Deviram Sweets, Sadar Bazaar area",
+        "description": "Agra's morning ritual — crispy urad dal puri with spiced potato curry.",
+        "avg_cost_inr": 50
+      },
+      {
+        "name": "Jalebi",
+        "where": "Near Taj Ganj",
+        "description": "Freshly fried jalebi hot from the kadai — perfect with bedai for breakfast.",
+        "avg_cost_inr": 40
+      },
+      {
+        "name": "Chaat (Agra style)",
+        "where": "Sadar Bazaar",
+        "description": "Agra's own chaat — slightly different spice balance from Delhi chaat.",
+        "avg_cost_inr": 40
+      }
+    ],
+    "regional_sweets": [
+      {
+        "name": "Petha (original and flavoured)",
+        "description": "Agra's most famous sweet — must buy from Panchhi Petha (the most reputed brand)."
+      },
+      {
+        "name": "Gajak",
+        "description": "Sesame and jaggery brittle — a winter specialty of Agra and Mathura."
+      },
+      {
+        "name": "Rewari",
+        "description": "Round sesame and sugar discs — a traditional UP sweet."
+      }
+    ],
+    "best_food_experiences": [
+      "Bedai sabzi breakfast at Deviram Sweets (open since 1895)",
+      "Petha shopping at Panchhi Petha Store, Sadar Bazaar (most authentic brand)",
+      "Biryani at Pinch of Spice, Fatehabad Road",
+      "Fine dining at Esphahan, Oberoi Amarvilas (with Taj Mahal view)",
+      "Street chaat at Sadar Bazaar in the evening"
+    ]
+  },
+  {
+    "destination_id": "leh-ladakh",
+    "traditional_dishes": [
+      {
+        "name": "Thukpa",
+        "description": "Tibetan noodle soup with vegetables or meat — Leh's most warming dish, essential at altitude. Every restaurant has its own version.",
+        "must_try": true
+      },
+      {
+        "name": "Skyumdum (Chhang)",
+        "description": "Traditional barley beer fermented at home — offered to guests as a welcome drink; mild and slightly sour.",
+        "must_try": true
+      },
+      {
+        "name": "Momos",
+        "description": "Steamed or fried Tibetan dumplings — in Leh, filled with yak meat, cheese, or vegetables. The best are homemade in family restaurants.",
+        "must_try": true
+      },
+      {
+        "name": "Tsampa",
+        "description": "Roasted barley flour mixed with butter tea or water — a traditional Ladakhi staple food eaten by monks and nomads.",
+        "must_try": false
+      },
+      {
+        "name": "Butter Tea (Gur Gur Chai)",
+        "description": "Tibetan salted tea churned with yak butter — an acquired taste, essential for hydration at altitude; given in endless refills.",
+        "must_try": true
+      },
+      {
+        "name": "Thenthuk",
+        "description": "Hand-pulled flat noodle soup — heartier than thukpa, with vegetables and meat in a rich broth.",
+        "must_try": true
+      }
+    ],
+    "street_food": [
+      {
+        "name": "Momos at Leh Main Bazaar",
+        "where": "Any tea shop, Leh Main Bazaar",
+        "description": "Simple steamed momos eaten standing at a makeshift counter — the most authentic.",
+        "avg_cost_inr": 60
+      },
+      {
+        "name": "Apricot Juice",
+        "where": "Leh markets",
+        "description": "Fresh or dried Ladakhi apricots made into juice — Ladakh produces organic apricots; the juice is sublime.",
+        "avg_cost_inr": 40
+      }
+    ],
+    "regional_sweets": [
+      {
+        "name": "Khambir",
+        "description": "Thick sourdough-style Ladakhi bread made from barley or wheat — best eaten warm with butter tea."
+      },
+      {
+        "name": "Skyu",
+        "description": "Thick, thumb-pressed pasta in a lamb and root vegetable stew — a hearty traditional Ladakhi winter dish."
+      },
+      {
+        "name": "Dried Apricots",
+        "description": "Ladakh's most famous product — organic sun-dried apricots; sold in every market in Leh."
+      }
+    ],
+    "best_food_experiences": [
+      "Thukpa and momos at Bon Appetit, Changspa Road",
+      "Butter tea ceremony at a local Ladakhi homestay",
+      "Freshly made khambir bread at a traditional bakery in Leh Old Town",
+      "Apricot products shopping at Leh Main Bazaar (jam, dried, juice)",
+      "Multi-course Ladakhi meal at Gesmo, Fort Road"
+    ]
+  },
+  {
+    "destination_id": "rishikesh",
+    "traditional_dishes": [
+      {
+        "name": "Uttarakhand Thali",
+        "description": "A complete Garhwali vegetarian thali including kafuli (spinach curry), phaanu (lentil curry), chainsoo (black dal), and bhang ki chutney — authentic to the region.",
+        "must_try": true
+      },
+      {
+        "name": "Kafuli",
+        "description": "Thick spinach and fenugreek curry cooked slowly with curd — a Garhwali staple with a unique, earthy flavour unlike any other spinach dish.",
+        "must_try": true
+      },
+      {
+        "name": "Aloo Ke Gutke",
+        "description": "Local Garhwali potato preparation with jhangore (barnyard millet) spices — simple, hearty, and found at mountain roadside stalls.",
+        "must_try": true
+      }
+    ],
+    "street_food": [
+      {
+        "name": "Chai with Maggi",
+        "where": "Any riverside chai stall, Laxman Jhula area",
+        "description": "The definitive backpacker snack — masala chai and a bowl of Maggi noodles with views of the Ganga.",
+        "avg_cost_inr": 50
+      },
+      {
+        "name": "Pakoras (Ganga-side)",
+        "where": "Triveni Ghat tea stalls",
+        "description": "Crispy vegetable pakoras eaten on the ghat steps with Ganga breeze — a Rishikesh ritual.",
+        "avg_cost_inr": 30
+      }
+    ],
+    "regional_sweets": [
+      {
+        "name": "Bal Mithai",
+        "description": "Roasted khoya (reduced milk) sweet coated with white sugar balls — the most famous sweet from Kumaon/Garhwal region."
+      },
+      {
+        "name": "Singori",
+        "description": "Khoya wrapped in maalu leaf and folded cone-shaped — unique to the Kumaon hills region."
+      }
+    ],
+    "best_food_experiences": [
+      "Masala chai at Café Tapri, Laxman Jhula (best chai in Rishikesh)",
+      "Garhwali thali at Chotiwala Restaurant, Swarg Ashram",
+      "Organic meal at Parmarth Niketan Ashram (included with stay)",
+      "Israeli breakfast at 60s Café with Ganga view",
+      "Riverside pakoras and chai at Triveni Ghat"
+    ]
+  },
+  {
+    "destination_id": "udaipur",
+    "traditional_dishes": [
+      {
+        "name": "Dal Baati Churma",
+        "description": "Rajasthan's most iconic meal — hard wheat dumplings baked in fire, soaked in ghee, with lentil dal and crumbled churma sweet.",
+        "must_try": true
+      },
+      {
+        "name": "Laal Maas",
+        "description": "Fiery Rajput mutton curry made with Mathania red chillies — the definitive Rajasthani non-vegetarian dish.",
+        "must_try": true
+      },
+      {
+        "name": "Ker Sangri",
+        "description": "Wild desert berry and sangri bean curry — unique to the Thar Desert region of Rajasthan.",
+        "must_try": true
+      },
+      {
+        "name": "Gatte Ki Sabzi",
+        "description": "Chickpea flour dumplings in a tangy yoghurt-based curry — a Rajasthani vegetarian staple.",
+        "must_try": false
+      }
+    ],
+    "street_food": [
+      {
+        "name": "Kachori",
+        "where": "Ghanta Ghar Market",
+        "description": "Deep-fried flaky pastry with spiced filling — a Udaipur street breakfast staple.",
+        "avg_cost_inr": 20
+      },
+      {
+        "name": "Mawa Kati",
+        "where": "Fateh Sagar lakeside stalls",
+        "description": "Mawa-filled sweet pastry sold by lakeside vendors.",
+        "avg_cost_inr": 15
+      }
+    ],
+    "regional_sweets": [
+      {
+        "name": "Ghewar",
+        "description": "Latticed ghee-fried disc with rabri — Rajasthan's festival sweet."
+      },
+      {
+        "name": "Malpua",
+        "description": "Fried sweet pancake soaked in sugar syrup — a festival dessert."
+      }
+    ],
+    "best_food_experiences": [
+      "Unlimited Rajasthani thali at Natraj Dining Hall",
+      "Lakeside dinner at Ambrai Restaurant with City Palace view",
+      "Dal baati at Chokhi Dhani style restaurant",
+      "Street kachori at Ghanta Ghar market"
+    ]
+  },
+  {
+    "destination_id": "darjeeling",
+    "traditional_dishes": [
+      {
+        "name": "Momos",
+        "description": "Steamed or fried dumplings filled with pork, chicken, or vegetables — Darjeeling's most beloved street food, brought by Tibetan and Nepali communities.",
+        "must_try": true
+      },
+      {
+        "name": "Thukpa",
+        "description": "Tibetan noodle soup with vegetables or meat in a rich broth — perfect for cold Darjeeling evenings.",
+        "must_try": true
+      },
+      {
+        "name": "Sel Roti",
+        "description": "Crispy deep-fried ring-shaped bread made from rice flour and sugar — a Nepali festival delicacy eaten at Dashain and Tihar.",
+        "must_try": true
+      },
+      {
+        "name": "Gundruk Soup",
+        "description": "Fermented leafy greens soup — a Nepali staple with a distinctive sour tang, served with rice or millet bread.",
+        "must_try": false
+      },
+      {
+        "name": "Tongba",
+        "description": "Millet beer served in a bamboo vessel, sipped through a bamboo straw — a warming Himalayan brew unique to Darjeeling's Limboo community.",
+        "must_try": true
+      },
+      {
+        "name": "Dhido",
+        "description": "Traditional Nepali porridge made from millet or buckwheat flour — a staple in village homes, eaten with gundruk curry.",
+        "must_try": false
+      }
+    ],
+    "street_food": [
+      {
+        "name": "Veg/Chicken Momos",
+        "where": "Chowk Bazaar, Darjeeling",
+        "description": "Freshly steamed or pan-fried dumplings with spicy tomato-chilli chutney — sold from carts and small shops throughout the town.",
+        "avg_cost_inr": 60
+      },
+      {
+        "name": "Churpi (hard yak cheese)",
+        "where": "Any Darjeeling market",
+        "description": "Hard dried yak cheese chewed like candy — an acquired taste, but a true Himalayan experience.",
+        "avg_cost_inr": 30
+      },
+      {
+        "name": "Wai Wai Noodles (dry)",
+        "where": "Chowk Bazaar stalls",
+        "description": "Dry-crumbled instant noodles tossed with spices and fried onion — Darjeeling's beloved ultra-cheap snack.",
+        "avg_cost_inr": 20
+      }
+    ],
+    "regional_sweets": [
+      {
+        "name": "Sinki Achar",
+        "description": "Pickled fermented radish taproot — sour, crunchy, addictive; a Nepali pickle served with every meal."
+      },
+      {
+        "name": "Khapse",
+        "description": "Deep-fried Tibetan pastry in elaborate shapes — prepared during Losar (Tibetan New Year) celebrations."
+      },
+      {
+        "name": "Aloo Dum (Darjeeling style)",
+        "description": "Baby potatoes in a spiced tomato-cumin gravy — a breakfast staple with puri in the hills."
+      }
+    ],
+    "best_food_experiences": [
+      {
+        "name": "Darjeeling First Flush Tea Tasting",
+        "description": "Visit Happy Valley or Makaibari estate during March–April for first flush — the delicate 'champagne of teas' tasted at source.",
+        "approximate_cost_inr": 600
+      },
+      {
+        "name": "Glenary's Bakery Morning",
+        "description": "Join the 8 AM queue at Glenary's for fresh mutton patties, croissants, and the best filter coffee in the hills.",
+        "approximate_cost_inr": 250
+      }
+    ]
+  },
+  {
+    "destination_id": "mysore",
+    "traditional_dishes": [
+      {
+        "name": "Mysore Pak",
+        "description": "The city's most famous sweet — dense gram flour fudge rich with ghee and sugar, invented in the Mysore Palace kitchen in 1935 by royal chef Kakasura Madappa.",
+        "must_try": true
+      },
+      {
+        "name": "Mysore Masala Dosa",
+        "description": "Karnataka's iconic thin crispy crepe with a spiced potato filling and a smear of Mysore chutney (red garlic chilli paste) inside — the definitive version of the dish.",
+        "must_try": true
+      },
+      {
+        "name": "Bisibelebath",
+        "description": "Karnataka's ultimate one-pot comfort food — rice, lentils, vegetables, tamarind, and 20+ spices slow-cooked together, served piping hot with ghee and pappadum.",
+        "must_try": true
+      },
+      {
+        "name": "Mysore Rasam",
+        "description": "Paper-thin peppery tamarind broth — a digestive soup consumed before or after meals in Mysore homes. Uniquely aromatic.",
+        "must_try": false
+      },
+      {
+        "name": "Holige (Obbattu)",
+        "description": "Karnataka's sweet stuffed flatbread — thin dough filled with jaggery and lentil paste, roasted on a tawa with ghee. A festival staple.",
+        "must_try": true
+      },
+      {
+        "name": "Nati Koli Saaru",
+        "description": "Country chicken curry with freshly roasted coconut and spices — a Karnataka village classic, deeper and richer than commercial chicken dishes.",
+        "must_try": true
+      }
+    ],
+    "street_food": [
+      {
+        "name": "Amritsari Kulcha (Mysore Bonda)",
+        "where": "Devaraja Market area",
+        "description": "Fluffy deep-fried rice-and-lentil balls served with coconut chutney — Mysore's classic teatime snack.",
+        "avg_cost_inr": 30
+      },
+      {
+        "name": "Mirchi Bajji",
+        "where": "KR Circle",
+        "description": "Large green chillies dipped in spiced chickpea batter and deep-fried — a popular street snack served with chutney.",
+        "avg_cost_inr": 20
+      },
+      {
+        "name": "Puliyogare (Tamarind Rice)",
+        "where": "Devaraja Market stalls",
+        "description": "Temple-style tamarind rice with peanuts and curry leaves — a Karnataka street classic sold at markets.",
+        "avg_cost_inr": 40
+      }
+    ],
+    "regional_sweets": [
+      {
+        "name": "Mysore Pak",
+        "description": "The original and definitive version — buy at Sri Krishna Sweets on Sayyaji Rao Road for the most authentic."
+      },
+      {
+        "name": "Chiroti",
+        "description": "Crispy flaky pastry layered with fine sugar and cardamom — a Karnataka celebration sweet."
+      },
+      {
+        "name": "Dharwad Pedha",
+        "description": "Caramelised milk fudge with a distinctive brown crust from Dharwad — widely available in Mysore shops."
+      }
+    ],
+    "best_food_experiences": [
+      {
+        "name": "Vinayaka Mylari Breakfast (Pre-8 AM)",
+        "description": "Join the queue at Mysore's most legendary dosa counter — open since 1952, finishes in 2 hours. The softest dosas in India.",
+        "approximate_cost_inr": 150
+      },
+      {
+        "name": "Devaraja Market Food Trail",
+        "description": "Walk Mysore's atmospheric 200-year-old market — jasmine, jackfruit, silk sarees, spice aromas, and fresh coconut vendors all in one place.",
+        "approximate_cost_inr": 200
+      }
+    ]
+  },
+  {
+    "destination_id": "coorg",
+    "traditional_dishes": [
+      {
+        "name": "Pandi Curry",
+        "description": "The crown jewel of Kodava cuisine — pork slow-cooked in a dark gravy of roasted spices, vinegar (kachampuli), and the sour Coorg fruit kodampuli. Unique to Coorg.",
+        "must_try": true
+      },
+      {
+        "name": "Kadambuttu",
+        "description": "Steamed rice flour balls — the traditional Kodava accompaniment to pandi curry or chicken curry, absorbing the gravy beautifully.",
+        "must_try": true
+      },
+      {
+        "name": "Akki Roti",
+        "description": "Thick rice flour flatbread with coconut, curry leaves, and spices — crispy outside, soft inside; a Kodava breakfast staple.",
+        "must_try": true
+      },
+      {
+        "name": "Bamboo Shoot Curry",
+        "description": "Young bamboo shoots cooked in a tangy coconut-based curry — a seasonal Coorg speciality unique to the Western Ghats.",
+        "must_try": true
+      },
+      {
+        "name": "Noolputtu",
+        "description": "Coorg-style string hoppers (rice noodle discs) steamed and served with coconut milk or chicken curry — a delicate, light dish.",
+        "must_try": false
+      },
+      {
+        "name": "Coorg Coffee",
+        "description": "Estate-fresh arabica coffee from Coorg plantations — full-bodied, slightly fruity. Best drunk as a morning filter kaapi in a homestay.",
+        "must_try": true
+      }
+    ],
+    "street_food": [
+      {
+        "name": "Jackfruit Fritters",
+        "where": "Madikeri Market",
+        "description": "Slices of ripe jackfruit dipped in rice flour batter and deep fried — sweet, crispy seasonal street snack.",
+        "avg_cost_inr": 30
+      },
+      {
+        "name": "Rice Bath (Spiced Rice)",
+        "where": "Hotel East End, Madikeri",
+        "description": "Spiced rice with vegetables and lentils — a simple, satisfying Kodava breakfast at roadside eateries.",
+        "avg_cost_inr": 60
+      }
+    ],
+    "regional_sweets": [
+      {
+        "name": "Kumbala Halwa",
+        "description": "Ash gourd (winter melon) slow-cooked with jaggery and ghee — a Kodava festival sweet."
+      },
+      {
+        "name": "Patholi",
+        "description": "Rice flour dumplings stuffed with coconut-jaggery filling, steamed in turmeric leaves — a fragrant Kodava festive sweet."
+      },
+      {
+        "name": "Coorg Honey",
+        "description": "Wild forest honey harvested by Kodava tribal communities — intensely floral, available at Madikeri market."
+      }
+    ],
+    "best_food_experiences": [
+      {
+        "name": "Kodava Home Meal at a Homestay",
+        "description": "The best Coorg food is at plantation homestays — owners serve pandi curry, bamboo shoot, kadambuttu, and fresh estate coffee on a banana leaf.",
+        "approximate_cost_inr": 400
+      },
+      {
+        "name": "Coffee Estate Brew at Harvest",
+        "description": "Visit in November–January to taste freshly processed estate coffee — pulped, washed, and brewed the same day at Plantation Trial coffee estates.",
+        "approximate_cost_inr": 300
+      }
+    ]
+  },
+  {
+    "destination_id": "hampi",
+    "traditional_dishes": [
+      {
+        "name": "Jolada Rotti",
+        "description": "North Karnataka's staple jowar (sorghum) flatbread — thick, warm, slightly smoky from the tawa, eaten with spiced eggplant or groundnut chutney.",
+        "must_try": true
+      },
+      {
+        "name": "Vangi Bath",
+        "description": "Karnataka's famous brinjal rice — baby eggplants cooked in a distinctive spice mix with rice, tempered with mustard and curry leaves.",
+        "must_try": true
+      },
+      {
+        "name": "Badami Groundnut Curry",
+        "description": "Roasted peanut gravy — a North Karnataka village curry, thick and nutty, eaten with jolada rotti.",
+        "must_try": true
+      },
+      {
+        "name": "Uggi Saaru",
+        "description": "A thin, fiery rasam unique to North Karnataka — green chilli, tamarind and garlic-based, consumed as a digestive drink.",
+        "must_try": false
+      },
+      {
+        "name": "Shenga Holige",
+        "description": "Groundnut-stuffed sweet flatbread — a North Karnataka festive sweet with roasted peanuts and jaggery inside a thin dough.",
+        "must_try": true
+      }
+    ],
+    "street_food": [
+      {
+        "name": "Banana Lassi",
+        "where": "Hampi Bazaar cafes",
+        "description": "Fresh banana blended into thick creamy lassi — the traveller fuel of Hampi; every café serves its own version.",
+        "avg_cost_inr": 80
+      },
+      {
+        "name": "Sugarcane Juice",
+        "where": "Hampi Bazaar",
+        "description": "Fresh crushed sugarcane juice with ginger and lime — essential hydration in Hampi's hot climate.",
+        "avg_cost_inr": 20
+      },
+      {
+        "name": "Masala Chai",
+        "where": "Temple stalls",
+        "description": "Spiced milk tea from small temple-side stalls — consumed sitting on Hampi's boulders in the early morning.",
+        "avg_cost_inr": 15
+      }
+    ],
+    "regional_sweets": [
+      {
+        "name": "Karadantu",
+        "description": "A chewy North Karnataka sweet made from fried gram flour, dry fruits, jaggery, and cardamom — dense and richly flavoured."
+      },
+      {
+        "name": "Obbattu (Holige)",
+        "description": "Karnataka's beloved sweet stuffed flatbread — lentil and jaggery filling in thin unleavened bread, consumed warm with ghee."
+      }
+    ],
+    "best_food_experiences": [
+      {
+        "name": "Coracle Side Breakfast at Mango Tree",
+        "description": "Breakfast at Mango Tree restaurant on the Tungabhadra riverbank — chai, banana pancakes, and fresh juice while watching coracles cross at sunrise.",
+        "approximate_cost_inr": 200
+      },
+      {
+        "name": "Temple Prasadam",
+        "description": "Receive prasadam (coconut, banana, jaggery) at the Virupaksha Temple — offered to all visitors after darshan. Free and deeply satisfying.",
+        "approximate_cost_inr": 0
+      }
+    ]
+  },
+  {
+    "destination_id": "spiti",
+    "traditional_dishes": [
+      {
+        "name": "Thukpa",
+        "description": "Tibetan noodle soup with vegetables, yak meat, or chicken in a rich broth — the defining meal of Spiti Valley. Essential after a cold trek.",
+        "must_try": true
+      },
+      {
+        "name": "Thenthuk",
+        "description": "Hand-pulled flat noodle soup — a heartier Tibetan variant of thukpa with thicker, irregular noodle pieces.",
+        "must_try": true
+      },
+      {
+        "name": "Butter Tea (Po Cha)",
+        "description": "Brick tea churned with yak butter and salt — acquired taste but essential for altitude acclimatisation. Served in every Spiti home.",
+        "must_try": true
+      },
+      {
+        "name": "Tingmo",
+        "description": "Steamed Tibetan bread rolls — soft, fluffy, and perfect for mopping up thukpa broth or yak stew.",
+        "must_try": true
+      },
+      {
+        "name": "Chang",
+        "description": "Traditional barley beer — mildly alcoholic, slightly sour, fermented in clay pots. Shared at celebrations and offered to guests in homes.",
+        "must_try": true
+      },
+      {
+        "name": "Skyu",
+        "description": "Thick Ladakhi/Spitian stew with hand-made pasta-like dough pieces, root vegetables, and lamb — a warming winter staple.",
+        "must_try": false
+      }
+    ],
+    "street_food": [
+      {
+        "name": "Momos",
+        "where": "Sol Café, Kaza",
+        "description": "Steamed dumplings with minimal filling — Spiti momos are simpler than Darjeeling versions but fresh and comforting at 3,800 m.",
+        "avg_cost_inr": 70
+      },
+      {
+        "name": "Aloo Parathas",
+        "where": "Kaza dhabas",
+        "description": "The universal Indian breakfast available even in Spiti — thick potato-stuffed flatbread with local salted butter.",
+        "avg_cost_inr": 60
+      }
+    ],
+    "regional_sweets": [
+      {
+        "name": "Tsam Pey (Roasted Barley Flour)",
+        "description": "Tsampa roasted barley flour mixed with butter tea into a dough and eaten as a snack — the ancient Tibetan travel food."
+      },
+      {
+        "name": "Khapse",
+        "description": "Fried dough pastries in elaborate shapes prepared for Losar (Tibetan New Year) — sweet, crispy, and festive."
+      }
+    ],
+    "best_food_experiences": [
+      {
+        "name": "Homestay Meal in Kibber or Demul",
+        "description": "A Spitian family homestay meal — butter tea, thukpa, tsampa, and apricot jam on fresh bread. The genuine Himalayan experience.",
+        "approximate_cost_inr": 300
+      },
+      {
+        "name": "Apricot Products from Local Gardens",
+        "description": "Spiti grows superb wild apricots — buy fresh (July), sun-dried, or as jam directly from village families. Nothing like supermarket versions.",
+        "approximate_cost_inr": 200
+      }
+    ]
+  },
+  {
+    "destination_id": "andaman",
+    "traditional_dishes": [
+      {
+        "name": "Andaman Lobster",
+        "description": "Freshly caught spiny lobster grilled or in a masala — Andaman's most celebrated seafood, at a fraction of mainland prices.",
+        "must_try": true
+      },
+      {
+        "name": "Fish Curry with Rice (Andaman style)",
+        "description": "Local reef fish cooked in a tangy coconut-turmeric curry, served over parboiled rice — the daily staple of Andamanese families.",
+        "must_try": true
+      },
+      {
+        "name": "Grilled Barracuda",
+        "description": "Thick barracuda steaks marinated in local spices and grilled over charcoal — meaty, firm, and smoky.",
+        "must_try": true
+      },
+      {
+        "name": "Prawn Moilee",
+        "description": "Andaman tiger prawns simmered in coconut milk with green chillies — light, delicate, and deeply aromatic.",
+        "must_try": true
+      },
+      {
+        "name": "Coconut Crab (Robber Crab)",
+        "description": "A protected species but coconut crab preparations with legal farmed alternatives are available — intensely rich crab meat cooked in coconut shell.",
+        "must_try": false
+      }
+    ],
+    "street_food": [
+      {
+        "name": "Grilled Corn at Aberdeen Bazaar",
+        "where": "Aberdeen Bazaar, Port Blair",
+        "description": "Charcoal-grilled corn rubbed with butter, lime, and chilli powder — evening street snack along Port Blair's market street.",
+        "avg_cost_inr": 30
+      },
+      {
+        "name": "Fresh Coconut Water",
+        "where": "Beach stalls everywhere",
+        "description": "Young green coconuts served chilled with a straw — the ultimate beach hydration in the Andaman heat.",
+        "avg_cost_inr": 50
+      },
+      {
+        "name": "Vada Pav (South Indian style)",
+        "where": "Port Blair markets",
+        "description": "The deep-fried potato patty sandwich brought by mainland Indian settlers — now a Port Blair evening staple.",
+        "avg_cost_inr": 20
+      }
+    ],
+    "regional_sweets": [
+      {
+        "name": "Coconut Burfi",
+        "description": "Fresh grated coconut fudge with jaggery and cardamom — made locally from Andaman's abundant coconuts."
+      },
+      {
+        "name": "Rice Kheer",
+        "description": "Creamy rice pudding made with thick coconut milk instead of dairy — a South Indian influence in the Andaman style."
+      }
+    ],
+    "best_food_experiences": [
+      {
+        "name": "Freshest Seafood at Andaman Water Sports Complex Canteen",
+        "description": "Unassuming government canteen at Port Blair waterfront serving the freshest fish fry and prawn curry at local prices.",
+        "approximate_cost_inr": 300
+      },
+      {
+        "name": "Havelock Beach Shack Seafood BBQ",
+        "description": "Grill-your-own or watch the chef — beachside shacks on Havelock's Beach 5 serve morning catch grilled over driftwood fire at sunset.",
+        "approximate_cost_inr": 700
+      }
+    ]
+  },
+  {
+    "destination_id": "ooty",
+    "traditional_dishes": [
+      {
+        "name": "Nilgiri Fish Curry",
+        "description": "Freshwater fish from Nilgiri streams cooked in a green herb-coconut curry — a unique Tamil hill preparation using local coriander and mint.",
+        "must_try": true
+      },
+      {
+        "name": "Varkey (Kerala-Toda flatbread)",
+        "description": "Multi-layered flaky bread from the Toda tribal community — eaten with honey or coconut chutney at breakfast.",
+        "must_try": true
+      },
+      {
+        "name": "Toda Honey",
+        "description": "Wild forest honey collected by the Toda tribes from Nilgiri meadows — intensely flavoured, light-coloured, and sold at Botanical Gardens stalls.",
+        "must_try": true
+      },
+      {
+        "name": "Idiyappam with Sweetened Coconut Milk",
+        "description": "Thin steamed rice noodle discs with thick coconut milk sweetened with jaggery — a Tamil breakfast classic popular in Ooty.",
+        "must_try": false
+      },
+      {
+        "name": "Nilgiri Tea",
+        "description": "Strong, brisk black tea from the Blue Mountains — best consumed as a morning CTC brew with full-fat milk, two sugars, and a mountain view.",
+        "must_try": true
+      }
+    ],
+    "street_food": [
+      {
+        "name": "Ooty Chocolate",
+        "where": "Commercial Street shops, Ooty",
+        "description": "Hand-made homemade chocolate — Ooty is famous for its chocolate shops selling dark, milk, and fruit-filled varieties since colonial times.",
+        "avg_cost_inr": 200
+      },
+      {
+        "name": "Varkey / Nilgiri Biscuits",
+        "where": "Ooty Bakery shops",
+        "description": "Crispy colonial-era butter biscuits baked in Ooty's many bakeries — different from anywhere else due to the altitude and water.",
+        "avg_cost_inr": 80
+      },
+      {
+        "name": "Fresh Strawberries (April–June)",
+        "where": "Roadside stalls on Ooty highway",
+        "description": "Nilgiri strawberries are small, intensely sweet, and only available during summer — grab a punnet from highway stalls.",
+        "avg_cost_inr": 60
+      }
+    ],
+    "regional_sweets": [
+      {
+        "name": "Ooty Homemade Chocolate",
+        "description": "Ooty's most famous product — rich, dense, hand-rolled chocolate made by small shops using original British recipes."
+      },
+      {
+        "name": "Varkey Biscuits",
+        "description": "Buttery, layered, slightly sweet biscuits — a Nilgiri Hills original since British times."
+      },
+      {
+        "name": "Payasam (Rice Pudding)",
+        "description": "Tamil-style rice kheer with cashews, raisins, and cardamom — available at temples and restaurants year-round."
+      }
+    ],
+    "best_food_experiences": [
+      {
+        "name": "Ooty Chocolate Factory Visit & Tasting",
+        "description": "Visit King Star or Amrose chocolates on Commercial Street for free tasting and watching hand-tempering of Ooty's famous dark chocolates.",
+        "approximate_cost_inr": 300
+      },
+      {
+        "name": "Savoy Hotel Colonial Breakfast",
+        "description": "Full Anglo-Indian breakfast at the Taj Savoy — kippers, eggs, toast, and Nilgiri first-flush tea by a crackling fireplace.",
+        "approximate_cost_inr": 800
+      }
+    ]
+  },
+  {
+    "destination_id": "rann-of-kutch",
+    "traditional_dishes": [
+      {
+        "name": "Dal Baati Churma",
+        "description": "The quintessential Rajasthani-Gujarati celebration dish — hard wheat balls (baati) baked in a fire pit, dipped in ghee and served with five-lentil dal and sweet churma powder. Made at Rann Utsav.",
+        "must_try": true
+      },
+      {
+        "name": "Kutchi Dabeli",
+        "description": "Spiced mashed potato filling with pomegranate seeds, peanuts, and tamarind chutney in a buttered bun — Kutch's own street food invention, now famous across India.",
+        "must_try": true
+      },
+      {
+        "name": "Undhiyu",
+        "description": "Gujarat's most prized winter dish — a slow-cooked clay-pot mix of 7–8 winter vegetables with fenugreek dumplings and coconut. Available November–January.",
+        "must_try": true
+      },
+      {
+        "name": "Sev Tameta Nu Shaak",
+        "description": "Tomato curry topped with crunchy sev (fried gram flour noodles) — a daily Gujarati household dish, bright and tangy.",
+        "must_try": true
+      },
+      {
+        "name": "Bajra Rotla",
+        "description": "Pearl millet flatbread — the staple of Kutch villages, eaten with garlic chutney and raw onion. Hearty and nutty.",
+        "must_try": false
+      },
+      {
+        "name": "Shrikhand",
+        "description": "Strained yogurt sweetened with sugar, saffron, and cardamom — Gujarat's most beloved dessert, served thick and chilled.",
+        "must_try": true
+      }
+    ],
+    "street_food": [
+      {
+        "name": "Kutchi Dabeli",
+        "where": "Bhuj markets, Rann Utsav food stalls",
+        "description": "Bhuj's famous filled bun — invented in Mandvi, Kutch in the 1960s; one of India's best street foods.",
+        "avg_cost_inr": 25
+      },
+      {
+        "name": "Khakhra with Chutney",
+        "where": "Bhuj street stalls",
+        "description": "Ultra-thin crispy roasted wheat wafer — a Gujarati snack staple eaten with green chutney or pickle.",
+        "avg_cost_inr": 20
+      },
+      {
+        "name": "Kachori",
+        "where": "Bhuj market stalls",
+        "description": "Deep-fried lentil-stuffed pastry with tamarind and sev — a Rajasthani-Gujarati border snack.",
+        "avg_cost_inr": 15
+      }
+    ],
+    "regional_sweets": [
+      {
+        "name": "Mohanthal",
+        "description": "Gram flour fudge with ghee and cardamom — Gujarat's version of mysore pak, softer and more richly flavoured."
+      },
+      {
+        "name": "Sutarfeni",
+        "description": "Gossamer-thin handmade sugar threads layered with ghee and dry fruits — a festival sweet unique to Kutch."
+      },
+      {
+        "name": "Ghari (Surat-style)",
+        "description": "Ghee-soaked sweet pastry filled with dry-fruit mawa — a Surat invention available across Gujarat."
+      }
+    ],
+    "best_food_experiences": [
+      {
+        "name": "Rann Utsav Cultural Dinner with Folk Music",
+        "description": "Nightly buffet dinner at the tent city with live Kutchi folk music — garba dancers, dhol players, and all Gujarat's best dishes under desert stars.",
+        "approximate_cost_inr": 800
+      },
+      {
+        "name": "Buy Direct from Craft Village Kitchen",
+        "description": "In Hodka or Bhirandiyara village, local women sometimes sell homemade bajra rotla with fresh lassi to visitors — the most authentic Kutchi meal possible.",
+        "approximate_cost_inr": 150
+      }
+    ]
+  },
+  {
+    "destination_id": "amritsar",
+    "traditional_dishes": [
+      {
+        "name": "Amritsari Kulcha",
+        "description": "Leavened bread stuffed with spiced potato and cottage cheese, baked in a tandoor and slathered in butter — eaten with white chickpea curry (chole). The dish Amritsar is most famous for.",
+        "must_try": true
+      },
+      {
+        "name": "Sarson Da Saag with Makki Di Roti",
+        "description": "Punjab's iconic winter dish — mustard greens slow-cooked until silky, served with thick maize flatbread, dollops of white butter, and jaggery. Available November–February only.",
+        "must_try": true
+      },
+      {
+        "name": "Dal Makhani (Original)",
+        "description": "Black lentils simmered overnight on a slow flame with butter and cream — Amritsar's dhabas (Kesar Da Dhaba especially) invented this now-global dish.",
+        "must_try": true
+      },
+      {
+        "name": "Amritsari Fish Tikka",
+        "description": "Freshwater fish (rohu or sole) marinated in ajwain-besan batter and deep-fried to crisp perfection — a uniquely Amritsari preparation.",
+        "must_try": true
+      },
+      {
+        "name": "Pindi Chana",
+        "description": "Dried black chickpeas cooked with pomegranate seeds, dried mango powder, and whole spices — a Punjab dhaba classic.",
+        "must_try": false
+      },
+      {
+        "name": "Langar Dal (Golden Temple)",
+        "description": "The free dal served to all at the Golden Temple langar — a simple masoor dal made for 100,000 people daily, with a profound spiritual significance.",
+        "must_try": true
+      }
+    ],
+    "street_food": [
+      {
+        "name": "Amritsari Lassi",
+        "where": "Gurdwara Road & Hall Bazaar",
+        "description": "Thick, full-fat buffalo lassi topped with a layer of malai cream — served in earthen pots (kulhads). An absolute must. Rs 60–100.",
+        "avg_cost_inr": 80
+      },
+      {
+        "name": "Pinni",
+        "where": "Hall Bazaar sweet shops",
+        "description": "Desi ghee, wheat flour, and jaggery winter energy balls — a quintessential Punjab sweet.",
+        "avg_cost_inr": 50
+      },
+      {
+        "name": "Jalebi (Amritsari)",
+        "where": "Kesar Da Dhaba area",
+        "description": "Freshly fried spirals dipped in sugar syrup — Amritsar's morning breakfast sweet, eaten with rabri or on their own.",
+        "avg_cost_inr": 30
+      }
+    ],
+    "regional_sweets": [
+      {
+        "name": "Pinni",
+        "description": "Desi ghee-soaked wheat flour and jaggery balls studded with dry fruits — a traditional Punjabi winter sweet."
+      },
+      {
+        "name": "Gajak",
+        "description": "Brittle sesame and jaggery sweet — a winter Punjabi staple, especially during Makar Sankranti."
+      },
+      {
+        "name": "Amritsari Papad Rolls",
+        "description": "Crispy thin papad filled with spiced potato and chutney — a unique Amritsari snack."
+      }
+    ],
+    "best_food_experiences": [
+      {
+        "name": "Kesar Da Dhaba Dinner",
+        "description": "Since 1916 — sit on wooden benches under fluorescent lights and eat the dal makhani and kulcha that defined Punjabi food. The queue is worth it.",
+        "approximate_cost_inr": 400
+      },
+      {
+        "name": "Golden Temple Langar",
+        "description": "Serve or receive the free community meal at the world's largest free kitchen — 100,000 people eat here daily. Roti, dal, kheer, sabzi. Deeply humbling.",
+        "approximate_cost_inr": 0
+      }
+    ]
+  },
+  {
+    "destination_id": "kerala-backwaters",
+    "traditional_dishes": [
+      {
+        "name": "Karimeen Pollichathu",
+        "description": "Pearl spot fish (endemic to Kerala backwaters) marinated in spices, wrapped in banana leaf, and slow-roasted on charcoal — the signature dish of backwater cuisine.",
+        "must_try": true
+      },
+      {
+        "name": "Appam with Stew",
+        "description": "Lacy, fermented rice hopper with a crispy edge and soft centre — eaten with Kerala chicken or vegetable stew in coconut milk. The ultimate Kerala breakfast.",
+        "must_try": true
+      },
+      {
+        "name": "Kerala Sadya (Banana Leaf Feast)",
+        "description": "A 28-dish vegetarian feast on a banana leaf — rice, 3 types of curry, 5 pickles, payasam, and pappadum — the definitive Kerala meal, served on Onam and weekends.",
+        "must_try": true
+      },
+      {
+        "name": "Puttu with Kadala Curry",
+        "description": "Steamed rice flour cylinders with coconut layers served with black chickpea curry in coconut-spice gravy — the beloved Kerala breakfast combination.",
+        "must_try": true
+      },
+      {
+        "name": "Prawn Moilee",
+        "description": "Tiger prawns in a delicately spiced coconut milk curry — pale, perfumed with turmeric and ginger, served over red rice.",
+        "must_try": true
+      },
+      {
+        "name": "Fish Molee",
+        "description": "Pearl white coconut milk fish curry with green chillies and turmeric — a Kerala-Christian favourite lighter than red fish curries.",
+        "must_try": false
+      }
+    ],
+    "street_food": [
+      {
+        "name": "Kerala Beef Fry (Olathiyathu)",
+        "where": "Local toddy shops (kalapalams), Alleppey",
+        "description": "Slow-cooked beef with coconut slivers and black pepper — a staple at Kerala toddy shops, paired with tapioca (kappa).",
+        "avg_cost_inr": 120
+      },
+      {
+        "name": "Banana Fritters (Pazham Pori)",
+        "where": "Any tea stall in Alleppey",
+        "description": "Ripe banana dipped in flour batter and deep-fried to golden — Kerala's most beloved tea-time snack at Rs 5 a piece.",
+        "avg_cost_inr": 20
+      },
+      {
+        "name": "Kappa Biriyani (Tapioca Biriyani)",
+        "where": "Local restaurants, Alleppey backwater areas",
+        "description": "Mashed tapioca mixed with spiced minced meat — a uniquely Kerala preparation from the fishermen communities.",
+        "avg_cost_inr": 80
+      }
+    ],
+    "regional_sweets": [
+      {
+        "name": "Payasam (Pradhaman)",
+        "description": "Kerala's essential dessert — rice, banana, or lentil cooked in coconut milk and jaggery with cashews and raisins. The Palghat temple payasam is legendary."
+      },
+      {
+        "name": "Unniappam",
+        "description": "Small round rice and banana fritters fried in ghee in a special iron mould — a temple offering and a Kerala sweet."
+      },
+      {
+        "name": "Halwa (Kozhikode style)",
+        "description": "Translucent rice-starch or wheat halwa made with coconut oil and cashews — available at Alleppey sweet shops."
+      }
+    ],
+    "best_food_experiences": [
+      {
+        "name": "Houseboat Chef-Cooked Backwater Meal",
+        "description": "Your private houseboat chef cooks karimeen pollichathu from the morning catch — eaten on the sundeck as the backwaters slide by. The definitive Kerala food experience.",
+        "approximate_cost_inr": 1500
+      },
+      {
+        "name": "Onam Sadya at a Local Home (August)",
+        "description": "If visiting during Onam (August), seek an invitation or restaurant sadya — all 28 dishes on a fresh banana leaf is a once-in-a-year cultural feast.",
+        "approximate_cost_inr": 400
+      }
+    ]
+  }
+]

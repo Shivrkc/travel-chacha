@@ -1,0 +1,766 @@
+[
+  {
+    "destination_id": "goa",
+    "season": "winter",
+    "clothes": [
+      "Light cotton t-shirts",
+      "Shorts and light trousers",
+      "Swimwear (2–3 sets)",
+      "Light evening wear (restaurants, clubs)",
+      "Flip flops and sandals",
+      "One light layer for air-conditioned spaces",
+      "Sun hat / cap",
+      "Sunglasses"
+    ],
+    "medicines": [
+      "Sunscreen SPF 50+ (very important)",
+      "After-sun lotion",
+      "Oral rehydration salts",
+      "Anti-diarrheal (change of diet)",
+      "Antihistamine (insect bites)",
+      "Mosquito repellent (DEET-based)",
+      "Basic pain relief"
+    ],
+    "electronics": [
+      "Universal adapter (Type D/M in India)",
+      "Power bank",
+      "Waterproof phone case (beach, water sports)",
+      "Underwater camera / GoPro (optional)"
+    ],
+    "accessories": [
+      "Dry bag for beach and water sports",
+      "Reef-safe sunscreen",
+      "Beach towel",
+      "Lock for hostel lockers"
+    ],
+    "seasonal_essentials": [
+      "Nov-Feb: No rain gear needed",
+      "Mar-May: Carry strong sunscreen",
+      "Jun-Sep: Full rain gear — umbrella, waterproof bag; beaches largely closed"
+    ],
+    "tips": [
+      "Most hotels have laundry; pack light",
+      "Goa is casual — you rarely need formal wear",
+      "Bikinis and swimwear OK on beaches; cover up in churches and markets"
+    ]
+  },
+  {
+    "destination_id": "manali",
+    "season": "summer",
+    "clothes": [
+      "Moisture-wicking base layers (2–3 sets)",
+      "Fleece mid-layer",
+      "Waterproof outer shell / windcheater",
+      "Trekking trousers",
+      "Warm hat / beanie",
+      "Gloves (light)",
+      "Thick woollen socks",
+      "Sturdy trekking boots (ankle support)",
+      "Sunglasses (UV 400)",
+      "Thermal underwear for Rohtang"
+    ],
+    "medicines": [
+      "Diamox (acetazolamide) for altitude — consult doctor before",
+      "Ibuprofen / Aspirin",
+      "Bandages and blister plasters",
+      "Personal prescription medicines",
+      "ORS sachets",
+      "Sunscreen SPF 50+",
+      "Lip balm (altitude chapping)"
+    ],
+    "electronics": [
+      "Power bank (charging points rare on treks)",
+      "Headlamp with extra batteries",
+      "Universal adapter",
+      "Camera with extra batteries (cold drains faster)"
+    ],
+    "accessories": [
+      "Trekking poles (optional but useful)",
+      "Rain cover for backpack",
+      "Water bottle (1L minimum)",
+      "Hand warmers for Rohtang"
+    ],
+    "seasonal_essentials": [
+      "May-June: Light layers + windcheater, can be cold at Rohtang",
+      "Dec-Feb: Heavy thermals, snow boots, full winter gear for skiing",
+      "July-Sep: Waterproof layer essential, landslide risk on Rohtang road"
+    ],
+    "tips": [
+      "Temperature drops significantly at night even in summer",
+      "Carry cash — ATMs unreliable beyond Manali town",
+      "Rohtang Pass requires a permit (Rs 550) booked online"
+    ]
+  },
+  {
+    "destination_id": "jaipur",
+    "season": "winter",
+    "clothes": [
+      "Light cotton tops (day)",
+      "One warm layer / jacket (cool evenings)",
+      "Comfortable walking shoes",
+      "Salwar kameez or modest dress (temple visits)",
+      "Scarf / dupatta (for temple modesty)",
+      "Sunglasses",
+      "Hat or cap"
+    ],
+    "medicines": [
+      "Sunscreen SPF 30+",
+      "ORS sachets (can get dehydrated in dry climate)",
+      "Anti-diarrheal (spicy food adjustment)",
+      "Antacids",
+      "Mosquito repellent"
+    ],
+    "electronics": [
+      "Universal adapter",
+      "Power bank",
+      "Camera (heritage photography everywhere)"
+    ],
+    "accessories": [
+      "Shoulder bag (not backpack in bazaars)",
+      "Small lock for budget hotel rooms",
+      "Reusable water bottle"
+    ],
+    "seasonal_essentials": [
+      "Oct-Nov: One warm layer for evenings",
+      "Dec-Jan: A fleece or light jacket; mornings can be cold (8°C)",
+      "Apr-Jun: Extreme heat — carry electrolytes, stay indoors midday"
+    ],
+    "tips": [
+      "Dress modestly when visiting Amber Fort, Jaigarh, temples",
+      "Keep valuables in hotel safe in Johari Bazaar",
+      "Bargain confidently in all markets — fixed-price shops are the exception"
+    ]
+  },
+  {
+    "destination_id": "leh-ladakh",
+    "season": "summer",
+    "clothes": [
+      "Thermal base layer (2 sets) — nights are cold even in July",
+      "Fleece mid-layer",
+      "Waterproof and windproof outer shell",
+      "Trekking trousers (not jeans — too heavy)",
+      "Warm hat / buff / balaclava",
+      "UV-protection sunglasses (critical at altitude)",
+      "Sun hat with brim",
+      "Gloves (light + heavy pair)",
+      "Ankle-support trekking boots",
+      "Camp sandals / flip-flops",
+      "Warm sleeping bag (if camping)"
+    ],
+    "medicines": [
+      "Diamox (acetazolamide) — start 1 day before arrival, consult doctor",
+      "Aspirin / Ibuprofen",
+      "Dexamethasone (emergency altitude sickness — prescription only)",
+      "Altitude sickness awareness: rest for 2 days on arrival",
+      "Sunscreen SPF 50+ (UV is intense at 3,500 m)",
+      "Lip balm SPF",
+      "Eye drops (very dry climate)",
+      "Personal prescription medicines (hard to find in Leh)"
+    ],
+    "electronics": [
+      "BSNL postpaid SIM (private networks barely work)",
+      "Power bank (large capacity — 20,000 mAh)",
+      "Camera with extra batteries",
+      "Solar charger (optional for camping)",
+      "Offline maps downloaded (Google Maps, Maps.me)"
+    ],
+    "accessories": [
+      "Water purification tablets / filter",
+      "Headlamp with spare batteries",
+      "Trekking poles (very useful on passes)",
+      "Dry bags (everything must be waterproof)"
+    ],
+    "seasonal_essentials": [
+      "June-Sept: Summer gear but always carry warm layers",
+      "Oct-May: Only advisable by flight; extreme cold (-20°C); heavy winter expedition gear required"
+    ],
+    "tips": [
+      "Spend first 2 days in Leh resting — do NOT go to high altitude on Day 1",
+      "Eat light the first 2 days — high altitude affects digestion",
+      "BSNL postpaid is the only reliable network outside Leh town",
+      "Carry enough cash — ATMs in Leh sometimes run out",
+      "No tourist infrastructure at Pangong or Nubra — carry all essentials"
+    ]
+  },
+  {
+    "destination_id": "delhi",
+    "season": "winter",
+    "clothes": [
+      "Warm layers (Delhi gets genuinely cold in Jan: 5–7°C)",
+      "Light jacket or fleece",
+      "Comfortable walking shoes / sneakers",
+      "Scarf (pollution and cold)",
+      "N95 / N99 face mask (Nov-Jan smog is severe)",
+      "Formal wear (optional — Delhi has fine dining)"
+    ],
+    "medicines": [
+      "Anti-pollution mask (critical Nov-Jan)",
+      "Eye drops (dry or irritated from pollution)",
+      "Antihistamine (dust and pollution allergy)",
+      "Personal prescription medicines",
+      "Sunscreen (summer visits)"
+    ],
+    "electronics": [
+      "Universal adapter",
+      "Delhi Metro card / smart card (saves time and money)",
+      "Power bank",
+      "AQI app (Air Quality Index — check before outdoor activities)"
+    ],
+    "accessories": [
+      "Secure shoulder bag (Old Delhi is crowded)",
+      "Copy of passport / ID (required at Red Fort, Humayun's Tomb)"
+    ],
+    "seasonal_essentials": [
+      "Nov-Feb: Warm layers, pollution masks, check AQI daily",
+      "Apr-Jun: Extreme heat — keep hydrated, avoid outdoor 11 AM-4 PM",
+      "Jul-Sep: Rain jacket / umbrella for monsoon showers"
+    ],
+    "tips": [
+      "Delhi Metro is the safest and fastest way to get around",
+      "Register with your hotel for ID verification (legally required)",
+      "Book Red Fort and Qutub Minar tickets online — queues can be very long",
+      "Old Delhi is best explored on foot — no auto or taxi can navigate the lanes"
+    ]
+  },
+  {
+    "destination_id": "rishikesh",
+    "season": "year-round",
+    "clothes": [
+      "Light cotton clothes for yoga and ashram time",
+      "Comfortable walking shoes for ghat walks",
+      "Quick-dry clothes (useful after rafting)",
+      "Modest clothes for ashrams (cover knees and shoulders)",
+      "Light jacket for evenings (cooler year-round)",
+      "Water sandals / Crocs for rafting",
+      "Swimwear (for rafting and camping)"
+    ],
+    "medicines": [
+      "First aid kit (rafting minor injuries)",
+      "Antiseptic cream and bandages",
+      "Sunscreen SPF 30+",
+      "Mosquito repellent (Ganges banks have mosquitoes)",
+      "Motion sickness tablets (mountain roads to reach Rishikesh)"
+    ],
+    "electronics": [
+      "Power bank (useful for long yoga retreat days)",
+      "Camera / GoPro (for rafting — waterproof essential)",
+      "Universal adapter"
+    ],
+    "accessories": [
+      "Dry bag for rafting (provided by operators but own is better)",
+      "Yoga mat (if attending extended retreat — some ashrams provide)",
+      "Reusable water bottle"
+    ],
+    "seasonal_essentials": [
+      "Sep-June: Best conditions — light jacket for evenings",
+      "Jul-Aug: Monsoon — rafting closed; carry full rain gear; some trekking trails dangerous"
+    ],
+    "tips": [
+      "Rishikesh is a dry town (no alcohol within the municipality)",
+      "Dress modestly near the ashrams and ghats",
+      "Book rafting operators in advance in peak season (March-June)",
+      "Most ashrams require advance booking for yoga programs"
+    ]
+  },
+  {
+    "destination_id": "munnar",
+    "season": "winter",
+    "clothes": [
+      "Light to medium layers — temperatures can drop to 5°C at night",
+      "A fleece or light jacket (essential for evenings)",
+      "Comfortable trekking shoes or sneakers",
+      "Rain jacket or packable poncho",
+      "Lightweight trousers (not shorts — can get cold)",
+      "Hat and gloves (higher altitudes)",
+      "Comfortable sandals for town"
+    ],
+    "medicines": [
+      "Personal prescription medicines",
+      "Sunscreen SPF 30+ (higher altitude UV)",
+      "Motion sickness tablets (very winding roads to Munnar)",
+      "First aid kit",
+      "Mosquito repellent (forested areas)"
+    ],
+    "electronics": [
+      "Power bank (signal patchy on estate roads)",
+      "Camera (landscapes are spectacular)",
+      "Universal adapter"
+    ],
+    "accessories": [
+      "Raincoat / umbrella (even in peak season — sudden showers)",
+      "Reusable water bottle",
+      "Binoculars (useful for Nilgiri Tahr at Eravikulam)"
+    ],
+    "seasonal_essentials": [
+      "Oct-March: Light layers + evening jacket; clear views",
+      "Jun-Sep: Full rain gear — very heavy monsoon but scenery is lush green; some roads slippery"
+    ],
+    "tips": [
+      "Roads to Munnar are very winding — take motion sickness medicine 30 min before",
+      "Carry cash — limited ATMs and poor signals in estates",
+      "Hire a local guide for Eravikulam — Nilgiri Tahr spotting requires knowing the trails"
+    ]
+  },
+  {
+    "destination_id": "agra",
+    "season": "winter",
+    "clothes": [
+      "Light cotton for daytime (warm in Oct-Feb: 20–28°C)",
+      "One warm layer for early mornings (pre-dawn Taj visit: can be 8°C)",
+      "Comfortable walking shoes (Taj grounds are large)",
+      "Modest dress for mosques (cover knees, women cover hair)",
+      "Sunglasses",
+      "Hat or cap"
+    ],
+    "medicines": [
+      "Sunscreen SPF 30+",
+      "ORS sachets",
+      "Anti-diarrheal (Agra street food adjustment)",
+      "Personal prescription medicines"
+    ],
+    "electronics": [
+      "Universal adapter",
+      "Camera with good lens (Taj from 500 m+ away for full shot)",
+      "Power bank"
+    ],
+    "accessories": [
+      "Reusable water bottle",
+      "Small bag (entry bags are checked at Taj; large bags not allowed inside)",
+      "Shoe cover or slippers for mosque areas (provided at entry)"
+    ],
+    "seasonal_essentials": [
+      "Oct-March: Ideal — bring one warm layer for dawn Taj visit",
+      "Apr-Jun: Avoid midday — up to 47°C; visit Taj at 6 AM opening",
+      "Jul-Sep: Carry rain gear; monsoon but Taj is beautiful in the rain with mist"
+    ],
+    "tips": [
+      "Arrive at the Taj Mahal at 6 AM opening — far fewer crowds and beautiful morning light",
+      "Large bags, tripods, and food are not allowed inside the Taj complex",
+      "Hire an Archaeological Survey of India (ASI) licensed guide at the gate for the best historical context",
+      "Agra rickshaw drivers are aggressive — fix price before getting in"
+    ]
+  },
+  {
+    "destination_id": "varanasi",
+    "season": "winter",
+    "clothes": [
+      "Light cotton for daytime",
+      "One warm layer for very early morning ghat visits (can be 8°C at dawn in Dec-Jan)",
+      "Comfortable walking shoes / sandals (ghat steps can be wet and slippery)",
+      "Modest dress (temple and ghat culture — cover shoulders and knees)",
+      "Scarf / shawl (for temples)"
+    ],
+    "medicines": [
+      "Personal prescription medicines",
+      "Anti-diarrheal (important — very different food/water)",
+      "Oral rehydration salts",
+      "Do NOT drink tap water or chai from unhygienic stalls — stick to bottled water",
+      "Mosquito repellent (especially near ghats)"
+    ],
+    "electronics": [
+      "Power bank (long ghat days)",
+      "Camera with low-light capability (Ganga Aarti evening shots)",
+      "Universal adapter"
+    ],
+    "accessories": [
+      "Closed-toe shoes for old city lanes (wet, sometimes dirty ghat steps)",
+      "Small waterproof bag for boat ride",
+      "Ear plugs (old city can be very noisy)"
+    ],
+    "seasonal_essentials": [
+      "Oct-Feb: Ideal — carry one warm layer for dawn boat rides",
+      "Jun-Sep: Monsoon — ghats can flood in heavy rain; some ghats inaccessible"
+    ],
+    "tips": [
+      "Hire a licensed ghat guide for your first day — the lanes are a labyrinth and guides prevent you getting lost and scammed",
+      "Book Ganga Aarti viewing spot by 6 PM (ceremony at 7 PM) in peak season",
+      "Do NOT accept prasad or flowers from strangers on the ghat without confirming the price first — common tourist scam"
+    ]
+  },
+  {
+    "destination_id": "udaipur",
+    "season": "winter",
+    "clothes": [
+      "Light cotton for daytime (warm 22–28°C Oct-Feb)",
+      "Light jacket or sweater for cool evenings",
+      "Comfortable walking shoes for heritage walks",
+      "Smart-casual evening wear (rooftop restaurants, lake views)",
+      "Modest dress for temples",
+      "Sunglasses and hat"
+    ],
+    "medicines": [
+      "Sunscreen SPF 30+",
+      "Personal prescription medicines",
+      "ORS (dry climate, easy to dehydrate)"
+    ],
+    "electronics": [
+      "Universal adapter",
+      "Camera with zoom for lake palace shots from distance",
+      "Power bank"
+    ],
+    "accessories": [
+      "Reusable water bottle",
+      "Small shoulder bag",
+      "Mini binoculars (for lake palace and bird watching)"
+    ],
+    "seasonal_essentials": [
+      "Oct-Feb: Perfect conditions — cool evenings, sunny days",
+      "Apr-Jun: Very hot (40°C+) — limit outdoor time to early morning / evening",
+      "Jul-Sep: Monsoon fills the lakes beautifully; light rain gear needed"
+    ],
+    "tips": [
+      "Udaipur rooftop restaurants fill up fast — book ahead for sunset slot",
+      "Auto-rickshaws often overcharge tourists — use Ola/Uber app for metered rides",
+      "Photography of Lake Palace requires a zoom lens — you cannot enter without staying there"
+    ]
+  },
+  {
+    "destination_id": "darjeeling",
+    "season": "October–May (Best Season)",
+    "clothes": [
+      "Thermal innerwear (2 sets)",
+      "Heavy fleece or down jacket",
+      "Waterproof windcheater",
+      "3–4 warm sweaters/sweatshirts",
+      "Full-sleeve shirts (3–4)",
+      "Jeans and warm trousers",
+      "Comfortable trekking shoes (ankle support)",
+      "Woollen socks (4–5 pairs)",
+      "Woollen cap, gloves, and neck warmer",
+      "Sunglasses (UV400)"
+    ],
+    "medicines": [
+      "Altitude sickness medicine (Acetazolamide — consult doctor)",
+      "Paracetamol",
+      "Cough and cold tablets",
+      "Moisturiser (skin dries in cold)",
+      "Lip balm (SPF)",
+      "Hand cream"
+    ],
+    "electronics": [
+      "Power bank (load-shedding possible)",
+      "Universal travel adapter",
+      "Camera — mist and steam trains are photogenic",
+      "Offline maps downloaded (Maps.me or Google offline)"
+    ],
+    "accessories": [
+      "Small daypack for hikes",
+      "Reusable water bottle with insulation",
+      "Trekking poles (for Singalila)",
+      "Head torch"
+    ],
+    "seasonal_essentials": [
+      "Sun protection is critical even in cold — UV is strong at 2,000 m",
+      "Rain poncho (April–September)"
+    ],
+    "tips": "Layers are essential — mornings are 5°C, afternoons can reach 18°C in spring. Jeep rides are cold at pre-dawn (4 AM Tiger Hill trips). Darjeeling has excellent wool market at Chowk Bazaar if you forget anything."
+  },
+  {
+    "destination_id": "mysore",
+    "season": "October–March (Best Season)",
+    "clothes": [
+      "Light cotton kurtas and shirts (4–5)",
+      "Cotton trousers or salwar",
+      "Comfortable walking shoes",
+      "One set of formal/traditional clothes (for Palace visit)",
+      "Light cardigan or shawl (evenings cool)",
+      "Sandals for temples"
+    ],
+    "medicines": [
+      "Sunscreen SPF 50",
+      "Insect repellent",
+      "Antihistamine (gardens have pollen)",
+      "Basic first aid"
+    ],
+    "electronics": [
+      "Camera (Palace photo opportunities excellent)",
+      "Power bank"
+    ],
+    "accessories": [
+      "Head covering (for temple visits)",
+      "Reusable water bottle"
+    ],
+    "seasonal_essentials": [
+      "Full covered clothing for Mysore Palace and Chamundeshwari Temple",
+      "Traditional attire recommended for Dasara (October)"
+    ],
+    "tips": "Mysore is conservative — dress modestly for temples. Palaces and temples require covered shoulders and knees. Remove shoes at temple entrances. Carry a light dupatta or scarf for women."
+  },
+  {
+    "destination_id": "coorg",
+    "season": "October–March (Best Season)",
+    "clothes": [
+      "Light waterproof jacket (sudden showers)",
+      "Long sleeve cotton shirts (mosquitoes at estates)",
+      "Trekking trousers",
+      "Sturdy waterproof trekking shoes",
+      "Rain poncho or compact umbrella",
+      "Warm layer for evenings (15°C)",
+      "Sandals for estate walks"
+    ],
+    "medicines": [
+      "Strong mosquito repellent (DEET 30%+)",
+      "Antihistamine",
+      "Leech socks or salt (for monsoon trekking)",
+      "Sunscreen"
+    ],
+    "electronics": [
+      "Camera (coffee estate photography is stunning)",
+      "Offline maps (limited signal on estate roads)"
+    ],
+    "accessories": [
+      "Small daypack",
+      "Trekking poles (Tadiandamol)",
+      "Insulated water bottle"
+    ],
+    "seasonal_essentials": [
+      "Leech socks are essential if trekking July–September",
+      "Waterproof bag for electronics (heavy dew and mist)"
+    ],
+    "tips": "Coffee estates can be slippery — wear shoes with grip. Monsoon months are very wet — keep electronics in dry bags. Estate homestays often have no room service; bring personal items."
+  },
+  {
+    "destination_id": "hampi",
+    "season": "November–February (Best Season)",
+    "clothes": [
+      "Light cotton shirts (5–6)",
+      "Cotton trousers (knee-length or full)",
+      "Comfortable sandals + sports shoes for boulder walking",
+      "Sun hat with full brim (UV is intense)",
+      "Sunglasses",
+      "Light sweater for evenings (December–January)"
+    ],
+    "medicines": [
+      "Sunscreen SPF 60+ (critical — semi-arid, high UV)",
+      "ORS sachets (heat and walking all day)",
+      "Blister pads (uneven boulder terrain)",
+      "Antidiarrheal (limited food options)",
+      "Insect repellent"
+    ],
+    "electronics": [
+      "Power bank (electricity unreliable in Hampi Bazaar)",
+      "Camera with extra batteries",
+      "Offline maps (data slow)"
+    ],
+    "accessories": [
+      "Bicycle lock if renting",
+      "Head torch (for pre-dawn Matanga Hill climb)",
+      "Dry bag for water"
+    ],
+    "seasonal_essentials": [
+      "Carry 2–3 litres water always — no shops at most monument sites",
+      "Wear UV-protective full-sleeve shirts, not just sunscreen, for all-day exploration"
+    ],
+    "tips": "Hampi is best explored by bicycle (Rs 80/day). Start sightseeing at 6 AM before heat. Most monuments have no shade — a hat and sun shirt are non-negotiable. Entry to Vittala Temple includes a free electric vehicle ride (bring ticket)."
+  },
+  {
+    "destination_id": "spiti",
+    "season": "June–September (Only Open Season)",
+    "clothes": [
+      "4-season sleeping bag (0°C rated minimum)",
+      "Down jacket (essential even in July)",
+      "Thermal innerwear (2–3 sets)",
+      "Waterproof trekking trousers (2 pairs)",
+      "High-ankle waterproof trekking boots",
+      "Wool socks (5+ pairs)",
+      "Fleece mid-layer (2)",
+      "Balaclava, beanie, and neck gaiter",
+      "UV400 glacier sunglasses (mandatory at 4000m+)",
+      "Lightweight packable rain jacket"
+    ],
+    "medicines": [
+      "Diamox (Acetazolamide — altitude sickness: must start 1 day before entry)",
+      "Dexamethasone (emergency altitude)",
+      "Ibuprofen and Paracetamol",
+      "Antidiarrheal (Spitian water can cause stomach upset)",
+      "Blister pads and sports tape",
+      "Lip balm SPF 50 (lips crack severely in dry cold)",
+      "High-SPF sunscreen (SPF 80+ for glacial UV)"
+    ],
+    "electronics": [
+      "Solar charger (electricity unreliable and expensive in Spiti)",
+      "Portable power bank (large capacity — 20,000 mAh)",
+      "Offline Maps downloaded (ZERO data signal in most of Spiti)",
+      "Satellite communicator (SPOT or Garmin inReach — recommended for remote areas)"
+    ],
+    "accessories": [
+      "Trekking poles (mandatory for altitude trekking)",
+      "Stuff sacks and dry bags",
+      "Headlamp with extra batteries",
+      "Water purification tablets or UV pen (LifeStraw)"
+    ],
+    "seasonal_essentials": [
+      "Acclimatise in Shimla or Manali 1–2 days before entering Spiti",
+      "Inner ear pressure adjustment — chew gum or do Valsalva manoeuvre at Kunzum Pass (4,590 m)",
+      "Download everything offline — no internet for 7–10 days is normal"
+    ],
+    "tips": "Do NOT enter Spiti without altitude medication and a doctor's consultation. The Manali–Spiti route via Kunzum opens in June and closes in October. The Shimla–Spiti (Kinnaur) route stays open longer. Always carry enough cash — no ATMs beyond Kaza."
+  },
+  {
+    "destination_id": "andaman",
+    "season": "November–April (Best Season)",
+    "clothes": [
+      "Lightweight cotton shirts and shorts (5–6 sets)",
+      "Quick-dry swimwear (2–3 sets)",
+      "UV-protective rash guard for snorkelling/diving",
+      "Light linen trousers for temple/jail visits",
+      "Waterproof sandals (Tevas or similar)",
+      "Light rain jacket (brief showers)",
+      "Flip flops for beach"
+    ],
+    "medicines": [
+      "Sunscreen SPF 80 (reef-safe — avoid oxybenzone, protect the coral)",
+      "Sea sickness tablets (some inter-island ferries are rough)",
+      "Antihistamine (jellyfish encounters possible)",
+      "Antibiotic eye drops (sea swimming)",
+      "ORS sachets",
+      "Insect repellent (dengue risk — use DEET)"
+    ],
+    "electronics": [
+      "Waterproof phone case",
+      "Underwater camera or GoPro (diving/snorkelling)",
+      "Power bank (Havelock island power cuts possible)",
+      "Offline maps"
+    ],
+    "accessories": [
+      "Snorkelling set (own is better than rental)",
+      "Dry bag (mandatory on ferries)",
+      "Microfibre towel"
+    ],
+    "seasonal_essentials": [
+      "Apply reef-safe sunscreen only — regular sunscreens destroy coral reef ecosystems",
+      "Keep beach permit and ID copy always (tribal reserve areas require permits)"
+    ],
+    "tips": "Outer islands (Baratang, Diglipur) require government permits — arrange in Port Blair. Ferries to Havelock and Neil island can be rough in November–January — carry sea sickness tablets. Andaman cellular connectivity works but is slower than mainland."
+  },
+  {
+    "destination_id": "ooty",
+    "season": "October–June (Best Season)",
+    "clothes": [
+      "Warm jacket or fleece (essential, even in May)",
+      "3–4 full-sleeve shirts",
+      "Comfortable jeans and warm trousers",
+      "Trekking shoes (for Doddabetta and forest walks)",
+      "Light rain jacket (spring showers)",
+      "Woolly socks",
+      "Gloves and cap for December–January"
+    ],
+    "medicines": [
+      "Sunscreen (UV high in Nilgiris despite cool temps)",
+      "Insect repellent (forest areas)",
+      "Motion sickness tablets (Toy Train and hairpin bend roads)",
+      "Basic first aid"
+    ],
+    "electronics": [
+      "Camera (Toy Train journey is photogenic)",
+      "Power bank"
+    ],
+    "accessories": [
+      "Umbrella (unpredictable showers)",
+      "Reusable bag (plastic banned in Nilgiris)"
+    ],
+    "seasonal_essentials": [
+      "Ooty is chilly year-round — always pack layers",
+      "Plastic bags are banned in the Nilgiris — bring cloth bags"
+    ],
+    "tips": "The Toy Train journey from Mettupalayam should be booked 60–90 days ahead (very popular). Ooty town roads have very narrow one-ways — shared autos and buses are easier than self-drive."
+  },
+  {
+    "destination_id": "rann-of-kutch",
+    "season": "November–February (Rann Utsav Season)",
+    "clothes": [
+      "Warm jacket (nights on Rann reach 5°C)",
+      "Full-sleeve cotton shirts for daytime (dusty)",
+      "Shawl or stole (temple visits and cold evenings)",
+      "Comfortable walking shoes (salt crust is uneven)",
+      "Sunglasses (UV reflection from white salt)",
+      "Sun hat",
+      "Covered shoes (salt can damage sandals)"
+    ],
+    "medicines": [
+      "Sunscreen SPF 60+ (salt flat UV reflection intense)",
+      "Lip balm (very dry climate)",
+      "Antihistamine (dust allergies)",
+      "ORS sachets"
+    ],
+    "electronics": [
+      "Camera with wide-angle lens (for vast salt flat vistas)",
+      "Power bank (tent city power can be unreliable)",
+      "Offline maps (no signal in Rann interior)"
+    ],
+    "accessories": [
+      "Bandana or dust mask (salt flats dusty in wind)",
+      "Head torch (tent city)",
+      "Binoculars (flamingo spotting)"
+    ],
+    "seasonal_essentials": [
+      "The White Rann is blinding in sun — sunglasses are non-negotiable",
+      "Full moon nights are cold at 5–8°C — carry a warm layer for night jeep rides"
+    ],
+    "tips": "Full moon nights on the Rann are the most magical — check lunar calendar and book tent city accordingly. Keep passport/ID handy — the Rann is near the Pakistan border; checkpoints are active. Download offline maps as there is zero internet on the salt flat."
+  },
+  {
+    "destination_id": "amritsar",
+    "season": "October–March (Best Season)",
+    "clothes": [
+      "Warm clothing (December–January minimum 5°C)",
+      "Modest, covered clothing (shalwar/kameez or full trousers and full sleeves for Golden Temple)",
+      "Head scarf or bandana (mandatory at all gurdwaras)",
+      "Comfortable flat shoes (removed at Golden Temple)",
+      "Light jacket for November–March",
+      "Cotton clothes for October and March"
+    ],
+    "medicines": [
+      "Sunscreen (summer visits)",
+      "Basic first aid",
+      "Antidiarrheal (rich Punjabi food may cause stomach upset for first-timers)"
+    ],
+    "electronics": [
+      "Camera (Golden Temple photography spectacular, especially at night)",
+      "Power bank"
+    ],
+    "accessories": [
+      "Extra dry dupatta/handkerchief for head cover (mandatory at Golden Temple)",
+      "Wet wipes (remove footwear for sarovar parikrama — feet get wet on marble)"
+    ],
+    "seasonal_essentials": [
+      "Head covering is mandatory at all gurdwaras — Golden Temple provides free head covers at entrance but carry your own",
+      "Remove footwear before entering Golden Temple premises — carry a clean cloth bag for shoes"
+    ],
+    "tips": "Visit the Golden Temple at 4 AM for the Amrit Vela ceremony — the gold reflection on the sarovar with almost no crowds is the most spiritual moment in Amritsar. Wagah Border ceremony time changes seasonally (check exact time before going — 1 hr before sunset)."
+  },
+  {
+    "destination_id": "kerala-backwaters",
+    "season": "September–March (Best Season)",
+    "clothes": [
+      "Light cotton clothes (hot and humid year-round)",
+      "Quick-dry fabrics (boats are wet and spray from canal)",
+      "Modest clothing for temple visits (Krishnapuram Palace area)",
+      "Comfortable sandals and flip flops",
+      "Light rain jacket (even in dry season brief showers)",
+      "Swimwear (lake swimming, houseboat dips)"
+    ],
+    "medicines": [
+      "Mosquito repellent with DEET (backwaters have mosquitoes)",
+      "Antihistamine",
+      "Motion sickness tablets (some canal sections are rocky)",
+      "Sunscreen",
+      "Water purification tablets if drinking from village taps"
+    ],
+    "electronics": [
+      "Waterproof bag for phone and camera (splashing on ferries)",
+      "Power bank (some budget houseboats have no charging points)",
+      "Offline Kerala maps"
+    ],
+    "accessories": [
+      "Dry bag (for boat rides)",
+      "Compact umbrella",
+      "Reusable water bottle"
+    ],
+    "seasonal_essentials": [
+      "Mosquito repellent is essential from dusk — backwater mosquitoes are active",
+      "Kerala's humidity is high (85–90%) — pack breathable fabrics only"
+    ],
+    "tips": "Houseboat A/C is often noisy — bring earplugs if you're a light sleeper. Canoe tours through narrow village channels are included with many houseboats — confirm before booking. The best houseboat experience is fully private (one boat, two passengers) — split costs with one other couple if budget-conscious."
+  }
+]

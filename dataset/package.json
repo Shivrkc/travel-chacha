@@ -1,0 +1,15 @@
+{
+  "name": "travel-chacha-dataset",
+  "version": "1.0.0",
+  "description": "Travel Chacha India Travel Dataset — run importDataset.js to seed MongoDB",
+  "type": "commonjs",
+  "scripts": {
+    "import": "node importDataset.js",
+    "install-deps": "npm install"
+  },
+  "dependencies": {
+    "mongoose": "^8.9.0",
+    "csv-parser": "^3.0.0",
+    "dotenv": "^16.0.0"
+  }
+}

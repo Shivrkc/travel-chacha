@@ -1,0 +1,639 @@
+[
+  {
+    "destination_id": "goa",
+    "gems": [
+      {
+        "name": "Butterfly Beach",
+        "type": "Nature",
+        "description": "Accessible only by boat from Palolem — a secluded horseshoe bay where Olive Ridley sea turtles nest and rare butterflies gather in the forest behind. One of Goa's last truly secret beaches.",
+        "best_time": "October to March",
+        "approximate_cost": "Rs 400 boat ride from Palolem"
+      },
+      {
+        "name": "Fontainhas Night Walk",
+        "type": "Heritage",
+        "description": "Goa's Latin Quarter after dark — the Portuguese heritage houses are lit up and the narrow lanes become atmospheric. Fado music sometimes drifts from a taverna window.",
+        "best_time": "October to March (Feast of St Francis Xavier: December)",
+        "approximate_cost": "Free"
+      },
+      {
+        "name": "Cabo de Rama Fort",
+        "type": "Heritage",
+        "description": "Ancient fort on a spectacular headland in South Goa with sweeping ocean views — far quieter than Aguada Fort and with far more dramatic scenery. One of Goa's oldest forts.",
+        "best_time": "October to March",
+        "approximate_cost": "Free"
+      },
+      {
+        "name": "Divar Island",
+        "type": "Nature/Culture",
+        "description": "Small island in the Mandovi River reachable by free government ferry — unspoiled villages, Portuguese churches, rice paddies, and zero tourist crowds. A window into old Goa.",
+        "best_time": "November to February",
+        "approximate_cost": "Free (ferry)"
+      },
+      {
+        "name": "Netravali Bubble Lake",
+        "type": "Nature",
+        "description": "A small spring lake in Netravali Wildlife Sanctuary where natural methane bubbles continuously rise from the bottom — a geological curiosity in a pristine forest setting.",
+        "best_time": "October to April",
+        "approximate_cost": "Free"
+      },
+      {
+        "name": "Arambol Sweet Water Lake",
+        "type": "Nature",
+        "description": "A freshwater lagoon 10 minutes walk from Arambol Beach, hidden behind a clifftop — natural clay and sulphur mud attract long-stay travellers for therapeutic mud baths.",
+        "best_time": "October to March",
+        "approximate_cost": "Free"
+      }
+    ]
+  },
+  {
+    "destination_id": "manali",
+    "gems": [
+      {
+        "name": "Chandrakhani Pass Trek",
+        "type": "Trekking",
+        "description": "Challenging high-altitude pass (3,660 m) through dense forests of rhododendron and oak, offering views of Deo Tibba peak and the Malana Valley below — far less crowded than Rohtang.",
+        "best_time": "May to October",
+        "approximate_cost": "Rs 500–800 (guide optional)"
+      },
+      {
+        "name": "Naggar Castle",
+        "type": "Heritage",
+        "description": "15th-century castle of the Kullu kings built from wood and stone in Katoch-Pahari style — now a heritage hotel run by HP Tourism with a Roerich art gallery and stunning valley views.",
+        "best_time": "March to November",
+        "approximate_cost": "Rs 50 (museum entry)"
+      },
+      {
+        "name": "Sethan Village",
+        "type": "Nature",
+        "description": "A tiny apple and pea farming village 14 km from Manali at 2,800 m — no tourist shops, just traditional Himachali stone houses, friendly families, and pristine mountain scenery.",
+        "best_time": "April to October",
+        "approximate_cost": "Free to visit; homestays Rs 600–1000/night"
+      },
+      {
+        "name": "Jana Waterfall & Village",
+        "type": "Nature",
+        "description": "A 160-m waterfall 16 km from Manali in the forest above Jana village — the trail through the village is intimate and the falls are largely unknown to tourists.",
+        "best_time": "May to October",
+        "approximate_cost": "Free"
+      },
+      {
+        "name": "Bijli Mahadev Temple",
+        "type": "Spiritual",
+        "description": "Hilltop Shiva temple 24 km from Kullu with a 20-m staff that periodically attracts lightning — locals believe Shiva absorbs it to protect the valley. Panoramic views of the Kullu-Manali region.",
+        "best_time": "Year-round",
+        "approximate_cost": "Free"
+      }
+    ]
+  },
+  {
+    "destination_id": "jaipur",
+    "gems": [
+      {
+        "name": "Panna Meena Ka Kund",
+        "type": "Heritage",
+        "description": "A geometric 16th-century stepwell (baoli) near Amber Fort — intricate crisscross staircases descend to the water in perfect symmetry; almost unknown to tourists and uncrowded.",
+        "best_time": "October to March",
+        "approximate_cost": "Free"
+      },
+      {
+        "name": "Abhaneri Stepwell (Chand Baori)",
+        "type": "Heritage",
+        "description": "105 km from Jaipur — one of the world's largest and most mathematically complex stepwells (9th century CE) with 3,500 stairs in 13 levels descending 20 m.",
+        "best_time": "October to March",
+        "approximate_cost": "Rs 25 (Indian), Rs 200 (Foreign)"
+      },
+      {
+        "name": "Amber Village Walk",
+        "type": "Culture",
+        "description": "The village below Amber Fort is never visited by tourists — narrow lanes of lime-washed houses, a working dyer's quarter, and a step well used daily by local women.",
+        "best_time": "October to March",
+        "approximate_cost": "Free; tip guide Rs 200"
+      },
+      {
+        "name": "Galta Ji (Monkey Temple)",
+        "type": "Spiritual",
+        "description": "Ancient Hindu pilgrimage site 10 km east of Jaipur — a complex of temples in a gorge with natural water tanks fed by spring water; populated by hundreds of rhesus macaques.",
+        "best_time": "October to March (early morning)",
+        "approximate_cost": "Free"
+      },
+      {
+        "name": "Sanganer Block Print Village",
+        "type": "Culture",
+        "description": "Village 16 km from Jaipur where block printing and hand-made paper traditions have survived for centuries — watch artisans at work and buy directly at source prices.",
+        "best_time": "Year-round",
+        "approximate_cost": "Free to visit; workshops Rs 500–1,500"
+      }
+    ]
+  },
+  {
+    "destination_id": "varanasi",
+    "gems": [
+      {
+        "name": "Aassi Ghat at Dawn (Yoga)",
+        "type": "Spiritual",
+        "description": "Locals perform yoga and meditation on Assi Ghat before sunrise — join them for free, watch the river turn gold, and experience Varanasi as its residents do, not as a tourist spectacle.",
+        "best_time": "October to March",
+        "approximate_cost": "Free"
+      },
+      {
+        "name": "Ramnagar Fort Market",
+        "type": "Heritage",
+        "description": "The market behind Ramnagar Fort (across the river) is a century-old bazaar supplying the Maharaja's household — old-world shops selling vermilion, oil lamps, and brass ware unchanged for generations.",
+        "best_time": "October to March",
+        "approximate_cost": "Free"
+      },
+      {
+        "name": "Sarnath Deer Park at Dusk",
+        "type": "Nature",
+        "description": "Behind the main Sarnath monuments is a protected deer park where deer graze at dusk — quiet, meditative, and almost completely tourist-free.",
+        "best_time": "October to March",
+        "approximate_cost": "Free (within Sarnath complex)"
+      },
+      {
+        "name": "Bengali Tola Silk Weavers",
+        "type": "Culture",
+        "description": "The narrow lanes of Bengali Tola contain dozens of working Banarasi silk loom workshops — watch 6-metre saris being hand-woven and buy directly from the weavers at factory prices.",
+        "best_time": "Year-round",
+        "approximate_cost": "Free to visit; fabrics from Rs 1,000"
+      },
+      {
+        "name": "Tulsi Ghat Festival of Kites",
+        "type": "Cultural",
+        "description": "Each January 14 (Makar Sankranti), the skies above Varanasi fill with kites — the ghats become a rooftop festival with locals flying thousands of kites simultaneously.",
+        "best_time": "January 14",
+        "approximate_cost": "Free"
+      }
+    ]
+  },
+  {
+    "destination_id": "udaipur",
+    "gems": [
+      {
+        "name": "Bagore Ki Haveli Rooftop",
+        "type": "Heritage",
+        "description": "The 18th-century lakefront haveli has 138 rooms and a wonderful rooftop with Lake Pichola views — most tourists only attend the evening dance show, but the haveli museum itself is superb.",
+        "best_time": "October to March",
+        "approximate_cost": "Rs 30 museum entry"
+      },
+      {
+        "name": "Shilpgram Craft Village",
+        "type": "Culture",
+        "description": "A living museum of tribal and rural Rajasthani culture 3 km from Udaipur — artisans from five western Indian states demonstrate traditional crafts in authentic village settings.",
+        "best_time": "October to March (annual festival: December)",
+        "approximate_cost": "Rs 30–50"
+      },
+      {
+        "name": "Monsoon Palace (Sajjangarh) at Sunset",
+        "type": "Heritage",
+        "description": "19th-century hilltop palace of Maharana Sajjan Singh at 944 m — offers one of the most spectacular views of Udaipur's lakes and the Aravalli Hills at sunset.",
+        "best_time": "June to February",
+        "approximate_cost": "Rs 40 (Indian), Rs 200 (Foreign)"
+      },
+      {
+        "name": "Ghanta Ghar Bazaar",
+        "type": "Culture",
+        "description": "Udaipur's old clock tower market — a labyrinth of lanes selling silver jewellery, miniature paintings, and Rajasthani textiles at prices far better than the tourist streets.",
+        "best_time": "October to March (early morning)",
+        "approximate_cost": "Free"
+      },
+      {
+        "name": "Karni Mata Lake (Dudh Talai)",
+        "type": "Nature",
+        "description": "Small hilltop garden and lake 2 km from Gangaur Ghat — almost no tourists, beautiful city views, and a ropeway down to the lake garden below.",
+        "best_time": "October to March",
+        "approximate_cost": "Ropeway Rs 80"
+      }
+    ]
+  },
+  {
+    "destination_id": "leh-ladakh",
+    "gems": [
+      {
+        "name": "Tso Kar (White Lake)",
+        "type": "Nature",
+        "description": "Remote high-altitude lake at 4,526 m — habitat of the rare bar-headed goose and black-necked crane, far less visited than Pangong Tso but equally magical. Salt-encrusted white shores.",
+        "best_time": "June to September",
+        "approximate_cost": "Free; Rs 2,000–3,000 taxi from Leh"
+      },
+      {
+        "name": "Hemis National Park (Snow Leopard)",
+        "type": "Wildlife",
+        "description": "One of the few places in the world where snow leopard sightings are relatively reliable — the park covers the entire Markha and Rumbak valleys and winter wildlife tours operate December–March.",
+        "best_time": "January to March (snow leopards), June-Sep (trekking)",
+        "approximate_cost": "Rs 200 park entry"
+      },
+      {
+        "name": "Alchi Monastery",
+        "type": "Heritage",
+        "description": "11th-century monastery in the Indus Valley with the oldest surviving Buddhist murals in Ladakh — restored and actively maintained; far older and quieter than Thiksey or Hemis.",
+        "best_time": "June to September",
+        "approximate_cost": "Free (donations welcome)"
+      },
+      {
+        "name": "Hanle Dark Sky Reserve",
+        "type": "Astronomy",
+        "description": "India's first dark sky reserve in Hanle village, Changthang — home to the Indian Astronomical Observatory (4,500 m), among the world's highest telescopes; stargazing tours available.",
+        "best_time": "May to September (clearest skies)",
+        "approximate_cost": "Rs 3,000–4,500 overnight tour from Leh"
+      },
+      {
+        "name": "Zanskar Valley (Chadar Trek in Winter)",
+        "type": "Adventure",
+        "description": "The frozen Zanskar River becomes a highway in January-February — the legendary Chadar (frozen river) Trek is one of the world's most extreme and awe-inspiring winter treks.",
+        "best_time": "January to February",
+        "approximate_cost": "Rs 15,000–25,000 organized trek"
+      }
+    ]
+  },
+  {
+    "destination_id": "delhi",
+    "gems": [
+      {
+        "name": "Agrasen ki Baoli",
+        "type": "Heritage",
+        "description": "A 60-step medieval stepwell near Connaught Place — completely hidden behind commercial buildings, almost never visited by tourists despite being a protected monument of extraordinary atmosphere.",
+        "best_time": "October to March",
+        "approximate_cost": "Free"
+      },
+      {
+        "name": "Mehrauli Archaeological Park",
+        "type": "Heritage",
+        "description": "A 100-acre forest park adjacent to Qutub Minar with 80+ medieval monuments — tombs, mosques, and pavilions from the Delhi Sultanate period completely unvisited by tourists.",
+        "best_time": "October to March",
+        "approximate_cost": "Free"
+      },
+      {
+        "name": "Dilli Haat (Pitampura)",
+        "type": "Culture",
+        "description": "The lesser-known sister of the famous INA Dilli Haat — artisans rotate every 15 days meaning different crafts from different states are always on display. Less crowded than INA.",
+        "best_time": "Year-round",
+        "approximate_cost": "Rs 30 entry"
+      },
+      {
+        "name": "Majnu Ka Tilla (Tibetan Colony)",
+        "type": "Culture",
+        "description": "A compact Tibetan refugee colony on the Yamuna's banks — momos, thukpa, butter tea, Tibetan handicrafts, and a strong Buddhist community feel. Delhi's most authentic ethnic neighbourhood.",
+        "best_time": "Year-round",
+        "approximate_cost": "Free; meal Rs 150–300"
+      },
+      {
+        "name": "Hauz Khas Village After Dark",
+        "type": "Culture",
+        "description": "A medieval reservoir and mosque complex converted into a bohemian nightlife hub — heritage architecture meets rooftop bars and galleries. Best visited at dusk when both elements overlap.",
+        "best_time": "October to March",
+        "approximate_cost": "Free to explore; drinks Rs 300–600"
+      }
+    ]
+  },
+  {
+    "destination_id": "rishikesh",
+    "gems": [
+      {
+        "name": "Kunjapuri Temple (Sunrise)",
+        "type": "Spiritual/Nature",
+        "description": "A Shakti temple on a hilltop 25 km from Rishikesh — the pre-dawn 4 km hike rewards with a 360-degree Himalayan sunrise panorama including Bandarpunch and Gangotri massifs.",
+        "best_time": "October to April (clear skies)",
+        "approximate_cost": "Free; taxi Rs 500"
+      },
+      {
+        "name": "Phool Chatti Ashram",
+        "type": "Spiritual",
+        "description": "Remote ashram on the Ganges 10 km above Rishikesh accessible only on foot — pristine riverbank, Vedic fire rituals at dawn, and absolute silence. No phones, no selfies.",
+        "best_time": "September to May",
+        "approximate_cost": "Donation-based; trek 3 km"
+      },
+      {
+        "name": "Neer Garh Waterfall",
+        "type": "Nature",
+        "description": "A lovely tiered waterfall 3 km from Laxman Jhula on a forest trail — two levels of falls with natural pools for swimming; significantly less visited than Kempty Falls.",
+        "best_time": "September to June",
+        "approximate_cost": "Rs 50"
+      },
+      {
+        "name": "Shivpuri Beach Camping",
+        "type": "Adventure",
+        "description": "The rocky Ganges beach at Shivpuri 16 km upstream — a perfect white-water starting point and overnight camping spot that feels remote despite being accessible by road.",
+        "best_time": "October to June",
+        "approximate_cost": "Rs 800–1,500 camping"
+      },
+      {
+        "name": "Beatles Ashram (Maharishi Mahesh Yogi)",
+        "type": "Heritage",
+        "description": "The abandoned ashram where The Beatles lived and composed for four months in 1968 — now a forest art installation with murals, meditation domes, and a magical jungle atmosphere.",
+        "best_time": "September to June",
+        "approximate_cost": "Rs 150 (within Rajaji National Park)"
+      }
+    ]
+  },
+  {
+    "destination_id": "munnar",
+    "gems": [
+      {
+        "name": "Neelakurinji (Strobilanthes)",
+        "type": "Nature",
+        "description": "A rare shrub that blooms purple across entire hillsides once every 12 years — the next bloom is expected around 2030; the landscape turns violet from top to bottom across the Western Ghats.",
+        "best_time": "2030 (next expected bloom)",
+        "approximate_cost": "Free"
+      },
+      {
+        "name": "Lockhart Gap",
+        "type": "Nature",
+        "description": "A dramatic mountain pass on the Munnar-Udumalpet road with a sheer 1,500-m drop on one side — a viewing point almost entirely unknown to tourists with sweeping Tamil Nadu plains views.",
+        "best_time": "October to January",
+        "approximate_cost": "Free"
+      },
+      {
+        "name": "Rajamala Nilgiri Tahr Sanctuary",
+        "type": "Wildlife",
+        "description": "The heart of Eravikulam National Park — a high-altitude plateau (2,300 m) where the endangered Nilgiri Tahr (Himalayan mountain goat) walks close enough to touch. Grasslands and mist.",
+        "best_time": "October to March",
+        "approximate_cost": "Rs 100 park fee"
+      },
+      {
+        "name": "Chinnakanal Village Waterfalls",
+        "type": "Nature",
+        "description": "A cluster of five unnamed waterfalls along the Munnar-Marayur road at Chinnakanal — visible from the road during monsoon and post-monsoon but completely unknown to tour operators.",
+        "best_time": "July to December",
+        "approximate_cost": "Free"
+      },
+      {
+        "name": "Kolukkumalai Tea Estate (Highest in World)",
+        "type": "Cultural/Nature",
+        "description": "At 2,100 m, this is claimed to be the world's highest tea estate — a rough jeep track leads to crumbling British-era tea-processing buildings still using century-old machinery.",
+        "best_time": "October to March",
+        "approximate_cost": "Rs 100 entry; jeep Rs 1,500"
+      }
+    ]
+  },
+  {
+    "destination_id": "agra",
+    "gems": [
+      {
+        "name": "Mehtab Bagh at Sunset",
+        "type": "Heritage/Photography",
+        "description": "The Moonlight Garden directly across the Yamuna from the Taj Mahal — built by Babur as a matching garden; the only place to view the entire Taj from the river side without crowds.",
+        "best_time": "October to March (golden hour 4–5 PM)",
+        "approximate_cost": "Rs 25 (Indian), Rs 200 (Foreign)"
+      },
+      {
+        "name": "Itimad-ud-Daulah at Dawn",
+        "type": "Heritage",
+        "description": "The 'Baby Taj' opens at 6 AM and is almost completely empty until 9 AM — the finest pietra dura marble inlay work in the Mughal world, in a garden so peaceful it feels like a private visit.",
+        "best_time": "October to March (early morning)",
+        "approximate_cost": "Rs 30 (Indian), Rs 310 (Foreign)"
+      },
+      {
+        "name": "Kinari Bazaar (Agra's Old Market)",
+        "type": "Culture",
+        "description": "The narrow market lanes of old Agra near the Jama Masjid — selling bridal wear, zardosi embroidery, and Mughal-era crafts that have barely changed since the imperial city era.",
+        "best_time": "October to March",
+        "approximate_cost": "Free"
+      },
+      {
+        "name": "Ram Bagh (Oldest Mughal Garden)",
+        "type": "Heritage",
+        "description": "Built by Babur in 1526 — the oldest surviving Mughal garden in India; largely unrestored, atmospheric, and almost always deserted despite being a protected monument.",
+        "best_time": "October to March",
+        "approximate_cost": "Rs 25 (Indian)"
+      },
+      {
+        "name": "Agra Jawab Mosque (Mirror Mosque)",
+        "type": "Heritage",
+        "description": "The western jawab (mirror) building of the Taj complex — identical in appearance to the main mosque on the opposite side. Tourists photograph it from the Taj but rarely walk inside.",
+        "best_time": "October to March",
+        "approximate_cost": "Included in Taj Mahal ticket"
+      }
+    ]
+  },
+  {
+    "destination_id": "darjeeling",
+    "gems": [
+      {
+        "name": "Mirik Lake & Smiley Lake",
+        "description": "A tranquil teardrop-shaped lake 49 km from Darjeeling — boating, horse riding along the lakeside, and views of Kangchenjunga on clear days. Far fewer tourists than Darjeeling town.",
+        "type": "Nature",
+        "how_to_reach": "Shared jeep from Darjeeling Chowk Bazaar (1.5 hrs)"
+      },
+      {
+        "name": "Tinchuley Village Homestay",
+        "description": "An eco-village 30 km from Darjeeling with organic cardamom and tea farms, panoramic Himalaya views, and authentic Lepcha community homestays. Almost zero commercialisation.",
+        "type": "Village/Eco",
+        "how_to_reach": "Private jeep from Darjeeling (45 min)"
+      },
+      {
+        "name": "Lepcha Museum, Kalimpong",
+        "description": "One of India's only museums dedicated to the Lepcha indigenous community — traditional dress, musical instruments, mythology, and artefacts. Deeply enriching and rarely visited.",
+        "type": "Culture/Museum",
+        "how_to_reach": "Bus or shared jeep to Kalimpong (2 hrs from Darjeeling)"
+      }
+    ]
+  },
+  {
+    "destination_id": "mysore",
+    "gems": [
+      {
+        "name": "Srirangapatna (Tipu Sultan's Island Fort)",
+        "description": "16 km from Mysore — the island fortress capital of Tipu Sultan with the Ranganathaswamy Temple, Tipu's Dungeon, Dariya Daulat Bagh palace museum, and the spot where Tipu died fighting the British in 1799.",
+        "type": "Heritage",
+        "how_to_reach": "Local bus or auto-rickshaw from Mysore (30 min)"
+      },
+      {
+        "name": "Nagarhole National Park (Rajiv Gandhi NP)",
+        "description": "96 km from Mysore — one of India's finest tiger and elephant reserves with jeep safaris at dawn. Less crowded than Kabini. Good chance of seeing leopard, gaur, and sloth bear.",
+        "type": "Wildlife",
+        "how_to_reach": "Bus to Hunsur then cab; or private cab from Mysore (2.5 hrs)"
+      },
+      {
+        "name": "Talakadu Sand Temples",
+        "description": "Ancient Ganga dynasty temples buried in sand dunes beside the Cauvery River — 5 Shiva temples partially excavated from dunes. Unique and mystical; legend says the area was cursed to be engulfed by sand.",
+        "type": "Heritage/Mysterious",
+        "how_to_reach": "Bus or cab from Mysore (50 km, 1.5 hrs)"
+      }
+    ]
+  },
+  {
+    "destination_id": "coorg",
+    "gems": [
+      {
+        "name": "Iruppu Falls & Brahmagiri Wildlife Sanctuary",
+        "description": "A sacred waterfall 80 km from Madikeri inside the Brahmagiri Sanctuary — an 170-foot cascade in dense forest. Elephants are frequently spotted on the forest trail to the falls.",
+        "type": "Nature/Wildlife",
+        "how_to_reach": "Private cab or KSRTC bus to Kutta, then cab to Iruppu (2.5 hrs from Madikeri)"
+      },
+      {
+        "name": "Nisargadhama Elephant Camp",
+        "description": "A river island in the Cauvery linked by rope bridge — bamboo groves, deer park, elephant rides (4 AM wash is the best), and cottages. 28 km from Madikeri. Family favourite.",
+        "type": "Nature/Wildlife",
+        "how_to_reach": "Cab from Madikeri to Kushalnagar then 3 km to island (40 min)"
+      },
+      {
+        "name": "Dubare Elephant Camp",
+        "description": "The Forest Department camp on the Cauvery where mahouts and their elephants camp — you can assist bathing elephants at 8:30 AM. Genuine wildlife encounter, not staged.",
+        "type": "Wildlife/Experience",
+        "how_to_reach": "Cab from Kushalnagar (20 min); 8:30 AM interaction session"
+      }
+    ]
+  },
+  {
+    "destination_id": "hampi",
+    "gems": [
+      {
+        "name": "Anegundi Village",
+        "description": "The ancient village across the Tungabhadra — older than Hampi itself, the mythological Kishkinda of Ramayana. Mud houses, paddy fields, Pampa Devi temple, and a genuine rural Karnataka experience.",
+        "type": "Village/Heritage",
+        "how_to_reach": "Coracle from Hampi Bazaar jetty (5 min, Rs 20)"
+      },
+      {
+        "name": "Daroji Sloth Bear Sanctuary",
+        "description": "15 km from Hampi — one of India's only sanctuaries specifically for sloth bears. Evening guided jeep safaris reliably spot 10–20 sloth bears coming to the feeding rocks at sunset.",
+        "type": "Wildlife",
+        "how_to_reach": "Auto-rickshaw from Kamalapur (20 min)"
+      },
+      {
+        "name": "Sanapur Lake & Boulders",
+        "description": "A serene reservoir 4 km from Hampi Bazaar surrounded by Hampi's signature giant boulders — kayaking, cliff jumping, and swimming in calm water. Almost no tourists despite being close by.",
+        "type": "Nature/Adventure",
+        "how_to_reach": "Bicycle from Hampi Bazaar (20 min)"
+      }
+    ]
+  },
+  {
+    "destination_id": "spiti",
+    "gems": [
+      {
+        "name": "Demul Village",
+        "description": "One of Spiti's most remote villages at 4,200 m — traditional flat-roofed stone houses, ancient Bon-Buddhist shrine, and residents who still make butter tea in clay vessels. Zero tourism infrastructure.",
+        "type": "Village/Culture",
+        "how_to_reach": "Private jeep from Kaza (40 min dirt road)"
+      },
+      {
+        "name": "Langza Village & Fossil Hunting",
+        "description": "A tiny village at 4,400 m beneath a giant Buddha statue — marine fossils (ammonites) from the ancient Tethys Sea are found in the fields. Langza is one of the world's highest fossil fields.",
+        "type": "Nature/Geology",
+        "how_to_reach": "Jeep from Kaza (1 hr)"
+      },
+      {
+        "name": "Chandratal Lake",
+        "description": "A crescent-shaped pristine glacial lake at 4,300 m — one of India's most beautiful high-altitude lakes. Camping on its shores under 5,000 stars is a bucket-list experience.",
+        "type": "Nature/Camping",
+        "how_to_reach": "From Kaza (3 hrs via Kunzum Pass, June–September only)"
+      }
+    ]
+  },
+  {
+    "destination_id": "andaman",
+    "gems": [
+      {
+        "name": "Baratang Island Limestone Caves",
+        "description": "A 90-minute boat ride through dense mangroves to dramatic limestone caves — narrow passages opening into stalactite caverns. The mangrove creek crossing by speedboat is itself extraordinary.",
+        "type": "Nature/Adventure",
+        "how_to_reach": "Government permit required; convoy from Middle Andaman (3 hrs from Port Blair)"
+      },
+      {
+        "name": "North Bay Bioluminescence Beach",
+        "description": "At night, the surf on North Bay Island glows vivid blue from bioluminescent plankton — wade in the dark and watch your footsteps light up. October–March is best.",
+        "type": "Nature/Phenomenon",
+        "how_to_reach": "Ferry from Port Blair to North Bay (20 min)"
+      },
+      {
+        "name": "Diglipur & Saddle Peak Trek",
+        "description": "Northernmost Andaman — a remote rainforest trek to Saddle Peak (737 m, highest in Andaman). Sea turtles nest on Ross & Smith Island (twin beaches connected by a sand bar). Almost no tourists.",
+        "type": "Nature/Adventure",
+        "how_to_reach": "Government ferry from Port Blair (14 hrs) or flight to Diglipur"
+      }
+    ]
+  },
+  {
+    "destination_id": "ooty",
+    "gems": [
+      {
+        "name": "Mukurthi National Park",
+        "description": "Remote Nilgiri plateau park accessible from Ooty (36 km) — home to Nilgiri tahr (mountain goat), elephants, and the near-mythical black panther. Shola grassland-forest ecosystem. Very few visitors.",
+        "type": "Wildlife",
+        "how_to_reach": "Private cab from Ooty to Mudumalai gate, then forest department jeep (40 min from Ooty)"
+      },
+      {
+        "name": "Pykara Lake & Waterfalls",
+        "description": "A government-managed lake 21 km from Ooty — motorboating on a Nilgiri plateau lake surrounded by shola forest. Pykara Falls (1.5 km walk) is a hidden gem away from tourist crowds.",
+        "type": "Nature",
+        "how_to_reach": "Bus or cab from Ooty (30 min)"
+      },
+      {
+        "name": "Toda Tribal Villages (Ootacamund area)",
+        "description": "The Toda people are one of India's oldest tribes — they live in unique barrel-shaped stone-and-thatch huts on the Nilgiri plateau and are master embroiderers. A few guided cultural visits are offered.",
+        "type": "Culture/Tribal",
+        "how_to_reach": "Guided tour from Ooty; some villages 5–15 km from town"
+      }
+    ]
+  },
+  {
+    "destination_id": "rann-of-kutch",
+    "gems": [
+      {
+        "name": "Kala Dungar (Black Hill) & Pakistan Border View",
+        "description": "Kutch's highest point (462 m) — from the summit you see the White Rann stretching to the Pakistan border. A 400-year-old Dattatreya temple sits at top; priests feed jackals that come at dusk without fear.",
+        "type": "Nature/Scenic",
+        "how_to_reach": "Private cab from Dhordo or Bhuj (75 km)"
+      },
+      {
+        "name": "Mandvi Beach & Shipbuilding Yard",
+        "description": "A tranquil Arabian Sea beach town 60 km from Bhuj where master craftsmen hand-build large wooden dhow ships — a 500-year tradition. The beach has almost no commercial development.",
+        "type": "Culture/Beach",
+        "how_to_reach": "GSRTC bus or cab from Bhuj (1.5 hrs)"
+      },
+      {
+        "name": "Flame-of-the-Forest (Palash) Forests",
+        "description": "Between February and March, the forests around Kutch burst into bright orange-red Palash flowers — a rarely photographed natural spectacle coinciding with Rann Utsav's final weeks.",
+        "type": "Nature/Seasonal",
+        "how_to_reach": "Found along the Bhuj–Naliya road; accessible by car"
+      }
+    ]
+  },
+  {
+    "destination_id": "amritsar",
+    "gems": [
+      {
+        "name": "Gobindgarh Fort",
+        "description": "The 18th-century fort in the heart of Amritsar — restored and reopened with a museum of Punjab's history, the Khalsa heritage gallery, and evening sound-and-light show. Surprisingly overlooked by most tourists.",
+        "type": "Heritage",
+        "how_to_reach": "1 km from Golden Temple; walking distance or auto-rickshaw"
+      },
+      {
+        "name": "Partition Museum, Town Hall",
+        "description": "India's first museum dedicated to the 1947 Partition — personal testimonies, photographs, and artefacts from 14 million people who were displaced. An intensely moving and important museum.",
+        "type": "Heritage/Museum",
+        "how_to_reach": "Town Hall Chowk, 1.5 km from Golden Temple"
+      },
+      {
+        "name": "Tarn Taran Sahib Gurdwara",
+        "description": "The second most important Sikh gurdwara after the Golden Temple — 25 km from Amritsar. The sarovar (holy pool) here is larger than the Golden Temple's. Almost no international tourists visit.",
+        "type": "Spiritual",
+        "how_to_reach": "Bus or cab from Amritsar (40 min)"
+      }
+    ]
+  },
+  {
+    "destination_id": "kerala-backwaters",
+    "gems": [
+      {
+        "name": "Pathiramanal Bird Island",
+        "description": "A tiny uninhabited island in Vembanad Lake accessible only by boat — winter home to 50,000+ migratory birds including rare painted storks, darters, and herons. Canoe tours circle the island.",
+        "type": "Wildlife/Nature",
+        "how_to_reach": "Private boat from Kumarakom (20 min) or Alleppey (45 min)"
+      },
+      {
+        "name": "Kuttanad — Below Sea Level Fields",
+        "description": "The world's lowest agricultural region (2.2 m below sea level) — rice paddies protected by bunds from the backwaters. A canoe through the narrow irrigation channels of Kuttanad shows a way of life unchanged for centuries.",
+        "type": "Culture/Nature",
+        "how_to_reach": "Ask houseboat operator to route through Kuttanad; or small boat from Alleppey"
+      },
+      {
+        "name": "Marari Beach (Mararikulam)",
+        "description": "12 km from Alleppey — a pristine, undeveloped beach of a fishing village where toddy palms lean over the sand and fishermen mend nets at dawn. The antithesis of commercialised Kerala beaches.",
+        "type": "Beach/Village",
+        "how_to_reach": "Bus or cab from Alleppey (20 min)"
+      }
+    ]
+  }
+]

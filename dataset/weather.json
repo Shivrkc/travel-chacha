@@ -1,0 +1,2262 @@
+[
+  {
+    "destination_id": "goa",
+    "monthly_weather": [
+      {
+        "month": "January",
+        "avg_high_c": 32,
+        "avg_low_c": 19,
+        "rainfall_mm": 0,
+        "humidity_pct": 65,
+        "condition": "Warm and sunny",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "February",
+        "avg_high_c": 33,
+        "avg_low_c": 20,
+        "rainfall_mm": 1,
+        "humidity_pct": 62,
+        "condition": "Warm and clear",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "March",
+        "avg_high_c": 34,
+        "avg_low_c": 23,
+        "rainfall_mm": 3,
+        "humidity_pct": 70,
+        "condition": "Hot, some haze",
+        "tourist_rating": "Good"
+      },
+      {
+        "month": "April",
+        "avg_high_c": 35,
+        "avg_low_c": 25,
+        "rainfall_mm": 10,
+        "humidity_pct": 73,
+        "condition": "Hot and humid",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "May",
+        "avg_high_c": 33,
+        "avg_low_c": 26,
+        "rainfall_mm": 60,
+        "humidity_pct": 80,
+        "condition": "Pre-monsoon showers",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "June",
+        "avg_high_c": 30,
+        "avg_low_c": 24,
+        "rainfall_mm": 580,
+        "humidity_pct": 92,
+        "condition": "Heavy monsoon rain",
+        "tourist_rating": "Poor"
+      },
+      {
+        "month": "July",
+        "avg_high_c": 29,
+        "avg_low_c": 24,
+        "rainfall_mm": 700,
+        "humidity_pct": 94,
+        "condition": "Very heavy rain",
+        "tourist_rating": "Poor"
+      },
+      {
+        "month": "August",
+        "avg_high_c": 29,
+        "avg_low_c": 24,
+        "rainfall_mm": 310,
+        "humidity_pct": 91,
+        "condition": "Heavy rain",
+        "tourist_rating": "Poor"
+      },
+      {
+        "month": "September",
+        "avg_high_c": 30,
+        "avg_low_c": 24,
+        "rainfall_mm": 260,
+        "humidity_pct": 88,
+        "condition": "Reducing rain",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "October",
+        "avg_high_c": 32,
+        "avg_low_c": 22,
+        "rainfall_mm": 60,
+        "humidity_pct": 75,
+        "condition": "Pleasant and sunny",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "November",
+        "avg_high_c": 32,
+        "avg_low_c": 21,
+        "rainfall_mm": 8,
+        "humidity_pct": 65,
+        "condition": "Sunny and warm",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "December",
+        "avg_high_c": 32,
+        "avg_low_c": 19,
+        "rainfall_mm": 1,
+        "humidity_pct": 60,
+        "condition": "Perfect beach weather",
+        "tourist_rating": "Excellent"
+      }
+    ]
+  },
+  {
+    "destination_id": "manali",
+    "monthly_weather": [
+      {
+        "month": "January",
+        "avg_high_c": -2,
+        "avg_low_c": -13,
+        "rainfall_mm": 30,
+        "humidity_pct": 75,
+        "condition": "Heavy snow, roads may close",
+        "tourist_rating": "Poor"
+      },
+      {
+        "month": "February",
+        "avg_high_c": 2,
+        "avg_low_c": -10,
+        "rainfall_mm": 40,
+        "humidity_pct": 70,
+        "condition": "Snow and cold",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "March",
+        "avg_high_c": 10,
+        "avg_low_c": -2,
+        "rainfall_mm": 30,
+        "humidity_pct": 60,
+        "condition": "Snow melting, pleasant days",
+        "tourist_rating": "Good"
+      },
+      {
+        "month": "April",
+        "avg_high_c": 15,
+        "avg_low_c": 3,
+        "rainfall_mm": 20,
+        "humidity_pct": 55,
+        "condition": "Mild and pleasant",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "May",
+        "avg_high_c": 20,
+        "avg_low_c": 7,
+        "rainfall_mm": 30,
+        "humidity_pct": 50,
+        "condition": "Warm and clear",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "June",
+        "avg_high_c": 22,
+        "avg_low_c": 10,
+        "rainfall_mm": 50,
+        "humidity_pct": 60,
+        "condition": "Pleasant, some rain",
+        "tourist_rating": "Good"
+      },
+      {
+        "month": "July",
+        "avg_high_c": 18,
+        "avg_low_c": 10,
+        "rainfall_mm": 130,
+        "humidity_pct": 80,
+        "condition": "Rainy, risk of landslides",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "August",
+        "avg_high_c": 18,
+        "avg_low_c": 10,
+        "rainfall_mm": 100,
+        "humidity_pct": 78,
+        "condition": "Rainy and humid",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "September",
+        "avg_high_c": 15,
+        "avg_low_c": 7,
+        "rainfall_mm": 60,
+        "humidity_pct": 65,
+        "condition": "Clearing skies",
+        "tourist_rating": "Good"
+      },
+      {
+        "month": "October",
+        "avg_high_c": 10,
+        "avg_low_c": 1,
+        "rainfall_mm": 15,
+        "humidity_pct": 55,
+        "condition": "Cool and clear",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "November",
+        "avg_high_c": 4,
+        "avg_low_c": -4,
+        "rainfall_mm": 20,
+        "humidity_pct": 65,
+        "condition": "Cold, first snows",
+        "tourist_rating": "Good"
+      },
+      {
+        "month": "December",
+        "avg_high_c": -1,
+        "avg_low_c": -10,
+        "rainfall_mm": 30,
+        "humidity_pct": 72,
+        "condition": "Cold and snowy",
+        "tourist_rating": "Good"
+      }
+    ]
+  },
+  {
+    "destination_id": "jaipur",
+    "monthly_weather": [
+      {
+        "month": "January",
+        "avg_high_c": 22,
+        "avg_low_c": 8,
+        "rainfall_mm": 10,
+        "humidity_pct": 50,
+        "condition": "Cool and sunny",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "February",
+        "avg_high_c": 26,
+        "avg_low_c": 11,
+        "rainfall_mm": 6,
+        "humidity_pct": 40,
+        "condition": "Warm and pleasant",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "March",
+        "avg_high_c": 32,
+        "avg_low_c": 16,
+        "rainfall_mm": 4,
+        "humidity_pct": 30,
+        "condition": "Warm and dry",
+        "tourist_rating": "Good"
+      },
+      {
+        "month": "April",
+        "avg_high_c": 38,
+        "avg_low_c": 22,
+        "rainfall_mm": 3,
+        "humidity_pct": 22,
+        "condition": "Hot and dry",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "May",
+        "avg_high_c": 42,
+        "avg_low_c": 27,
+        "rainfall_mm": 10,
+        "humidity_pct": 25,
+        "condition": "Very hot",
+        "tourist_rating": "Poor"
+      },
+      {
+        "month": "June",
+        "avg_high_c": 40,
+        "avg_low_c": 28,
+        "rainfall_mm": 18,
+        "humidity_pct": 40,
+        "condition": "Hot, pre-monsoon",
+        "tourist_rating": "Poor"
+      },
+      {
+        "month": "July",
+        "avg_high_c": 34,
+        "avg_low_c": 25,
+        "rainfall_mm": 90,
+        "humidity_pct": 70,
+        "condition": "Monsoon rains",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "August",
+        "avg_high_c": 32,
+        "avg_low_c": 24,
+        "rainfall_mm": 90,
+        "humidity_pct": 75,
+        "condition": "Heavy rain",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "September",
+        "avg_high_c": 33,
+        "avg_low_c": 23,
+        "rainfall_mm": 30,
+        "humidity_pct": 60,
+        "condition": "Clearing, humid",
+        "tourist_rating": "Good"
+      },
+      {
+        "month": "October",
+        "avg_high_c": 34,
+        "avg_low_c": 18,
+        "rainfall_mm": 5,
+        "humidity_pct": 35,
+        "condition": "Clear and pleasant",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "November",
+        "avg_high_c": 28,
+        "avg_low_c": 12,
+        "rainfall_mm": 4,
+        "humidity_pct": 38,
+        "condition": "Cool and sunny",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "December",
+        "avg_high_c": 23,
+        "avg_low_c": 8,
+        "rainfall_mm": 6,
+        "humidity_pct": 45,
+        "condition": "Cool winter days",
+        "tourist_rating": "Excellent"
+      }
+    ]
+  },
+  {
+    "destination_id": "varanasi",
+    "monthly_weather": [
+      {
+        "month": "January",
+        "avg_high_c": 22,
+        "avg_low_c": 8,
+        "rainfall_mm": 20,
+        "humidity_pct": 60,
+        "condition": "Cool and foggy mornings",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "February",
+        "avg_high_c": 26,
+        "avg_low_c": 11,
+        "rainfall_mm": 10,
+        "humidity_pct": 50,
+        "condition": "Warm and clear",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "March",
+        "avg_high_c": 33,
+        "avg_low_c": 16,
+        "rainfall_mm": 8,
+        "humidity_pct": 35,
+        "condition": "Warm and pleasant",
+        "tourist_rating": "Good"
+      },
+      {
+        "month": "April",
+        "avg_high_c": 39,
+        "avg_low_c": 22,
+        "rainfall_mm": 5,
+        "humidity_pct": 25,
+        "condition": "Hot and dry",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "May",
+        "avg_high_c": 42,
+        "avg_low_c": 27,
+        "rainfall_mm": 10,
+        "humidity_pct": 28,
+        "condition": "Very hot",
+        "tourist_rating": "Poor"
+      },
+      {
+        "month": "June",
+        "avg_high_c": 39,
+        "avg_low_c": 28,
+        "rainfall_mm": 50,
+        "humidity_pct": 55,
+        "condition": "Hot and muggy",
+        "tourist_rating": "Poor"
+      },
+      {
+        "month": "July",
+        "avg_high_c": 33,
+        "avg_low_c": 26,
+        "rainfall_mm": 250,
+        "humidity_pct": 85,
+        "condition": "Heavy monsoon rain",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "August",
+        "avg_high_c": 32,
+        "avg_low_c": 25,
+        "rainfall_mm": 250,
+        "humidity_pct": 87,
+        "condition": "Heavy rain",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "September",
+        "avg_high_c": 33,
+        "avg_low_c": 24,
+        "rainfall_mm": 130,
+        "humidity_pct": 75,
+        "condition": "Rain reducing",
+        "tourist_rating": "Good"
+      },
+      {
+        "month": "October",
+        "avg_high_c": 33,
+        "avg_low_c": 18,
+        "rainfall_mm": 25,
+        "humidity_pct": 50,
+        "condition": "Clear and comfortable",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "November",
+        "avg_high_c": 28,
+        "avg_low_c": 12,
+        "rainfall_mm": 8,
+        "humidity_pct": 50,
+        "condition": "Cool and sunny",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "December",
+        "avg_high_c": 23,
+        "avg_low_c": 8,
+        "rainfall_mm": 10,
+        "humidity_pct": 58,
+        "condition": "Cold mornings, sunny days",
+        "tourist_rating": "Excellent"
+      }
+    ]
+  },
+  {
+    "destination_id": "udaipur",
+    "monthly_weather": [
+      {
+        "month": "January",
+        "avg_high_c": 25,
+        "avg_low_c": 10,
+        "rainfall_mm": 8,
+        "humidity_pct": 45,
+        "condition": "Cool and pleasant",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "February",
+        "avg_high_c": 28,
+        "avg_low_c": 13,
+        "rainfall_mm": 5,
+        "humidity_pct": 40,
+        "condition": "Warm and clear",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "March",
+        "avg_high_c": 34,
+        "avg_low_c": 18,
+        "rainfall_mm": 3,
+        "humidity_pct": 30,
+        "condition": "Warm and dry",
+        "tourist_rating": "Good"
+      },
+      {
+        "month": "April",
+        "avg_high_c": 39,
+        "avg_low_c": 23,
+        "rainfall_mm": 2,
+        "humidity_pct": 22,
+        "condition": "Hot and dry",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "May",
+        "avg_high_c": 42,
+        "avg_low_c": 28,
+        "rainfall_mm": 6,
+        "humidity_pct": 25,
+        "condition": "Very hot",
+        "tourist_rating": "Poor"
+      },
+      {
+        "month": "June",
+        "avg_high_c": 39,
+        "avg_low_c": 27,
+        "rainfall_mm": 30,
+        "humidity_pct": 45,
+        "condition": "Hot with early showers",
+        "tourist_rating": "Poor"
+      },
+      {
+        "month": "July",
+        "avg_high_c": 32,
+        "avg_low_c": 24,
+        "rainfall_mm": 110,
+        "humidity_pct": 70,
+        "condition": "Monsoon rains",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "August",
+        "avg_high_c": 30,
+        "avg_low_c": 23,
+        "rainfall_mm": 140,
+        "humidity_pct": 78,
+        "condition": "Heavy rain, lakes full",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "September",
+        "avg_high_c": 32,
+        "avg_low_c": 22,
+        "rainfall_mm": 50,
+        "humidity_pct": 62,
+        "condition": "Reducing rain",
+        "tourist_rating": "Good"
+      },
+      {
+        "month": "October",
+        "avg_high_c": 34,
+        "avg_low_c": 17,
+        "rainfall_mm": 8,
+        "humidity_pct": 38,
+        "condition": "Clear and pleasant",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "November",
+        "avg_high_c": 29,
+        "avg_low_c": 13,
+        "rainfall_mm": 5,
+        "humidity_pct": 40,
+        "condition": "Cool and sunny",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "December",
+        "avg_high_c": 25,
+        "avg_low_c": 9,
+        "rainfall_mm": 4,
+        "humidity_pct": 45,
+        "condition": "Cool winter days",
+        "tourist_rating": "Excellent"
+      }
+    ]
+  },
+  {
+    "destination_id": "leh-ladakh",
+    "monthly_weather": [
+      {
+        "month": "January",
+        "avg_high_c": -3,
+        "avg_low_c": -15,
+        "rainfall_mm": 5,
+        "humidity_pct": 35,
+        "condition": "Extreme cold, flights only",
+        "tourist_rating": "Poor"
+      },
+      {
+        "month": "February",
+        "avg_high_c": 2,
+        "avg_low_c": -12,
+        "rainfall_mm": 5,
+        "humidity_pct": 30,
+        "condition": "Very cold and clear",
+        "tourist_rating": "Poor"
+      },
+      {
+        "month": "March",
+        "avg_high_c": 8,
+        "avg_low_c": -7,
+        "rainfall_mm": 8,
+        "humidity_pct": 28,
+        "condition": "Cold, roads opening",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "April",
+        "avg_high_c": 14,
+        "avg_low_c": -2,
+        "rainfall_mm": 5,
+        "humidity_pct": 25,
+        "condition": "Warming up, dry",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "May",
+        "avg_high_c": 18,
+        "avg_low_c": 4,
+        "rainfall_mm": 5,
+        "humidity_pct": 22,
+        "condition": "Pleasant and clear",
+        "tourist_rating": "Good"
+      },
+      {
+        "month": "June",
+        "avg_high_c": 25,
+        "avg_low_c": 10,
+        "rainfall_mm": 3,
+        "humidity_pct": 20,
+        "condition": "Peak summer, clear skies",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "July",
+        "avg_high_c": 27,
+        "avg_low_c": 13,
+        "rainfall_mm": 10,
+        "humidity_pct": 22,
+        "condition": "Warm and mostly clear",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "August",
+        "avg_high_c": 26,
+        "avg_low_c": 12,
+        "rainfall_mm": 15,
+        "humidity_pct": 25,
+        "condition": "Warm, some clouds",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "September",
+        "avg_high_c": 20,
+        "avg_low_c": 6,
+        "rainfall_mm": 8,
+        "humidity_pct": 22,
+        "condition": "Cooler, clear",
+        "tourist_rating": "Good"
+      },
+      {
+        "month": "October",
+        "avg_high_c": 13,
+        "avg_low_c": -2,
+        "rainfall_mm": 3,
+        "humidity_pct": 20,
+        "condition": "Cold, roads closing",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "November",
+        "avg_high_c": 4,
+        "avg_low_c": -10,
+        "rainfall_mm": 3,
+        "humidity_pct": 28,
+        "condition": "Very cold, limited access",
+        "tourist_rating": "Poor"
+      },
+      {
+        "month": "December",
+        "avg_high_c": -2,
+        "avg_low_c": -14,
+        "rainfall_mm": 4,
+        "humidity_pct": 32,
+        "condition": "Extreme cold",
+        "tourist_rating": "Poor"
+      }
+    ]
+  },
+  {
+    "destination_id": "delhi",
+    "monthly_weather": [
+      {
+        "month": "January",
+        "avg_high_c": 20,
+        "avg_low_c": 7,
+        "rainfall_mm": 20,
+        "humidity_pct": 68,
+        "condition": "Cool and foggy",
+        "tourist_rating": "Good"
+      },
+      {
+        "month": "February",
+        "avg_high_c": 24,
+        "avg_low_c": 9,
+        "rainfall_mm": 15,
+        "humidity_pct": 55,
+        "condition": "Warm and pleasant",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "March",
+        "avg_high_c": 30,
+        "avg_low_c": 14,
+        "rainfall_mm": 10,
+        "humidity_pct": 42,
+        "condition": "Warm and clear",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "April",
+        "avg_high_c": 37,
+        "avg_low_c": 20,
+        "rainfall_mm": 5,
+        "humidity_pct": 28,
+        "condition": "Hot and dry",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "May",
+        "avg_high_c": 41,
+        "avg_low_c": 25,
+        "rainfall_mm": 10,
+        "humidity_pct": 25,
+        "condition": "Very hot",
+        "tourist_rating": "Poor"
+      },
+      {
+        "month": "June",
+        "avg_high_c": 41,
+        "avg_low_c": 27,
+        "rainfall_mm": 45,
+        "humidity_pct": 40,
+        "condition": "Scorching heat",
+        "tourist_rating": "Poor"
+      },
+      {
+        "month": "July",
+        "avg_high_c": 35,
+        "avg_low_c": 26,
+        "rainfall_mm": 200,
+        "humidity_pct": 80,
+        "condition": "Monsoon rains",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "August",
+        "avg_high_c": 34,
+        "avg_low_c": 25,
+        "rainfall_mm": 220,
+        "humidity_pct": 82,
+        "condition": "Heavy rain",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "September",
+        "avg_high_c": 34,
+        "avg_low_c": 24,
+        "rainfall_mm": 100,
+        "humidity_pct": 68,
+        "condition": "Clearing, humid",
+        "tourist_rating": "Good"
+      },
+      {
+        "month": "October",
+        "avg_high_c": 33,
+        "avg_low_c": 17,
+        "rainfall_mm": 10,
+        "humidity_pct": 42,
+        "condition": "Clear and pleasant",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "November",
+        "avg_high_c": 27,
+        "avg_low_c": 11,
+        "rainfall_mm": 5,
+        "humidity_pct": 48,
+        "condition": "Cool and clear",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "December",
+        "avg_high_c": 22,
+        "avg_low_c": 7,
+        "rainfall_mm": 10,
+        "humidity_pct": 60,
+        "condition": "Cool, some fog",
+        "tourist_rating": "Good"
+      }
+    ]
+  },
+  {
+    "destination_id": "rishikesh",
+    "monthly_weather": [
+      {
+        "month": "January",
+        "avg_high_c": 20,
+        "avg_low_c": 7,
+        "rainfall_mm": 30,
+        "humidity_pct": 65,
+        "condition": "Cool and clear",
+        "tourist_rating": "Good"
+      },
+      {
+        "month": "February",
+        "avg_high_c": 23,
+        "avg_low_c": 9,
+        "rainfall_mm": 25,
+        "humidity_pct": 55,
+        "condition": "Pleasant and warm",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "March",
+        "avg_high_c": 30,
+        "avg_low_c": 14,
+        "rainfall_mm": 15,
+        "humidity_pct": 45,
+        "condition": "Warm and sunny",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "April",
+        "avg_high_c": 36,
+        "avg_low_c": 19,
+        "rainfall_mm": 8,
+        "humidity_pct": 35,
+        "condition": "Hot days",
+        "tourist_rating": "Good"
+      },
+      {
+        "month": "May",
+        "avg_high_c": 38,
+        "avg_low_c": 22,
+        "rainfall_mm": 20,
+        "humidity_pct": 38,
+        "condition": "Hot",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "June",
+        "avg_high_c": 35,
+        "avg_low_c": 23,
+        "rainfall_mm": 100,
+        "humidity_pct": 70,
+        "condition": "Pre-monsoon rains",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "July",
+        "avg_high_c": 30,
+        "avg_low_c": 22,
+        "rainfall_mm": 350,
+        "humidity_pct": 88,
+        "condition": "Heavy monsoon — rafting closed",
+        "tourist_rating": "Poor"
+      },
+      {
+        "month": "August",
+        "avg_high_c": 30,
+        "avg_low_c": 22,
+        "rainfall_mm": 400,
+        "humidity_pct": 90,
+        "condition": "Very heavy rain",
+        "tourist_rating": "Poor"
+      },
+      {
+        "month": "September",
+        "avg_high_c": 30,
+        "avg_low_c": 20,
+        "rainfall_mm": 200,
+        "humidity_pct": 78,
+        "condition": "Rain reducing",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "October",
+        "avg_high_c": 28,
+        "avg_low_c": 14,
+        "rainfall_mm": 30,
+        "humidity_pct": 52,
+        "condition": "Clear and pleasant",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "November",
+        "avg_high_c": 23,
+        "avg_low_c": 10,
+        "rainfall_mm": 15,
+        "humidity_pct": 55,
+        "condition": "Cool and sunny",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "December",
+        "avg_high_c": 20,
+        "avg_low_c": 7,
+        "rainfall_mm": 20,
+        "humidity_pct": 62,
+        "condition": "Cool and clear",
+        "tourist_rating": "Good"
+      }
+    ]
+  },
+  {
+    "destination_id": "munnar",
+    "monthly_weather": [
+      {
+        "month": "January",
+        "avg_high_c": 18,
+        "avg_low_c": 8,
+        "rainfall_mm": 20,
+        "humidity_pct": 60,
+        "condition": "Cool and clear — peak season",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "February",
+        "avg_high_c": 20,
+        "avg_low_c": 10,
+        "rainfall_mm": 15,
+        "humidity_pct": 55,
+        "condition": "Warm and clear",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "March",
+        "avg_high_c": 22,
+        "avg_low_c": 12,
+        "rainfall_mm": 20,
+        "humidity_pct": 50,
+        "condition": "Warm and sunny",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "April",
+        "avg_high_c": 23,
+        "avg_low_c": 14,
+        "rainfall_mm": 50,
+        "humidity_pct": 60,
+        "condition": "Warmer with some showers",
+        "tourist_rating": "Good"
+      },
+      {
+        "month": "May",
+        "avg_high_c": 22,
+        "avg_low_c": 15,
+        "rainfall_mm": 100,
+        "humidity_pct": 75,
+        "condition": "Pre-monsoon showers",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "June",
+        "avg_high_c": 20,
+        "avg_low_c": 15,
+        "rainfall_mm": 350,
+        "humidity_pct": 92,
+        "condition": "Heavy monsoon",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "July",
+        "avg_high_c": 18,
+        "avg_low_c": 14,
+        "rainfall_mm": 480,
+        "humidity_pct": 95,
+        "condition": "Very heavy rain — misty, lush",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "August",
+        "avg_high_c": 18,
+        "avg_low_c": 14,
+        "rainfall_mm": 420,
+        "humidity_pct": 94,
+        "condition": "Heavy rain — green scenery",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "September",
+        "avg_high_c": 19,
+        "avg_low_c": 14,
+        "rainfall_mm": 200,
+        "humidity_pct": 88,
+        "condition": "Rain reducing",
+        "tourist_rating": "Good"
+      },
+      {
+        "month": "October",
+        "avg_high_c": 20,
+        "avg_low_c": 12,
+        "rainfall_mm": 80,
+        "humidity_pct": 72,
+        "condition": "Post-monsoon clarity",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "November",
+        "avg_high_c": 19,
+        "avg_low_c": 10,
+        "rainfall_mm": 30,
+        "humidity_pct": 62,
+        "condition": "Clear and cool",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "December",
+        "avg_high_c": 18,
+        "avg_low_c": 8,
+        "rainfall_mm": 20,
+        "humidity_pct": 58,
+        "condition": "Cool and sunny",
+        "tourist_rating": "Excellent"
+      }
+    ]
+  },
+  {
+    "destination_id": "agra",
+    "monthly_weather": [
+      {
+        "month": "January",
+        "avg_high_c": 22,
+        "avg_low_c": 6,
+        "rainfall_mm": 15,
+        "humidity_pct": 60,
+        "condition": "Cool and foggy mornings",
+        "tourist_rating": "Good"
+      },
+      {
+        "month": "February",
+        "avg_high_c": 26,
+        "avg_low_c": 9,
+        "rainfall_mm": 10,
+        "humidity_pct": 50,
+        "condition": "Warm and pleasant",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "March",
+        "avg_high_c": 33,
+        "avg_low_c": 15,
+        "rainfall_mm": 6,
+        "humidity_pct": 35,
+        "condition": "Warm and clear",
+        "tourist_rating": "Good"
+      },
+      {
+        "month": "April",
+        "avg_high_c": 40,
+        "avg_low_c": 22,
+        "rainfall_mm": 4,
+        "humidity_pct": 22,
+        "condition": "Hot and dry",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "May",
+        "avg_high_c": 44,
+        "avg_low_c": 27,
+        "rainfall_mm": 8,
+        "humidity_pct": 20,
+        "condition": "Extreme heat",
+        "tourist_rating": "Poor"
+      },
+      {
+        "month": "June",
+        "avg_high_c": 43,
+        "avg_low_c": 28,
+        "rainfall_mm": 30,
+        "humidity_pct": 35,
+        "condition": "Very hot, some clouds",
+        "tourist_rating": "Poor"
+      },
+      {
+        "month": "July",
+        "avg_high_c": 36,
+        "avg_low_c": 26,
+        "rainfall_mm": 200,
+        "humidity_pct": 80,
+        "condition": "Monsoon rains",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "August",
+        "avg_high_c": 34,
+        "avg_low_c": 25,
+        "rainfall_mm": 220,
+        "humidity_pct": 83,
+        "condition": "Heavy rain",
+        "tourist_rating": "Average"
+      },
+      {
+        "month": "September",
+        "avg_high_c": 35,
+        "avg_low_c": 24,
+        "rainfall_mm": 90,
+        "humidity_pct": 68,
+        "condition": "Clearing, humid",
+        "tourist_rating": "Good"
+      },
+      {
+        "month": "October",
+        "avg_high_c": 34,
+        "avg_low_c": 17,
+        "rainfall_mm": 8,
+        "humidity_pct": 40,
+        "condition": "Clear and comfortable",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "November",
+        "avg_high_c": 28,
+        "avg_low_c": 11,
+        "rainfall_mm": 5,
+        "humidity_pct": 45,
+        "condition": "Cool and sunny",
+        "tourist_rating": "Excellent"
+      },
+      {
+        "month": "December",
+        "avg_high_c": 23,
+        "avg_low_c": 6,
+        "rainfall_mm": 8,
+        "humidity_pct": 58,
+        "condition": "Cool, some fog — Taj at its most mysterious",
+        "tourist_rating": "Good"
+      }
+    ]
+  },
+  {
+    "destination_id": "darjeeling",
+    "monthly_weather": [
+      {
+        "month": "January",
+        "avg_temp_c": 5,
+        "min_temp_c": 2,
+        "max_temp_c": 9,
+        "rainfall_mm": 18,
+        "humidity_pct": 72,
+        "condition": "Cold, clear, occasional frost. Best Kangchenjunga views."
+      },
+      {
+        "month": "February",
+        "avg_temp_c": 7,
+        "min_temp_c": 3,
+        "max_temp_c": 12,
+        "rainfall_mm": 28,
+        "humidity_pct": 70,
+        "condition": "Cold but pleasant, rhododendrons beginning to bloom."
+      },
+      {
+        "month": "March",
+        "avg_temp_c": 11,
+        "min_temp_c": 6,
+        "max_temp_c": 16,
+        "rainfall_mm": 42,
+        "humidity_pct": 68,
+        "condition": "First flush tea season begins. Rhododendrons in bloom. Excellent."
+      },
+      {
+        "month": "April",
+        "avg_temp_c": 14,
+        "min_temp_c": 9,
+        "max_temp_c": 19,
+        "rainfall_mm": 72,
+        "humidity_pct": 66,
+        "condition": "Peak spring. Cherry blossoms, rhododendrons, first flush harvest. Best month."
+      },
+      {
+        "month": "May",
+        "avg_temp_c": 16,
+        "min_temp_c": 12,
+        "max_temp_c": 20,
+        "rainfall_mm": 120,
+        "humidity_pct": 74,
+        "condition": "Pre-monsoon showers. Still pleasant; second flush tea begins."
+      },
+      {
+        "month": "June",
+        "avg_temp_c": 17,
+        "min_temp_c": 13,
+        "max_temp_c": 21,
+        "rainfall_mm": 380,
+        "humidity_pct": 88,
+        "condition": "Monsoon begins. Heavy rain, landslide risk, poor visibility."
+      },
+      {
+        "month": "July",
+        "avg_temp_c": 17,
+        "min_temp_c": 14,
+        "max_temp_c": 21,
+        "rainfall_mm": 620,
+        "humidity_pct": 92,
+        "condition": "Peak monsoon. Roads may close. Avoid if possible."
+      },
+      {
+        "month": "August",
+        "avg_temp_c": 17,
+        "min_temp_c": 13,
+        "max_temp_c": 21,
+        "rainfall_mm": 540,
+        "humidity_pct": 90,
+        "condition": "Heavy rain continues. Misty, lush green, fewer crowds."
+      },
+      {
+        "month": "September",
+        "avg_temp_c": 16,
+        "min_temp_c": 12,
+        "max_temp_c": 20,
+        "rainfall_mm": 290,
+        "humidity_pct": 84,
+        "condition": "Monsoon easing. Clearer skies emerging. Good for adventurous travellers."
+      },
+      {
+        "month": "October",
+        "avg_temp_c": 13,
+        "min_temp_c": 8,
+        "max_temp_c": 18,
+        "rainfall_mm": 68,
+        "humidity_pct": 72,
+        "condition": "Post-monsoon. Clear blue skies, excellent mountain views. One of the best months."
+      },
+      {
+        "month": "November",
+        "avg_temp_c": 9,
+        "min_temp_c": 5,
+        "max_temp_c": 14,
+        "rainfall_mm": 20,
+        "humidity_pct": 68,
+        "condition": "Cool and clear. Excellent Kangchenjunga visibility. Good trekking."
+      },
+      {
+        "month": "December",
+        "avg_temp_c": 6,
+        "min_temp_c": 2,
+        "max_temp_c": 10,
+        "rainfall_mm": 14,
+        "humidity_pct": 70,
+        "condition": "Cold. Clear and crisp. Snowfall possible above 2,500m. Peaceful, few tourists."
+      }
+    ]
+  },
+  {
+    "destination_id": "mysore",
+    "monthly_weather": [
+      {
+        "month": "January",
+        "avg_temp_c": 21,
+        "min_temp_c": 14,
+        "max_temp_c": 28,
+        "rainfall_mm": 4,
+        "humidity_pct": 55,
+        "condition": "Cool, pleasant, dry. Best month for sightseeing."
+      },
+      {
+        "month": "February",
+        "avg_temp_c": 24,
+        "min_temp_c": 15,
+        "max_temp_c": 32,
+        "rainfall_mm": 4,
+        "humidity_pct": 48,
+        "condition": "Warm days, cool nights. Excellent."
+      },
+      {
+        "month": "March",
+        "avg_temp_c": 27,
+        "min_temp_c": 18,
+        "max_temp_c": 35,
+        "rainfall_mm": 10,
+        "humidity_pct": 44,
+        "condition": "Getting warmer. Still manageable with early morning sightseeing."
+      },
+      {
+        "month": "April",
+        "avg_temp_c": 30,
+        "min_temp_c": 21,
+        "max_temp_c": 37,
+        "rainfall_mm": 28,
+        "humidity_pct": 46,
+        "condition": "Hot. Avoid midday outdoor activities."
+      },
+      {
+        "month": "May",
+        "avg_temp_c": 30,
+        "min_temp_c": 21,
+        "max_temp_c": 37,
+        "rainfall_mm": 62,
+        "humidity_pct": 54,
+        "condition": "Hot with pre-monsoon thunderstorms. Manageable."
+      },
+      {
+        "month": "June",
+        "avg_temp_c": 26,
+        "min_temp_c": 20,
+        "max_temp_c": 32,
+        "rainfall_mm": 64,
+        "humidity_pct": 72,
+        "condition": "Monsoon begins. Moderate rain. Lush and green."
+      },
+      {
+        "month": "July",
+        "avg_temp_c": 24,
+        "min_temp_c": 19,
+        "max_temp_c": 29,
+        "rainfall_mm": 72,
+        "humidity_pct": 80,
+        "condition": "Moderate rain. Comfortable temperatures. Good for off-season visit."
+      },
+      {
+        "month": "August",
+        "avg_temp_c": 24,
+        "min_temp_c": 19,
+        "max_temp_c": 29,
+        "rainfall_mm": 68,
+        "humidity_pct": 80,
+        "condition": "Monsoon. Green landscape. Some outdoor attractions limited."
+      },
+      {
+        "month": "September",
+        "avg_temp_c": 24,
+        "min_temp_c": 19,
+        "max_temp_c": 29,
+        "rainfall_mm": 90,
+        "humidity_pct": 78,
+        "condition": "Heavy rains in September. Not ideal."
+      },
+      {
+        "month": "October",
+        "avg_temp_c": 24,
+        "min_temp_c": 18,
+        "max_temp_c": 30,
+        "rainfall_mm": 88,
+        "humidity_pct": 72,
+        "condition": "DASARA month — the most spectacular time to visit despite some rain."
+      },
+      {
+        "month": "November",
+        "avg_temp_c": 22,
+        "min_temp_c": 16,
+        "max_temp_c": 28,
+        "rainfall_mm": 30,
+        "humidity_pct": 60,
+        "condition": "Post-monsoon. Cooling rapidly. Very pleasant."
+      },
+      {
+        "month": "December",
+        "avg_temp_c": 21,
+        "min_temp_c": 14,
+        "max_temp_c": 27,
+        "rainfall_mm": 8,
+        "humidity_pct": 56,
+        "condition": "Cool and dry. Ideal sightseeing weather. Peak tourist season."
+      }
+    ]
+  },
+  {
+    "destination_id": "coorg",
+    "monthly_weather": [
+      {
+        "month": "January",
+        "avg_temp_c": 18,
+        "min_temp_c": 11,
+        "max_temp_c": 24,
+        "rainfall_mm": 18,
+        "humidity_pct": 70,
+        "condition": "Cool, dry, misty mornings. Best month — coffee in bloom."
+      },
+      {
+        "month": "February",
+        "avg_temp_c": 20,
+        "min_temp_c": 12,
+        "max_temp_c": 26,
+        "rainfall_mm": 20,
+        "humidity_pct": 64,
+        "condition": "Pleasant. Blossom showers begin (pre-monsoon). Coffee flowering."
+      },
+      {
+        "month": "March",
+        "avg_temp_c": 22,
+        "min_temp_c": 14,
+        "max_temp_c": 28,
+        "rainfall_mm": 50,
+        "humidity_pct": 66,
+        "condition": "Warm, occasional showers. Coffee harvest ends. Good weather."
+      },
+      {
+        "month": "April",
+        "avg_temp_c": 23,
+        "min_temp_c": 16,
+        "max_temp_c": 29,
+        "rainfall_mm": 90,
+        "humidity_pct": 72,
+        "condition": "Pre-monsoon showers. Still pleasant but getting wetter."
+      },
+      {
+        "month": "May",
+        "avg_temp_c": 23,
+        "min_temp_c": 17,
+        "max_temp_c": 28,
+        "rainfall_mm": 200,
+        "humidity_pct": 80,
+        "condition": "Monsoon imminent. Heavy showers begin. Green explosion."
+      },
+      {
+        "month": "June",
+        "avg_temp_c": 21,
+        "min_temp_c": 16,
+        "max_temp_c": 26,
+        "rainfall_mm": 680,
+        "humidity_pct": 90,
+        "condition": "Intense monsoon. 3,000mm annual rain peaks here. Waterfalls spectacular but roads risky."
+      },
+      {
+        "month": "July",
+        "avg_temp_c": 20,
+        "min_temp_c": 15,
+        "max_temp_c": 25,
+        "rainfall_mm": 720,
+        "humidity_pct": 92,
+        "condition": "Peak monsoon. Some roads closed. Extremely lush. For adventurous only."
+      },
+      {
+        "month": "August",
+        "avg_temp_c": 20,
+        "min_temp_c": 15,
+        "max_temp_c": 25,
+        "rainfall_mm": 600,
+        "humidity_pct": 92,
+        "condition": "Monsoon continues. Waterfalls at peak. Misty and green."
+      },
+      {
+        "month": "September",
+        "avg_temp_c": 21,
+        "min_temp_c": 15,
+        "max_temp_c": 26,
+        "rainfall_mm": 320,
+        "humidity_pct": 86,
+        "condition": "Rain easing. Landscape lush. Coffee cherry turning red."
+      },
+      {
+        "month": "October",
+        "avg_temp_c": 21,
+        "min_temp_c": 14,
+        "max_temp_c": 27,
+        "rainfall_mm": 200,
+        "humidity_pct": 80,
+        "condition": "Post-monsoon transition. Beautiful green landscape. Coffee harvest begins."
+      },
+      {
+        "month": "November",
+        "avg_temp_c": 19,
+        "min_temp_c": 13,
+        "max_temp_c": 25,
+        "rainfall_mm": 60,
+        "humidity_pct": 74,
+        "condition": "Cool and dry. Peak coffee harvest. Best month with fewest tourists."
+      },
+      {
+        "month": "December",
+        "avg_temp_c": 18,
+        "min_temp_c": 11,
+        "max_temp_c": 24,
+        "rainfall_mm": 22,
+        "humidity_pct": 70,
+        "condition": "Cold mornings, sunny days. Coffee processing in full swing. Excellent."
+      }
+    ]
+  },
+  {
+    "destination_id": "hampi",
+    "monthly_weather": [
+      {
+        "month": "January",
+        "avg_temp_c": 23,
+        "min_temp_c": 15,
+        "max_temp_c": 31,
+        "rainfall_mm": 4,
+        "humidity_pct": 52,
+        "condition": "Cool and dry. Best month for exploring ruins all day."
+      },
+      {
+        "month": "February",
+        "avg_temp_c": 26,
+        "min_temp_c": 17,
+        "max_temp_c": 34,
+        "rainfall_mm": 4,
+        "humidity_pct": 44,
+        "condition": "Warm days. Still very pleasant for sightseeing."
+      },
+      {
+        "month": "March",
+        "avg_temp_c": 29,
+        "min_temp_c": 20,
+        "max_temp_c": 37,
+        "rainfall_mm": 6,
+        "humidity_pct": 38,
+        "condition": "Getting hot. Sightsee early morning and evening."
+      },
+      {
+        "month": "April",
+        "avg_temp_c": 32,
+        "min_temp_c": 24,
+        "max_temp_c": 40,
+        "rainfall_mm": 14,
+        "humidity_pct": 36,
+        "condition": "Very hot. Avoid midday. Stay hydrated. Fewer crowds."
+      },
+      {
+        "month": "May",
+        "avg_temp_c": 33,
+        "min_temp_c": 25,
+        "max_temp_c": 41,
+        "rainfall_mm": 30,
+        "humidity_pct": 38,
+        "condition": "Extreme heat. Not recommended unless hardened traveller."
+      },
+      {
+        "month": "June",
+        "avg_temp_c": 28,
+        "min_temp_c": 22,
+        "max_temp_c": 34,
+        "rainfall_mm": 80,
+        "humidity_pct": 64,
+        "condition": "Monsoon arrives. Cooler. Tungabhadra rises. Ruins atmospheric."
+      },
+      {
+        "month": "July",
+        "avg_temp_c": 26,
+        "min_temp_c": 21,
+        "max_temp_c": 31,
+        "rainfall_mm": 120,
+        "humidity_pct": 72,
+        "condition": "Moderate rain. River full. Coracle crossings suspended at times."
+      },
+      {
+        "month": "August",
+        "avg_temp_c": 26,
+        "min_temp_c": 21,
+        "max_temp_c": 31,
+        "rainfall_mm": 110,
+        "humidity_pct": 74,
+        "condition": "Rain and green. Some access paths muddy. Quieter."
+      },
+      {
+        "month": "September",
+        "avg_temp_c": 27,
+        "min_temp_c": 21,
+        "max_temp_c": 32,
+        "rainfall_mm": 90,
+        "humidity_pct": 68,
+        "condition": "Monsoon retreating. Good for quieter exploration."
+      },
+      {
+        "month": "October",
+        "avg_temp_c": 27,
+        "min_temp_c": 20,
+        "max_temp_c": 33,
+        "rainfall_mm": 60,
+        "humidity_pct": 58,
+        "condition": "Post-monsoon. Cooling nicely. Good to visit."
+      },
+      {
+        "month": "November",
+        "avg_temp_c": 25,
+        "min_temp_c": 18,
+        "max_temp_c": 31,
+        "rainfall_mm": 20,
+        "humidity_pct": 52,
+        "condition": "Excellent. Cool, dry, clear skies. Peak season begins."
+      },
+      {
+        "month": "December",
+        "avg_temp_c": 23,
+        "min_temp_c": 16,
+        "max_temp_c": 30,
+        "rainfall_mm": 6,
+        "humidity_pct": 50,
+        "condition": "Best month. Cool mornings, sunny afternoons, perfect for all-day ruins exploring."
+      }
+    ]
+  },
+  {
+    "destination_id": "spiti",
+    "monthly_weather": [
+      {
+        "month": "January",
+        "avg_temp_c": -14,
+        "min_temp_c": -25,
+        "max_temp_c": -4,
+        "rainfall_mm": 20,
+        "humidity_pct": 30,
+        "condition": "Extreme cold. Roads closed. Village life in hibernation. Snow leopard tracking possible for experts."
+      },
+      {
+        "month": "February",
+        "avg_temp_c": -12,
+        "min_temp_c": -22,
+        "max_temp_c": -2,
+        "rainfall_mm": 20,
+        "humidity_pct": 28,
+        "condition": "Still very cold. Roads remain closed. Accessible only by helicopter or snow road from Kaza."
+      },
+      {
+        "month": "March",
+        "avg_temp_c": -4,
+        "min_temp_c": -14,
+        "max_temp_c": 6,
+        "rainfall_mm": 18,
+        "humidity_pct": 28,
+        "condition": "Beginning to warm slightly. Roads still closed from Manali. Shimla route may open late March."
+      },
+      {
+        "month": "April",
+        "avg_temp_c": 4,
+        "min_temp_c": -6,
+        "max_temp_c": 14,
+        "rainfall_mm": 14,
+        "humidity_pct": 26,
+        "condition": "Kinnaur route (Shimla) opens. Snow on peaks. Very few tourists. Magical quiet."
+      },
+      {
+        "month": "May",
+        "avg_temp_c": 10,
+        "min_temp_c": 0,
+        "max_temp_c": 20,
+        "rainfall_mm": 10,
+        "humidity_pct": 24,
+        "condition": "Kunzum Pass may open late May. Flowers blooming. Excellent for early season visitors."
+      },
+      {
+        "month": "June",
+        "avg_temp_c": 15,
+        "min_temp_c": 5,
+        "max_temp_c": 25,
+        "rainfall_mm": 12,
+        "humidity_pct": 22,
+        "condition": "Kunzum Pass fully open. Both routes accessible. Ideal weather begins. Less crowded."
+      },
+      {
+        "month": "July",
+        "avg_temp_c": 17,
+        "min_temp_c": 8,
+        "max_temp_c": 26,
+        "rainfall_mm": 20,
+        "humidity_pct": 28,
+        "condition": "Peak season. Warm days, cold nights (5°C). Best conditions. Busiest month."
+      },
+      {
+        "month": "August",
+        "avg_temp_c": 17,
+        "min_temp_c": 7,
+        "max_temp_c": 25,
+        "rainfall_mm": 22,
+        "humidity_pct": 30,
+        "condition": "Excellent. Long sunny days. All passes open. Flowers still in bloom."
+      },
+      {
+        "month": "September",
+        "avg_temp_c": 12,
+        "min_temp_c": 2,
+        "max_temp_c": 22,
+        "rainfall_mm": 14,
+        "humidity_pct": 26,
+        "condition": "Cooling fast. Clear blue skies. Excellent photography. Fewer tourists."
+      },
+      {
+        "month": "October",
+        "avg_temp_c": 4,
+        "min_temp_c": -6,
+        "max_temp_c": 14,
+        "rainfall_mm": 8,
+        "humidity_pct": 24,
+        "condition": "Kunzum closes. Kinnaur route still open. Very cold nights. Last chance before snowbound."
+      },
+      {
+        "month": "November",
+        "avg_temp_c": -6,
+        "min_temp_c": -15,
+        "max_temp_c": 4,
+        "rainfall_mm": 16,
+        "humidity_pct": 26,
+        "condition": "Roads closing. Heavy snow expected. Only for winter expeditions."
+      },
+      {
+        "month": "December",
+        "avg_temp_c": -13,
+        "min_temp_c": -24,
+        "max_temp_c": -3,
+        "rainfall_mm": 22,
+        "humidity_pct": 28,
+        "condition": "Snowbound. Roads completely closed. Kaza village isolated. -20°C nights."
+      }
+    ]
+  },
+  {
+    "destination_id": "andaman",
+    "monthly_weather": [
+      {
+        "month": "January",
+        "avg_temp_c": 26,
+        "min_temp_c": 22,
+        "max_temp_c": 30,
+        "rainfall_mm": 30,
+        "humidity_pct": 76,
+        "condition": "Best month. Clear seas, excellent visibility for diving, calm waters."
+      },
+      {
+        "month": "February",
+        "avg_temp_c": 27,
+        "min_temp_c": 23,
+        "max_temp_c": 31,
+        "rainfall_mm": 18,
+        "humidity_pct": 72,
+        "condition": "Excellent. Little rain, calm seas, superb snorkelling conditions."
+      },
+      {
+        "month": "March",
+        "avg_temp_c": 28,
+        "min_temp_c": 24,
+        "max_temp_c": 32,
+        "rainfall_mm": 20,
+        "humidity_pct": 72,
+        "condition": "Very good. Getting warmer. Still calm seas."
+      },
+      {
+        "month": "April",
+        "avg_temp_c": 29,
+        "min_temp_c": 25,
+        "max_temp_c": 33,
+        "rainfall_mm": 40,
+        "humidity_pct": 76,
+        "condition": "Hot and humid. Pre-monsoon showers. Sea still manageable."
+      },
+      {
+        "month": "May",
+        "avg_temp_c": 29,
+        "min_temp_c": 26,
+        "max_temp_c": 33,
+        "rainfall_mm": 180,
+        "humidity_pct": 84,
+        "condition": "Monsoon begins. Rough seas. Some ferries suspended. Not recommended."
+      },
+      {
+        "month": "June",
+        "avg_temp_c": 28,
+        "min_temp_c": 25,
+        "max_temp_c": 31,
+        "rainfall_mm": 360,
+        "humidity_pct": 88,
+        "condition": "Heavy monsoon. Inter-island ferries often cancelled. Not ideal."
+      },
+      {
+        "month": "July",
+        "avg_temp_c": 27,
+        "min_temp_c": 25,
+        "max_temp_c": 30,
+        "rainfall_mm": 400,
+        "humidity_pct": 90,
+        "condition": "Peak monsoon. Very rough seas. Avoid."
+      },
+      {
+        "month": "August",
+        "avg_temp_c": 27,
+        "min_temp_c": 25,
+        "max_temp_c": 30,
+        "rainfall_mm": 360,
+        "humidity_pct": 88,
+        "condition": "Heavy rain. Most water activities suspended."
+      },
+      {
+        "month": "September",
+        "avg_temp_c": 27,
+        "min_temp_c": 25,
+        "max_temp_c": 30,
+        "rainfall_mm": 260,
+        "humidity_pct": 86,
+        "condition": "Monsoon easing. Some operators reopening. Budget travellers can find deals."
+      },
+      {
+        "month": "October",
+        "avg_temp_c": 27,
+        "min_temp_c": 24,
+        "max_temp_c": 31,
+        "rainfall_mm": 180,
+        "humidity_pct": 82,
+        "condition": "North-east monsoon. Moderate rain. Seas calming. Good for off-season."
+      },
+      {
+        "month": "November",
+        "avg_temp_c": 27,
+        "min_temp_c": 23,
+        "max_temp_c": 31,
+        "rainfall_mm": 80,
+        "humidity_pct": 78,
+        "condition": "Transitioning to dry season. Good conditions returning. Hotels filling up."
+      },
+      {
+        "month": "December",
+        "avg_temp_c": 26,
+        "min_temp_c": 22,
+        "max_temp_c": 30,
+        "rainfall_mm": 40,
+        "humidity_pct": 76,
+        "condition": "Peak season begins. Calm seas, clear water, perfect beach weather. Book ahead."
+      }
+    ]
+  },
+  {
+    "destination_id": "ooty",
+    "monthly_weather": [
+      {
+        "month": "January",
+        "avg_temp_c": 10,
+        "min_temp_c": 5,
+        "max_temp_c": 17,
+        "rainfall_mm": 16,
+        "humidity_pct": 68,
+        "condition": "Cold, foggy mornings. Fires in the evening. Very pleasant if you like cold."
+      },
+      {
+        "month": "February",
+        "avg_temp_c": 12,
+        "min_temp_c": 6,
+        "max_temp_c": 19,
+        "rainfall_mm": 14,
+        "humidity_pct": 62,
+        "condition": "Warming slightly. Clear days. Good for trekking and sightseeing."
+      },
+      {
+        "month": "March",
+        "avg_temp_c": 15,
+        "min_temp_c": 8,
+        "max_temp_c": 22,
+        "rainfall_mm": 24,
+        "humidity_pct": 60,
+        "condition": "Pleasant spring weather. Rhododendrons blooming. Excellent."
+      },
+      {
+        "month": "April",
+        "avg_temp_c": 17,
+        "min_temp_c": 10,
+        "max_temp_c": 24,
+        "rainfall_mm": 40,
+        "humidity_pct": 64,
+        "condition": "Best month. Flower Show at Botanical Gardens. Warm and beautiful."
+      },
+      {
+        "month": "May",
+        "avg_temp_c": 18,
+        "min_temp_c": 12,
+        "max_temp_c": 24,
+        "rainfall_mm": 70,
+        "humidity_pct": 70,
+        "condition": "School holiday rush. Very crowded. Warm, occasional showers."
+      },
+      {
+        "month": "June",
+        "avg_temp_c": 16,
+        "min_temp_c": 12,
+        "max_temp_c": 21,
+        "rainfall_mm": 120,
+        "humidity_pct": 82,
+        "condition": "Monsoon begins. Lush green. Fewer tourists. Good for off-season budget visit."
+      },
+      {
+        "month": "July",
+        "avg_temp_c": 15,
+        "min_temp_c": 11,
+        "max_temp_c": 20,
+        "rainfall_mm": 140,
+        "humidity_pct": 86,
+        "condition": "Heavy rain. Misty and atmospheric. Toy Train may run late."
+      },
+      {
+        "month": "August",
+        "avg_temp_c": 15,
+        "min_temp_c": 11,
+        "max_temp_c": 20,
+        "rainfall_mm": 130,
+        "humidity_pct": 86,
+        "condition": "Continuous rain. Very lush. Only for monsoon lovers."
+      },
+      {
+        "month": "September",
+        "avg_temp_c": 15,
+        "min_temp_c": 11,
+        "max_temp_c": 20,
+        "rainfall_mm": 100,
+        "humidity_pct": 82,
+        "condition": "Rain easing. Still green. Good off-season value."
+      },
+      {
+        "month": "October",
+        "avg_temp_c": 15,
+        "min_temp_c": 10,
+        "max_temp_c": 21,
+        "rainfall_mm": 80,
+        "humidity_pct": 76,
+        "condition": "North-east monsoon brings some rain. Cooling. Decent month."
+      },
+      {
+        "month": "November",
+        "avg_temp_c": 12,
+        "min_temp_c": 8,
+        "max_temp_c": 18,
+        "rainfall_mm": 50,
+        "humidity_pct": 70,
+        "condition": "Cool and clear. Excellent trekking and sightseeing."
+      },
+      {
+        "month": "December",
+        "avg_temp_c": 10,
+        "min_temp_c": 6,
+        "max_temp_c": 16,
+        "rainfall_mm": 20,
+        "humidity_pct": 68,
+        "condition": "Cold nights (5°C). Clear days. Festive season — very popular. Book ahead."
+      }
+    ]
+  },
+  {
+    "destination_id": "rann-of-kutch",
+    "monthly_weather": [
+      {
+        "month": "January",
+        "avg_temp_c": 18,
+        "min_temp_c": 8,
+        "max_temp_c": 28,
+        "rainfall_mm": 2,
+        "humidity_pct": 42,
+        "condition": "Best month. Cold nights on the Rann, warm days. Full moon night experience is magical."
+      },
+      {
+        "month": "February",
+        "avg_temp_c": 22,
+        "min_temp_c": 11,
+        "max_temp_c": 32,
+        "rainfall_mm": 2,
+        "humidity_pct": 36,
+        "condition": "Warm and dry. Rann Utsav ends mid-February. Still excellent."
+      },
+      {
+        "month": "March",
+        "avg_temp_c": 28,
+        "min_temp_c": 16,
+        "max_temp_c": 38,
+        "rainfall_mm": 2,
+        "humidity_pct": 28,
+        "condition": "Getting hot. Rann Utsav ends. Not recommended."
+      },
+      {
+        "month": "April",
+        "avg_temp_c": 33,
+        "min_temp_c": 21,
+        "max_temp_c": 42,
+        "rainfall_mm": 2,
+        "humidity_pct": 24,
+        "condition": "Very hot. Avoid."
+      },
+      {
+        "month": "May",
+        "avg_temp_c": 36,
+        "min_temp_c": 24,
+        "max_temp_c": 46,
+        "rainfall_mm": 4,
+        "humidity_pct": 22,
+        "condition": "Extreme heat (46°C+). Absolutely avoid."
+      },
+      {
+        "month": "June",
+        "avg_temp_c": 34,
+        "min_temp_c": 26,
+        "max_temp_c": 42,
+        "rainfall_mm": 40,
+        "humidity_pct": 52,
+        "condition": "Monsoon arriving. Rann begins to flood. Access closing."
+      },
+      {
+        "month": "July",
+        "avg_temp_c": 31,
+        "min_temp_c": 26,
+        "max_temp_c": 36,
+        "rainfall_mm": 80,
+        "humidity_pct": 70,
+        "condition": "Rann flooded. Inaccessible. Flamingoes breeding at Flamingo City."
+      },
+      {
+        "month": "August",
+        "avg_temp_c": 30,
+        "min_temp_c": 25,
+        "max_temp_c": 35,
+        "rainfall_mm": 70,
+        "humidity_pct": 72,
+        "condition": "Flooded. No tourist access to the Rann."
+      },
+      {
+        "month": "September",
+        "avg_temp_c": 30,
+        "min_temp_c": 24,
+        "max_temp_c": 36,
+        "rainfall_mm": 30,
+        "humidity_pct": 62,
+        "condition": "Rann beginning to dry. Craft village visits possible. Not yet open for Rann."
+      },
+      {
+        "month": "October",
+        "avg_temp_c": 28,
+        "min_temp_c": 18,
+        "max_temp_c": 36,
+        "rainfall_mm": 6,
+        "humidity_pct": 44,
+        "condition": "Rann drying. Flamingoes arriving. Rann Utsav begins late October/November."
+      },
+      {
+        "month": "November",
+        "avg_temp_c": 22,
+        "min_temp_c": 12,
+        "max_temp_c": 32,
+        "rainfall_mm": 2,
+        "humidity_pct": 36,
+        "condition": "Rann Utsav in full swing. Perfect weather. First full moon experience."
+      },
+      {
+        "month": "December",
+        "avg_temp_c": 18,
+        "min_temp_c": 8,
+        "max_temp_c": 28,
+        "rainfall_mm": 2,
+        "humidity_pct": 38,
+        "condition": "Best month. Cold desert nights, warm days. Full moon on white Rann — unforgettable."
+      }
+    ]
+  },
+  {
+    "destination_id": "amritsar",
+    "monthly_weather": [
+      {
+        "month": "January",
+        "avg_temp_c": 8,
+        "min_temp_c": 3,
+        "max_temp_c": 14,
+        "rainfall_mm": 38,
+        "humidity_pct": 76,
+        "condition": "Cold and foggy. Dense fog may delay flights/trains. Golden Temple glows hauntingly in winter mist."
+      },
+      {
+        "month": "February",
+        "avg_temp_c": 11,
+        "min_temp_c": 5,
+        "max_temp_c": 18,
+        "rainfall_mm": 32,
+        "humidity_pct": 68,
+        "condition": "Still cold. Fog clearing by mid-month. Pleasant afternoons."
+      },
+      {
+        "month": "March",
+        "avg_temp_c": 17,
+        "min_temp_c": 10,
+        "max_temp_c": 24,
+        "rainfall_mm": 24,
+        "humidity_pct": 58,
+        "condition": "Warming up. Mustard fields golden across Punjab. Excellent month."
+      },
+      {
+        "month": "April",
+        "avg_temp_c": 24,
+        "min_temp_c": 15,
+        "max_temp_c": 33,
+        "rainfall_mm": 14,
+        "humidity_pct": 44,
+        "condition": "Warm and pleasant. Baisakhi harvest festival (April 13) — spectacular at Golden Temple."
+      },
+      {
+        "month": "May",
+        "avg_temp_c": 30,
+        "min_temp_c": 20,
+        "max_temp_c": 40,
+        "rainfall_mm": 18,
+        "humidity_pct": 36,
+        "condition": "Hot. Sightsee only early morning and evening. Loo winds begin."
+      },
+      {
+        "month": "June",
+        "avg_temp_c": 34,
+        "min_temp_c": 24,
+        "max_temp_c": 42,
+        "rainfall_mm": 26,
+        "humidity_pct": 40,
+        "condition": "Very hot (42°C). Monsoon arriving late June. Avoid if heat-sensitive."
+      },
+      {
+        "month": "July",
+        "avg_temp_c": 32,
+        "min_temp_c": 26,
+        "max_temp_c": 38,
+        "rainfall_mm": 120,
+        "humidity_pct": 66,
+        "condition": "Monsoon. Hot and humid. Heavy thunderstorms. Not ideal."
+      },
+      {
+        "month": "August",
+        "avg_temp_c": 31,
+        "min_temp_c": 25,
+        "max_temp_c": 37,
+        "rainfall_mm": 130,
+        "humidity_pct": 70,
+        "condition": "Independence Day (Aug 15) — special Golden Temple celebrations. Hot and humid."
+      },
+      {
+        "month": "September",
+        "avg_temp_c": 29,
+        "min_temp_c": 22,
+        "max_temp_c": 35,
+        "rainfall_mm": 60,
+        "humidity_pct": 62,
+        "condition": "Monsoon retreating. Cooling slightly. Manageable."
+      },
+      {
+        "month": "October",
+        "avg_temp_c": 23,
+        "min_temp_c": 14,
+        "max_temp_c": 32,
+        "rainfall_mm": 16,
+        "humidity_pct": 50,
+        "condition": "Excellent. Cool and clear. Diwali celebrations at Golden Temple are spectacular."
+      },
+      {
+        "month": "November",
+        "avg_temp_c": 16,
+        "min_temp_c": 8,
+        "max_temp_c": 24,
+        "rainfall_mm": 6,
+        "humidity_pct": 54,
+        "condition": "Pleasant cool weather. Guru Nanak Jayanti celebrations in November — peak Golden Temple experience."
+      },
+      {
+        "month": "December",
+        "avg_temp_c": 9,
+        "min_temp_c": 4,
+        "max_temp_c": 15,
+        "rainfall_mm": 20,
+        "humidity_pct": 70,
+        "condition": "Cold. Fog in mornings. Winter sarson da saag season. Fewer tourists."
+      }
+    ]
+  },
+  {
+    "destination_id": "kerala-backwaters",
+    "monthly_weather": [
+      {
+        "month": "January",
+        "avg_temp_c": 28,
+        "min_temp_c": 22,
+        "max_temp_c": 33,
+        "rainfall_mm": 14,
+        "humidity_pct": 72,
+        "condition": "Best month. Low humidity, calm backwaters, excellent houseboat weather."
+      },
+      {
+        "month": "February",
+        "avg_temp_c": 29,
+        "min_temp_c": 23,
+        "max_temp_c": 33,
+        "rainfall_mm": 12,
+        "humidity_pct": 68,
+        "condition": "Excellent. Dry, pleasant, water lilies blooming on canals."
+      },
+      {
+        "month": "March",
+        "avg_temp_c": 30,
+        "min_temp_c": 25,
+        "max_temp_c": 34,
+        "rainfall_mm": 22,
+        "humidity_pct": 72,
+        "condition": "Hot and humid. Pre-monsoon. Still manageable with A/C houseboat."
+      },
+      {
+        "month": "April",
+        "avg_temp_c": 31,
+        "min_temp_c": 26,
+        "max_temp_c": 34,
+        "rainfall_mm": 50,
+        "humidity_pct": 78,
+        "condition": "Vishu (Kerala New Year) festival. Hot. Pre-monsoon showers."
+      },
+      {
+        "month": "May",
+        "avg_temp_c": 30,
+        "min_temp_c": 26,
+        "max_temp_c": 33,
+        "rainfall_mm": 120,
+        "humidity_pct": 84,
+        "condition": "Monsoon beginning. Backwaters full and dramatic. Off-season deals."
+      },
+      {
+        "month": "June",
+        "avg_temp_c": 28,
+        "min_temp_c": 24,
+        "max_temp_c": 31,
+        "rainfall_mm": 360,
+        "humidity_pct": 88,
+        "condition": "Heavy monsoon. Backwaters overflow. Atmospheric but some houseboat routes limited."
+      },
+      {
+        "month": "July",
+        "avg_temp_c": 27,
+        "min_temp_c": 24,
+        "max_temp_c": 30,
+        "rainfall_mm": 440,
+        "humidity_pct": 90,
+        "condition": "Peak monsoon. Lush green canals. Houseboats available but rough on open water."
+      },
+      {
+        "month": "August",
+        "avg_temp_c": 27,
+        "min_temp_c": 24,
+        "max_temp_c": 30,
+        "rainfall_mm": 380,
+        "humidity_pct": 90,
+        "condition": "Onam festival (Aug/Sep) — Kerala's biggest celebration. Nehru Trophy Boat Race (2nd Sat Aug)."
+      },
+      {
+        "month": "September",
+        "avg_temp_c": 27,
+        "min_temp_c": 24,
+        "max_temp_c": 31,
+        "rainfall_mm": 240,
+        "humidity_pct": 86,
+        "condition": "Onam season. Rain easing. Backwaters still full and beautiful."
+      },
+      {
+        "month": "October",
+        "avg_temp_c": 28,
+        "min_temp_c": 24,
+        "max_temp_c": 32,
+        "rainfall_mm": 190,
+        "humidity_pct": 82,
+        "condition": "North-east monsoon. Moderate rain. Good for off-season houseboat at discount."
+      },
+      {
+        "month": "November",
+        "avg_temp_c": 28,
+        "min_temp_c": 23,
+        "max_temp_c": 32,
+        "rainfall_mm": 80,
+        "humidity_pct": 76,
+        "condition": "Transitioning to dry season. Good conditions. Tourist season resuming."
+      },
+      {
+        "month": "December",
+        "avg_temp_c": 28,
+        "min_temp_c": 22,
+        "max_temp_c": 32,
+        "rainfall_mm": 24,
+        "humidity_pct": 72,
+        "condition": "Peak season begins. Pleasant, low humidity, calm canals. Book houseboats early."
+      }
+    ]
+  }
+]

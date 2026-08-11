@@ -1,0 +1,882 @@
+[
+  {
+    "destination_id": "goa",
+    "faqs": [
+      {
+        "q": "When is the best time to visit Goa?",
+        "a": "November to February is ideal — warm, sunny, and dry (26–30°C). December and January are peak season with perfect beach weather. Avoid the monsoon (June–September) as beaches close and currents are dangerous."
+      },
+      {
+        "q": "How many days are enough for Goa?",
+        "a": "4–5 days covers North Goa beaches and Old Goa heritage for most travellers. 7 days allows you to explore South Goa's quieter beaches and do activities like spice plantation tours and Dudhsagar Falls."
+      },
+      {
+        "q": "Is Goa safe for solo female travellers?",
+        "a": "Goa is relatively safe compared to many Indian destinations, but standard precautions apply: avoid isolated beaches after dark, stick to main tourist areas at night, and use prepaid taxis or Ola/Uber."
+      },
+      {
+        "q": "What is the best way to get around Goa?",
+        "a": "Renting a scooter (Rs 300–400/day) is the most popular option and gives you complete flexibility. Taxis (Ola/Uber) are reliable but expensive. Local buses are cheap but slow."
+      },
+      {
+        "q": "Do I need a permit to visit Goa?",
+        "a": "No. Goa is an Indian state accessible to all Indian and foreign tourists. Foreign nationals must carry their passport and valid visa."
+      },
+      {
+        "q": "What is the currency and are cards accepted in Goa?",
+        "a": "Indian Rupee (INR). Cards are widely accepted at hotels, restaurants, and large shops. Beach shacks and local markets are cash-only. ATMs are available in Calangute, Panaji, and Margao."
+      },
+      {
+        "q": "Is alcohol available in Goa?",
+        "a": "Yes. Goa has one of India's most liberal alcohol policies. Beer, wine, and spirits are available at restaurants, bars, beach shacks, and bottle shops. Feni (local cashew spirit) is a must-try."
+      },
+      {
+        "q": "What are the must-try Goan dishes?",
+        "a": "Fish curry rice, prawn balchão, chicken cafreal, pork vindaloo, and bebinca (layered coconut dessert). Don't leave without trying fresh seafood at a South Goa beach shack."
+      },
+      {
+        "q": "Is Goa vegetarian-friendly?",
+        "a": "Somewhat. Goan cuisine is heavily seafood and meat-based. However, North Indian vegetarian options are widely available. Most restaurants have a vegetarian menu."
+      },
+      {
+        "q": "What are the best beaches for families?",
+        "a": "Colva and Calangute (North Goa) for facilities and calm water. Palolem (South Goa) is the most beautiful and safest for swimming. Avoid Anjuna and Vagator for young children due to currents."
+      },
+      {
+        "q": "What water sports are available in Goa?",
+        "a": "Parasailing, jet skiing, banana boat rides (Rs 200–700), kayaking, scuba diving at Grand Island, snorkelling, windsurfing, and kitesurfing (Morjim). Most available October–May."
+      },
+      {
+        "q": "How much does a Goa trip cost per day?",
+        "a": "Budget: Rs 1,500–2,000/day (hostel, local food, cheap transport). Mid-range: Rs 4,000–6,000/day. Luxury: Rs 15,000+/day at 5-star beach resorts. Costs rise 30–50% in December-January peak."
+      },
+      {
+        "q": "Are there dress code requirements in Goa?",
+        "a": "Beachwear is fine on the beach. Cover up (shoulders and knees) when visiting churches, temples, and the Old Goa UNESCO sites. Bikinis in town centres can attract unwanted attention."
+      },
+      {
+        "q": "Is it safe to drink water in Goa?",
+        "a": "Drink only bottled or filtered water. Most hotels provide filtered water. Avoid ice from unknown sources at street stalls."
+      },
+      {
+        "q": "What are the best day trips from Goa?",
+        "a": "Dudhsagar Falls (110 km, jeep safari), Hampi (350 km, historical), Gokarna beach (150 km, quieter beaches), and Dandeli (160 km, wildlife and water sports)."
+      },
+      {
+        "q": "How do I get from Mumbai to Goa?",
+        "a": "By air: 1.5 hrs (Rs 2,500–9,000). By train: Konkan Railway 8–9 hrs (Rs 400–2,800 depending on class) — the scenic train route is highly recommended. By bus: 10 hrs overnight Volvo (Rs 600–1,800)."
+      },
+      {
+        "q": "Is Goa expensive?",
+        "a": "Goa is mid-range to expensive by Indian standards. South Goa is generally more expensive than North Goa. December-January (Christmas/New Year) prices are 2–5x normal rates for hotels."
+      },
+      {
+        "q": "What is the local language of Goa?",
+        "a": "Konkani is the official state language. Marathi and Portuguese are also spoken. English and Hindi are widely understood in tourist areas."
+      },
+      {
+        "q": "Can I swim in the sea during monsoon?",
+        "a": "No. Beach swimming is prohibited during monsoon (June–September) due to dangerous currents and high surf. Red flags indicate no-swimming conditions."
+      },
+      {
+        "q": "What is Feni and where can I buy it?",
+        "a": "Feni is Goa's unique spirit — cashew feni (from cashew apple) is more prestigious, coconut feni is milder. Buy at licensed Goa government shops or the Feni Experience Centre in Betim. Cashew feni has a GI tag."
+      }
+    ]
+  },
+  {
+    "destination_id": "manali",
+    "faqs": [
+      {
+        "q": "When is the best time to visit Manali?",
+        "a": "March–June for summer trekking and pleasant weather (10–20°C). December–February for snow and skiing at Solang Valley. Avoid July–September when monsoon brings heavy rain and landslide risk on Rohtang road."
+      },
+      {
+        "q": "How do I get to Manali from Delhi?",
+        "a": "Overnight Volvo bus from ISBT Kashmere Gate (12 hrs, Rs 800–1,800) is most popular. By air: fly to Kullu (Bhuntar) Airport (1.5 hrs) then 50 km taxi. Train to Chandigarh + bus is another option."
+      },
+      {
+        "q": "Is a Rohtang Pass permit required?",
+        "a": "Yes. All vehicles require an environmental permit (Rs 550 online booking at himachalpr.gov.in). Diesel vehicles are banned. Book the permit 1–3 days in advance as daily quotas are limited."
+      },
+      {
+        "q": "How many days are needed for Manali?",
+        "a": "3–4 days covers Hadimba Temple, Solang Valley, Rohtang Pass, Old Manali, and Vashisht. 5–7 days allows for the Spiti Valley extension or longer trekking in the surrounding valleys."
+      },
+      {
+        "q": "Is altitude sickness a problem in Manali?",
+        "a": "Manali town (2,050 m) rarely causes altitude sickness. However, Rohtang Pass (3,978 m) and Spiti Valley (3,800+ m) can cause headaches and breathlessness. Acclimatise for 1 day before going to Rohtang."
+      },
+      {
+        "q": "What are the best activities in winter Manali?",
+        "a": "Skiing and snowboarding at Solang Valley (December–March), snowmobile rides, snow trekking, and visiting the snow-covered Hadimba Temple. Most adventure activities pause in winter."
+      },
+      {
+        "q": "What should I pack for Manali?",
+        "a": "Even in summer: a windcheater/waterproof jacket (Rohtang is cold), warm mid-layer, trekking boots, sunscreen SPF 50+, sunglasses, and warm hat. In winter: full thermal gear, snow boots, heavy jacket."
+      },
+      {
+        "q": "Is Manali safe?",
+        "a": "Very safe. Manali is one of India's safest hill stations. Standard precautions apply on mountain roads — avalanche risks exist on Rohtang in winter. Always check road status before driving to passes."
+      },
+      {
+        "q": "Can I hire a bike in Manali for Leh?",
+        "a": "Yes. Royal Enfield and other bikes can be hired at Rs 1,200–2,500/day with fuel. Ensure the bike is in good condition and carry a valid driving licence. The Manali-Leh highway requires advance mechanical knowledge — many recommend doing it with a guided group."
+      },
+      {
+        "q": "What is the temperature in Manali in winter?",
+        "a": "December–February: 0 to -10°C in Manali town, -15 to -25°C at Rohtang Pass. The valley is cold but scenic with snow. Roads to Rohtang close in winter but Solang Valley remains accessible."
+      },
+      {
+        "q": "Is internet available in Manali?",
+        "a": "4G is available in Manali town (Jio, Airtel). Signal becomes very weak or absent above Rohtang Pass. Download offline maps and important information before heading to high altitude. BSNL works marginally better at altitude."
+      },
+      {
+        "q": "How much does a Manali trip cost?",
+        "a": "Budget: Rs 1,500–2,500/day. Mid-range: Rs 4,000–6,000/day. Luxury: Rs 12,000+/day. Rohtang permit (Rs 550), taxi costs, and activity fees are extra. Manali is affordable compared to other Indian hill stations."
+      },
+      {
+        "q": "What are the best things to do in Manali?",
+        "a": "Visit Hadimba Devi Temple, explore Old Manali's cafes, go to Rohtang Pass for snow, try river rafting on the Beas, paraglide at Solang Valley, and do a day trek to Vashisht Hot Springs."
+      },
+      {
+        "q": "Is Manali good for honeymooners?",
+        "a": "Yes — snow-capped peaks, cosy wooden cottages, river views, and intimate cafes make Manali very romantic. Luxury options include Manuallaya Resort, Span Resort, and Solang Valley Resort."
+      },
+      {
+        "q": "What food is available in Manali?",
+        "a": "Excellent variety — Tibetan momos and thukpa, Israeli and continental food in Old Manali cafes, North Indian dhabas, and fresh Beas River trout at Johnson's Cafe. Vegetarian and non-vegetarian options are abundant."
+      }
+    ]
+  },
+  {
+    "destination_id": "jaipur",
+    "faqs": [
+      {
+        "q": "What is Jaipur's Golden Triangle connection?",
+        "a": "Jaipur is one corner of India's most famous tourist circuit: Delhi–Agra–Jaipur. Each city is approximately 250–280 km apart, making a car-based loop of 5–7 days very popular with international tourists."
+      },
+      {
+        "q": "How many days do I need in Jaipur?",
+        "a": "2 days covers the major sights (Amber Fort, Hawa Mahal, City Palace, Jantar Mantar). 3 days adds time for Nahargarh Fort, shopping in Johari Bazaar, and a half-day at Chokhi Dhani."
+      },
+      {
+        "q": "Is Jaipur safe for tourists?",
+        "a": "Jaipur is relatively safe. Watch for gem scams — touts claiming 'special export deals' on gemstones are a common tourist scam. Use licensed gem dealers and government emporiums for jewellery purchases."
+      },
+      {
+        "q": "What is the Amber Fort entry fee?",
+        "a": "Indian nationals: Rs 100. Foreign nationals: Rs 500. The Sound and Light Show is separate (Rs 200). Book online at rajasthantourism.gov.in to save waiting time. Elephant rides are now largely discontinued at the fort."
+      },
+      {
+        "q": "What is Jaipur's Pink City nickname?",
+        "a": "Jaipur is called the Pink City because its buildings were painted terracotta pink in 1876 to welcome the Prince of Wales (later King Edward VII). Local law requires all buildings in the old city to maintain the pink colour."
+      },
+      {
+        "q": "What is the best way to get around Jaipur?",
+        "a": "Ola/Uber is the most reliable and fairly priced. Auto-rickshaws are available but negotiate the price firmly in advance. The Hop-on Hop-off bus (RSRTC) covers all major sights. Cycle rickshaws for short old-city distances."
+      },
+      {
+        "q": "Can I visit the City Palace and Hawa Mahal on the same day?",
+        "a": "Yes — they are 5 minutes apart. Morning: Amber Fort (11 km away, 1.5 hrs). Afternoon: City Palace, Jantar Mantar, and Hawa Mahal (all within walking distance). Evening: Nahargarh Fort for sunset."
+      },
+      {
+        "q": "What is Rajasthani thali and where is the best one?",
+        "a": "A thali is a comprehensive platter with multiple dishes — dal, sabzi, bread, rice, and sweets. Best in Jaipur: unlimited thali at Chokhi Dhani (Rs 900, includes village experience), Handi Restaurant (Rs 600), and Natraj Dining Hall (Rs 250)."
+      },
+      {
+        "q": "What are the best souvenirs to buy in Jaipur?",
+        "a": "Blue pottery, kundan jewellery, block-printed fabrics, Mojdi shoes, miniature paintings, and Rajasthani puppets. Buy from government emporiums (Rajasthali) for certified quality or directly from artisan workshops."
+      },
+      {
+        "q": "Is Jaipur's Diwali special?",
+        "a": "Jaipur's Diwali is spectacular — the Pink City is illuminated and City Palace holds special events. However, October is slightly hot (28–35°C) compared to November-February ideal visiting weather."
+      },
+      {
+        "q": "How far is Amber Fort from Jaipur?",
+        "a": "11 km from city centre — 30–40 minutes by car. Shared jeeps run from Ajmeri Gate (Rs 40–50). Private taxi from Jaipur costs Rs 300–400 return."
+      },
+      {
+        "q": "What is the Jaipur Literature Festival?",
+        "a": "The world's largest free literary festival, held annually in January at Diggi Palace — 400+ authors, international and Indian, speak over 5 days. The general entry is free. Special sessions require registration online."
+      },
+      {
+        "q": "Is a guide necessary at Amber Fort?",
+        "a": "Highly recommended. Licensed guides (Rs 500–800 for 2–3 hrs) explain the history of Sheesh Mahal, the fort's defensive architecture, and the Mughal-Rajput cultural fusion that makes it unique. Many untold stories are missed without one."
+      },
+      {
+        "q": "How do I get from Delhi to Jaipur?",
+        "a": "By train: Shatabdi Express — 5 hours (most recommended, departs Hazrat Nizamuddin at 6 AM). By bus: RSRTC Volvo 5–6 hours (Rs 300–800). By air: 55 min (often not worth it given airport time vs train time)."
+      },
+      {
+        "q": "What are the best experiences near Jaipur?",
+        "a": "Ranthambore National Park (180 km, tiger safari), Pushkar (145 km, camel fair in November), Abhaneri Stepwell (95 km), Samode Palace (45 km), and Sambhar Salt Lake (80 km)."
+      }
+    ]
+  },
+  {
+    "destination_id": "leh-ladakh",
+    "faqs": [
+      {
+        "q": "When is the best time to visit Leh Ladakh?",
+        "a": "June to September is ideal — roads are open, weather is mild (15–25°C in Leh), and all attractions including Pangong and Nubra are accessible. July–August is peak season. June and September are best for fewer crowds."
+      },
+      {
+        "q": "Is altitude sickness serious in Ladakh?",
+        "a": "Yes — Leh is at 3,500 m and altitude sickness is a real risk. Spend your first 2 days resting in Leh. Don't go to Pangong or Nubra before acclimatising. Symptoms: headache, nausea, breathlessness. Diamox (acetazolamide) is recommended — consult your doctor before travel."
+      },
+      {
+        "q": "Do I need permits for Ladakh?",
+        "a": "Indian nationals do NOT need Inner Line Permit for Pangong and Nubra Valley since 2021. Foreign nationals need Protected Area Permit (PAP) for Pangong Tso, Nubra Valley, Tso Moriri, and Hanle. Organised through travel agents in Leh."
+      },
+      {
+        "q": "Which mobile network works in Leh?",
+        "a": "Only BSNL postpaid works reliably outside Leh town. Private operators (Jio, Airtel) work in Leh city only — no signal at Pangong, Nubra, or passes. Buy a BSNL postpaid SIM in Leh if you need connectivity."
+      },
+      {
+        "q": "How do I get to Leh?",
+        "a": "By air is most common — daily flights from Delhi (1.5 hrs, Rs 4,000–18,000). Also from Srinagar and Jammu. By road: Manali-Leh Highway (480 km, 2 days, open June-October) or Srinagar-Leh (434 km, 1–2 days). No railway exists."
+      },
+      {
+        "q": "How many days should I spend in Ladakh?",
+        "a": "Minimum 7 days: 2 days acclimatising in Leh + monasteries, 1 day Pangong Tso (overnight recommended), 1–2 days Nubra Valley, 1 day local sightseeing. 10+ days for Zanskar Valley or Markha Trek addition."
+      },
+      {
+        "q": "What is the Pangong Tso lake famous for?",
+        "a": "Pangong Tso (4,350 m) is a 134 km high-altitude lake stretching from India to China — famous for its constantly changing colours from turquoise to deep blue. It gained massive Bollywood fame from the film '3 Idiots'. Camping on the lake shore overnight is a bucket-list experience."
+      },
+      {
+        "q": "Is Leh safe for solo travellers?",
+        "a": "Very safe — Ladakhis are exceptionally warm and welcoming. Solo trekkers should always inform their hotel of their route and expected return time. Mountain rescue services exist in Leh."
+      },
+      {
+        "q": "What food is available in Ladakh?",
+        "a": "Tibetan cuisine dominates — thukpa (noodle soup), momos (dumplings), thenthuk (flat noodle soup), and butter tea. Most restaurants also serve North Indian and continental food. Fresh vegetables can be limited in remote areas."
+      },
+      {
+        "q": "What should I know about Khardung La?",
+        "a": "Khardung La (5,359 m) is one of the world's highest motorable passes on the road to Nubra Valley. At this altitude, oxygen is 50% of sea-level — altitude sickness symptoms can appear quickly. Visit for 30–60 minutes maximum and return to lower altitude."
+      },
+      {
+        "q": "Is it cold in Ladakh in summer?",
+        "a": "Days are warm (15–25°C in Leh), but nights drop to 5–10°C even in July–August. At Pangong Lake (4,350 m), nights can approach 0°C even in summer. Always carry warm layers and a sleeping bag if camping."
+      },
+      {
+        "q": "Can I drink alcohol in Leh?",
+        "a": "Yes. Ladakh is not dry — local chhang (barley beer) and raksi (distilled spirit) are traditional Ladakhi beverages. Bottles are available in shops in Leh. Very limited alcohol in remote villages."
+      },
+      {
+        "q": "Are ATMs reliable in Leh?",
+        "a": "ATMs exist in Leh town but frequently run out of cash in peak season. There are no ATMs at Pangong, Nubra, or Zanskar. Carry sufficient cash (Rs 10,000–15,000 per person for 3–4 days beyond Leh) before leaving the city."
+      },
+      {
+        "q": "What is the cost of a trip to Ladakh?",
+        "a": "Budget: Rs 2,500–4,000/day. Mid-range: Rs 6,000–10,000/day. Luxury (glamping at Pangong): Rs 20,000+/day. Add airfare (Rs 8,000–36,000 return from Delhi) and permits. Overall minimum budget for 7 days: Rs 30,000–50,000/person."
+      },
+      {
+        "q": "Can I ride a motorcycle from Manali to Leh?",
+        "a": "Yes — the 480 km Manali-Leh Highway is one of the world's greatest motorcycle routes. Royal Enfield rentals in Manali: Rs 1,200–2,500/day. The route takes 2 days with stops at Sarchu or Keylong. Best done June–September. Carry warm gear, basic tools, and spare fuel."
+      }
+    ]
+  },
+  {
+    "destination_id": "delhi",
+    "faqs": [
+      {
+        "q": "Is Delhi safe to visit?",
+        "a": "Delhi is generally safe for tourists but requires standard precautions, especially for women: avoid poorly lit areas at night, use licensed taxis or Ola/Uber, and stay alert in crowded markets. The metro is safe and widely used."
+      },
+      {
+        "q": "What is the best time to visit Delhi?",
+        "a": "October to March — winter months with temperatures of 10–22°C are ideal. November is particularly pleasant. Avoid May–June (40–45°C extreme heat) and July–August (muggy monsoon). November–January has severe air pollution (AQI 300–500+)."
+      },
+      {
+        "q": "How many days are enough for Delhi?",
+        "a": "2–3 days covers the main sights — Old Delhi (Red Fort, Jama Masjid, Chandni Chowk), Humayun's Tomb, Qutub Minar, India Gate, and Lodhi Garden. 4–5 days allows for day trips to Agra (Taj Mahal)."
+      },
+      {
+        "q": "What is the Delhi Metro and how does it work?",
+        "a": "Delhi Metro is one of Asia's largest metro networks — 390 stations across 12 lines. Buy a token (single journey) or Metro Smart Card (reloadable, 10% discount). Lines connect all major tourist sights. Runs 5:30 AM–11:30 PM. Very affordable (Rs 10–60 per ride)."
+      },
+      {
+        "q": "What are Delhi's best street foods?",
+        "a": "Chole bhature (Bengali Market), stuffed parathas (Paranthe Wali Gali), nihari (Karim's, Jama Masjid), kebabs (Rajinder Da Dhaba), gol gappa everywhere. Delhi's food scene is extraordinary — both high-end and street food."
+      },
+      {
+        "q": "What is the air quality like in Delhi?",
+        "a": "Delhi has severe air pollution particularly November–January when AQI can exceed 400 (very unhealthy). Carry N95 or N99 masks for outdoor activities in this period. Check AQI apps (SAFAR, AirVisual) daily."
+      },
+      {
+        "q": "Which are Delhi's three UNESCO World Heritage Sites?",
+        "a": "Qutub Minar (1993), Humayun's Tomb (1993), and Red Fort (2007). All three can be visited in 2 days. The Taj Mahal is not in Delhi — it is in Agra, 200 km away."
+      },
+      {
+        "q": "How do I get from Delhi Airport to the city?",
+        "a": "Delhi Metro Airport Express Line: 20 minutes to New Delhi station (Rs 60). Prepaid taxi from Aerocity: Rs 400–600 to central Delhi. Ola/Uber: book inside the terminal. Avoid private taxi touts outside the terminal."
+      },
+      {
+        "q": "What is Old Delhi?",
+        "a": "Old Delhi (Shahjahanabad) was built by Mughal Emperor Shah Jahan in 1648 — it includes Red Fort, Jama Masjid, and Chandni Chowk bazaar. It is the most atmospheric and chaotic part of Delhi — best explored on foot or by cycle rickshaw."
+      },
+      {
+        "q": "What are the top day trips from Delhi?",
+        "a": "Agra (200 km, Taj Mahal — 2 hrs by Gatimaan Express), Jaipur (280 km, 5 hrs by train), Mathura-Vrindavan (150 km, 3 hrs — Krishna's birthplace), and Rishikesh (240 km, 6 hrs — Himalayan foothills)."
+      },
+      {
+        "q": "Is Delhi vegetarian-friendly?",
+        "a": "Extremely — Delhi's Punjabi-influenced food scene has extraordinary vegetarian options. Chole bhature, dal makhani, paneer dishes, and South Indian restaurants are everywhere. Old Delhi has more non-vegetarian options."
+      },
+      {
+        "q": "What is Connaught Place?",
+        "a": "Connaught Place (CP) is Delhi's commercial heart — a circular British-era plaza with shops, restaurants, and government emporiums. The underground Palika Bazaar has cheap goods (heavy bargaining required). Central Park is a popular outdoor space."
+      },
+      {
+        "q": "How much does a Delhi trip cost?",
+        "a": "Budget: Rs 1,200–2,000/day (hostel, street food, metro). Mid-range: Rs 4,000–7,000/day. Luxury: Rs 15,000–40,000/day. Sightseeing costs Rs 1,000–2,000/day for entry fees. Delhi is affordable for accommodation compared to its size and quality."
+      },
+      {
+        "q": "Is Agra a day trip from Delhi?",
+        "a": "Yes. The Gatimaan Express (2 hrs, Rs 200–800) is the fastest and most comfortable. Departs Hazrat Nizamuddin at 8:10 AM, arrives Agra Cantt at 9:50 AM. Returns at 5:50 PM, back in Delhi by 7:30 PM — leaves 7+ hours for Taj Mahal and Agra Fort."
+      },
+      {
+        "q": "What are the best markets in Delhi?",
+        "a": "Chandni Chowk (heritage market), Sarojini Nagar (budget fashion), Dilli Haat (handicrafts from all states), Khan Market (upmarket), and Lajpat Nagar Central Market (ethnic wear). Each has a completely different character."
+      }
+    ]
+  },
+  {
+    "destination_id": "agra",
+    "faqs": [
+      {
+        "q": "What is the Taj Mahal entry fee?",
+        "a": "Indian nationals: Rs 50 (Monument fee) + Rs 200 (Agra Development Authority fee) = Rs 250 total. Foreign nationals: Rs 200 + Rs 1,100 ADA fee = Rs 1,300 total. Entry to the inner mausoleum chamber costs Rs 200 extra (all nationalities). Book online at asi.payumoney.com."
+      },
+      {
+        "q": "What is the best time to visit the Taj Mahal?",
+        "a": "Arrive at opening (6 AM) for the softest morning light and fewest tourists. Sunrise in October–February with morning mist is the most magical. Friday is closed. Full moon nights offer special viewing (limited tickets, book well in advance)."
+      },
+      {
+        "q": "Can I visit the Taj Mahal on Friday?",
+        "a": "No — the Taj Mahal is closed on Fridays for weekly prayers at the mosque. All other days it is open from 6 AM to 6:30 PM (sunset)."
+      },
+      {
+        "q": "How do I get from Delhi to Agra?",
+        "a": "Gatimaan Express (2 hrs, Rs 200–800, departs Hazrat Nizamuddin) is fastest. Shatabdi Express (2 hrs). By road: 3–4 hrs via Yamuna Expressway. By bus: 4–4.5 hrs. Fly only if no better option — limited flights."
+      },
+      {
+        "q": "How many days should I spend in Agra?",
+        "a": "1 day covers the Taj Mahal and Agra Fort. 2 days adds Fatehpur Sikri (40 km), Itmad-ud-Daulah, and Mehtab Bagh for a sunset Taj view. Most travellers visit Agra as a day trip from Delhi or as part of the Golden Triangle."
+      },
+      {
+        "q": "What is the Golden Triangle?",
+        "a": "India's most famous tourist circuit — Delhi, Agra, and Jaipur. Each city is 200–280 km apart. Most travellers do: Delhi (2 days) → Agra (1–2 days) → Jaipur (2 days) over 5–7 days. Ideal by car or train."
+      },
+      {
+        "q": "Can I see the Taj Mahal at night?",
+        "a": "Yes — the Taj Mahal is open for viewing on the full moon and the 2 nights before and after each full moon. Only 400 visitors permitted per 30-minute slot. Tickets must be booked in advance from the Archaeological Survey of India office in Agra."
+      },
+      {
+        "q": "What is Fatehpur Sikri?",
+        "a": "Akbar's abandoned imperial capital (1571–1585 CE) 40 km from Agra — a remarkably preserved ghost city of red sandstone buildings including the Buland Darwaza (India's tallest gateway at 54 m), Jama Masjid, and Panch Mahal. A UNESCO World Heritage Site."
+      },
+      {
+        "q": "What souvenirs should I buy in Agra?",
+        "a": "Petha sweet (buy at Panchhi Petha, Sadar Bazaar), marble inlay work (pietra dura souvenirs), zardosi embroidery, dalmoth snack mix, and leather shoes (Agra is India's shoe capital). Avoid marble items that are actually painted plaster — check for semi-precious stone inlay."
+      },
+      {
+        "q": "Is Agra safe?",
+        "a": "Agra is safe but tourists should be cautious of touts near the Taj Mahal gates who lead visitors to overpriced shops. Use licensed guides (Rs 500–800) from the Taj entrance. Settle all auto-rickshaw prices before riding."
+      },
+      {
+        "q": "What are Agra's other UNESCO sites?",
+        "a": "Agra has three UNESCO World Heritage Sites within a short radius: Taj Mahal, Agra Fort, and Fatehpur Sikri (40 km). All three can be visited in a 2-day Agra itinerary."
+      },
+      {
+        "q": "How much does an Agra trip cost?",
+        "a": "Day trip from Delhi: Gatimaan train Rs 400–1,600 return + Taj entry Rs 250–1,300 + guide Rs 500 + meals Rs 500 = Rs 1,650–3,900 total. Overnight: add hotel Rs 500–12,000/night depending on category."
+      },
+      {
+        "q": "What is Mehtab Bagh?",
+        "a": "The Moonlight Garden, directly across the Yamuna River from the Taj Mahal — the best place to photograph the full Taj without entering the complex. Most beautiful at sunset. Entry: Rs 25 Indian, Rs 200 foreign. Almost always uncrowded."
+      },
+      {
+        "q": "Is Agra worth visiting for more than the Taj Mahal?",
+        "a": "Yes. Agra Fort is a magnificent fortress with deep Mughal history — Shah Jahan was imprisoned there by his son Aurangzeb and could see the Taj Mahal from his tower. Fatehpur Sikri is a UNESCO site of equal grandeur, and Itmad-ud-Daulah is exquisite."
+      },
+      {
+        "q": "What local food should I try in Agra?",
+        "a": "Petha sweet (Agra's most famous product), bedai sabzi (breakfast — deep-fried lentil puri with potato curry), dalmoth (savoury snack mix), Mughal biryani, and jalebi. Dasaprakash on Gwalior Road is famous for South Indian food and ice cream."
+      }
+    ]
+  },
+  {
+    "destination_id": "varanasi",
+    "faqs": [
+      {
+        "q": "What is the Ganga Aarti and where is it held?",
+        "a": "The Ganga Aarti is a nightly Hindu fire prayer ceremony on the banks of the Ganges — priests wave large fire lamps (diyas) in synchronised movements while chanting mantras and ringing bells. The main ceremony is at Dashashwamedh Ghat, starting at sunset (6:30–7 PM in winter, 7–7:30 PM in summer). Best viewed from the ghat steps or by boat."
+      },
+      {
+        "q": "Is Varanasi safe?",
+        "a": "Varanasi is generally safe for tourists but the old city's narrow lanes can be disorienting. Common scams: fake silk weavers, fake Ganga water, and touts near Dashashwamedh Ghat. Use a licensed guide for your first morning in the old city. Women should cover up near temples and ghats."
+      },
+      {
+        "q": "How many days should I spend in Varanasi?",
+        "a": "2–3 days is ideal. Day 1: Arrive, evening Ganga Aarti, old city walk. Day 2: Dawn boat ride, Kashi Vishwanath Temple, Sarnath (half-day). Day 3: Deeper ghat exploration, Ramnagar Fort, local food experience. Varanasi rewards slow exploration."
+      },
+      {
+        "q": "What are the 88 ghats of Varanasi?",
+        "a": "Ghats are stone steps leading down to the Ganges — Varanasi has 88, each with a distinct character. Dashashwamedh is the main ceremony ghat, Manikarnika is the cremation ghat, Assi is the yoga and intellectual ghat, and Harishchandra is the second cremation ghat. A full boat ride past all ghats takes 2 hours."
+      },
+      {
+        "q": "Is it appropriate to watch cremations at Manikarnika Ghat?",
+        "a": "Yes — Manikarnika Ghat is an open-air public space and photography is permitted from a respectful distance (no close-up photos of the deceased). Hindus believe watching cremations is auspicious, not morbid. Maintain silence and respect. Do not accept 'donation requests' from self-appointed guides at the ghat."
+      },
+      {
+        "q": "What is Sarnath and why is it important?",
+        "a": "Sarnath is 5 km from Varanasi — where Gautama Buddha gave his first sermon (the Dhammacakkapavattana Sutta) to five disciples in 528 BCE, setting the wheel of Dharma in motion. The Dhamek Stupa (5th century CE) marks the exact spot. The Sarnath Museum has the original Lion Capital of Ashoka (India's national emblem)."
+      },
+      {
+        "q": "How do I get to Varanasi?",
+        "a": "By air: Lal Bahadur Shastri Airport (1.5–2 hrs from Delhi, Mumbai, Kolkata). By train: Shiv Ganga Express from Delhi (12 hrs), Vande Bharat (fastest, 8 hrs). By road: not recommended (12+ hrs from Delhi)."
+      },
+      {
+        "q": "Is Varanasi vegetarian-friendly?",
+        "a": "Extremely — Varanasi is one of India's most vegetarian cities due to its religious significance. Sattvic (pure vegetarian) food is the norm near temples and ashrams. Meat and fish restaurants exist but are rare in the old city."
+      },
+      {
+        "q": "What is a boat ride on the Ganges like?",
+        "a": "A dawn boat ride is the quintessential Varanasi experience — wooden rowboats drift past ghats where pilgrims bathe, priests pray, laundry is washed, and life and death play out simultaneously. Cost: Rs 150–500 per person for a 1-hour ride. Private boats: Rs 500–1,500. Always fix the price before boarding."
+      },
+      {
+        "q": "What is Dev Deepawali?",
+        "a": "Held on Kartik Purnima full moon (November), Dev Deepawali is when all 88 ghats are simultaneously lit with a million oil lamps — one of India's most visually spectacular events. Hotels with ghat views must be booked 6 months in advance for this date."
+      },
+      {
+        "q": "Is the Ganges water safe to touch?",
+        "a": "The Ganges water at Varanasi contains very high levels of pollution and is not safe for drinking or extended immersion. Pilgrims bathe in it as a sacred ritual. As a tourist, you can dip your hand in respectfully but avoid swallowing water and wash your hands after."
+      },
+      {
+        "q": "What should I wear in Varanasi?",
+        "a": "Modest dress is strongly advisable — cover shoulders and knees near the ghats and temples. Women will feel more comfortable in a salwar kameez or long dress with a scarf. Near Kashi Vishwanath Temple, you may be asked to leave your shoes and cover your head."
+      },
+      {
+        "q": "How much does Varanasi cost?",
+        "a": "Budget: Rs 1,000–2,000/day. Mid-range: Rs 3,000–5,000/day. Luxury (ghat-front heritage haveli): Rs 8,000–20,000/night. A boat ride is Rs 150–500 per person. Varanasi is one of India's more affordable major tourist destinations."
+      },
+      {
+        "q": "What is Banarasi paan?",
+        "a": "Paan is a betel leaf preparation — the Banarasi version is filled with gulkand (rose petal jam), fennel, supari (betel nut), lime, and often silver leaf. It is eaten after meals and is a Varanasi institution. Try the 'meetha paan' (sweet paan) from vendors near Godowlia Chowk."
+      },
+      {
+        "q": "Is Varanasi the oldest city in the world?",
+        "a": "Varanasi is one of the world's oldest continuously inhabited cities — continuously inhabited for at least 3,000 years (and possibly 5,000+ years). While it competes with Jericho and Damascus for the 'oldest city' title, it is certainly the world's oldest continuously inhabited Hindu city and one of the oldest living urban centres on earth."
+      }
+    ]
+  },
+  {
+    "destination_id": "udaipur",
+    "faqs": [
+      {
+        "q": "Why is Udaipur called the City of Lakes?",
+        "a": "Udaipur was built around a system of artificial lakes constructed by the Mewar maharanas — Lake Pichola, Fateh Sagar, Udai Sagar, Rajsamand, and Swaroop Sagar are the major ones. The city's palaces and havelis are built along the lake shores, creating a uniquely picturesque cityscape."
+      },
+      {
+        "q": "How do I get to the Lake Palace Hotel?",
+        "a": "The Taj Lake Palace (one of the world's most famous hotels) is situated on an island in Lake Pichola — accessible only by boat. Non-guests can take a boat to Jag Mandir island (nearby) for Rs 400 and view the Lake Palace from the water. Lunch/dinner at the Lake Palace restaurant is open to non-guests with advance reservation."
+      },
+      {
+        "q": "How many days are enough for Udaipur?",
+        "a": "2–3 days covers the City Palace, Lake Pichola boat ride, Saheliyon ki Bari, Jagdish Temple, and Gangaur Ghat. 3 days allows for a day trip to Kumbhalgarh Fort (85 km) or Chittorgarh (180 km) — both magnificent Rajput forts."
+      },
+      {
+        "q": "Is the Taj Lake Palace open to non-guests?",
+        "a": "The hotel is not accessible to non-guests for walking around, but you can make advance reservations for the Udai Mahal restaurant for lunch (Rs 2,500–4,000 per head) which includes a boat transfer to the island."
+      },
+      {
+        "q": "What is the best view in Udaipur?",
+        "a": "Sunset from Ambrai Restaurant (Amet Haveli) on the lake shore — direct views of City Palace, Lake Palace, and Jag Mandir simultaneously reflected in the lake at golden hour. Also excellent: Monsoon Palace (Sajjangarh) for panoramic city and lake views."
+      },
+      {
+        "q": "What is Mewar and its significance?",
+        "a": "Mewar is the historic Rajput kingdom centered on Udaipur, ruled by the Sisodia dynasty — the longest-reigning royal family in the world, claiming an unbroken lineage of 76 rulers over 1,400 years. The Sisodia clan never fully submitted to Mughal authority, giving Mewar a proud independent character distinct from other Rajput kingdoms."
+      },
+      {
+        "q": "What is the City Palace and how long does it take to visit?",
+        "a": "The City Palace is the largest palace complex in Rajasthan — built by 22 successive maharanas over 400 years. The museum section contains royal costumes, weaponry, crystal furniture, and stunning mirror work. Allow 3–4 hours. Entry: Rs 350 (Indian), Rs 700 (Foreign). The crystal gallery is extra."
+      },
+      {
+        "q": "Is Udaipur good for a honeymoon?",
+        "a": "Udaipur is considered India's most romantic destination. The Oberoi Udaivilas and Taj Lake Palace are among the world's most celebrated honeymoon hotels. Even budget travellers can enjoy romantic boat rides, rooftop dinners, and candlelit palace views."
+      },
+      {
+        "q": "What is the Dharohar dance show?",
+        "a": "The Dharohar show at Bagore Ki Haveli features traditional Rajasthani folk dances — ghoomar, bhavai, and kalbeliya snake dance, along with fire dancing and puppet shows. Shows run at 7 PM daily. Tickets: Rs 250. Highly recommended as an evening activity."
+      },
+      {
+        "q": "How far is Chittorgarh from Udaipur?",
+        "a": "180 km — approximately 3 hours by road. Chittorgarh Fort is India's largest fort and a UNESCO World Heritage Site — the ancient Mewar capital with legends of Rani Padmavati's jauhar (mass self-immolation to avoid capture). A full-day trip from Udaipur."
+      },
+      {
+        "q": "Is Udaipur vegetarian-friendly?",
+        "a": "Very much so — Rajasthani cuisine is predominantly vegetarian. Dal baati churma, gatte ki sabzi, and ker sangri are all vegetarian. Non-vegetarian options (including laal maas) are available at better restaurants."
+      },
+      {
+        "q": "What are Udaipur's best shopping areas?",
+        "a": "Hathi Pol Bazaar for handicrafts and miniature paintings, Bapu Bazaar for textiles and lahariya fabric, Ghanta Ghar market for silver jewellery, and Shilpgram for tribal crafts. Avoid shops near the City Palace entrance — prices are inflated for tourists."
+      },
+      {
+        "q": "How much does a Udaipur trip cost?",
+        "a": "Budget: Rs 1,500–3,000/day. Mid-range: Rs 4,000–8,000/day. Luxury (Taj Lake Palace starts at Rs 75,000/night): Rs 80,000+/night. A Lake Pichola boat ride is Rs 400/person. Most sights cost Rs 25–700 entry. Udaipur is mid-range for Rajasthan."
+      },
+      {
+        "q": "What is Udaipur's puppet show tradition?",
+        "a": "Kathputli (string puppet) theatre is Rajasthan's most distinctive folk art form — Udaipur has a community of hereditary Bhatt puppeteers. Puppet shows at Bharatiya Lok Kala Museum and Bagore Ki Haveli are authentic performances in traditional costumes."
+      },
+      {
+        "q": "Is the Monsoon Palace open to visitors?",
+        "a": "Yes — Sajjangarh Palace (Monsoon Palace) is 5 km from Udaipur at 944 m altitude and is open to visitors (Rs 40 Indian, Rs 200 Foreign). The hilltop views of all of Udaipur's lakes are spectacular, especially at sunset."
+      }
+    ]
+  },
+  {
+    "destination_id": "rishikesh",
+    "faqs": [
+      {
+        "q": "Is Rishikesh the Yoga Capital of the World?",
+        "a": "Rishikesh holds this title by widespread consensus — hundreds of certified yoga schools operate here, the International Yoga Festival draws 1,000+ participants annually, and the city is where yoga tourism in India began (particularly after The Beatles' 1968 visit to Maharishi Mahesh Yogi's ashram)."
+      },
+      {
+        "q": "Is alcohol available in Rishikesh?",
+        "a": "No. Rishikesh is a dry city (no alcohol permitted within the municipality). This extends to all restaurants, shops, and hotels within Rishikesh. The prohibition is respected as the city is a Hindu and yogic pilgrimage centre."
+      },
+      {
+        "q": "What is the Ganga Aarti in Rishikesh like?",
+        "a": "The Ganga Aarti at Triveni Ghat begins at sunset — priests perform fire rituals with large lamps to the sound of conch shells and bells. It is smaller and more intimate than Varanasi's ceremony but deeply moving. Arrive 30 minutes early for a good spot on the ghat steps."
+      },
+      {
+        "q": "What is white-water rafting in Rishikesh like?",
+        "a": "Rishikesh is India's white-water rafting capital on the Ganges. The 16 km Shivpuri–Rishikesh run (Rs 600/person) has Grade 3–4 rapids including 'Roller Coaster', 'Golf Course', and 'Return to Sender'. Minimum age 14. The 36 km Marine Drive route (Rs 1,200) is longer and more adventurous. Closed July–August when water is too high."
+      },
+      {
+        "q": "Can beginners do yoga in Rishikesh?",
+        "a": "Absolutely — Rishikesh has programs for every level, from total beginners to advanced practitioners. The International Yoga Festival (March 1–7) welcomes beginners. Most ashrams (Parmarth Niketan, Sivananda Ashram) offer drop-in classes for Rs 0–300."
+      },
+      {
+        "q": "What is Laxman Jhula?",
+        "a": "Laxman Jhula is a 450-foot iron suspension bridge over the Ganges, 5 km north of central Rishikesh — legend says it marks where Lakshmana (Ram's brother) crossed the river on a jute rope. The bridge area is surrounded by 13-storey temple towers, ashrams, and a vibrant backpacker market."
+      },
+      {
+        "q": "What is the Beatles Ashram?",
+        "a": "Officially 'Maharishi Mahesh Yogi Ashram' — The Beatles lived here for 3 months in February–April 1968 and composed many songs later released on the White Album. Now an abandoned ruin within Rajaji National Park, converted into a forest art gallery with murals by visitors. Entry: Rs 150."
+      },
+      {
+        "q": "What should I wear in Rishikesh?",
+        "a": "Modest and comfortable clothing — loose cotton works well for yoga. Cover knees and shoulders on the ghats and near ashrams. Rishikesh has a conservative yogic culture — avoid revealing or beach-style clothing in the main areas."
+      },
+      {
+        "q": "Is bungee jumping safe in Rishikesh?",
+        "a": "Yes — Jumping Heights (the main operator) uses international standards with European-trained staff. The 83-metre platform is India's highest certified bungee jump. Minimum weight: 45 kg. Minimum age: 18. Medical conditions (heart, spine, blood pressure) must be disclosed."
+      },
+      {
+        "q": "How do I get to Rishikesh from Delhi?",
+        "a": "By bus: Direct buses from ISBT Delhi to Rishikesh ISBT, 6–7 hours (Rs 300–700). By train + bus: Shatabdi to Haridwar (5 hrs) + local bus/taxi to Rishikesh (40 min). By air: Fly to Dehradun Jolly Grant Airport (1 hr) + 35 km taxi."
+      },
+      {
+        "q": "What are the best ashrams in Rishikesh?",
+        "a": "Parmarth Niketan (largest, accommodation available, daily Ganga Aarti, yoga); Sivananda Ashram (traditional Vedanta and yoga); Bihar School of Yoga (intensive programs); Yoga Niketan (pure classical yoga). Most require advance booking for stays."
+      },
+      {
+        "q": "Is Rishikesh good for solo travellers?",
+        "a": "Excellent — Rishikesh has a vibrant backpacker community, Zostel and numerous budget hostels, free yoga classes at ashrams, and one of India's safest small-city environments. Solo female travellers report feeling safe in the yoga community."
+      },
+      {
+        "q": "What is the International Yoga Festival?",
+        "a": "Held annually from March 1–7 at Parmarth Niketan on the Ganges banks — 1,000+ participants from 100+ countries practice with 100+ yoga masters across different traditions (hatha, ashtanga, kundalini, iyengar, etc.). General registration is online at internationalyogafestival.com."
+      },
+      {
+        "q": "Can non-Hindus enter Rishikesh ashrams?",
+        "a": "Yes — most ashrams in Rishikesh welcome visitors of all faiths for yoga, meditation, and spiritual learning. The Parmarth Niketan Ganga Aarti is open to everyone. Some private rituals and inner sanctums may be restricted."
+      },
+      {
+        "q": "How much does Rishikesh cost?",
+        "a": "Budget: Rs 1,000–2,000/day. Mid-range: Rs 3,000–5,000/day. Luxury (Ananda Spa, starting Rs 55,000/night): Rs 60,000+/day. Rafting: Rs 600–1,200. Bungee: Rs 3,550. Yoga classes at ashrams: free to Rs 300. Rishikesh is very affordable for budget travellers."
+      }
+    ]
+  },
+  {
+    "destination_id": "munnar",
+    "faqs": [
+      {
+        "q": "What is Munnar famous for?",
+        "a": "Munnar is famous for its endless tea plantations — Kanan Devan Hills Plantations (KDHP), managed by Tata Consumer Products, produces the iconic Kanan Devan brand. The landscape is a carpet of emerald tea bushes rolling over misty hills at 1,600 m altitude. Also known for Nilgiri Tahr wildlife and the rare Neelakurinji flower."
+      },
+      {
+        "q": "When is the best time to visit Munnar?",
+        "a": "September to May is generally good. October–January offers the clearest skies and coolest temperatures (8–18°C) — peak tourist season. June–August is heavy monsoon but the scenery is impossibly green and lush. March–May has good weather before the rains."
+      },
+      {
+        "q": "How do I get to Munnar from Kochi?",
+        "a": "By road — 130 km, approximately 4.5 hours by car or KSRTC bus. Direct buses from Ernakulam (Kochi) bus stand. No train to Munnar — nearest station is Aluva (110 km). Taxis are also available from Kochi airport directly to Munnar."
+      },
+      {
+        "q": "What wildlife can I see in Munnar?",
+        "a": "Nilgiri Tahr (endangered mountain goat, best at Eravikulam National Park — can be seen from very close), Gaur (Indian bison), elephants, sambar deer, leopards (rarely seen), and over 300 bird species including the Nilgiri flycatcher and laughing thrush."
+      },
+      {
+        "q": "Is Munnar cold?",
+        "a": "Cool to cold — temperatures range from 5°C at night in winter to 25°C in summer. Evenings are cool year-round due to the altitude (1,600 m). Carry at least a light jacket or fleece regardless of season."
+      },
+      {
+        "q": "What is the Neelakurinji flower?",
+        "a": "The Strobilanthes kunthiana is a rare shrub that blooms only once every 12 years — covering entire Munnar hillsides in a sea of purple-blue flowers. The last major bloom was 2018; the next is expected around 2030. The Rajamala hills are the best location."
+      },
+      {
+        "q": "What is Eravikulam National Park?",
+        "a": "A 97 sq km UNESCO-listed national park at 1,600–2,600 m altitude — home to the largest protected population of Nilgiri Tahr (about 900 animals). The park closes January–March for calving season. Entry: Rs 100 Indian, Rs 300 Foreign. Shuttle buses run from the gate."
+      },
+      {
+        "q": "Can I buy Munnar tea directly from the estate?",
+        "a": "Yes — the Tea Museum at KDHP/Nallathanni sells Kanan Devan tea directly. Also available at KTDC shops and the main bazaar. Buy sealed packages with batch dates for guaranteed freshness. Avoid loose tea from unmarked vendors."
+      },
+      {
+        "q": "Are roads to Munnar safe?",
+        "a": "The roads are very winding (hairpin bends throughout). Driving requires caution especially in fog and monsoon. Take motion sickness medicine 30 minutes before the journey. The KSRTC buses are experienced with the terrain."
+      },
+      {
+        "q": "What is the Kundala Lake?",
+        "a": "An artificial high-altitude reservoir 23 km from Munnar — surrounded by tea estates and cardamom plantations; boat rides available, and the nearby Blossom Park is famous for its flower garden. One of the most scenic spots in the Munnar area."
+      },
+      {
+        "q": "Is Munnar vegetarian-friendly?",
+        "a": "Very much — Kerala cuisine is balanced with both vegetarian and non-vegetarian options. The vegetarian Kerala meals (sadya on banana leaf) are outstanding. Strict vegetarians will have no problem in Munnar."
+      },
+      {
+        "q": "What is the best trekking in Munnar?",
+        "a": "Anamudi (South India's highest peak at 2,695 m — requires forest permit, recommended guide). Rajamala Nilgiri Tahr trail (within Eravikulam, guided). Meesapulimala trek (2,640 m — 2 days with camping). Kundala to Top Station trail."
+      },
+      {
+        "q": "How much does Munnar cost?",
+        "a": "Budget: Rs 1,500–2,500/day. Mid-range: Rs 4,000–7,000/day. Luxury: Rs 12,000–18,000/day. Eravikulam entry: Rs 100 Indian. Tea Museum: Rs 100. Most viewpoints are free. Munnar is mid-range affordability for a Kerala hill station."
+      },
+      {
+        "q": "What are the best places to see in Munnar besides tea estates?",
+        "a": "Eravikulam National Park (Nilgiri Tahr), Top Station viewpoint (1,868 m with Tamil Nadu plains views), Mattupetty Dam and Lake, Attukal Waterfalls, Lakkam Waterfalls (monsoon), and Kolukkumalai (world's highest tea estate at 2,100 m)."
+      },
+      {
+        "q": "Is Munnar good for a honeymoon?",
+        "a": "Excellent — Munnar is one of South India's most popular honeymoon destinations. The misty tea estates, cool climate, wildlife experiences, and luxury resorts (Windermere Estate, Fragrant Nature) create a romantic atmosphere that is hard to beat in the region."
+      }
+    ]
+  },
+  {
+    "destination_id": "darjeeling",
+    "faqs": [
+      {
+        "q": "What is the best time to see Kangchenjunga from Darjeeling?",
+        "a": "October to May, particularly October–November (post-monsoon clear skies) and March–April (spring, first flush season). The Tiger Hill sunrise point gives the best views on clear mornings — go mid-week to avoid weekend crowds."
+      },
+      {
+        "q": "How do I book the Darjeeling Toy Train?",
+        "a": "Book at darjeeling.irctc.co.in or IRCTC website. The NJP–Darjeeling heritage train (7 hrs) and the Darjeeling–Ghoom joy ride (1 hr) can both be booked online. Book 30–60 days ahead for April–May and October–November. The joy ride is often sold out weeks ahead."
+      },
+      {
+        "q": "Is it safe to travel solo in Darjeeling?",
+        "a": "Yes, Darjeeling is one of India's safer hill stations. Solo travellers (including solo women) generally report feeling comfortable. GTA (Gorkhaland Territorial Administration) maintains order. Standard precautions apply after dark."
+      },
+      {
+        "q": "How far is Tiger Hill from Darjeeling town?",
+        "a": "11 km from central Darjeeling. Shared jeeps leave from Clubside at 4 AM (Rs 300 round trip). The drive takes 30–40 minutes on mountain roads. Return by 8–9 AM."
+      }
+    ]
+  },
+  {
+    "destination_id": "mysore",
+    "faqs": [
+      {
+        "q": "When is the Mysore Palace lit up?",
+        "a": "Every Sunday 7:00–7:45 PM and daily during Dasara (October). 100,000 bulbs illuminate the palace for 45 minutes. No entry fee for the illumination viewing from the palace grounds. Sunday evenings draw large crowds — arrive by 6:30 PM for a good spot."
+      },
+      {
+        "q": "How far is Mysore from Bangalore?",
+        "a": "140 km, approximately 2.5–3 hours by road. KSRTC Airavata buses (Volvo) depart every 30 minutes from Bangalore's Majestic Bus Stand (Rs 350). Shatabdi Express train takes 2 hours (Rs 260 second class). Cabs cost Rs 2,500–3,500 one way."
+      },
+      {
+        "q": "What is the entry fee for Mysore Palace?",
+        "a": "Indians: Rs 200; Foreigners: Rs 700. Includes audio guide in 10 languages. Photography is not allowed inside the palace. The exterior and grounds are free to photograph. Open 10 AM–5:30 PM daily except public holidays."
+      },
+      {
+        "q": "Is Mysore worth visiting outside Dasara?",
+        "a": "Absolutely. The palace, Chamundi Hills, Brindavan Gardens, and the city's food culture are excellent year-round. October–February is ideal with cool, dry weather. Avoiding Dasara means fewer crowds and lower hotel prices."
+      }
+    ]
+  },
+  {
+    "destination_id": "coorg",
+    "faqs": [
+      {
+        "q": "What is the best way to get to Coorg from Bangalore?",
+        "a": "By road from Bengaluru — 250 km, approximately 5 hours. KSRTC Airavata buses from Shivajinagar KSRTC depart frequently (Rs 450, 6 hrs). Self-drive is popular — NH 275 is well-maintained. Nearest railway: Mysore (120 km). Nearest airport: Mangalore (160 km) or Bengaluru (250 km)."
+      },
+      {
+        "q": "Is a permit required for Coorg?",
+        "a": "No permit is required for Coorg. However, the Brahmagiri Wildlife Sanctuary (for the Iruppu Falls trek) requires an entry permit from the forest range office at the gate. Kodagu is an open district for all Indian and foreign visitors."
+      },
+      {
+        "q": "What are the best months for a coffee estate stay in Coorg?",
+        "a": "November to January is harvest season — you can see and participate in picking the red coffee cherries. March–April is blossom season when the white coffee flowers perfume the air. Both are equally magical experiences at different estates."
+      },
+      {
+        "q": "Are there medical facilities in Coorg?",
+        "a": "Madikeri has a government district hospital (08272-228234) and several private clinics. For serious medical needs, Mysore (120 km) or Mangalore (160 km) have multi-specialty hospitals. Travel insurance is strongly recommended."
+      }
+    ]
+  },
+  {
+    "destination_id": "hampi",
+    "faqs": [
+      {
+        "q": "How do I get to Hampi?",
+        "a": "Nearest station: Hosapete Junction (13 km). Trains from Bengaluru (Hampi Express overnight, 9 hrs), Goa (7 hrs), Hyderabad (9 hrs). From Hosapete take an auto-rickshaw to Hampi (Rs 80–150, 30 min). Nearest airport: Hubli (160 km) or Bengaluru (350 km)."
+      },
+      {
+        "q": "Is Hampi open at night?",
+        "a": "Most monuments close by 5:30 PM. The Virupaksha Temple is open 6 AM–9 PM for worship. Matanga Hill and open boulder landscapes can be accessed at dawn for sunrise (not officially restricted but no facilities). Hampi Bazaar cafes close by 10 PM."
+      },
+      {
+        "q": "Can I cross to Hippie Island (Virupapur Gadde)?",
+        "a": "Yes — coracle (round basket boat) ferries cross from Hampi Bazaar jetty during daylight hours (6 AM–6 PM) for Rs 20–30. Overnight stays are available at guesthouses on the island. The island has a relaxed backpacker atmosphere with restaurants and accommodation."
+      },
+      {
+        "q": "How many days do I need to see all of Hampi?",
+        "a": "A thorough visit needs 3–4 days. Day 1: Hampi Bazaar area, Virupaksha Temple, Hemakuta Hill. Day 2: Vittala Temple complex, Achyutaraya Temple. Day 3: Royal Enclosure, Zenana, Elephant Stables, Daroji Bear Sanctuary. Day 4: Anegundi village and boulder exploration."
+      }
+    ]
+  },
+  {
+    "destination_id": "spiti",
+    "faqs": [
+      {
+        "q": "Do I need a permit for Spiti Valley?",
+        "a": "Indian citizens: No Inner Line Permit required for Spiti. Foreign nationals: ILP required (obtained from DC office in Kaza or in advance from Shimla/Manali). The Pin Valley National Park requires a separate forest permit. Carry multiple photocopies of your ID throughout the journey."
+      },
+      {
+        "q": "How do I reach Spiti Valley?",
+        "a": "Two routes: (1) Shimla–Kinnaur–Spiti (via Reckong Peo and Nako): 450 km, 10–12 hrs, open longer into the season (May–November). (2) Manali–Rohtang–Kunzum–Spiti: 200 km from Manali, open only July–October. The Manali route is more dramatic but shorter-season."
+      },
+      {
+        "q": "What is the altitude of Spiti and what are altitude sickness precautions?",
+        "a": "Kaza (district HQ): 3,800 m. Key Monastery: 4,166 m. Kunzum Pass: 4,590 m. Chandratal: 4,300 m. Start Diamox (Acetazolamide 125 mg) one day before ascending. Acclimatise for 1–2 nights at Shimla or Manali first. Symptoms of AMS (headache, nausea, breathlessness) require immediate descent."
+      },
+      {
+        "q": "Is there internet/ATM in Spiti?",
+        "a": "ATM: Only at Kaza SBI ATM — often low on cash or non-functional. Carry all cash from Shimla or Manali (Rs 15,000–20,000 minimum). Internet: BSNL 2G in Kaza only; no signal elsewhere. Download offline maps, book accommodation in advance, and inform family of your itinerary before entering."
+      }
+    ]
+  },
+  {
+    "destination_id": "andaman",
+    "faqs": [
+      {
+        "q": "Do I need a permit to visit the Andaman Islands?",
+        "a": "Indian citizens: No permit needed. Foreign nationals: Restricted Area Permit (RAP) issued free on arrival at Port Blair airport valid for 30 days. Certain outer islands (Barren Island, tribal reserve islands) require additional permits from the DC office, Port Blair."
+      },
+      {
+        "q": "How do I get from Port Blair to Havelock Island?",
+        "a": "Two options: Government ferry (Rs 300–500, 2–2.5 hrs, book at jetty or online at andaman.gov.in) or private speedboat (Makruzz/Nautika — Rs 1,400–1,800, 1.5 hrs, air-conditioned). Book speedboats 2–3 days ahead in peak season. Government ferries sell out too — book at Port Blair jetty the evening before."
+      },
+      {
+        "q": "What is the best beach in Andaman?",
+        "a": "Radhanagar Beach (Beach 7) on Havelock Island — consistently rated Asia's best beach. White sand, turquoise water, safe for swimming (central zone), and spectacular sunsets. On Neil Island, Bharatpur and Laxmanpur beaches are excellent for snorkelling. Elephant Beach on Havelock is the best for coral reef snorkelling."
+      },
+      {
+        "q": "Is scuba diving in Andaman worth it for beginners?",
+        "a": "Absolutely. Andaman has some of Asia's best dive sites with extraordinary visibility (20–30 m), rich coral, reef sharks, and turtles. PADI Discover Scuba Diving courses for beginners are available from Rs 3,500–4,500. Dive season is November–May. Avoid monsoon (May–September) — seas are rough."
+      }
+    ]
+  },
+  {
+    "destination_id": "ooty",
+    "faqs": [
+      {
+        "q": "How do I book the Nilgiri Mountain Railway Toy Train?",
+        "a": "Book online at irctc.co.in (train no. 56136 Mettupalayam–Ooty). Book 60–90 days in advance for April–June and December–January. The full journey (Mettupalayam to Ooty, 5 hrs) departs at 7:10 AM from Mettupalayam. A shorter joyride from Ooty to Coonoor (1.5 hrs) is also available."
+      },
+      {
+        "q": "How do I get to Ooty from Coimbatore?",
+        "a": "By road: 90 km, 2.5 hours via Mettupalayam (NH 67 then mountain road). TNSTC buses depart every 30 minutes from Coimbatore (Rs 80). By train: Take the Nilgiri Mountain Railway from Mettupalayam (80 km from Coimbatore) — the heritage UNESCO steam train to Ooty."
+      },
+      {
+        "q": "Is Ooty crowded in peak season?",
+        "a": "Very crowded in May (summer holidays) and December–January. Hotels book 2–3 months ahead for these periods. October–November and February–March are excellent alternatives with good weather and far fewer crowds. The Nilgiri Mountain Railway is almost impossible to book for May without advance planning."
+      },
+      {
+        "q": "What is unique to buy in Ooty?",
+        "a": "Ooty homemade chocolate (not commercially produced — buy at King Star or Amrose), Toda tribal embroidery (GI-tagged, from tribal welfare centre), fresh Nilgiri strawberries (April–June only), orthodox Nilgiri tea, and eucalyptus oil from Nilgiri forests."
+      }
+    ]
+  },
+  {
+    "destination_id": "rann-of-kutch",
+    "faqs": [
+      {
+        "q": "What is the Rann Utsav and when does it happen?",
+        "a": "Rann Utsav is Gujarat Tourism's annual cultural festival at the edge of the White Rann in Dhordo village, running November–February (exact dates announced by Gujarat Tourism each year). A luxury tent city is erected with dining, cultural programs, camel safaris, and jeep rides to the White Rann. Book at rannutsav.com — sells out months ahead."
+      },
+      {
+        "q": "Can I visit the Rann of Kutch without staying at Rann Utsav?",
+        "a": "Yes. Staying at Bhuj (80 km) or Dhordo village guesthouses is cheaper. Entry to the White Rann (Dhordo checkpoint) costs Rs 100 (Indian) / Rs 1,500 (Foreign) per person. Jeep rides from Dhordo to the Rann viewing point cost Rs 100–200. You need your own transport or local jeep hire."
+      },
+      {
+        "q": "Is the Rann accessible in summer?",
+        "a": "No. The Rann is flooded during June–September monsoon and completely inaccessible. In summer (April–June) it is a dry, baking salt flat reaching 48°C — physically dangerous. The tourist season is strictly November–February when the Utsav runs and the salt flat is dry and beautiful."
+      },
+      {
+        "q": "How do I reach the Rann of Kutch?",
+        "a": "Fly to Bhuj Airport (BHJ) from Ahmedabad (1 hr), Mumbai (1.5 hrs), or Delhi (2.5 hrs). From Bhuj, drive 80 km to Dhordo (1.5 hrs). The Rann Utsav tent city provides shuttles from Bhuj. Alternatively, take the overnight train from Ahmedabad to Bhuj (7 hrs)."
+      }
+    ]
+  },
+  {
+    "destination_id": "amritsar",
+    "faqs": [
+      {
+        "q": "What is the dress code for the Golden Temple?",
+        "a": "Head must be covered (any cloth — bandanas, scarves, or the free head covers provided at the temple entrance). Shoes must be removed (shoe counters at all four entrances, free). Legs and shoulders should be covered. Smoking, alcohol, and non-vegetarian food are strictly prohibited on the premises."
+      },
+      {
+        "q": "What time should I visit the Golden Temple?",
+        "a": "Pre-dawn (3:30–5 AM) is the most spiritual — Amrit Vela kirtan, few tourists, the gold-plated temple reflecting in the sarovar. Evening (7–9 PM) is also spectacular with lights reflected on the water. Avoid 10 AM–4 PM on weekends — extremely crowded."
+      },
+      {
+        "q": "What time is the Wagah Border ceremony?",
+        "a": "The ceremony begins 45 minutes before sunset, so it changes seasonally: approximately 5:15 PM (winter) to 6:45 PM (summer). Arrive 2 hours early for good seats — on major national holidays (Independence Day, Republic Day) crowds of 25,000+ gather. BSF helpline: 0183-2506503."
+      },
+      {
+        "q": "Is Amritsar safe for solo female travellers?",
+        "a": "Generally yes — Amritsar is one of the safer cities in Punjab. The Golden Temple area is very safe due to SGPC (Gurdwara management) vigilance. Use licensed taxis or Ola/Uber. Avoid poorly lit areas at night. The tourist helpline is 1800-111-363."
+      }
+    ]
+  },
+  {
+    "destination_id": "kerala-backwaters",
+    "faqs": [
+      {
+        "q": "How do I book a houseboat in Kerala?",
+        "a": "Book directly with KTDC (Kerala Tourism Development Corporation) at ktdc.com (government-run, reliable, standardised) or with private operators. Alleppey Houseboat Owners Association (AHBOA) has certified operators. Premium houseboats cost Rs 12,000–25,000/night for a 2-bedroom boat including meals and chef. Avoid uncertified operators — safety and cleanliness standards vary drastically."
+      },
+      {
+        "q": "What is the difference between a houseboat day cruise and overnight stay?",
+        "a": "Day cruise (10 AM–5 PM): Rs 3,000–6,000 per boat, covers the main backwater routes. Overnight (check-in noon, check-out 9 AM): Rs 8,000–25,000/night. The overnight experience is strongly recommended — the backwaters at dusk, the morning mist, and fishing village waking up are the real magic. Day cruises miss all of this."
+      },
+      {
+        "q": "What is the best time to see the Nehru Trophy Boat Race?",
+        "a": "The race is held on the second Saturday of August every year. It is extremely popular — book viewing seats (Rs 250–500) and accommodation 6–12 months ahead. The 2026 race is on Saturday, August 8. The snake boats (up to 130 oarsmen) race in heats across Punnamada Lake."
+      },
+      {
+        "q": "Is Alleppey the only backwater destination?",
+        "a": "No. Kumarakom (21 km from Kottayam) is quieter and more upmarket with excellent bird sanctuary (best Oct–March). Kollam-Alleppey boat cruise (8 hrs) is the longest backwater journey in Kerala. Munroe Island (Kollam) offers intimate canoe tours through village canals with fewer tourists than Alleppey."
+      }
+    ]
+  }
+]
