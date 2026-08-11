@@ -88,6 +88,8 @@ export const TripPlannerPage: React.FC = () => {
   const [selectedInterests, setSelectedInterests] = useState<string[]>(["Beach", "Cafes"]);
 
   const [loading, setLoading] = useState(false);
+  const [activatingPlan, setActivatingPlan] = useState(false);
+  const [saveError, setSaveError] = useState("");
   const [generatedTrip, setGeneratedTrip] = useState<any | null>(null);
 
   type Tab = "itinerary" | "hotels" | "checklist" | "extras" | "costs";
@@ -162,7 +164,18 @@ export const TripPlannerPage: React.FC = () => {
   };
 
   const handleSaveTrip = async () => {
-    if (!generatedTrip) return;
+    if (!generatedTrip || activatingPlan) return;
+
+    setSaveError("");
+
+    const token = localStorage.getItem("chacha_token");
+    if (!token) {
+      setSaveError("Please log in to activate your trip plan.");
+      return;
+    }
+
+    setActivatingPlan(true);
+
     try {
       const tripToSave = {
         destinationId: destination,
@@ -188,6 +201,7 @@ export const TripPlannerPage: React.FC = () => {
         saved: true,
         status: "upcoming",
       };
+
       const res = await apiFetch("/api/trips", {
         method: "POST",
         body: JSON.stringify(tripToSave),
@@ -195,9 +209,29 @@ export const TripPlannerPage: React.FC = () => {
 
       if (res.ok) {
         navigate("/dashboard");
+        return;
       }
+
+      let message = `Unable to activate the plan (${res.status}).`;
+
+      try {
+        const data = await res.json();
+        if (data?.message) message = data.message;
+        else if (data?.error) message = data.error;
+      } catch {
+        // Keep the status-based message when the server does not return JSON.
+      }
+
+      if (res.status === 401) {
+        message = "Your login session is missing or expired. Please log in again.";
+      }
+
+      setSaveError(message);
     } catch (err) {
-      console.error(err);
+      console.error("Failed to activate trip plan:", err);
+      setSaveError("Unable to activate the plan. Please check your connection and try again.");
+    } finally {
+      setActivatingPlan(false);
     }
   };
 
@@ -399,13 +433,30 @@ export const TripPlannerPage: React.FC = () => {
                     )}
                   </div>
                   <button
+                    type="button"
                     onClick={handleSaveTrip}
-                    className="px-4 py-2.5 bg-gradient-to-r from-amber-500 to-rose-500 hover:from-amber-600 hover:to-rose-600 rounded-xl text-xs font-bold shadow-lg shadow-rose-500/10 hover:scale-[1.02] transition-transform flex items-center space-x-1"
+                    disabled={activatingPlan}
+                    className="px-4 py-2.5 bg-gradient-to-r from-amber-500 to-rose-500 hover:from-amber-600 hover:to-rose-600 disabled:from-gray-300 disabled:to-gray-400 disabled:cursor-not-allowed rounded-xl text-xs font-bold shadow-lg shadow-rose-500/10 hover:scale-[1.02] disabled:hover:scale-100 transition-transform flex items-center space-x-1"
                   >
-                    <CheckCircle className="h-4 w-4" />
-                    <span>Activate Plan</span>
+                    {activatingPlan ? (
+                      <>
+                        <Loader2 className="h-4 w-4 animate-spin" />
+                        <span>Activating Plan...</span>
+                      </>
+                    ) : (
+                      <>
+                        <CheckCircle className="h-4 w-4" />
+                        <span>Activate Plan</span>
+                      </>
+                    )}
                   </button>
                 </div>
+
+                {saveError && (
+                  <div className="px-6 py-2.5 bg-red-50 border-b border-red-100 text-red-600 text-[11px] font-semibold">
+                    {saveError}
+                  </div>
+                )}
 
                 {/* Transport banner */}
                 {generatedTrip.transport && (
