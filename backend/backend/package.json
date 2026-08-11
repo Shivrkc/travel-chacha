@@ -23,7 +23,8 @@
     "multer": "^1.4.5-lts.1",
     "node-cron": "^4.6.0",
     "nodemailer": "^9.0.3",
-    "resend": "^6.18.1"
+    "resend": "^6.18.1",
+    "csv-parse": "^5.5.6"
   },
   "devDependencies": {
     "@types/bcryptjs": "^2.4.6",
