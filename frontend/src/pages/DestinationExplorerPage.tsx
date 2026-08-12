@@ -6,18 +6,13 @@ import { useLiveLocation } from "../hooks/useLiveLocation";
 import {
   Compass,
   Star,
-  Calendar,
   Wallet,
   AlertTriangle,
   Flame,
   Phone,
-  Heart,
-  Eye,
-  ArrowRight,
   Loader2,
   Sparkles,
   Utensils,
-  Backpack,
   MapPin
 } from "lucide-react";
 
@@ -103,6 +98,7 @@ export const DestinationExplorerPage: React.FC = () => {
   const [destinations, setDestinations] = useState<Destination[]>([]);
   const [selectedDestId, setSelectedDestId] = useState("");
   const [loading, setLoading] = useState(true);
+  const [loadError, setLoadError] = useState("");
   const [budgetDays, setBudgetDays] = useState(5);
   const [budgetStyle, setBudgetStyle] = useState<"budget" | "standard" | "luxury">("standard");
 
@@ -121,19 +117,67 @@ export const DestinationExplorerPage: React.FC = () => {
 
   const fetchDestinations = async () => {
     try {
+      setLoadError("");
+
       const res = await apiFetch("/api/destinations");
-      if (res.ok) {
-        const data = await res.json();
-        const normalizedDestinations = Array.isArray(data)
-          ? data.map(normalizeDestination).filter((destination) => destination.id)
-          : [];
-        setDestinations(normalizedDestinations);
-        const destParam = searchParams.get("dest");
-        const selectedFromUrl = normalizedDestinations.find((destination) => destination.id === destParam);
-        setSelectedDestId(selectedFromUrl?.id || normalizedDestinations[0]?.id || "");
+
+      if (!res.ok) {
+        let message = `Unable to load destinations (${res.status})`;
+
+        try {
+          const errorData = await res.json();
+          if (typeof errorData?.message === "string" && errorData.message.trim()) {
+            message = errorData.message;
+          }
+        } catch {
+          // Keep the HTTP status message when the response is not JSON.
+        }
+
+        throw new Error(message);
       }
+
+      const data = await res.json();
+
+      const destinationRecords = Array.isArray(data)
+        ? data
+        : Array.isArray(data?.destinations)
+          ? data.destinations
+          : Array.isArray(data?.data)
+            ? data.data
+            : [];
+
+      const normalizedDestinations = destinationRecords
+        .map(normalizeDestination)
+        .filter((destination) => destination.id);
+
+      if (normalizedDestinations.length === 0) {
+        throw new Error("No destinations were returned by the server.");
+      }
+
+      setDestinations(normalizedDestinations);
+
+      const destParam = searchParams.get("dest");
+      const selectedFromUrl = normalizedDestinations.find(
+        (destination) => destination.id === destParam
+      );
+
+      setSelectedDestId(
+        selectedFromUrl?.id ||
+        normalizedDestinations[0]?.id ||
+        ""
+      );
     } catch (err) {
-      console.error(err);
+      console.error(
+        "[DestinationExplorer] Failed to load destinations:",
+        err
+      );
+      setDestinations([]);
+      setSelectedDestId("");
+      setLoadError(
+        err instanceof Error
+          ? err.message
+          : "Unable to load destinations."
+      );
     } finally {
       setLoading(false);
     }
@@ -169,6 +213,32 @@ export const DestinationExplorerPage: React.FC = () => {
     return (
       <div className="min-h-screen bg-gray-50 flex items-center justify-center">
         <Loader2 className="h-8 w-8 text-amber-500 animate-spin" />
+      </div>
+    );
+  }
+
+  if (loadError || destinations.length === 0) {
+    return (
+      <div className="min-h-screen bg-gray-50 flex items-center justify-center px-4">
+        <div className="max-w-md w-full bg-white rounded-3xl border border-gray-150 shadow-sm p-8 text-center">
+          <Compass className="h-10 w-10 text-amber-500 mx-auto mb-4" />
+          <h2 className="font-display font-bold text-lg text-gray-900">
+            Destinations unavailable
+          </h2>
+          <p className="text-xs text-gray-500 mt-2 leading-relaxed">
+            {loadError || "No destinations are currently available."}
+          </p>
+          <button
+            type="button"
+            onClick={() => {
+              setLoading(true);
+              fetchDestinations();
+            }}
+            className="mt-5 px-5 py-2.5 rounded-xl bg-amber-500 text-white text-xs font-bold hover:bg-amber-600 transition-colors"
+          >
+            Try Again
+          </button>
+        </div>
       </div>
     );
   }
@@ -319,7 +389,7 @@ export const DestinationExplorerPage: React.FC = () => {
                           ? `${liveWeather.tempC}°C (${liveWeather.condition})`
                           : activeDest.weatherInfo?.temp || activeDest.weatherInfo?.condition
                             ? `${activeDest.weatherInfo.temp} (${activeDest.weatherInfo.condition})`
-                            : "Not available"}`}
+                            : "Not available"}
                     </span>
                   </div>
                 </div>
