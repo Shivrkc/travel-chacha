@@ -2,7 +2,9 @@ import express from "express";
 import cors from "cors";
 
 import authRoutes from "./routes/auth.routes.js";
+import knowledgeRoutes from "./routes/knowledge.routes.js";
 import destinationsRoutes from "./routes/destinations.routes.js";
+import goaTestRoutes from "./routes/goa-test.routes.js";
 import tripsRoutes from "./routes/trips.routes.js";
 import expensesRoutes from "./routes/expenses.routes.js";
 import postsRoutes from "./routes/posts.routes.js";
@@ -36,6 +38,8 @@ export function createApp() {
 
   app.use("/api/auth", authRoutes);
   app.use("/api/destinations", destinationsRoutes);
+  app.use("/api/knowledge", knowledgeRoutes);
+  app.use("/api/goa-test", goaTestRoutes);
   // /api/trips/generate and /api/chat/ask — must come BEFORE tripsRoutes
   app.use("/api", aiRoutes);
   app.use("/api/trips", tripsRoutes);
