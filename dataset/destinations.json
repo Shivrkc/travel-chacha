@@ -505,6 +505,66 @@
     "last_updated": "2025-01"
   },
   {
+    "id": "meghalaya",
+    "slug": "meghalaya",
+    "name": "Meghalaya",
+    "state": "Meghalaya",
+    "district": "East Khasi Hills",
+    "country": "India",
+    "tagline": "Abode of Clouds, Waterfalls and Living Root Bridges",
+    "description": "Meghalaya is a hill state in Northeast India known for waterfalls, caves, living root bridges, forests and scenic highland landscapes.",
+    "why_visit": "Meghalaya offers waterfalls, caves, living root bridges, rivers, forests and scenic hill landscapes.",
+    "best_time_to_visit": "October to May",
+    "ideal_trip_duration": "5–8 days",
+    "safety_rating": 4.2,
+    "nearest_airport": "Shillong Airport (Umroi Airport) — near Shillong; Guwahati is the major nearby air gateway.",
+    "nearest_railway_station": "Guwahati Railway Station — the main rail gateway for Meghalaya.",
+    "languages": [
+      "Khasi",
+      "Garo",
+      "English",
+      "Hindi"
+    ],
+    "emergency_contacts": {
+      "police": "100",
+      "medical": "108"
+    },
+    "daily_costs": {
+      "budget": {
+        "hotel_per_day": 800,
+        "food_per_day": 350,
+        "activities_per_day": 250,
+        "local_transport_per_day": 500,
+        "suggested_shopping_per_day": 200
+      },
+      "mid_range": {
+        "hotel_per_day": 2000,
+        "food_per_day": 700,
+        "activities_per_day": 600,
+        "local_transport_per_day": 1000,
+        "suggested_shopping_per_day": 500
+      },
+      "luxury": {
+        "hotel_per_day": 6000,
+        "food_per_day": 1800,
+        "activities_per_day": 1500,
+        "local_transport_per_day": 2500,
+        "suggested_shopping_per_day": 1200
+      }
+    },
+    "tags": [
+      "Mountains",
+      "Waterfalls",
+      "Nature",
+      "Caves",
+      "Trekking",
+      "Living Root Bridges",
+      "Rivers"
+    ],
+    "data_version": 1,
+    "last_updated": "2026-08"
+  },
+  {
     "id": "delhi",
     "slug": "delhi",
     "name": "Delhi",
