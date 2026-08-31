@@ -1,11 +1,19 @@
 import { Resend } from "resend";
 
-const resend = new Resend(process.env.RESEND_API_KEY);
+const resendApiKey = process.env.RESEND_API_KEY;
+const resend = resendApiKey ? new Resend(resendApiKey) : null;
 
 const FROM_EMAIL =
   process.env.EMAIL_FROM || "Travel Chacha <hello@travell-chacha.in>";
 
 export const sendVerificationEmail = async (to: string, otp: string) => {
+  if (!resend) {
+    console.log(
+      `[Mailer] RESEND_API_KEY not configured. Verification OTP for ${to}: ${otp}`
+    );
+    return;
+  }
+
   try {
     await resend.emails.send({
       from: FROM_EMAIL,
@@ -14,9 +22,7 @@ export const sendVerificationEmail = async (to: string, otp: string) => {
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: auto;">
           <h2 style="color:#2563eb;">Travel Chacha</h2>
-
           <p>Welcome to Travel Chacha!</p>
-
           <p>Your verification code is:</p>
 
           <div style="margin:30px 0; text-align:center;">
@@ -46,10 +52,10 @@ export const sendVerificationEmail = async (to: string, otp: string) => {
         </div>
       `,
     });
-    console.log("✅ Verification email sent successfully.");
+
+    console.log("Verification email sent successfully.");
   } catch (error) {
-    console.error("❌ Failed to send verification email:", error);
-    throw error;
+    console.error("[Mailer] Failed to send verification email:", error);
   }
 };
 
@@ -57,6 +63,13 @@ export const sendResetPasswordEmail = async (
   to: string,
   resetUrl: string
 ) => {
+  if (!resend) {
+    console.log(
+      `[Mailer] RESEND_API_KEY not configured. Password reset URL for ${to}: ${resetUrl}`
+    );
+    return;
+  }
+
   try {
     await resend.emails.send({
       from: FROM_EMAIL,
@@ -66,45 +79,35 @@ export const sendResetPasswordEmail = async (
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: auto;">
           <h2 style="color:#2563eb;">Travel Chacha</h2>
 
-          <p>Hello,</p>
-
           <p>We received a request to reset your password.</p>
 
           <p>
-            Click the button below to reset your password:
+            Click the button below to create a new password:
           </p>
 
-          <p style="margin:30px 0;">
+          <div style="margin:30px 0; text-align:center;">
             <a
               href="${resetUrl}"
               style="
+                display:inline-block;
+                padding:14px 24px;
                 background:#2563eb;
                 color:white;
                 text-decoration:none;
-                padding:12px 24px;
-                border-radius:6px;
-                display:inline-block;
+                border-radius:8px;
                 font-weight:bold;
               "
             >
               Reset Password
             </a>
-          </p>
-
-          <p>
-            Or copy and paste this link into your browser:
-          </p>
-
-          <p>
-            <a href="${resetUrl}">
-              ${resetUrl}
-            </a>
-          </p>
-
-          <hr />
+          </div>
 
           <p style="font-size:13px;color:#666;">
-            If you didn't request a password reset, you can safely ignore this email.
+            This reset link expires in 1 hour.
+          </p>
+
+          <p style="font-size:13px;color:#666;">
+            If you did not request a password reset, you can safely ignore this email.
           </p>
 
           <p style="font-size:13px;color:#666;">
@@ -114,9 +117,8 @@ export const sendResetPasswordEmail = async (
       `,
     });
 
-    console.log("✅ Password reset email sent successfully.");
+    console.log("Password reset email sent successfully.");
   } catch (error) {
-    console.error("❌ Failed to send email:", error);
-    throw error;
+    console.error("[Mailer] Failed to send password reset email:", error);
   }
 };
