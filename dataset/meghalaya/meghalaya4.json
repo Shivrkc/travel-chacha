@@ -1,0 +1,383 @@
+{
+  "schema_version": "1.1.4",
+  "document_id": "meghalaya_travel_guide_004",
+  "metadata": {
+    "source_video_id": null,
+    "title": "मेघालय शिलॉन्ग ट्रैवल गाइड",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-26T13:56:56Z"
+  },
+  "destinations": [
+    {
+      "name": "Meghalaya",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 16.0,
+        "source_quote": "मेघालय भारत का एक बहुत ही खूबसूरत राज्य जो पूरी तरह से प्राकृतिक से घिरा हुआ है।"
+      }
+    },
+    {
+      "name": "Guwahati",
+      "country": "India",
+      "region": "Assam",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 53.0,
+        "source_quote": "गुवाहाटी से शिलॉन्ग सिर्फ 300 में कैसे जाएं"
+      }
+    },
+    {
+      "name": "Shillong",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 53.0,
+        "source_quote": "गुवाहाटी से शिलॉन्ग सिर्फ 300 में कैसे जाएं"
+      }
+    },
+    {
+      "name": "Police Bazar",
+      "country": "India",
+      "region": "Shillong",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 120.0,
+        "source_quote": "बेस्ट पुलिस बाजार जैसे मार्केट के बारे में एक्सप्लोर करेंगे"
+      }
+    },
+    {
+      "name": "Laitlum",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 701.0,
+        "source_quote": "अभी लाइट लूम निकलेंगे यहाँ से"
+      }
+    },
+    {
+      "name": "Maa Kamakhya Temple",
+      "country": "India",
+      "region": "Guwahati",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 232.0,
+        "source_quote": "यहाँ पे सबसे प्रसिद्ध मंदिर मां कामाख्या का आप दर्शन भी कर सकते हैं"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": null,
+      "title": "Travel from Guwahati to Shillong",
+      "location": "Guwahati to Shillong",
+      "description": "Taking electric bus to Fancy Bazar, then boarding a shared Sumo or cab to Shillong, with a document check at the border.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 240.0,
+        "source_quote": "गुवाहाटी पहुंचने के बाद सर्वप्रथम आप इलेक्ट्रिक बस ले लीजिएगा... फैंसी बाजार जाना है गुवाहाटी का। वहीं पे आपको दो सुविधाएं मिलेगी... कैब मिल जाएगा जिसका कॉस्ट 500 है और दूसरा आपको सोमो मिल जाएगा जो कि 300 है।"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Shillong Exploration and Laitlum Sightseeing",
+      "location": "Shillong and Laitlum",
+      "description": "Shopping at Police Bazar, staying at the Youth Hostel, and visiting Laitlum (Old and New) the next day.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 435.0,
+        "source_quote": "शिलॉन्ग में... वेलकम टू यूथ हॉस्टल शिलॉन्ग मेघालय... यूथ हॉस्टल में रूम बुक करने के बाद हम चले गए पुलिस बाजार को एक्सप्लोर करने के लिए"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Electric bus ticket to Fancy Bazar",
+      "category": "transportation",
+      "subcategory": "bus",
+      "amount": null,
+      "price_range": {
+        "min_amount": 30.0,
+        "max_amount": 40.0
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 245.0,
+        "source_quote": "उसके बाद उसमें आप टिकट ले लीजिएगा जो कि ऑलमोस्ट 30 टू ₹40 पड़ जाएगा आपको फैंसी बाजार के लिए।"
+      }
+    },
+    {
+      "item_description": "Sharing cab from Guwahati to Shillong",
+      "category": "transportation",
+      "subcategory": "cab",
+      "amount": 500.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 257.0,
+        "source_quote": "पहला आपको कैब मिल जाएगा जिसका कॉस्ट 500 है"
+      }
+    },
+    {
+      "item_description": "Sumo sharing from Guwahati to Shillong",
+      "category": "transportation",
+      "subcategory": "sumo",
+      "amount": 300.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 257.0,
+        "source_quote": "दूसरा आपको सोमो मिल जाएगा जो कि 300 है।"
+      }
+    },
+    {
+      "item_description": "Personal cab from Guwahati to Shillong",
+      "category": "transportation",
+      "subcategory": "personal_cab",
+      "amount": 3000.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_vehicle",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 306.0,
+        "source_quote": "बट अगर आपको पर्सनल कैप चाहिए होगा आपके और आपके साथ जो भी लोग हैं उनके लिए तो आपको 3000 का पर्सनल कैप बुक करना पड़ेगा।"
+      }
+    },
+    {
+      "item_description": "Youth Hostel Shillong Dormitory Bed",
+      "category": "accommodation",
+      "subcategory": "dormitory",
+      "amount": null,
+      "price_range": null,
+      "price_options": [
+        {
+          "type": "standard",
+          "amount": 270.0,
+          "student_id_required": false
+        },
+        {
+          "type": "student",
+          "amount": 230.0,
+          "student_id_required": true
+        }
+      ],
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 491.0,
+        "source_quote": "एक बेड 270 ₹270 का यह एक बेड... अगर आपके पास स्टूडेंट आईडी है तो ₹230 सिर्फ आपको लगेगा।"
+      }
+    },
+    {
+      "item_description": "Horse riding at Laitlum",
+      "category": "activity_fee",
+      "subcategory": "horse_riding",
+      "amount": 100.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_round",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1031.0,
+        "source_quote": "सिर्फ और सिर्फ ₹100 में। इसका आप राइड करवा सकते हैं... वन राउंड? अराउंड 200 मीटर"
+      }
+    },
+    {
+      "item_description": "Toilet use fee at Laitlum",
+      "category": "miscellaneous",
+      "subcategory": "toilet_fee",
+      "amount": 10.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_use",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1109.0,
+        "source_quote": "₹10 में टॉयलेट। आप जाइए, वाशरूम जाइए।"
+      }
+    },
+    {
+      "item_description": "New Laitlum entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 40.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1130.0,
+        "source_quote": "हाउ मच? 40। ₹40 भाई इसका पर"
+      }
+    },
+    {
+      "item_description": "Scooty rental",
+      "category": "transportation",
+      "subcategory": "scooty_rental",
+      "amount": null,
+      "price_range": {
+        "min_amount": 500.0,
+        "max_amount": 900.0
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1435.0,
+        "source_quote": "आपको कॉस्ट पड़ जाएगा पर डे के हिसाब से 5 टू 900।"
+      }
+    },
+    {
+      "item_description": "Cherrapunji sightseeing taxi",
+      "category": "transportation",
+      "subcategory": "taxi_sightseeing",
+      "amount": null,
+      "price_range": {
+        "min_amount": 3500.0,
+        "max_amount": 4000.0
+      },
+      "currency": "INR",
+      "unit": "per_vehicle",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1502.0,
+        "source_quote": "चेरापंजी में... इसका टोटल पड़ता है हम लोग का चेरापंजी 4000 पड़ता है... 3500 तक लगा देंगे।"
+      }
+    },
+    {
+      "item_description": "Dawki sightseeing taxi",
+      "category": "transportation",
+      "subcategory": "taxi_sightseeing",
+      "amount": null,
+      "price_range": {
+        "min_amount": 4000.0,
+        "max_amount": 4500.0
+      },
+      "currency": "INR",
+      "unit": "per_vehicle",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1524.0,
+        "source_quote": "डऊकी के लिए... उसका भी हमारा बहरा 4500 होता है... पैसेंजर अगर कोई आ रहा है तो मैं 4000 डिस्काउंट कर दूंगा।"
+      }
+    },
+    {
+      "item_description": "Shillong local sightseeing taxi",
+      "category": "transportation",
+      "subcategory": "taxi_sightseeing",
+      "amount": 2000.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_vehicle",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1537.0,
+        "source_quote": "सिर्फ लोकल घूमना है शिलॉन्ग में जैसे लाइट लूम हो गया वो 2000 में मैं कर दूंगा।"
+      }
+    },
+    {
+      "item_description": "Wari Chora sightseeing taxi (round trip)",
+      "category": "transportation",
+      "subcategory": "taxi_sightseeing",
+      "amount": 5000.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_vehicle",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1548.0,
+        "source_quote": "वारी चौरा जाना है तो वारी चौरा का अलग से प्राइस होगा... कितना प्राइस हो जाएगा? 5000 गिरता है। लाना ले जाना दोनों।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "border_document_check",
+      "details": {
+        "document_required": "Aadhaar Card"
+      },
+      "notes": "According to the source, travelers are asked to show an Aadhaar card at the Meghalaya border.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 331.0,
+        "source_quote": "बीच रास्ते में जब बॉर्डर आता है तो बॉर्डर में आपको एक डॉक्यूमेंट दिखाना पड़ता है और वो डॉक्यूमेंट है आपका आधार कार्ड।"
+      }
+    },
+    {
+      "topic": "youth_hostel_timings",
+      "details": {
+        "check_in": "10:00 AM",
+        "check_out": "9:30 AM"
+      },
+      "notes": "Check-in and check-out timings for Youth Hostel Shillong.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 539.0,
+        "source_quote": "चेक इन टाइमिंग है 10:00 बजे मॉर्निंग चेक चेक आउट टाइमिंग है 9:30 बजे मॉर्निंग।"
+      }
+    },
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "best_months": "April, May, June",
+        "avoid_months": "November, December"
+      },
+      "notes": "The source recommends April, May, and June as the best months and advises against visiting in winter (November-December) due to dry waterfalls.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 820.0,
+        "source_quote": "नवंबर दिसंबर विंटर में तो बिल्कुल मत आना... अप्रैल, मई, जून ये सब सबसे बेस्ट महीने।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "According to the source, the shared Sumo fare from Guwahati to Shillong is ₹300 per person.",
+      "subject": "transportation",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 257.0,
+        "source_quote": "दूसरा आपको सोमो मिल जाएगा जो कि 300 है।"
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "According to the source, travelers are asked to show an Aadhaar card at the Shillong/Meghalaya border.",
+      "subject": "border_formalities",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 331.0,
+        "source_quote": "बॉर्डर में आपको एक डॉक्यूमेंट दिखाना पड़ता है और वो डॉक्यूमेंट है आपका आधार कार्ड।"
+      }
+    },
+    {
+      "claim_id": "claim_003",
+      "statement": "According to the source, the Youth Hostel Shillong dormitory bed costs ₹270 standard and ₹230 with a student ID.",
+      "subject": "accommodation",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 491.0,
+        "source_quote": "एक बेड 270 ₹270 का यह एक बेड... अगर आपके पास स्टूडेंट आईडी है तो ₹230 सिर्फ आपको लगेगा।"
+      }
+    }
+  ]
+}

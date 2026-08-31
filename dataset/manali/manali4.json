@@ -1,0 +1,473 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_manali_guide_04",
+  "metadata": {
+    "source_video_id": "manali-vlog-2026",
+    "title": "मनाली टूर गाइड | Manali Tour Guide",
+    "publisher": "कुणाल के वॉग्स (Kunal ke Vlogs)",
+    "published_date": null,
+    "processed_at": "2026-06-06T00:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "मनाली",
+      "country": "भारत",
+      "region": "हिमाचल प्रदेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 0.0,
+        "source_quote": "मनाली हमारे हिमाचल प्रदेश का एक बहुत ही ब्यूटीफुल सा हिल स्टेशन"
+      }
+    },
+    {
+      "name": "शिशु",
+      "country": "भारत",
+      "region": "हिमाचल प्रदेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 6.0,
+        "source_quote": "मनाली की मोस्ट ब्यूटीफुल प्लेस शिशु"
+      }
+    },
+    {
+      "name": "अटल टनल",
+      "country": "भारत",
+      "region": "हिमाचल प्रदेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 9.4,
+        "source_quote": "अटल टनल"
+      }
+    },
+    {
+      "name": "सोलांग वैली",
+      "country": "भारत",
+      "region": "हिमाचल प्रदेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 9.7,
+        "source_quote": "सुलांग वैली"
+      }
+    },
+    {
+      "name": "वशिष्ठ टेंपल",
+      "country": "भारत",
+      "region": "हिमाचल प्रदेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 12.9,
+        "source_quote": "वशिष्ठ टेंपल"
+      }
+    },
+    {
+      "name": "हडिंबा देवी टेंपल",
+      "country": "भारत",
+      "region": "हिमाचल प्रदेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 13.8,
+        "source_quote": "हडिंबा देवी टेंपल"
+      }
+    },
+    {
+      "name": "ओल्ड मनाली",
+      "country": "भारत",
+      "region": "हिमाचल प्रदेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 15.0,
+        "source_quote": "ओल्ड मनाली"
+      }
+    },
+    {
+      "name": "मॉल रोड",
+      "country": "भारत",
+      "region": "हिमाचल प्रदेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 16.8,
+        "source_quote": "मॉल रोड"
+      }
+    },
+    {
+      "name": "कुल्लू",
+      "country": "भारत",
+      "region": "हिमाचल प्रदेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 19.1,
+        "source_quote": "कुल्लू"
+      }
+    },
+    {
+      "name": "मणिकरण",
+      "country": "भारत",
+      "region": "हिमाचल प्रदेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 19.2,
+        "source_quote": "मणिकरण"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Arrival and Shishu Visit",
+      "location": "शिशु",
+      "description": "Reach Manali via Volvo bus, check into hotel near Mall Road, and take a taxi to Shishu.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 6.0,
+        "source_quote": "तो दोस्तों डे वन में ही आपको निकल जाना है मनाली की मोस्ट ब्यूटीफुल प्लेस शिशु के लिए।"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Local Sightseeing and Old Manali",
+      "location": "मनाली",
+      "description": "Visit Buddhist Monastery, Vashisht Temple, Hidimba Devi Temple, Old Manali, and Mall Road in the evening.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 10.3,
+        "source_quote": "तो दोस्तों डे टू में सुबह जल्दी उठकर आपको इस बुद्धिस्ट मोनेस्ट्री पर आ जाना है"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Kullu and Manikaran",
+      "location": "मणिकरण",
+      "description": "Visit Kullu and Manikaran Sahib Gurudwara on the final day.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 19.1,
+        "source_quote": "तो दोस्तों डे थ्री में आपको निकल जाना है कुल्लू मनीकरण के लिए"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Volvo bus from Delhi to Manali",
+      "category": "transportation",
+      "subcategory": "bus",
+      "amount": 1200,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1.88,
+        "source_quote": "और इस बस का किराया मात्र ₹1200 पर पर्सन होता है"
+      }
+    },
+    {
+      "item_description": "Volvo bus return from Manali to Delhi",
+      "category": "transportation",
+      "subcategory": "bus",
+      "amount": 2400,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "return_for_two_people",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 24.23,
+        "source_quote": "और फिर रिटर्न आप जब मनाली से दिल्ली जाओगे तो फिर से आपके लगने वाले हैं ₹2400 यानी Volvo का आपका टोटल खर्चा होता है ₹4800 दो लोगों का।"
+      }
+    },
+    {
+      "item_description": "Hotel Himalayan Queen (offline package rate)",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": 2000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3.86,
+        "source_quote": "पर डे आपको यह रूम पड़ने वाला है ₹2000। दो लोग आप इसमें रह सकते हो। इसमें आपका ब्रेकफास्ट और डिनर दोनों चीजें इंक्लूड रहेगी।"
+      }
+    },
+    {
+      "item_description": "Hotel Himalayan Queen (online booking rate)",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": null,
+      "price_range": {
+        "min_amount": 2500,
+        "max_amount": 3000
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3.96,
+        "source_quote": "ऑनलाइन अगर आप इस होटल को देखते हो तो ₹2500 से ₹3000 के बीच में पड़ने वाला है आपको ये होटल"
+      }
+    },
+    {
+      "item_description": "Taxi rental per day",
+      "category": "transportation",
+      "subcategory": "taxi",
+      "amount": 2000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 5.34,
+        "source_quote": "टैक्सी का किराया पर डे आपका लगने वाला है ₹2000"
+      }
+    },
+    {
+      "item_description": "Extra taxi charge for Shishu",
+      "category": "transportation",
+      "subcategory": "taxi",
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 5.38,
+        "source_quote": "और शिशु अगर जाते हो तो ₹500 एक्स्ट्रा आपके लगने वाले हैं।"
+      }
+    },
+    {
+      "item_description": "Total 3 days taxi package",
+      "category": "transportation",
+      "subcategory": "taxi",
+      "amount": 6500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 5.46,
+        "source_quote": "3 दिन के होते हैं आपके ₹6500।"
+      }
+    },
+    {
+      "item_description": "Zip line activity in Shishu",
+      "category": "activity_fee",
+      "subcategory": "zipline",
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 7.42,
+        "source_quote": "और यहां शीशू में आप मात्र ₹500 में जिप लाइन का मजा भी ले सकते हो"
+      }
+    },
+    {
+      "item_description": "Snow bike activity",
+      "category": "activity_fee",
+      "subcategory": "snow_bike",
+      "amount": null,
+      "price_range": {
+        "min_amount": 500,
+        "max_amount": 600
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 7.74,
+        "source_quote": "इसके लिए आपको देना होंगे पर पर्सन ₹500 से ₹600"
+      }
+    },
+    {
+      "item_description": "Extra taxi charge for Rohtang Pass",
+      "category": "transportation",
+      "subcategory": "taxi",
+      "amount": 2000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 9.2,
+        "source_quote": "रोहतांग पास जाने के लिए आपको ₹2000 टैक्सी के एक्स्ट्रा देने होंगे।"
+      }
+    },
+    {
+      "item_description": "Paragliding at Solang Valley (low height)",
+      "category": "activity_fee",
+      "subcategory": "paragliding",
+      "amount": 1000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 10.16,
+        "source_quote": "कम ऊंचाई पर उड़ने के लिए मात्र ₹1000"
+      }
+    },
+    {
+      "item_description": "Paragliding at Solang Valley (high height)",
+      "category": "activity_fee",
+      "subcategory": "paragliding",
+      "amount": 3000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 10.18,
+        "source_quote": "ज्यादा ऊंचाई पर उड़ने के लिए ₹3000 पर पर्सन देना होंगे।"
+      }
+    },
+    {
+      "item_description": "Yak ride outside Hidimba Devi Temple",
+      "category": "activity_fee",
+      "subcategory": "yak_ride",
+      "amount": 100,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 14.88,
+        "source_quote": "मंदिर के बाहर ही आप ₹100 पर पर्सन में याक राइड भी कर सकते हो"
+      }
+    },
+    {
+      "item_description": "Zip line activity in Old Manali",
+      "category": "activity_fee",
+      "subcategory": "zipline",
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 15.98,
+        "source_quote": "और ₹500 इसका चार्जेस है।"
+      }
+    },
+    {
+      "item_description": "Hot air balloon activity on the way to Manikaran",
+      "category": "activity_fee",
+      "subcategory": "hot_air_balloon",
+      "amount": 1000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 19.88,
+        "source_quote": "इसका जो पर पर्सन का चार्जेस है वो है ₹1000 पर पर्सन।"
+      }
+    },
+    {
+      "item_description": "Lunch cost in Kullu for two people",
+      "category": "food_beverage",
+      "subcategory": "lunch",
+      "amount": null,
+      "price_range": {
+        "min_amount": 500,
+        "max_amount": 600
+      },
+      "currency": "INR",
+      "unit": "for_two_people",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 22.84,
+        "source_quote": "यहाँ लंच का खर्चा दो लोगों के बीच 500 से ₹600 होगा।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "transportation_options",
+      "details": {
+        "mode": "train and bus",
+        "route": "Delhi to Manali via Volvo bus"
+      },
+      "notes": "Volvo buses available from Kashmiri Gate, RK Ashram, and Majnu ka Tilla in Delhi.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1.36,
+        "source_quote": "दिल्ली पहुंचते ही आपको इस तरह की Volvo बसेस कश्मीरी गेट, आर के आश्रम और मजनू का टीला इन लोकेशन से मिल जाएगी जो सीधा आपको दिल्ली से मनाली पहुंचा देगी।"
+      }
+    },
+    {
+      "topic": "photography_restrictions",
+      "details": {
+        "location": "Vashisht Temple hot water springs",
+        "allowed": false
+      },
+      "notes": "Photography is strictly prohibited inside the hot water springs area at Vashisht Temple.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 13.2,
+        "source_quote": "पर यहाँ फोटो खींचना सख्त मना है।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_1",
+      "statement": "Manali is a hill station in Himachal Pradesh located at an altitude of about 7,000 feet.",
+      "subject": "Manali",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 0.05,
+        "source_quote": "मनाली हमारे हिमाचल प्रदेश का एक बहुत ही ब्यूटीफुल सा हिल स्टेशन जो लगभग 7000 फीट की ऊंचाई पर है"
+      }
+    },
+    {
+      "claim_id": "claim_2",
+      "statement": "Shishu remains covered in snow for about 6 months a year and is located about 40 km from Manali.",
+      "subject": "Shishu",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 6.06,
+        "source_quote": "यह शिशु साल में लगभग 6 महीने बर्फ से ढका होता है। वैसे मनाली से शिशु लगभग 40 कि.मी. है।"
+      }
+    },
+    {
+      "claim_id": "claim_3",
+      "statement": "Rohtang Pass is situated at an altitude of about 13,000 feet and is about 50 km away from Manali.",
+      "subject": "Rohtang Pass",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 9.1,
+        "source_quote": "रोहतांग पास को जरूर विजिट कीजिएगा जो लगभग 13000 फीट की ऊंचाई पर है... क्योंकि रोहतांग पास मनाली से लगभग 50 कि.मी. दूर है।"
+      }
+    },
+    {
+      "claim_id": "claim_4",
+      "statement": "Atal Tunnel opened in 2020, is about 9 km long, and reduced the distance from Manali to Leh Ladakh by about 45 km.",
+      "subject": "Atal Tunnel",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 9.4,
+        "source_quote": "अटल टनल जिसकी ओपनिंग सन 2020 में हुई थी। और यह टनल दुनिया की सबसे ऊंचाई पर बनी सबसे लंबी टनल है। टनल लगभग 9 कि.मी. लंबी है। और इस टनल के बनने के बाद मनाली से लेह लद्दाख का रास्ता लगभग 45 कि.मी. कम हुआ।"
+      }
+    },
+    {
+      "claim_id": "claim_5",
+      "statement": "Vashisht Temple is about 4,000 years old and is dedicated to Sage Vashisht.",
+      "subject": "Vashisht Temple",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 13.1,
+        "source_quote": "यह मंदिर लगभग 4000 साल पुराना है और यह पौराणिक मंदिर ऋषि वशिष्ठ को समर्पित है"
+      }
+    }
+  ]
+}

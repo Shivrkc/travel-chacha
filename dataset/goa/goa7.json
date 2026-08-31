@@ -1,0 +1,737 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "video_goa_itinerary_01",
+  "metadata": {
+    "source_video_id": "video_goa_itinerary_01",
+    "title": "Four Nights Five Days Goa Itinerary",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-15T13:36:32Z"
+  },
+  "destinations": [
+    {
+      "name": "Goa",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 27,
+        "source_quote": "गोवा वैसे हमारे देश की एरिया वाइज सबसे छोटी स्टेट है और गोवा की कैपिटल है पंजिम।"
+      }
+    },
+    {
+      "name": "Panjim",
+      "country": "India",
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 27,
+        "source_quote": "गोवा वैसे हमारे देश की एरिया वाइज सबसे छोटी स्टेट है और गोवा की कैपिटल है पंजिम।"
+      }
+    },
+    {
+      "name": "North Goa",
+      "country": "India",
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 35,
+        "source_quote": "एक है नॉर्थ गोवा, एक है साउथ गोवा जहां यूजली सब लोग घूमने जाते हैं।"
+      }
+    },
+    {
+      "name": "South Goa",
+      "country": "India",
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 35,
+        "source_quote": "एक है नॉर्थ गोवा, एक है साउथ गोवा जहां यूजली सब लोग घूमने जाते हैं।"
+      }
+    },
+    {
+      "name": "Dabolim Airport",
+      "country": "India",
+      "region": "South Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 125,
+        "source_quote": "सबसे पहला ऑप्शन है बाय एयर डेबुलिम एयरपोर्ट या मोपा एयरपोर्ट।"
+      }
+    },
+    {
+      "name": "Mopa Airport",
+      "country": "India",
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 125,
+        "source_quote": "सबसे पहला ऑप्शन है बाय एयर डेबुलिम एयरपोर्ट या मोपा एयरपोर्ट।"
+      }
+    },
+    {
+      "name": "Colva Beach",
+      "country": "India",
+      "region": "South Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 133,
+        "source_quote": "कोलवा बीच से सिर्फ 30-40 मिनट की ड्राइव है।"
+      }
+    },
+    {
+      "name": "Madgaon",
+      "country": "India",
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 147,
+        "source_quote": "आपको नॉर्मली कोई भी सिटी से मडगांव तक की ट्रेन ईजीली मिल जाती है।"
+      }
+    },
+    {
+      "name": "Palolem",
+      "country": "India",
+      "region": "South Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 490,
+        "source_quote": "अपने ट्रिप का पहला स्टॉप पेलम बीच। वाइट सैंड पाम ट्रीज और टॉकोइस वाटर।"
+      }
+    },
+    {
+      "name": "Butterfly Beach",
+      "country": "India",
+      "region": "South Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 512,
+        "source_quote": "लेकिन असली एडवेंचर स्टार्ट हुआ जब हम गए साउथ गोवा के हिडन जैम बटरफ्लाई बीच।"
+      }
+    },
+    {
+      "name": "Cola Beach",
+      "country": "India",
+      "region": "South Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 634,
+        "source_quote": "और फिर निकल गए एक और हिडन पैराडाइज कोला बीच।"
+      }
+    },
+    {
+      "name": "Cabo de Rama",
+      "country": "India",
+      "region": "South Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 750,
+        "source_quote": "सबसे पहले स्टॉप था काबुदरामा फोर्ट।"
+      }
+    },
+    {
+      "name": "Pebble Beach",
+      "country": "India",
+      "region": "South Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 825,
+        "source_quote": "वेलकम टू पैवल बीच।"
+      }
+    },
+    {
+      "name": "Cape Goa",
+      "country": "India",
+      "region": "South Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 847,
+        "source_quote": "लंच के लिए निकल गए एक ड्रीमी कैफे केप गोवा"
+      }
+    },
+    {
+      "name": "Mobor",
+      "country": "India",
+      "region": "South Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 913,
+        "source_quote": "वहाँ से हम लोग मूवर बीच निकले।"
+      }
+    },
+    {
+      "name": "Cavelossim",
+      "country": "India",
+      "region": "South Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 926,
+        "source_quote": "फिर थोड़ी देर बाद सनसेट के लिए गए केवल बीच।"
+      }
+    },
+    {
+      "name": "Mike's Place",
+      "country": "India",
+      "region": "South Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 944,
+        "source_quote": "साउथ गोवा का सबसे हैपनिंग स्पॉट माइक्स प्लेस"
+      }
+    },
+    {
+      "name": "Kadamba Sri Mahadeva Temple",
+      "country": "India",
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1051,
+        "source_quote": "लगभग 65 कि.मी. दूर कदंबा श्री महादेव मंदिर।"
+      }
+    },
+    {
+      "name": "Dudhsagar Falls",
+      "country": "India",
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1185,
+        "source_quote": "और फिर निकल पड़े अपने ट्रिप के ग्रैंड फिनाले की तरफ दूध सागर फॉल"
+      }
+    },
+    {
+      "name": "Galgibaga Beach",
+      "country": "India",
+      "region": "South Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1222,
+        "source_quote": "फिर उसके बाद आप लोग गालगी बागा बीच जा सकते हैं।"
+      }
+    },
+    {
+      "name": "बवल लेक",
+      "country": "India",
+      "region": "South Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1226,
+        "source_quote": "फिर एक बहुत ही खूबसूरत बवल लेक है"
+      }
+    },
+    {
+      "name": "Gopinath Temple",
+      "country": "India",
+      "region": "South Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1228,
+        "source_quote": "और गोपीनाथ टेंपल है।"
+      }
+    },
+    {
+      "name": "Selaulim Dam",
+      "country": "India",
+      "region": "South Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1231,
+        "source_quote": "और एक सेलोम डैम है।"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Day 1 - Arrival & Check-in",
+      "location": "Mumbai → Dabolim Airport → Cavelossim",
+      "description": "Flew from Mumbai to Dabolim Airport and drove directly to the stay near Cavelossim Beach.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 400,
+        "source_quote": "मैंने मुंबई से सुबह फ्लाइट ली और लैंड हुआ डेवलम एयरपोर्ट पे।... वहाँ से निकल के मैंने डायरेक्ट ड्राइव किया केवल बीच के पास मेरे स्टे पे।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "Day 1 - Palolem Beach",
+      "location": "Palolem",
+      "description": "Visited Palolem Beach, described as having white sand, palm trees, and turquoise water.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 487,
+        "source_quote": "निकल पड़ा अपने ट्रिप का पहला स्टॉप पेलम बीच। वाइट सैंड पाम ट्रीज और टॉकोइस वाटर।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "Day 1 - Butterfly Beach",
+      "location": "Butterfly Beach",
+      "description": "Visited Butterfly Beach, noted as a hidden gem in South Goa.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 512,
+        "source_quote": "लेकिन असली एडवेंचर स्टार्ट हुआ जब हम गए साउथ गोवा के हिडन जैम बटरफ्लाई बीच।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "Day 1 - Butterfly Beach Access Options",
+      "location": "Butterfly Beach",
+      "description": "Reached via a boat ride or by taking a jeep off-roading option.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 518,
+        "source_quote": "यहाँ जाने के लिए दो रास्ते हैं। एक तो आप बोट ले सकते हैं पैलोम बीच से जो ₹1000 1500 पर बंदे के हिसाब से लेते हैं। दूसरा ऑप्शन है आप जीप से जा सकते हैं जो जंगल के रास्ते से ले जाती है।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "Day 1 - Cola Beach",
+      "location": "Cola Beach",
+      "description": "Visited Cola Beach as another hidden paradise.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 634,
+        "source_quote": "और फिर निकल गए एक और हिडन पैराडाइज कोला बीच।"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Day 2 - Cabo de Rama Fort & Pebble Beach",
+      "location": "Cabo de Rama → Pebble Beach",
+      "description": "Explored Cabo de Rama Fort and descended to Pebble Beach on the back side of the fort.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 750,
+        "source_quote": "सबसे पहले स्टॉप था काबुदरामा फोर्ट।... फोर्ट के बैक साइड में नीचे उतर के एक ऐसा बीच मिला जिसमें सैंड नहीं बल्कि छोटे-छोटे पैवल्स थे। वेलकम टू पैवल बीच।"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Day 2 - Cape Goa & Mobor Beach",
+      "location": "Cape Goa → Mobor",
+      "description": "Went to Cape Goa cafe for lunch and later headed to Mobor Beach.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 847,
+        "source_quote": "लंच के लिए निकल गए एक ड्रीमी कैफे केप गोवा... वहाँ से हम लोग मूवर बीच निकले।"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Day 2 - Cavelossim Sunset & Mike's Place",
+      "location": "Cavelossim → Mike's Place",
+      "description": "Went to Cavelossim Beach for the sunset and Mike's Place for dinner.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 926,
+        "source_quote": "फिर थोड़ी देर बाद सनसेट के लिए गए केवल बीच।... डिनर के लिए हम निकल गए फाइनली डिनर करने के लिए साउथ गोवा का सबसे हैपनिंग स्पॉट माइक्स प्लेस"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Day 3 - Kadamba Sri Mahadeva Temple",
+      "location": "Kadamba Sri Mahadeva Temple",
+      "description": "Traveled ~65 km from Cavelossim Beach to the Kadamba Sri Mahadeva Temple.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1051,
+        "source_quote": "सुबह-सुबह हम निकल गए केवलसम बीच से लगभग 65 कि.मी. दूर कदंबा श्री महादेव मंदिर।"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Day 3 - Dudhsagar Falls Route & Activities",
+      "location": "Dudhsagar Falls",
+      "description": "Traveled ~45 km from the temple to Dudhsagar Falls, taking forest entry, life jacket, and jeep safari options.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1120,
+        "source_quote": "दूध सागर फॉल टेंपल से लगभग 45 कि.मी. की दूरी पे है... फॉरेस्ट एंट्री ₹100 पर पर्सन लगता है। लाइफ जैकेट आपको ₹45 पर पर्सन देना पड़ेगा। जीप सफारी के लिए ₹500 पर पर्सन अप्रोक्स 45 मिनट की राइड होती है।"
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Optional Day 4",
+      "location": "Colva Beach → Galgibaga Beach → बवल लेक → Gopinath Temple → Selaulim Dam",
+      "description": "Optional day activities starting from Colva Beach, Galgibaga Beach, बवल लेक, Gopinath Temple, and Selaulim Dam.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1212,
+        "source_quote": "अभी डे फोर ऑप्शनल है। अगर आप लोग चार दिन स्पेंड करना चाहते हैं... डे फोर मॉर्निंग की शुरुआत कर सकते हैं कोलवा बीच से। फिर उसके बाद आप लोग गालगी बागा बीच जा सकते हैं। फिर एक बहुत ही खूबसूरत बवल लेक है और गोपीनाथ टेंपल है।... और एक सेलोम डैम है।"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Hotel accommodation",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": null,
+      "price_range": {
+        "min_amount": 2000,
+        "max_amount": 3000
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 210,
+        "source_quote": "यहाँ आपको होटल्स 2 से ₹3000"
+      }
+    },
+    {
+      "item_description": "Hostel bed",
+      "category": "accommodation",
+      "subcategory": "hostel",
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_bed",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 214,
+        "source_quote": "होस्टल्स ₹500 पर बेड"
+      }
+    },
+    {
+      "item_description": "Airbnb stay",
+      "category": "accommodation",
+      "subcategory": "airbnb",
+      "amount": null,
+      "price_range": {
+        "min_amount": 2000,
+        "max_amount": 3000
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 216,
+        "source_quote": "एयरबीnबी 2 से ₹3000 में आसानी से मिल जाते हैं।"
+      }
+    },
+    {
+      "item_description": "Self-drive bike rental",
+      "category": "equipment_rental",
+      "subcategory": "bike",
+      "amount": null,
+      "price_range": {
+        "min_amount": 300,
+        "max_amount": 400
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 299,
+        "source_quote": "सल्फ ड्राइव बाइक आपको ₹300 ₹400 में आराम से मिल जाती है पर डे"
+      }
+    },
+    {
+      "item_description": "Self-drive car rental",
+      "category": "equipment_rental",
+      "subcategory": "car",
+      "amount": 1000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 304,
+        "source_quote": "और सेल्फ ड्राइव कार आपको ₹1000 से स्टार्ट हो जाती है।"
+      }
+    },
+    {
+      "item_description": "Butterfly beach boat ride",
+      "category": "activity_fee",
+      "subcategory": "boat_ride",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1000,
+        "max_amount": 1500
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 518,
+        "source_quote": "₹1000 1500 पर बंदे के हिसाब से लेते हैं।"
+      }
+    },
+    {
+      "item_description": "Butterfly beach jeep offroading option",
+      "category": "transportation",
+      "subcategory": "jeep",
+      "amount": null,
+      "price_range": {
+        "min_amount": 200,
+        "max_amount": 300
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 551,
+        "source_quote": "वह 200 से ₹300 पर बंदे के हिसाब से चार्ज करते हैं"
+      }
+    },
+    {
+      "item_description": "Dudhsagar forest entry fee",
+      "category": "permit",
+      "subcategory": "entry_fee",
+      "amount": 100,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1130,
+        "source_quote": "फॉरेस्ट एंट्री ₹100 पर पर्सन लगता है।"
+      }
+    },
+    {
+      "item_description": "Dudhsagar life jacket fee",
+      "category": "activity_fee",
+      "subcategory": "equipment_rental",
+      "amount": 45,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1133,
+        "source_quote": "लाइफ जैकेट आपको ₹45 पर पर्सन देना पड़ेगा।"
+      }
+    },
+    {
+      "item_description": "Dudhsagar jeep safari fee",
+      "category": "transportation",
+      "subcategory": "jeep_safari",
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1136,
+        "source_quote": "जीप सफारी के लिए ₹500 पर पर्सन अप्रोक्स 45 मिनट की राइड होती है।"
+      }
+    },
+    {
+      "item_description": "Total room budget for 3 days",
+      "category": "accommodation",
+      "subcategory": "total_budget",
+      "amount": 3000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1241,
+        "source_quote": "तो रूम आप लोगों को ₹2000 पर डे के हिसाब से मिल जाएगा। अगर आप कपल में ट्रैवल कर रहे हैं या दो लोग ट्रैवल कर रहे हैं तो वह ₹1000 के हिसाब से 3 दिन का ₹3000 हो जाता है।"
+      }
+    },
+    {
+      "item_description": "Total bike rental for 3 days",
+      "category": "equipment_rental",
+      "subcategory": "total_budget",
+      "amount": 1200,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1250,
+        "source_quote": "बाइक आपको ₹400 ₹300 में मिल जाएगी। 3 दिन के लिए लेंगे ₹1200"
+      }
+    },
+    {
+      "item_description": "Total petrol for 3 days",
+      "category": "fuel",
+      "subcategory": "total_budget",
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1257,
+        "source_quote": "पेट्रोल ₹500 लगेगा तीनों दिन का"
+      }
+    },
+    {
+      "item_description": "Total food cost for 3 days per person",
+      "category": "food_beverage",
+      "subcategory": "total_budget",
+      "amount": 1500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1300,
+        "source_quote": "फूड की बात कर लेते हैं तो ₹500 ₹600 पर पर्सन तो ₹1500 3 दिन का हो जाता है।"
+      }
+    },
+    {
+      "item_description": "Total estimated per person 3-day trip budget",
+      "category": "miscellaneous",
+      "subcategory": "total_budget",
+      "amount": null,
+      "price_range": {
+        "min_amount": 7000,
+        "max_amount": 8000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1310,
+        "source_quote": "यह ट्रिप आपका पर पर्सन 7 से ₹8000 में आराम से 3 दिन का हो जाएगा"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "how_to_reach",
+      "details": {
+        "by_air": "Dabolim Airport or Mopa Airport.",
+        "by_train": "Trains available to Madgaon.",
+        "by_road": "By road options available."
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 121,
+        "source_quote": "साउथ गोवा आने के लिए आपके पास तीन मेन ऑप्शन होते हैं। सबसे पहला ऑप्शन है बाय एयर डेबुलिम एयरपोर्ट या मोपा एयरपोर्ट।... दूसरा ऑप्शन बाय ट्रेन।... तीसरा ऑप्शन बाय रोड।"
+      }
+    },
+    {
+      "topic": "accommodation_locations",
+      "details": {
+        "palolem": "Best location around Palolem normally.",
+        "cavelossim": "Good properties around Cavelossim Beach for peace and foreign crowd."
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 208,
+        "source_quote": "तो बेस्ट लोकेशन पैलोम के आसपास ही रहता है नॉर्मली।... या अगर आपको बिल्कुल शांति चाहिए तो कैविलिसम बीच के आसपास भी अच्छी प्रॉपर्टीज हैं और मैक्सिमम क्राउड फॉरेनर्स का यहीं देखने मिलता है।"
+      }
+    },
+    {
+      "topic": "transport_options",
+      "details": {
+        "app_cabs": "Uber app does not work in Goa.",
+        "rentals": "Local taxis, self-drive cars, or self-drive two-wheelers."
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 290,
+        "source_quote": "तो गोवा में Uber ऐप नहीं चलते हैं। यहां आपको लोकल टैक्सीस या बेस्ट एंड बजट फ्रेंडली ऑप्शन सेल्फ ड्राइव कार या सेल्फ ड्राइव टू व्हीलर आपको मिलती है।"
+      }
+    },
+    {
+      "topic": "food_options",
+      "details": {
+        "south_goa": "Cozy shacks, beach-side cafes, and authentic Goan thalis."
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 314,
+        "source_quote": "साउथ गोवा का फूड सीन नॉर्थ गोवा की तरह थोड़ा फ्लैशी नहीं है। यहां आपको मिलेगा कोजी, शक, बीच साइड कैफेस और ऑथेंटिक गोवा थालीज।"
+      }
+    },
+    {
+      "topic": "local_language",
+      "details": {
+        "primary": "Konkani",
+        "understood": "English, Hindi, and a little Marathi"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 347,
+        "source_quote": "लोकल लैंग्वेज की बात करते हैं, तो यहां लोग मेनली कोंकनी बोलते हैं। लेकिन यहां पर लोगों को इंग्लिश, हिंदी और थोड़ी मराठी समझ आती है"
+      }
+    },
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "best_months": "October to February",
+        "avoid_months": "June to September"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 724,
+        "source_quote": "तो अक्टूबर से फब बेस्ट मंथ है यहां विजिट करने के लिए और थोड़ा क्राउडेड रहता है इस टाइम। अवॉइड करें जून से सेप्टेंबर।"
+      }
+    },
+    {
+      "topic": "mobile_network",
+      "details": {
+        "reliable_networks": "Jio and Airtel",
+        "unreliable_networks": "BSNL"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1002,
+        "source_quote": "तो Jio और Airtel का काफी अच्छा नेटवर्क आता है साउथ गोवा में। BSNL थोड़ा अवॉइड करें।"
+      }
+    },
+    {
+      "topic": "shopping_options",
+      "details": {
+        "palolem_market": "Hippie style clothes and handicrafts",
+        "colva_market": "Local spices, cashews, and souvenirs at cheap rates"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1021,
+        "source_quote": "तो सबसे पॉपुलर एरिया पैललम बीच मार्केट ही है। जहां हिप्पी स्टाइल क्लोथ्स और हैंडीक्राफ्ट मिलते हैं। कोलवा मार्केट में आपको लोकल स्पाइसेस, कैशज़ और सोवेनियर सस्ते रेट पे मिल जाते हैं।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_01",
+      "statement": "Goa is the smallest state in India by area and its capital is Panjim.",
+      "subject": "Goa geography",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 27,
+        "source_quote": "गोवा वैसे हमारे देश की एरिया वाइज सबसे छोटी स्टेट है और गोवा की कैपिटल है पंजिम।"
+      }
+    }
+  ]
+}

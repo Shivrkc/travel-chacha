@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_ladakh_bike_trip_guide_017",
+  "metadata": {
+    "source_video_id": "transcript_17",
+    "title": "Ladakh Bike Trip Planning Guide",
+    "publisher": "Mahi & Pawan",
+    "published_date": null,
+    "processed_at": "2026-08-29T08:29:53Z"
+  },
+  "destinations": [
+    {
+      "name": "Ladakh",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 0.0,
+        "source_quote": "लद्दाख यह हमारे देश का एक ऐसा हिस्सा है जहाँ जाना हर ट्रैवलर का सपना है।"
+      }
+    },
+    {
+      "name": "Srinagar",
+      "country": "India",
+      "region": "Jammu and Kashmir",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1.22,
+        "source_quote": "श्रीनगर से मनाली का सर्किट किया है"
+      }
+    },
+    {
+      "name": "Manali",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1.22,
+        "source_quote": "श्रीनगर से मनाली का सर्किट किया है"
+      }
+    },
+    {
+      "name": "Nubra Valley",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 14.34,
+        "source_quote": "लेह से जब आप नब्रा साइड जा रहे हो"
+      }
+    },
+    {
+      "name": "Pangong Lake",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 14.41,
+        "source_quote": "या फिर पगोंग जा रहे हो"
+      }
+    }
+  ],
+  "itinerary": [],
+  "expenses": [],
+  "practical_information": [
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "months": "June to September"
+      },
+      "notes": "The speaker states that the best time to visit Ladakh is from June to September.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 21.22,
+        "source_quote": "भाई लद्दाख जाने का बेस्ट टाइम है जून से लेकर सितेंंबर तक।"
+      }
+    },
+    {
+      "topic": "permit_information",
+      "details": {
+        "permit_process": "Apply online by uploading Aadhaar.",
+        "cost": "600 to 700 INR for 10 days"
+      },
+      "notes": "The speaker mentions that permits can be obtained online by uploading Aadhaar and paying a fee of 600 to 700 INR.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3.27,
+        "source_quote": "वेबसाइट पर जाना। वहां पर जाके आपको आधार अपलोड करना पड़ेगा। और उनकी एक स्पेसिफिक फीस है। मैं आपको 10 दिन का कुछ आईडिया दे देता हूँ। 600 से ₹700 लगेंगे।"
+      }
+    },
+    {
+      "topic": "acclimatization_and_ams",
+      "details": {
+        "condition_name": "AMS (Acute Mountain Sickness)",
+        "effects_described": "हेडेक, सिकनेस",
+        "associated_context": "ऑक्सीजन लेवल्स ड्रॉप होना"
+      },
+      "notes": "The speaker associates reduced oxygen levels at high altitude with headache and sickness and refers to these symptoms as AMS.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 4.37,
+        "source_quote": "आपकी ऑक्सीजन लेवल्स जो है वो ड्रॉप हो जाते हैं वहां पर और आपको ढंग से ऑक्सीजन नहीं आता उस वजह से आपका हेडेक हो जाता है। सिकनेस हो जाती है। तो इन सब चीजों को हम बोलते हैं एएमएस एक्यूट माउंटेन सिकनेस।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "The speaker mentions traveling from the Hanle side toward Umling La.",
+      "subject": "Umling La Pass",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 6.01,
+        "source_quote": "जब आप प्योर्ली हले वाली साइड पर हो और हाले से आप उमंगला जा रहे हो"
+      }
+    }
+  ]
+}

@@ -1,0 +1,565 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "youtube_haridwar_rishikesh_trip_guide_yogesh",
+  "metadata": {
+    "source_video_id": "haridwar_rishikesh_trip_guide",
+    "title": "Haridwar & Rishikesh Trip Plan",
+    "publisher": "Yogesh",
+    "published_date": null,
+    "processed_at": "2026-08-16T01:58:06Z"
+  },
+  "destinations": [
+    {
+      "name": "Haridwar",
+      "country": "India",
+      "region": "Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 0,
+        "source_quote": "हरिद्वार और ऋषिकेश का ट्रिप प्लान कर सकते हैं।"
+      }
+    },
+    {
+      "name": "Rishikesh",
+      "country": "India",
+      "region": "Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 0,
+        "source_quote": "हरिद्वार और ऋषिकेश का ट्रिप प्लान कर सकते हैं।"
+      }
+    },
+    {
+      "name": "Dehradun",
+      "country": "India",
+      "region": "Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1,
+        "source_quote": "फ्लाइट से आने के लिए देहरादून में चौली ग्रैंड एयरपोर्ट तक आप अपनी फ्लाइट टिकट्स बुक कर सकते हैं।"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Haridwar Exploration",
+      "location": "Haridwar",
+      "places": [
+        "Har Ki Pauri",
+        "Mansa Devi Temple",
+        "Chandi Devi Temple",
+        "Swami Vivekananda Park",
+        "Pawan Dham",
+        "Vaishno Devi Temple",
+        "Lal Devi Temple",
+        "Kalash Temple",
+        "Tulsi Manas Temple",
+        "Bharat Mata Mandir"
+      ],
+      "description": "Exploration of major temples and ghats in Haridwar.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 121,
+        "source_quote": "तो डे वन में आपको सुबह लगभग 7:00 बजे तक रेडी हो जाना है..."
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Rishikesh Sightseeing, Spiritual Sites and Nature",
+      "location": "Rishikesh",
+      "places": [
+        "Triveni Ghat",
+        "Janki Setu",
+        "Beatles Ashram",
+        "Parmarth Niketan",
+        "Gita Bhavan",
+        "Ram Jhula",
+        "Laxman Jhula",
+        "Trimbakeshwar Temple",
+        "Goa Beach",
+        "Neelkanth Mahadev Temple",
+        "Neer Garh Waterfall",
+        "Vashistha Cave"
+      ],
+      "description": "Comprehensive tour covering iconic bridges, ashrams, spiritual locations, and natural attractions.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 915,
+        "source_quote": "डे टू में दिन की शुरुआत जितना जल्दी करेंगे उतना बेहतर होगा। क्योंकि इस दिन सुबह-सुबह आप हरिद्वार के होटल से चेक आउट करके आ जाएंगे ऋषिकेश।"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Camping and Adventure Activities",
+      "location": "Rishikesh",
+      "activities": [
+        "Camping",
+        "River Rafting",
+        "Bungee Jumping"
+      ],
+      "description": "Adventure-focused day with camping, river rafting and bungee jumping.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1502,
+        "source_quote": "लेकिन अगर आप एक एडवेंचर सीकर हैं... डे थ्री में..."
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Non-AC room in Haridwar",
+      "category": "accommodation",
+      "subcategory": null,
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 131,
+        "source_quote": "जिसमें नॉन एसी रूम्स ₹500 में और एसी रूम्स ₹1000 की रेंज में अवेलेबल होते हैं।"
+      }
+    },
+    {
+      "item_description": "AC room in Haridwar",
+      "category": "accommodation",
+      "subcategory": null,
+      "amount": 1000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 131,
+        "source_quote": "जिसमें नॉन एसी रूम्स ₹500 में और एसी रूम्स ₹1000 की रेंज में अवेलेबल होते हैं।"
+      }
+    },
+    {
+      "item_description": "Dharamshala stay in Haridwar for large groups",
+      "category": "accommodation",
+      "subcategory": null,
+      "amount": 300,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "24_hours",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 141,
+        "source_quote": "और यदि आप एक बड़े ग्रुप में यात्रा कर रहे हैं तो हर की पौड़ी रोड पे आपको कुछ धर्मशाला भी दिख जाएंगी। जहां पर ₹300 में 24 घंटे के लिए रहने की व्यवस्था अवेलेबल होती है।"
+      }
+    },
+    {
+      "item_description": "E-rickshaw from railway station to Har Ki Pauri",
+      "category": "transportation",
+      "subcategory": "e_rickshaw",
+      "amount": null,
+      "price_range": {
+        "min_amount": 20,
+        "max_amount": 30
+      },
+      "currency": "INR",
+      "unit": "per_trip",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 213,
+        "source_quote": "हर की पौड़ी रेलवे स्टेशन से सिर्फ 2 कि.मी. की दूरी पर है और 20 से ₹30 में ई रिक्शा लेकर आप डायरेक्ट स्टेशन से भी यहां तक आ सकते हैं।"
+      }
+    },
+    {
+      "item_description": "Breakfast (Puri, sabzi, halwa) at Har Ki Pauri",
+      "category": "food_beverage",
+      "subcategory": "breakfast",
+      "amount": 120,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 372,
+        "source_quote": "यहां पूरी, सब्जी और हलवा के चार्जेस थे ₹120।"
+      }
+    },
+    {
+      "item_description": "Mansa Devi ropeway ticket",
+      "category": "activity_fee",
+      "subcategory": "ropeway",
+      "amount": 199,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 415,
+        "source_quote": "जहां से ₹199 की टिकट लेकर मां मनसा देवी मंदिर दर्शन के लिए आप जा सकते हैं।"
+      }
+    },
+    {
+      "item_description": "Mansa Devi and Chandi Devi dual ropeway ticket",
+      "category": "activity_fee",
+      "subcategory": "ropeway",
+      "amount": 439,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 424,
+        "source_quote": "वहीं मनसा देवी और चंडी देवी दोनों जगह जाने के लिए आप ₹439 की टिकट ले सकते हैं।"
+      }
+    },
+    {
+      "item_description": "Transport tickets between Mansa Devi and Chandi Devi",
+      "category": "transportation",
+      "subcategory": "shuttle",
+      "amount": 95,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 432,
+        "source_quote": "जिसके चार्जेस हैं ₹95 पर पर्सन।"
+      }
+    },
+    {
+      "item_description": "Combined ticket for Mansa Devi ropeway + Chandi Devi ropeway + transport",
+      "category": "activity_fee",
+      "subcategory": "combo_ticket",
+      "amount": 534,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 444,
+        "source_quote": "मैं सजेस्ट करूंगा कि आप ₹534 की कंबाइन टिकट ले लेना..."
+      }
+    },
+    {
+      "item_description": "Vegetarian thali in Haridwar",
+      "category": "food_beverage",
+      "subcategory": "lunch",
+      "amount": null,
+      "price_range": {
+        "min_amount": 100,
+        "max_amount": null
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 616,
+        "source_quote": "यहां वेस्ट थाली आपको 100 से लेके ₹2 की रेंज में मिल जाएगी।"
+      }
+    },
+    {
+      "item_description": "Auto/battery rickshaw tour for 5-7 temples in Haridwar",
+      "category": "transportation",
+      "subcategory": "sightseeing_auto",
+      "amount": null,
+      "price_range": {
+        "min_amount": 400,
+        "max_amount": 500
+      },
+      "currency": "INR",
+      "unit": "per_tour",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 632,
+        "source_quote": "जिसमें ऑटो वाले 400 से ₹500 का चार्ज लेते हैं..."
+      }
+    },
+    {
+      "item_description": "Bus ticket from Haridwar to Rishikesh",
+      "category": "transportation",
+      "subcategory": "bus",
+      "amount": 75,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 937,
+        "source_quote": "बस का टिकट प्राइस है ₹75 पर पर्सन।"
+      }
+    },
+    {
+      "item_description": "Taxi from Haridwar to Rishikesh",
+      "category": "transportation",
+      "subcategory": "taxi",
+      "amount": 100,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 937,
+        "source_quote": "और टैक्सी वाले आपसे ₹100 पर पर्सन तक चार्ज कर सकते हैं।"
+      }
+    },
+    {
+      "item_description": "Dharamshala in Rishikesh",
+      "category": "accommodation",
+      "subcategory": null,
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1004,
+        "source_quote": "ऋषिकेश में आपको ₹500 में धर्मशाला ईजीली मिल जाएगी..."
+      }
+    },
+    {
+      "item_description": "Hotel tariffs starting in Rishikesh",
+      "category": "accommodation",
+      "subcategory": null,
+      "amount": 1000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1004,
+        "source_quote": "...और ₹1000 से आपको यहां पे होटल्स के टेररिफ स्टार्ट होते मिलेंगे।"
+      }
+    },
+    {
+      "item_description": "AC room at Hotel Galaxy, Tapovan",
+      "category": "accommodation",
+      "subcategory": null,
+      "amount": 2000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1018,
+        "source_quote": "यहां मैंने डबल ऑक्यूुपेंसी में ₹2000 पर नाइट एसी रूम के लिए चार्जेस पे करे थे।"
+      }
+    },
+    {
+      "item_description": "Scooty rental in Rishikesh",
+      "category": "equipment_rental",
+      "subcategory": "scooty",
+      "amount": 400,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1043,
+        "source_quote": "यहां ₹400 पर डे में आपको स्कूटी रेंट पर मिल जाएगी..."
+      }
+    },
+    {
+      "item_description": "Bike rental in Rishikesh",
+      "category": "equipment_rental",
+      "subcategory": "bike",
+      "amount": 1000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1043,
+        "source_quote": "...और बाइक लेने पर आपको ₹1000 तक चार्जेस पे करने पड़ सकते हैं।"
+      }
+    },
+    {
+      "item_description": "Petrol for exploring Rishikesh",
+      "category": "fuel",
+      "subcategory": null,
+      "amount": 200,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1093,
+        "source_quote": "और सिर्फ ₹200 के पेट्रोल में ऋषिकेश की सभी लोकेशनेशंस पे आप अपने कन्वीनियंस के हिसाब से घूम सकते हैं।"
+      }
+    },
+    {
+      "item_description": "Sharing demo/tempo in Rishikesh",
+      "category": "transportation",
+      "subcategory": "tempo",
+      "amount": null,
+      "price_range": {
+        "min_amount": 10,
+        "max_amount": 20
+      },
+      "currency": "INR",
+      "unit": "per_trip",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1104,
+        "source_quote": "...जो कि 10 या ₹20 में आपको एक पॉइंट से दूसरे पॉइंट तक ड्रॉप कर देंगे।"
+      }
+    },
+    {
+      "item_description": "Beatles Ashram (84 Kutiyas) entry fee",
+      "category": "attraction_fee",
+      "subcategory": "entry_fee",
+      "amount": 250,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1213,
+        "source_quote": "यहाँ की एंट्री फीस है ₹250 पर पर्सन..."
+      }
+    },
+    {
+      "item_description": "Sharing taxi to Neelkanth Mahadev Temple",
+      "category": "transportation",
+      "subcategory": "sharing_taxi",
+      "amount": 250,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1520,
+        "source_quote": "...तो आप तपोवन मेन रोड या फिर बस स्टैंड से शेयरिंग टैक्सी ले सकते हैं। जिसके चार्जेस ₹250 पर पर्सन होते हैं..."
+      }
+    },
+    {
+      "item_description": "Neer Garh Waterfall entry fee",
+      "category": "attraction_fee",
+      "subcategory": "entry_fee",
+      "amount": 25,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1616,
+        "source_quote": "और एंट्री फीस है ₹25 पर पर्सन।"
+      }
+    },
+    {
+      "item_description": "Total estimated expenses per person for 3 days",
+      "category": "miscellaneous",
+      "subcategory": "total_estimate",
+      "amount": 8000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1907,
+        "source_quote": "होटल्स में खानेपीने और घूमने में आपको लगभग ₹8000 पर पर्सन का एक्सपेंसेस हो जाएगा। जिसमें थ्री डेज का प्रीमियम होटल स्टे और रेंटेड स्कूटी, फूड का प्राइस और एंट्री फीस इंक्लूडेड है।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "transportation_options",
+      "details": {
+        "train": "Best option to reach Haridwar, well connected to all major/minor cities.",
+        "bus": "Bus services available from surrounding areas.",
+        "car": "Paid private parking available in both Haridwar and Rishikesh.",
+        "flight": "Fly to Jolly Grant Airport in Dehradun, 40 km from Haridwar, then take a bus or private taxi."
+      },
+      "notes": "Haridwar is recommended as the starting point for the trip.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 44,
+        "source_quote": "हरिद्वार तक आने के लिए सबसे बेस्ट ऑप्शन रहता है ट्रेन का..."
+      }
+    },
+    {
+      "topic": "accommodation_tips",
+      "details": {
+        "haridwar_locations": "In front of railway station or Har Ki Pauri road.",
+        "rishikesh_locations": "Near bus stand, Ram Jhula, Lakshman Jhula, or Tapovan."
+      },
+      "notes": "Free stay options available at Geeta Bhavan and Shantikunj Ashram in Rishikesh.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 123,
+        "source_quote": "मैं सजेस्ट करूंगा कि आप हरिद्वार में रेलवे स्टेशन के सामने या हर की पौड़ी रोड पे अपना स्टे बुक कर सकते हैं।"
+      }
+    },
+    {
+      "topic": "rental_requirements",
+      "details": {
+        "documents_required": "[Aadhaar Redacted] and Driving License are compulsory to rent a bike or scooty."
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1093,
+        "source_quote": "बाइक रेंट करने के लिए डॉक्यूमेंट्स में आपको आधार कार्ड और ड्राइविंग लाइसेंस होना कंपलसरी है..."
+      }
+    },
+    {
+      "topic": "attraction_timings",
+      "details": {
+        "neer_garh_waterfall": "8:00 AM to 6:00 PM"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1616,
+        "source_quote": "नीर वॉटरफॉल में आने के टाइमिंग्स है सुबह 8:00 बजे से शाम के 6:00 बजे तक..."
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "c1",
+      "statement": "Haridwar should be the starting point of the trip, followed by Rishikesh.",
+      "subject": "trip_itinerary",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 35,
+        "source_quote": "मैं आपको सजेस्ट करूंगा कि अपनी इस यात्रा को आप हरिद्वार से शुरू करना।"
+      }
+    },
+    {
+      "claim_id": "c2",
+      "statement": "Kumbh Mela is held in Haridwar every 12 years.",
+      "subject": "Haridwar",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 305,
+        "source_quote": "हरिद्वार में हर 12 साल में कुंभ मेला लगता है..."
+      }
+    },
+    {
+      "claim_id": "c3",
+      "statement": "Char Dham Yatra in Uttarakhand starts from Haridwar.",
+      "subject": "Char Dham Yatra",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 310,
+        "source_quote": "...और उत्तराखंड की चारधाम यात्रा की शुरुआत भी हरिद्वार से ही होती है।"
+      }
+    },
+    {
+      "claim_id": "c4",
+      "statement": "Lakshman Jhula is currently closed due to renovation.",
+      "subject": "Lakshman Jhula",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1341,
+        "source_quote": "लक्ष्मण झूला जो कि फिलहाल रनोवेशन के चलते बंद है।"
+      }
+    }
+  ],
+  "budget_notes": {
+    "lunch_cost": {
+      "min": 100,
+      "max": null,
+      "note": "Transcript appears to contain an incomplete/unclear amount after ₹100, hence max is left null to avoid hallucination."
+    }
+  }
+}

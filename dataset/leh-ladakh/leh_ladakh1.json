@@ -1,0 +1,818 @@
+{
+  "schema_version": "1.1.0",
+  "document_id": "doc_leh_ladakh_guide_01",
+  "metadata": {
+    "source_video_id": "unknown",
+    "title": "Leh Ladakh Travel Guide",
+    "publisher": "Travel For All",
+    "published_date": null,
+    "processed_at": "2026-08-28T11:21:20Z"
+  },
+  "destinations": [
+    {
+      "name": "Leh",
+      "canonical_name": "Leh",
+      "transcribed_name": "लेह",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 120,
+        "source_quote": "लेह लद्दाख घूमने के लिए सबसे पहले आपको लेह पहुंचना होता है जो कि मेन टाउन है लद्दाख का।"
+      }
+    },
+    {
+      "name": "Manali",
+      "canonical_name": "Manali",
+      "transcribed_name": "मनाली",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 140,
+        "source_quote": "मनाली से लेह की दूरी 427 कि.मी. है।"
+      }
+    },
+    {
+      "name": "Keylong",
+      "canonical_name": "Keylong",
+      "transcribed_name": "कैलोंग",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 138,
+        "source_quote": "फर्स्ट रूट रहेगा मनाली, कैलोंग, जिस्पा, सरचू और लेह।"
+      }
+    },
+    {
+      "name": "Jispa",
+      "canonical_name": "Jispa",
+      "transcribed_name": "जिस्पा",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 160,
+        "source_quote": "फर्स्ट डे आप अपना स्टे जिस्पा या सरचू में कर सकते हैं।"
+      }
+    },
+    {
+      "name": "Sarchu",
+      "canonical_name": "Sarchu",
+      "transcribed_name": "सरचू",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 160,
+        "source_quote": "फर्स्ट डे आप अपना स्टे जिस्पा या सरचू में कर सकते हैं।"
+      }
+    },
+    {
+      "name": "Jammu",
+      "canonical_name": "Jammu",
+      "transcribed_name": "जम्मू",
+      "country": "India",
+      "region": "Jammu and Kashmir",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 170,
+        "source_quote": "जम्मू से लेह की दूरी 675 कि.मी. है..."
+      }
+    },
+    {
+      "name": "Srinagar",
+      "canonical_name": "Srinagar",
+      "transcribed_name": "श्रीनगर",
+      "country": "India",
+      "region": "Jammu and Kashmir",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 178,
+        "source_quote": "फर्स्ट डे आप जम्मू से चलकर श्रीनगर स्टे करेंगे।"
+      }
+    },
+    {
+      "name": "Kargil",
+      "canonical_name": "Kargil",
+      "transcribed_name": "कारगिल",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 182,
+        "source_quote": "सेकंड डे आप कारगिल और थर्ड डे लेह पहुंच जाएंगे।"
+      }
+    },
+    {
+      "name": "Delhi",
+      "canonical_name": "Delhi",
+      "transcribed_name": "दिल्ली",
+      "country": "India",
+      "region": "Delhi",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 275,
+        "source_quote": "दिल्ली से लेह के लिए आपको डायरेक्ट फ्लाइट मिल जाएगी..."
+      }
+    },
+    {
+      "name": "Leh Local Market",
+      "canonical_name": "Leh Local Market",
+      "transcribed_name": "लेह लोकल मार्केट",
+      "country": "India",
+      "region": "Leh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 505,
+        "source_quote": "सो डे वन पर सबसे पहले आप लेह लोकल मार्केट एक्सप्लोर कर सकते हैं।"
+      }
+    },
+    {
+      "name": "Shanti Stupa",
+      "canonical_name": "Shanti Stupa",
+      "transcribed_name": "शांति स्तूपा",
+      "country": "India",
+      "region": "Leh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 514,
+        "source_quote": "नेक्स्ट आप शांति स्तूपा घूमने जाएं।"
+      }
+    },
+    {
+      "name": "Hall of Fame",
+      "canonical_name": "Hall of Fame",
+      "transcribed_name": "होलोफेम",
+      "country": "India",
+      "region": "Leh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 524,
+        "source_quote": "नेक्स्ट आप होलोफेम जा सकते हैं।"
+      }
+    },
+    {
+      "name": "Leh Palace",
+      "canonical_name": "Leh Palace",
+      "transcribed_name": "ले पैलेस",
+      "country": "India",
+      "region": "Leh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 532,
+        "source_quote": "नेक्स्ट आप ले पैलेस जा सकते हैं..."
+      }
+    },
+    {
+      "name": "Nubra Valley",
+      "canonical_name": "Nubra Valley",
+      "transcribed_name": "नब्रा वैली",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 599,
+        "source_quote": "नब्रा वैली, खरदंगला पास, चांगला पास, पेंगुन लेक, सोईमोरी लेक घूमने के लिए परमिट लेना होगा।"
+      }
+    },
+    {
+      "name": "Khardung La Pass",
+      "canonical_name": "Khardung La Pass",
+      "transcribed_name": "खरदंगला पास",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 600,
+        "source_quote": "नब्रा वैली, खरदंगला पास..."
+      }
+    },
+    {
+      "name": "Chang La Pass",
+      "canonical_name": "Chang La Pass",
+      "transcribed_name": "चांगला पास",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 603,
+        "source_quote": "...चांगला पास..."
+      }
+    },
+    {
+      "name": "Pangong Lake",
+      "canonical_name": "Pangong Lake",
+      "transcribed_name": "पेंगुन लेक",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 604,
+        "source_quote": "...पेंगुन लेक..."
+      }
+    },
+    {
+      "name": "Tso Moriri Lake",
+      "canonical_name": "Tso Moriri Lake",
+      "transcribed_name": "सोईमोरी लेक",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 604,
+        "source_quote": "...सोईमोरी लेक घूमने के लिए परमिट लेना होगा।"
+      }
+    },
+    {
+      "name": "Sham Valley",
+      "canonical_name": "Sham Valley",
+      "transcribed_name": "श्याम वैली",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 701,
+        "source_quote": "सो डे टू पर आप श्याम वैली विजिट कर सकते हैं।"
+      }
+    },
+    {
+      "name": "Magnetic Hill",
+      "canonical_name": "Magnetic Hill",
+      "transcribed_name": "मैग्नेटिक हिल",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 703,
+        "source_quote": "...मैग्नेटिक हिल, गुरुद्वारा पत्थर साहिब, आलची मोनेस्ट्री, लखीर मोनेस्ट्री, संगम पॉइंट ऑफ जनस्कर एंड इंदस रिवर एक्सप्लोर कर सकते हैं।"
+      }
+    },
+    {
+      "name": "Gurdwara Pathar Sahib",
+      "canonical_name": "Gurdwara Pathar Sahib",
+      "transcribed_name": "गुरुद्वारा पत्थर साहिब",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 705,
+        "source_quote": "...गुरुद्वारा पत्थर साहिब..."
+      }
+    },
+    {
+      "name": "Alchi Monastery",
+      "canonical_name": "Alchi Monastery",
+      "transcribed_name": "आलची मोनेस्ट्री",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 707,
+        "source_quote": "...आलची मोनेस्ट्री..."
+      }
+    },
+    {
+      "name": "Likir Monastery",
+      "canonical_name": "Likir Monastery",
+      "transcribed_name": "लखीर मोनेस्ट्री",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 709,
+        "source_quote": "...लखीर मोनेस्ट्री..."
+      }
+    },
+    {
+      "name": "Sangam Point of Zanskar and Indus River",
+      "canonical_name": "Sangam Point of Zanskar and Indus River",
+      "transcribed_name": "संगम पॉइंट ऑफ जनस्कर एंड इंदस रिवर",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 711,
+        "source_quote": "...संगम पॉइंट ऑफ जनस्कर एंड इंदस रिवर एक्सप्लोर कर सकते हैं।"
+      }
+    },
+    {
+      "name": "Diskit",
+      "canonical_name": "Diskit",
+      "transcribed_name": "दीक्षित विलेज",
+      "country": "India",
+      "region": "Nubra Valley, Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 747,
+        "source_quote": "नब्रा पहुंचकर आप हुंदर या दीक्षित विलेज में होम स्टे ले सकते हैं।"
+      }
+    },
+    {
+      "name": "Diskit Monastery",
+      "canonical_name": "Diskit Monastery",
+      "transcribed_name": "दीक्षित मोनेस्टी",
+      "country": "India",
+      "region": "Diskit, Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 751,
+        "source_quote": "दीक्षित में आप फेमस दीक्षित मोनेस्टी एक्सप्लोर कर सकते हैं"
+      }
+    },
+    {
+      "name": "Diskit Buddha Statue",
+      "canonical_name": "Diskit Buddha Statue",
+      "transcribed_name": "टोलस बुद्धा स्टैचू",
+      "country": "India",
+      "region": "Diskit, Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 755,
+        "source_quote": "और टोलस बुद्धा स्टैचू देख सकते हैं"
+      }
+    },
+    {
+      "name": "Hunder",
+      "canonical_name": "Hunder",
+      "transcribed_name": "हुंदर",
+      "country": "India",
+      "region": "Nubra Valley, Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 748,
+        "source_quote": "हुंदर या दीक्षित विलेज में होम स्टे ले सकते हैं।"
+      }
+    },
+    {
+      "name": "Thiksey Monastery",
+      "canonical_name": "Thiksey Monastery",
+      "transcribed_name": "थिक्सी मोनेस्ट्री",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 906,
+        "source_quote": "...आप थिक्सी मोनेस्ट्री और शे पैलेस एक्सप्लोर कर सकते हैं।"
+      }
+    },
+    {
+      "name": "Shey Palace",
+      "canonical_name": "Shey Palace",
+      "transcribed_name": "शे पैलेस",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 907,
+        "source_quote": "...शे पैलेस एक्सप्लोर कर सकते हैं।"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Leh Local Sightseeing",
+      "location": "Leh",
+      "description": "Explore Leh local market, Shanti Stupa, Hall of Fame, and Leh Palace.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 505,
+        "source_quote": "सो डे वन पर सबसे पहले आप लेह लोकल मार्केट एक्सप्लोर कर सकते हैं... नेक्स्ट आप शांति स्तूपा घूमने जाएं... होलोफेम जा सकते हैं... ले पैलेस जा सकते हैं"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Sham Valley Tour",
+      "location": "Sham Valley",
+      "description": "Visit Magnetic Hill, Gurdwara Pathar Sahib, Alchi Monastery, Likir Monastery, and Sangam Point of Zanskar and Indus River.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 701,
+        "source_quote": "सो डे टू पर आप श्याम वैली विजिट कर सकते हैं। जहां पर आप मैग्नेटिक हिल, गुरुद्वारा पत्थर साहिब, आलची मोनेस्ट्री, लखीर मोनेस्ट्री, संगम पॉइंट ऑफ जनस्कर एंड इंदस रिवर एक्सप्लोर कर सकते हैं।"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Leh to Nubra Valley via Khardung La",
+      "location": "Nubra Valley",
+      "description": "Travel from Leh to Nubra Valley via Khardung La Pass, visit Diskit Monastery and the Buddha statue, and explore the sand dunes in Hunder.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 720,
+        "source_quote": "डे थ्री पे आप लेह से नब्रा वैली घूमने जाएं... खरदंगला पास आप 5 या 10 मिनट से ज्यादा न रुकुं... दीक्षित में आप फेमस दीक्षित मोनेस्टी एक्सप्लोर कर सकते हैं और टोलस बुद्धा स्टैचू देख सकते हैं और शाम को आप हुंदर में सैंड्यूस एक्सप्लोर कर सकते हैं"
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Nubra Valley to Pangong Lake",
+      "location": "Pangong Lake",
+      "description": "Travel from Nubra Valley to Pangong Lake and spend time at the lake.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 825,
+        "source_quote": "डे फोर पर आप नब्रा वैली से पेंगुन लेक के लिए जा सकते हैं... पेंगुन पहुंचकर आप ब्यूटीफुल पेंगुन लेक पर टाइम स्पेंड कर सकते हैं।"
+      }
+    },
+    {
+      "day_number": 5,
+      "title": "Pangong Lake to Leh Return",
+      "location": "Leh",
+      "description": "Return from Pangong to Leh, exploring Thiksey Monastery and Shey Palace on the way, and stay in Leh.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 904,
+        "source_quote": "डे फाइव पर आप पेंगुन से लेह वापस आ जाएं और रास्ते में आप थिक्सी मोनेस्ट्री और शे पैलेस एक्सप्लोर कर सकते हैं। डे फाइव पर आप लेह में स्टे करें।"
+      }
+    },
+    {
+      "day_number": 6,
+      "title": "Tso Moriri Day Trip",
+      "location": "Tso Moriri Lake",
+      "description": "Take a day trip to Tso Moriri Lake.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 913,
+        "source_quote": "डे सिक्स पर आप सोईमोरी लेक का डे ट्रिप कर सकते हैं जो कि एक बहुत ही सुंदर और शांत लेक है।"
+      }
+    },
+    {
+      "day_number": 7,
+      "title": "Return Journey",
+      "location": null,
+      "description": "Start the return journey on day 7.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 930,
+        "source_quote": "और डे सेवन पर आप अपनी रिटर्न जर्नी कर सकते हैं।"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Bike rental from Manali",
+      "category": "equipment_rental",
+      "subcategory": "bike rental",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1000,
+        "max_amount": 1500
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 234,
+        "source_quote": "मनाली से आप बाइक रैंक पर भी ले सकते हैं। जो कि आपको 1000 से ₹1500 पर डे के हिसाब से मिल जाएगी।"
+      }
+    },
+    {
+      "item_description": "Flight from Delhi to Leh (one way)",
+      "category": "transportation",
+      "subcategory": "flight",
+      "amount": null,
+      "price_range": {
+        "min_amount": 5000,
+        "max_amount": 6000
+      },
+      "currency": "INR",
+      "unit": "one_way",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 303,
+        "source_quote": "दिल्ली से 5 से 6000 की वन साइड की फ्लाइट आपको लेह के लिए मिल जाएगी।"
+      }
+    },
+    {
+      "item_description": "Hostel or Homestay stay in Leh",
+      "category": "accommodation",
+      "subcategory": "hostel/homestay",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1000,
+        "max_amount": 1500
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 492,
+        "source_quote": "हॉस्टल या होम स्टे बेटर रहेगा जो कि आपको 1000 से 1500 के अंदर मिल जाएगा।"
+      }
+    },
+    {
+      "item_description": "Hotel stay in Leh",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1500,
+        "max_amount": 2500
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 501,
+        "source_quote": "वहीं होटल आपको 1500 से 2500 के बीच में मिल जाएगा।"
+      }
+    },
+    {
+      "item_description": "Protected Area Permit fee",
+      "category": "permit",
+      "subcategory": "inner line permit",
+      "amount": null,
+      "price_range": {
+        "min_amount": 400,
+        "max_amount": 500
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 624,
+        "source_quote": "परमिट की फीस 400 से ₹500 रहती है।"
+      }
+    },
+    {
+      "item_description": "Bike rental for Ladakh internal travel",
+      "category": "equipment_rental",
+      "subcategory": "bike rental",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1000,
+        "max_amount": 1500
+      },
+      "currency": "INR",
+      "unit": "24_hours",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 646,
+        "source_quote": "फर्स्टली आप बाइक रेंट पर ले सकते हैं जो कि 24 आवर के लिए आपको 1000 से 1500 की रेंज में मिल जाएगी"
+      }
+    },
+    {
+      "item_description": "Double hump camel safari in Nubra Valley (15 mins)",
+      "category": "activity_fee",
+      "subcategory": "camel safari",
+      "amount": 300,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 805,
+        "source_quote": "डबल हम कैमल सफारी भी कर सकते हैं जिसकी कॉस्ट ₹300 पर पर्सन रहती है जिसमें आप 15 मिनट सफारी कर सकते हैं"
+      }
+    },
+    {
+      "item_description": "Photo click on double hump camel",
+      "category": "activity_fee",
+      "subcategory": "photography fee",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_photo",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 811,
+        "source_quote": "और ₹50 में आप डबल हम कैमल पर फोटो क्लिक करवा सकते हैं"
+      }
+    },
+    {
+      "item_description": "Tibetan food meal average cost",
+      "category": "food_beverage",
+      "subcategory": "meal",
+      "amount": null,
+      "price_range": {
+        "min_amount": 200,
+        "max_amount": 300
+      },
+      "currency": "INR",
+      "unit": "per_meal",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 938,
+        "source_quote": "एक मील की बात करें तो एवरेज कॉस्ट आपकी ₹200 से ₹300 तक की रह सकती है।"
+      }
+    },
+    {
+      "item_description": "Total estimated budget for 6-day trip per person (major expense breakdown components: stay, food, sightseeing)",
+      "category": "trip_budget",
+      "subcategory": "total_budget",
+      "amount": 15000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1044,
+        "source_quote": "बजट की बात करें तो ₹15,000 पर पर्सन में आप अपना छ दिन का लेह लद्दाख का ट्रिप प्लान कर सकते हैं। जिसमें आपका स्टे का ₹5000, फूड का ₹4000, साइड सिंक का ₹6000 पर पर्सन तक खर्चा आ सकता है।"
+      }
+    },
+    {
+      "item_description": "Stay expense breakdown for 6-day trip",
+      "category": "accommodation",
+      "subcategory": "budget breakdown component",
+      "amount": 5000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person_total",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1051,
+        "source_quote": "जिसमें आपका स्टे का ₹5000..."
+      }
+    },
+    {
+      "item_description": "Food expense breakdown for 6-day trip",
+      "category": "food_beverage",
+      "subcategory": "budget breakdown component",
+      "amount": 4000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person_total",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1053,
+        "source_quote": "...फूड का ₹4000..."
+      }
+    },
+    {
+      "item_description": "Sightseeing expense breakdown for 6-day trip",
+      "category": "attraction_fee",
+      "subcategory": "budget breakdown component",
+      "amount": 6000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1055,
+        "source_quote": "...साइड सिंक का ₹6000 पर पर्सन तक खर्चा आ सकता है।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "route_information",
+      "details": {
+        "route_1": "Manali, Keylong, Jispa, Sarchu, Leh",
+        "manali_to_leh_distance_km": 427,
+        "manali_to_leh_duration_days": 2
+      },
+      "notes": "First route from Manali takes 2 days with stay options at Jispa or Sarchu.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 140,
+        "source_quote": "फर्स्ट रूट रहेगा मनाली, कैलोंग, जिस्पा, सरचू और लेह। मनाली से लेह की दूरी 427 कि.मी. है। जिसे तय करने में आपको दो दिन लगते हैं।"
+      }
+    },
+    {
+      "topic": "route_information",
+      "details": {
+        "route_2": "Jammu, Srinagar, Kargil, Leh",
+        "jammu_to_leh_distance_km": 675,
+        "jammu_to_leh_duration_days": 3
+      },
+      "notes": "Second route takes 3 days with stops at Srinagar and Kargil.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 146,
+        "source_quote": "और सेकंड रूट रहेगा जम्मू, श्रीनगर, कारगिल और लेह। जम्मू से लेह की दूरी 675 कि.मी. है जिसे तय करने में आपको 3 दिन लगते हैं।"
+      }
+    },
+    {
+      "topic": "transportation",
+      "details": {
+        "transport_mode": "Himachal Government Bus",
+        "timing": "10:00 AM to 11:00 AM",
+        "duration_days": 2
+      },
+      "notes": "Bus from Manali takes 2 days to reach Leh.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 239,
+        "source_quote": "मनाली से हिमाचल की गवर्नमेंट बस भी चलती है जिसका टाइम सुबह 10:00 से 11 के बीच का होता है। यह बस आपको दो दिन में लेह पहुंचाती है।"
+      }
+    },
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "road_trip_season": "Mid-May to mid-October",
+        "rainy_season": "Mid July to August"
+      },
+      "notes": "Mid-July to August is described as the rainy season and can be avoided.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 353,
+        "source_quote": "बेस्ट टाइम की बात करें तो अगर आप बाय रोड आ रहे हैं तो मिड में से मिड अक्टूबर बेस्ट टाइम रहता है रोड ट्रिप का... मई टू अक्टूबर के बीच में भी मिड जुलाई टू अगस्त रेनी सीजन होता है तो उसे आप अवॉइड कर सकते हैं"
+      }
+    },
+    {
+      "topic": "permit_rules",
+      "details": {
+        "required_for": [
+          "Nubra Valley",
+          "Khardung La Pass",
+          "Chang La Pass",
+          "Pangong Lake",
+          "Tso Moriri Lake"
+        ],
+        "offline_location": "DC Office Leh",
+        "online_website": null
+      },
+      "notes": "The source says a permit is required to visit these listed places.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 597,
+        "source_quote": "डे टू पर अगर आपके पास परमिट नहीं है तो सबसे पहले आपको नब्रा वैली, खरदंगला पास, चांगला पास, पेंगुन लेक, सोईमोरी लेक घूमने के लिए परमिट लेना होगा... परमिट आप ऑफलाइन डीसी ऑफिस ले से या फिर ऑनलाइन apply कर सकते हैं।"
+      }
+    },
+    {
+      "topic": "fuel_availability",
+      "details": {
+        "available_locations": [
+          "Leh",
+          "Karu",
+          "Diskit"
+        ]
+      },
+      "notes": "Petrol pumps are available at Leh, Karu, and Diskit.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 949,
+        "source_quote": "पेट्रोल पंप की बात करें तो लेह लद्दाख में आपको पेट्रोल पंप लेह करू दीक्षित में मिल जाएगा।"
+      }
+    },
+    {
+      "topic": "mobile_connectivity",
+      "details": {
+        "best_network": "BSNL",
+        "second_best_network": "Airtel"
+      },
+      "notes": "BSNL offers the best network, followed by Airtel.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 956,
+        "source_quote": "मोबाइल नेटवर्क की बात करें तो बेस्ट नेटवर्क आपको BSNL का मिलेगा। और सेकंड नंबर पर Airtel का।"
+      }
+    },
+    {
+      "topic": "health_and_safety",
+      "details": {
+        "acclimatization_days": null,
+        "precautions": "Carry warm clothes, avoid alcohol and smoking, drink water, and keep altitude sickness medicine."
+      },
+      "notes": "The source warns that high altitude can cause health problems and recommends precautions.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1003,
+        "source_quote": "वार्म क्लोथ्स अपने साथ जरूर कैरी करें। अल्कोहल स्मोकिंग अवॉइड करें। ड्यू टू हाई ऑल्टीट्यूड आपकी तबीयत खराब हो सकती है। पानी पीते रहें... हाई ऑल्टीट्यूड सिकनेस की मेडिसिन अपने पास रखें।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_01",
+      "statement": "Leh is the main town of Ladakh.",
+      "subject": "Leh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 120,
+        "source_quote": "लेह लद्दाख घूमने के लिए सबसे पहले आपको लेह पहुंचना होता है जो कि मेन टाउन है लद्दाख का।"
+      }
+    },
+    {
+      "claim_id": "claim_02",
+      "statement": "There is no train facility up to Ladakh.",
+      "subject": "Transport",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 128,
+        "source_quote": "ट्रेन की फैसिलिटी लद्दाख तक नहीं है।"
+      }
+    },
+    {
+      "claim_id": "claim_03",
+      "statement": "Leh is a cold desert where rainfall is negligible and mostly snowfall occurs.",
+      "subject": "Weather/Climate",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 427,
+        "source_quote": "लेह लद्दाख एक कोल्ड डेजर्ट है जहां पर बारिश ना के बराबर होती है। यहां पर सिर्फ स्नोफॉल ही होती है।"
+      }
+    },
+    {
+      "claim_id": "claim_04",
+      "statement": "ATMs are available in Leh, but sometimes they run out of cash.",
+      "subject": "Money/ATMs",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1033,
+        "source_quote": "कैश आप अपने पास जरूर रखें। ले में एटीएम है पर कभी-कभी वह आउट ऑफ कैश भी हो जाते हैं।"
+      }
+    }
+  ]
+}

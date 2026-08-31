@@ -1,0 +1,341 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_manali_guide_05",
+  "metadata": {
+    "source_video_id": "manali_tour_experience_001",
+    "title": "Manali and Surrounding Sightseeing Tour Experience",
+    "publisher": "Etripto.in",
+    "published_date": null,
+    "processed_at": "2026-08-20T18:58:35Z"
+  },
+  "destinations": [
+    {
+      "name": "मनाली",
+      "country": "भारत",
+      "region": "हिमाचल प्रदेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 0.0,
+        "source_quote": "Right now, I am at the bus stand of Manali"
+      }
+    },
+    {
+      "name": "दोबी",
+      "country": "भारत",
+      "region": "हिमाचल प्रदेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 802.0,
+        "source_quote": "For paragliding in Manali, we were going to a place called Dobi"
+      }
+    },
+    {
+      "name": "कासोल",
+      "country": "भारत",
+      "region": "हिमाचल प्रदेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1332.0,
+        "source_quote": "There are also a one-day trip from Manali to Kasol and Manikaran"
+      }
+    },
+    {
+      "name": "मणिकरण",
+      "country": "भारत",
+      "region": "हिमाचल प्रदेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1332.0,
+        "source_quote": "There are also a one-day trip from Manali to Kasol and Manikaran"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Manali Local Sightseeing",
+      "location": "मनाली",
+      "description": "Visit Hidimba Devi Temple, Clubhouse, Manu Temple, Vashistha Temple, Tibetan Monastery, Van Vihar, and Mall Road.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1817.0,
+        "source_quote": "on the first day you can cover local places like Hidimba Devi Temple, Club house, Manu Temple, Vashistha Temple, Tibbetan Monastery, Van Vihar and Mall Road."
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Snow Sightseeing",
+      "location": "अटल टनल / सोलांग वैली / रोहतांग पास",
+      "description": "Visit Atal Tunnel or Solang Valley for snow in winter, or Rohtang Pass during summer.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1831.0,
+        "source_quote": "Whereas next day to see the snow in winter time, Atal tunnel or Solang valley. You can go to Rohtang pass during summer."
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Day Trip to Manikaran, Kullu, and Kasol",
+      "location": "कासोल",
+      "description": "Take a day trip covering Kullu, Kasol market, and Manikaran Gurudwara.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1839.0,
+        "source_quote": "In the day three, you can go to the day trip of Manikarna, Kullu and Kasol."
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Checkout and Adventure Activities",
+      "location": "मनाली",
+      "description": "Hotel check-out followed by adventure activities like paragliding, hot air ballooning, or river rafting.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1844.0,
+        "source_quote": "On the day four, after check out from the hotel you take experience of paragliding, hot air balloon or rafting."
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Clubhouse entry fee",
+      "category": "attraction_fee",
+      "subcategory": "entry_fee",
+      "amount": 25,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 208.0,
+        "source_quote": "there is an entry fee of 25 rupees"
+      }
+    },
+    {
+      "item_description": "River crossing activity at Clubhouse",
+      "category": "activity_fee",
+      "subcategory": "river_crossing",
+      "amount": null,
+      "price_range": {
+        "min_amount": 200,
+        "max_amount": 300
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 241.0,
+        "source_quote": "You can do it for Rs 200-300"
+      }
+    },
+    {
+      "item_description": "Van Vihar entry fee",
+      "category": "attraction_fee",
+      "subcategory": "entry_fee",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 502.0,
+        "source_quote": "Its entry fee is 50 rupees."
+      }
+    },
+    {
+      "item_description": "Meal in inner areas of Mall Road",
+      "category": "food_beverage",
+      "subcategory": "meal",
+      "amount": null,
+      "price_range": {
+        "min_amount": 200,
+        "max_amount": 300
+      },
+      "currency": "INR",
+      "unit": "per_meal",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 607.0,
+        "source_quote": "in a little inner area, you can eat one meal for 200-300 rupees."
+      }
+    },
+    {
+      "item_description": "Paragliding official government fee",
+      "category": "activity_fee",
+      "subcategory": "paragliding",
+      "amount": 3500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 896.0,
+        "source_quote": "The official fee of the government is Rs 3,500."
+      }
+    },
+    {
+      "item_description": "Paragliding visual/video package extra",
+      "category": "activity_fee",
+      "subcategory": "paragliding_video",
+      "amount": 1000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 903.0,
+        "source_quote": "if you pay Rs 1,000 more in this, you can make it more visually."
+      }
+    },
+    {
+      "item_description": "River rafting price starting from",
+      "category": "activity_fee",
+      "subcategory": "rafting",
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1317.0,
+        "source_quote": "The price of rafting starts from Rs 500 PP"
+      }
+    },
+    {
+      "item_description": "Hot air balloon experience",
+      "category": "activity_fee",
+      "subcategory": "hot_air_balloon",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1000,
+        "max_amount": 1500
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1324.0,
+        "source_quote": "Of which you can experience from Rs 1000-1500."
+      }
+    },
+    {
+      "item_description": "Hotel charge for independent trip",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": null,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unclear",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1910.0,
+        "source_quote": "your hotel charge will be Rs 2,000 per night for 2 adults i.e. Rs 1,000 for one person and Rs 3,000 for 3 nights without any meal."
+      }
+    },
+    {
+      "item_description": "Meal cost for independent trip",
+      "category": "food_beverage",
+      "subcategory": "meal",
+      "amount": 2400,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "4_days_per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1922.0,
+        "source_quote": "On meals it will cost Rs 600 per person daily i.e. Rs 2400 for 4 days"
+      }
+    },
+    {
+      "item_description": "Car transportation cost for independent trip",
+      "category": "transportation",
+      "subcategory": "car",
+      "amount": 8000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "total_car",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1928.0,
+        "source_quote": "Rs 8000 for transportation for one car means if 2 person sits in the car then it is about Rs 4000"
+      }
+    },
+    {
+      "item_description": "Couple package cost for 4 days via Etripto",
+      "category": "miscellaneous",
+      "subcategory": "package",
+      "amount": 15000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "couple_package",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1948.0,
+        "source_quote": "package of four days is available for a couple for ₹ 15,000, i.e. ₹ 7500 per person."
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "snow_season": "January to March",
+        "greenery_season": "April to October"
+      },
+      "notes": "January to March to see snow and April to October for greenery and beautiful landscapes is the best time.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1797.0,
+        "source_quote": "The best time to visit Manali is throughout the year, but January to March to see snow and April to October for greenery and beautiful landscapes is the best time."
+      }
+    },
+    {
+      "topic": "transportation",
+      "details": {
+        "bus_stand_usage": "The main Manali bus stand is used by ordinary buses from Delhi."
+      },
+      "notes": "Main Manali bus stand is very near to Mall Road.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 0.0,
+        "source_quote": "Right now, I am at the bus stand of Manali and this bus stand is generally used by ordinary buses from Delhi etc."
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "Hidimba Devi Temple was built by King Bahadur Singh of Kullu in 1553.",
+      "subject": "Hidimba Devi Temple",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 143.0,
+        "source_quote": "Hidimba Devi Temple was built by King Bahadur Singh of Kullu in 1553."
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "Manu Temple is located at a distance of 1.2 km from the clubhouse, dedicated to Manu Rishi, and the name of Manali was given after him.",
+      "subject": "Manu Temple",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 295.0,
+        "source_quote": "Manu Temple is also located at a distance of 1.2 km from the clubhouse, which is dedicated to Manu Rishi. And the name of Manali was given on their name."
+      }
+    },
+    {
+      "claim_id": "claim_003",
+      "statement": "Guru Nanak Dev Ji visited Manikaran Gurudwara in 1574 in Vikram Sambhav.",
+      "subject": "Manikaran Gurudwara",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1521.0,
+        "source_quote": "Guru Nanak Dev Ji had come to Manikaran Gurudwara in 1574 in Vikram Sambhav."
+      }
+    }
+  ]
+}

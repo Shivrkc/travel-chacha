@@ -1,0 +1,1404 @@
+{
+  "schema_version": "1.2.0",
+  "document_id": "meghalaya_travel_guide_019",
+  "source_type": "video_transcript",
+  "language": "hi",
+  "country": "India",
+  "state": "Meghalaya",
+  "extraction_method": "transcript_extraction",
+  "metadata": {
+    "source_video_id": null,
+    "title": "Top 10 Places to Visit in Meghalaya - 4 Days 3 Nights Complete Travel Guide",
+    "publisher": "Sandeep",
+    "published_date": null,
+    "processed_at": "2026-08-26T15:56:42Z"
+  },
+  "arrival": {
+    "arrival_options": [
+      {
+        "name": "Guwahati Airport",
+        "type": "airport",
+        "evidence": {
+          "source": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp": {
+              "start": "00:01:26",
+              "end": "00:01:34"
+            },
+            "source_quote": "इसलिए IT IS RECOMMENDED कि आप गुवाहाटी एयरपोर्ट का ही चूज़ करो जो आपको कभी निराश नहीं करेगा"
+          },
+          "verification": {
+            "status": "source_supported",
+            "method": null,
+            "source": null
+          }
+        }
+      },
+      {
+        "name": "Umroi Airport",
+        "type": "airport",
+        "evidence": {
+          "source": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp": {
+              "start": "00:01:09",
+              "end": "00:01:19"
+            },
+            "source_quote": "मेघालय का क्लोज़ेस्ट एयरपोर्ट है उमरोई एयरपोर्ट नियर बड़ापानी जो शिलांग सिटी से 35 किलोमीटर दूर है"
+          },
+          "verification": {
+            "status": "source_supported",
+            "method": null,
+            "source": null
+          }
+        }
+      },
+      {
+        "name": "Guwahati Railway Station",
+        "type": "train_station",
+        "evidence": {
+          "source": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp": {
+              "start": "00:01:43",
+              "end": "00:01:51"
+            },
+            "source_quote": "इंडियन रेलवे जो आपको देश के किसी भी कोने से भले ही थोड़ा बहुत लेट कर दे लेकिन सेफ़ली पहुंचा ही देगा इससे पहले आपको गुवाहाटी स्टेशन तक आना है"
+          },
+          "verification": {
+            "status": "source_supported",
+            "method": null,
+            "source": null
+          }
+        }
+      }
+    ]
+  },
+  "destinations": [
+    {
+      "destination_id": "dest_meghalaya",
+      "name": "Meghalaya",
+      "canonical_name": "Meghalaya",
+      "source_name": "मेघालय",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "region",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [],
+      "aliases": ["मेघालय"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:00:00",
+            "end": "00:00:07"
+          },
+          "source_quote": "मेघालय नॉर्थ ईस्ट इंडिया की सेवन स्टेट में से एक है"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_guwahati",
+      "name": "Guwahati",
+      "canonical_name": "Guwahati",
+      "source_name": "गुवाहाटी",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "city",
+      "country": "India",
+      "state": "Assam",
+      "relationships": [],
+      "aliases": ["गुवाहाटी"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:01:47",
+            "end": "00:01:55"
+          },
+          "source_quote": "गुवाहाटी से शिलांग नियर अबाउट 100 किलोमीटर डिस्टेंस में है"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_shillong",
+      "name": "Shillong",
+      "canonical_name": "Shillong",
+      "source_name": "शिलांग",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "city",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [],
+      "aliases": ["शिलांग"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:01:51",
+            "end": "00:01:55"
+          },
+          "source_quote": "गुवाहाटी से शिलांग नियर अबाउट 100 किलोमीटर डिस्टेंस में है"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_umiam_lake",
+      "name": "Umiam Lake",
+      "canonical_name": "Umiam Lake",
+      "source_name": "उमियाम लेक",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "lake",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [],
+      "aliases": ["उमियाम लेक"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:02:56",
+            "end": "00:03:02"
+          },
+          "source_quote": "शिलांग आते वक्त आपको देखने को मिलेगा उमियाम लेक"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_police_bazar",
+      "name": "Police Bazar",
+      "canonical_name": "Police Bazar",
+      "source_name": "पुलिस बाज़ार",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "commercial_area",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [
+        {
+          "type": "located_in",
+          "destination_id": "dest_shillong",
+          "evidence": {
+            "source": {
+              "data_origin": "explicit",
+              "confidence": "high",
+              "source_timestamp": {
+                "start": "00:03:28",
+                "end": "00:03:35"
+              },
+              "source_quote": "शिलांग आने के बाद आपको पुलिस बाज़ार में रुकना है"
+            },
+            "verification": {
+              "status": "source_supported",
+              "method": null,
+              "source": null
+            }
+          }
+        }
+      ],
+      "aliases": ["पुलिस बाज़ार"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:03:28",
+            "end": "00:03:35"
+          },
+          "source_quote": "शिलांग आने के बाद आपको पुलिस बाज़ार में रुकना है"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_wards_lake",
+      "name": "Ward's Lake",
+      "canonical_name": "Ward's Lake",
+      "source_name": "वर्ड्स लेक",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "lake",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [],
+      "aliases": ["वर्ड्स लेक"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:03:40",
+            "end": "00:03:47"
+          },
+          "source_quote": "निकाल जाओ वर्ड्स लेक के लिए वर्ड्स लेक पुलिस बाज़ार से डेढ़ किलोमीटर दूर है"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_elephant_falls",
+      "name": "Elephant Falls",
+      "canonical_name": "Elephant Falls",
+      "source_name": "एलीफेंट फॉल्स",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "waterfall",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [],
+      "aliases": ["एलीफेंट फॉल्स"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:03:59",
+            "end": "00:04:05"
+          },
+          "source_quote": "लगभग 13 किलोमीटर दूर अगला स्पॉट आपको मिलेगा जो कि है एलीफेंट फॉल्स"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_cherrapunji",
+      "name": "Cherrapunji",
+      "canonical_name": "Cherrapunji",
+      "source_name": "चेरापूंजी",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "town",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [],
+      "aliases": ["चेरापूंजी"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:05:05",
+            "end": "00:05:12"
+          },
+          "source_quote": "लंबा जर्नी होने वाला है चेरापूंजी की ओर"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_duwan_sing_syiem_viewpoint",
+      "name": "Duwan Sing Syiem Viewpoint",
+      "canonical_name": "Duwan Sing Syiem Viewpoint",
+      "source_name": "दुआवान सिंग सिएम व्यू पॉइंट",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "viewpoint",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [],
+      "aliases": ["दुआवान सिंग सिएम व्यू पॉइंट"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:05:30",
+            "end": "00:05:39"
+          },
+          "source_quote": "लगभग 30 किलोमीटर दूरी पर आपको मिलेगा दुआवान सिंग सिएम व्यू पॉइंट"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_wah_kaba_falls",
+      "name": "Wah Kaba Falls",
+      "canonical_name": "Wah Kaba Falls",
+      "source_name": "वाकाबा फॉल्स",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "waterfall",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [],
+      "aliases": ["वाकाबा फॉल्स"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:06:10",
+            "end": "00:06:17"
+          },
+          "source_quote": "नेक्स्ट स्पॉट आपको मिलेगा 16 किलोमीटर के डिस्टेंस पे जो कि है वाकाबा फॉल्स"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_seven_sisters_falls",
+      "name": "Seven Sisters Falls",
+      "canonical_name": "Seven Sisters Falls",
+      "source_name": "सेवन सिस्टर्स फॉल्स",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "waterfall",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [],
+      "aliases": ["सेवन सिस्टर्स फॉल्स"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:07:05",
+            "end": "00:07:12"
+          },
+          "source_quote": "यहां से 7 किलोमीटर दूर हमारा नेक्स्ट स्पॉट है सेवन सिस्टर्स फॉल्स"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_arwah_cave",
+      "name": "Arwah Cave",
+      "canonical_name": "Arwah Cave",
+      "source_name": "अरवा केव",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "cave",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [],
+      "aliases": ["अरवा केव", "फॉसिल्स केव"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:07:25",
+            "end": "00:07:32"
+          },
+          "source_quote": "हमारा नेक्स्ट स्पॉट है अरवा केव"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_nohkalikai_falls",
+      "name": "Nohkalikai Falls",
+      "canonical_name": "Nohkalikai Falls",
+      "source_name": "नोहकालिकाई फॉल्स",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "waterfall",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [],
+      "aliases": ["नोहकालिकाई फॉल्स"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:07:56",
+            "end": "00:08:04"
+          },
+          "source_quote": "अरवा केव के बाद नेक्स्ट स्पॉट है हमारा नोहकालिकाई फॉल्स"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_dawki",
+      "name": "Dawki",
+      "canonical_name": "Dawki",
+      "source_name": "डॉकी",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "town",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [],
+      "aliases": ["डॉकी"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:08:24",
+            "end": "00:08:31"
+          },
+          "source_quote": "होटल से चेकआउट करके निकल जाओ डॉकी के लिए"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_mawlynnong",
+      "name": "Mawlynnong",
+      "canonical_name": "Mawlynnong",
+      "source_name": "मावलिननॉन्ग",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "village",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [],
+      "aliases": ["मावलिननॉन्ग"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:09:12",
+            "end": "00:09:20"
+          },
+          "source_quote": "निकल जाना है अगले डेस्टिनेशन के लिए जो कि है मावलिननॉन्ग विलेज"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_single_decker_root_bridge",
+      "name": "Single Decker Living Root Bridge",
+      "canonical_name": "Single Decker Living Root Bridge",
+      "source_name": "सिंगल डेकर रूट ब्रिज",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "attraction",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [
+        {
+          "type": "located_in",
+          "destination_id": "dest_mawlynnong",
+          "evidence": {
+            "source": {
+              "data_origin": "explicit",
+              "confidence": "high",
+              "source_timestamp": {
+                "start": "00:09:32",
+                "end": "00:09:41"
+              },
+              "source_quote": "मावलिननॉन्ग में ही हमारा नेक्स्ट स्पॉट है... यह है सिंगल डेकर रूट ब्रिज"
+            },
+            "verification": {
+              "status": "source_supported",
+              "method": null,
+              "source": null
+            }
+          }
+        }
+      ],
+      "aliases": ["सिंगल डेकर रूट ब्रिज"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:09:37",
+            "end": "00:09:43"
+          },
+          "source_quote": "यह है सिंगल डेकर रूट ब्रिज"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_umngot_river",
+      "name": "Umngot River",
+      "canonical_name": "Umngot River",
+      "source_name": "उमंगोट रिवर",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "river",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [
+        {
+          "type": "located_in",
+          "destination_id": "dest_dawki",
+          "evidence": {
+            "source": {
+              "data_origin": "explicit",
+              "confidence": "high",
+              "source_timestamp": {
+                "start": "00:10:05",
+                "end": "00:10:14"
+              },
+              "source_quote": "निकाल जाओ नेक्स्ट उमंगोट रिवर डॉकी के लिए"
+            },
+            "verification": {
+              "status": "source_supported",
+              "method": null,
+              "source": null
+            }
+          }
+        }
+      ],
+      "aliases": ["उमंगोट रिवर"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:10:05",
+            "end": "00:10:14"
+          },
+          "source_quote": "निकाल जाओ नेक्स्ट उमंगोट रिवर डॉकी के लिए"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_laitlum_canyons",
+      "name": "Laitlum Canyons",
+      "canonical_name": "Laitlum Canyons",
+      "source_name": "लाइटलम ग्रीन कैनियन",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "viewpoint",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [],
+      "aliases": ["लाइटलम ग्रीन कैनियन"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:10:43",
+            "end": "00:10:48"
+          },
+          "source_quote": "वापस लौटते वक्त आप जा सकते हो लाइटलम ग्रीन कैनियन"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "starting_location_id": "dest_guwahati",
+      "primary_destination_id": "dest_shillong",
+      "overnight_location_id": "dest_police_bazar",
+      "title": "Travel from Guwahati to Shillong and Local Sightseeing",
+      "description": "Travel from Guwahati to Shillong, stopping at Umiam Lake on the way. Check into a hotel in Police Bazar, then visit Ward's Lake and Elephant Falls.",
+      "source_order": [
+        {
+          "sequence": 1,
+          "destination_id": "dest_guwahati"
+        },
+        {
+          "sequence": 2,
+          "destination_id": "dest_umiam_lake"
+        },
+        {
+          "sequence": 3,
+          "destination_id": "dest_police_bazar"
+        },
+        {
+          "sequence": 4,
+          "destination_id": "dest_wards_lake"
+        },
+        {
+          "sequence": 5,
+          "destination_id": "dest_elephant_falls"
+        }
+      ],
+      "recommended_route_order": [
+        {
+          "sequence": 1,
+          "destination_id": "dest_guwahati"
+        },
+        {
+          "sequence": 2,
+          "destination_id": "dest_umiam_lake"
+        },
+        {
+          "sequence": 3,
+          "destination_id": "dest_police_bazar"
+        },
+        {
+          "sequence": 4,
+          "destination_id": "dest_wards_lake"
+        },
+        {
+          "sequence": 5,
+          "destination_id": "dest_elephant_falls"
+        }
+      ],
+      "activities": [
+        "Traveled from Guwahati to Shillong",
+        "Stopped at Umiam Lake",
+        "Checked into hotel at Police Bazar",
+        "Visited Ward's Lake",
+        "Visited Elephant Falls"
+      ],
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:01:50",
+            "end": "00:04:35"
+          },
+          "source_quote": "गुवाहाटी से शिलांग... रास्ते में उमियाम लेक... पुलिस बाज़ार में रुकना है... वर्ड्स लेक... एलीफेंट फॉल्स"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "day_number": 2,
+      "starting_location_id": "dest_shillong",
+      "primary_destination_id": "dest_cherrapunji",
+      "overnight_location_id": "dest_cherrapunji",
+      "title": "Drive from Shillong to Cherrapunji and Sightseeing",
+      "description": "Drive from Shillong to Cherrapunji, visiting various attractions along the route.",
+      "source_order": [
+        {
+          "sequence": 1,
+          "destination_id": "dest_shillong"
+        },
+        {
+          "sequence": 2,
+          "destination_id": "dest_duwan_sing_syiem_viewpoint"
+        },
+        {
+          "sequence": 3,
+          "destination_id": "dest_wah_kaba_falls"
+        },
+        {
+          "sequence": 4,
+          "destination_id": "dest_cherrapunji"
+        },
+        {
+          "sequence": 5,
+          "destination_id": "dest_seven_sisters_falls"
+        },
+        {
+          "sequence": 6,
+          "destination_id": "dest_arwah_cave"
+        },
+        {
+          "sequence": 7,
+          "destination_id": "dest_nohkalikai_falls"
+        }
+      ],
+      "recommended_route_order": [
+        {
+          "sequence": 1,
+          "destination_id": "dest_shillong"
+        },
+        {
+          "sequence": 2,
+          "destination_id": "dest_duwan_sing_syiem_viewpoint"
+        },
+        {
+          "sequence": 3,
+          "destination_id": "dest_wah_kaba_falls"
+        },
+        {
+          "sequence": 4,
+          "destination_id": "dest_cherrapunji"
+        },
+        {
+          "sequence": 5,
+          "destination_id": "dest_seven_sisters_falls"
+        },
+        {
+          "sequence": 6,
+          "destination_id": "dest_arwah_cave"
+        },
+        {
+          "sequence": 7,
+          "destination_id": "dest_nohkalikai_falls"
+        }
+      ],
+      "activities": [
+        "Traveled toward Cherrapunji",
+        "Visited Duwan Sing Syiem Viewpoint",
+        "Visited Wah Kaba Falls",
+        "Checked into hotel in Cherrapunji",
+        "Visited Seven Sisters Falls",
+        "Visited Arwah Cave",
+        "Visited Nohkalikai Falls"
+      ],
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:05:01",
+            "end": "00:08:14"
+          },
+          "source_quote": "चेरापूंजी की और... दुआवान सिंग सिएम व्यू पॉइंट... वाकाबा फॉल्स... सेवन सिस्टर्स फॉल्स... अरवा केव... नोहकालिकाई फॉल्स"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "day_number": 3,
+      "starting_location_id": "dest_cherrapunji",
+      "primary_destination_id": "dest_dawki",
+      "overnight_location_id": "dest_dawki",
+      "title": "Travel to Dawki, Mawlynnong Village and Umngot River Boating",
+      "description": "Drive from Cherrapunji to Dawki, check into a homestay, visit Mawlynnong Village and the Single Decker Living Root Bridge, and go boating on the Umngot River in Dawki.",
+      "source_order": [
+        {
+          "sequence": 1,
+          "destination_id": "dest_cherrapunji"
+        },
+        {
+          "sequence": 2,
+          "destination_id": "dest_dawki"
+        },
+        {
+          "sequence": 3,
+          "destination_id": "dest_mawlynnong"
+        },
+        {
+          "sequence": 4,
+          "destination_id": "dest_single_decker_root_bridge"
+        },
+        {
+          "sequence": 5,
+          "destination_id": "dest_umngot_river"
+        }
+      ],
+      "recommended_route_order": [
+        {
+          "sequence": 1,
+          "destination_id": "dest_cherrapunji"
+        },
+        {
+          "sequence": 2,
+          "destination_id": "dest_dawki"
+        },
+        {
+          "sequence": 3,
+          "destination_id": "dest_mawlynnong"
+        },
+        {
+          "sequence": 4,
+          "destination_id": "dest_single_decker_root_bridge"
+        },
+        {
+          "sequence": 5,
+          "destination_id": "dest_umngot_river"
+        }
+      ],
+      "activities": [
+        "Traveled from Cherrapunji to Dawki",
+        "Checked into homestay in Dawki",
+        "Visited Mawlynnong Village",
+        "Visited Single Decker Living Root Bridge",
+        "Boated on Umngot River in Dawki"
+      ],
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:08:21",
+            "end": "00:10:37"
+          },
+          "source_quote": "चेकआउट करके निकल जाओ डॉकी के लिए... मावलिननॉन्ग विलेज... सिंगल डेकर रूट ब्रिज... उमंगोट रिवर डॉकी"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "day_number": 4,
+      "starting_location_id": "dest_dawki",
+      "primary_destination_id": "dest_guwahati",
+      "overnight_location_id": null,
+      "title": "Return to Guwahati via Laitlum Canyons",
+      "description": "Depart from Dawki, visit Laitlum Canyons on the way back, and reach Guwahati to conclude the trip.",
+      "source_order": [
+        {
+          "sequence": 1,
+          "destination_id": "dest_dawki"
+        },
+        {
+          "sequence": 2,
+          "destination_id": "dest_laitlum_canyons"
+        },
+        {
+          "sequence": 3,
+          "destination_id": "dest_guwahati"
+        }
+      ],
+      "recommended_route_order": [
+        {
+          "sequence": 1,
+          "destination_id": "dest_dawki"
+        },
+        {
+          "sequence": 2,
+          "destination_id": "dest_laitlum_canyons"
+        },
+        {
+          "sequence": 3,
+          "destination_id": "dest_guwahati"
+        }
+      ],
+      "activities": [
+        "Traveled from Dawki to Guwahati",
+        "Visited Laitlum Canyons",
+        "Returned to Guwahati"
+      ],
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:10:39",
+            "end": "00:10:50"
+          },
+          "source_quote": "आज टाइम है मेघालय से निकल के गुवाहाटी बैक करने का... वापस लौटते वक्त आप जा सकते हो लाइटलम ग्रीन कैनियन"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "category": "transportation",
+      "min_amount": 100,
+      "max_amount": 250,
+      "currency": "INR",
+      "unit": "person",
+      "description": "Bus fare per person from Guwahati to Shillong",
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:01:57",
+            "end": "00:02:03"
+          },
+          "source_quote": "आप बस ले सकते हो जो आपको 100 to 250 का पड़ेगा"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "category": "sightseeing",
+      "amount": 20,
+      "currency": "INR",
+      "unit": "person",
+      "description": "Entry ticket for Ward's Lake per person",
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:03:44",
+            "end": "00:03:47"
+          },
+          "source_quote": "एंट्री टिकट है 20 रुपीस"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "category": "sightseeing",
+      "amount": 100,
+      "currency": "INR",
+      "unit": "person",
+      "description": "Entry ticket for Elephant Falls per person",
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:04:31",
+            "end": "00:04:35"
+          },
+          "source_quote": "यहां का एंट्री टिकट है ₹100 पर हेड"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "category": "sightseeing",
+      "amount": 50,
+      "currency": "INR",
+      "unit": "person",
+      "description": "Entry ticket for lower viewpoint & waterfall at Duwan Sing Syiem Viewpoint",
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:05:54",
+            "end": "00:06:00"
+          },
+          "source_quote": "₹50 का टिकट लेकर आपको जाना पड़ेगा यहां पर"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "category": "sightseeing",
+      "amount": 30,
+      "currency": "INR",
+      "unit": "person",
+      "description": "Entry ticket for Wah Kaba Falls per person",
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:06:14",
+            "end": "00:06:18"
+          },
+          "source_quote": "वाकाबा फॉल्स का एंट्री टिकट है ₹30 पर हेड"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "category": "parking",
+      "amount": 20,
+      "currency": "INR",
+      "unit": "vehicle",
+      "description": "Car parking fee at Wah Kaba Falls",
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:06:16",
+            "end": "00:06:19"
+          },
+          "source_quote": "और ₹20 पर पार्किंग"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "category": "accommodation",
+      "amount": 4000,
+      "currency": "INR",
+      "unit": "room_night",
+      "description": "Hotel room charge in Cherrapunji",
+      "mentioned_accommodation": [
+        "Larisa Resort",
+        "Lavan Hotel"
+      ],
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:06:48",
+            "end": "00:06:52"
+          },
+          "source_quote": "हमें यह रूम ₹4000 का पड़ा था"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "category": "accommodation",
+      "amount": 1200,
+      "currency": "INR",
+      "unit": "homestay",
+      "capacity": 4,
+      "description": "Homestay charge in Dawki for 4 people",
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:09:00",
+            "end": "00:09:06"
+          },
+          "source_quote": "यह वाला होमस्टे हमें ₹1200 का पड़ा चार लोगों के लिए"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "category": "sightseeing",
+      "amount": 100,
+      "currency": "INR",
+      "unit": "person",
+      "description": "Entry fee for Mawlynnong Village",
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:09:20",
+            "end": "00:09:25"
+          },
+          "source_quote": "₹100 का एंट्री टिकट लेकर आपको यहां पर आना है"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "category": "sightseeing",
+      "amount": 40,
+      "currency": "INR",
+      "unit": "person",
+      "description": "Entry ticket for Single Decker Living Root Bridge per person",
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:09:47",
+            "end": "00:09:50"
+          },
+          "source_quote": "₹40 का टिकट है"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "category": "boating",
+      "min_amount": 800,
+      "max_amount": 1000,
+      "currency": "INR",
+      "unit": "boat",
+      "capacity": 3,
+      "description": "Boating fee per boat (max 3 people) on Umngot River",
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:10:30",
+            "end": "00:10:37"
+          },
+          "source_quote": "वोटिंग यहां पर 800 से ₹1000 करके है पर बोट जो मैक्सिमम थ्री पीपल को अलाउ करता है"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "description": "Monsoon is recommended as the best time to visit Meghalaya to experience full water volume at the waterfalls."
+      },
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:04:27",
+            "end": "00:04:32"
+          },
+          "source_quote": "मानसून इज़ द बेस्ट टाइम टू प्लान फॉर मेघालय"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "topic": "accommodation",
+      "details": {
+        "description": "In Shillong, staying near Police Bazar is recommended for easy availability of hotels and options."
+      },
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:03:28",
+            "end": "00:03:37"
+          },
+          "source_quote": "शिलांग आने के बाद आपको पुलिस बाज़ार में रुकना है क्योंकि यहां से आपको होटल वगैरह सब कुछ बहुत ईज़िली मिल जाएगा"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "topic": "accommodation",
+      "details": {
+        "description": "In Dawki, options are limited, so booking a homestay in advance is recommended."
+      },
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:08:46",
+            "end": "00:08:54"
+          },
+          "source_quote": "डॉकी में आपको पहले से एक होमस्टे बुक करके रखना है क्योंकि यहां पर ज्यादा होटल वगैरह अवेलेबल नहीं है"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_019_01",
+      "statement": "Meghalaya is known as the 'Scotland of India'.",
+      "claim_type": "source_claim",
+      "verification_status": "source_supported",
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:00:18",
+            "end": "00:00:23"
+          },
+          "source_quote": "यह स्टेट स्कॉटलैंड ऑफ इंडिया के नाम से भी मशहूर है"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "claim_id": "claim_019_02",
+      "statement": "Elephant Falls originally had a rock structure that resembled an elephant, which collapsed during an earthquake in 1897.",
+      "claim_type": "source_claim",
+      "verification_status": "source_supported",
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:04:13",
+            "end": "00:04:21"
+          },
+          "source_quote": "यहां पर एक रॉक है जो एलीफेंट की तरह दिखता था इसीलिए इसका नाम एलीफेंट फॉल्स है जो 1897 में एक अर्थक्वेक के दौरान टूट गया है"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "claim_id": "claim_019_03",
+      "statement": "Mawlynnong Village is recognized as one of the cleanest villages in Asia.",
+      "claim_type": "source_claim",
+      "verification_status": "source_supported",
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:09:14",
+            "end": "00:09:21"
+          },
+          "source_quote": "मावलिननॉन्ग विलेज को एशिया का वन ऑफ द क्लीनेस्ट विलेज का ख़िताब भी मिला हुआ है"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    }
+  ]
+}

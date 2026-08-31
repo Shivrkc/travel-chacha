@@ -1,0 +1,254 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "leh_ladakh_travel_guide_14th",
+  "metadata": {
+    "source_video_id": "14th_transcript",
+    "title": "Winter Ladakh Complete Travel Guide Q&A",
+    "publisher": "Travel with Tejaswi",
+    "published_date": null,
+    "processed_at": "2026-06-06T00:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Ladakh",
+      "country": "India",
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1.0,
+        "source_quote": "लद्दाख यह हमारे देश का एक ऐसा हिस्सा है"
+      }
+    },
+    {
+      "name": "Leh",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 431.0,
+        "source_quote": "जैसे आप लेह की बात कर रहे तो वो समवेयर 1100 फीट हाइट पर है।"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "location": "Udhampur",
+      "description": "Started journey from Chandigarh and stopped at Udhampur.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1842.0,
+        "source_quote": "डे वन पर आप सबसे पहले हमने चंडीगढ़ से अपनी जर्नी स्टार्ट करी थी उधमपुर में हम लोग रुके थे"
+      }
+    },
+    {
+      "day_number": 2,
+      "location": "Srinagar",
+      "description": "Traveled from Udhampur to Srinagar and explored Srinagar in the evening.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1846.0,
+        "source_quote": "डे टू ऊपर उधमपुर से हम पहुंच गए थे श्रीनगर। श्रीनगर हमने शाम में पूरा एक्सप्लोर किया था।"
+      }
+    },
+    {
+      "day_number": 3,
+      "location": "Leh",
+      "description": "Traveled from Srinagar to Leh, with Kargil along the route.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1852.0,
+        "source_quote": "उसके बाद श्रीनगर से हम लोगों ने डायरेक्टली लेह पहुंचे। बीच में कारगिल भी आया"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Inner line permit fee for a 10-day period",
+      "category": "permit",
+      "price_range": {
+        "min_amount": 600,
+        "max_amount": 700
+      },
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 334.0,
+        "source_quote": "600 से ₹700 लगेंगे।"
+      }
+    },
+    {
+      "item_description": "Airport to hotel taxi fare in Leh",
+      "category": "transportation",
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "notes": "Transcript contains ambiguous pricing text mentioning both ₹500–₹800 and up to ₹8000; numerical range omitted pending audio verification.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 837.0,
+        "source_quote": "₹500 से ₹800 मान के चलो ₹8000 एट मैक्स मान के चलो कि एक टैक्सी वाला आपसे ले लेगा।"
+      }
+    },
+    {
+      "item_description": "Full-day taxi rental rate from union",
+      "category": "transportation",
+      "price_range": {
+        "min_amount": 8000,
+        "max_amount": 10000
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 902.0,
+        "source_quote": "मान के चलो भाई ₹10,000 8 से ₹100 की आपको एक टैक्सी मिलेगी। जो एक दिन की इन यूनियन वालों का जो समवेयर प्राइसिंग है वो यही है।"
+      }
+    },
+    {
+      "item_description": "Multi-day taxi rental cost for 4 to 5 days",
+      "category": "transportation",
+      "price_range": {
+        "min_amount": 40000,
+        "max_amount": 50000
+      },
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 908.0,
+        "source_quote": "जैसे मान लो आपको आगे लेह से आगे 4 से पांच दिन तक चाहिए तो आपको 40 से ₹50 हजार टैक्सी के लिए रखने पड़ेंगे"
+      }
+    },
+    {
+      "item_description": "Bike rental price per day in Leh market",
+      "category": "transportation",
+      "price_range": {
+        "min_amount": 1800,
+        "max_amount": 2000
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 951.0,
+        "source_quote": "इसमें ₹1800 से ₹2000 पकड़ के चलो जो आपके प्राइसिंग रहेंगे। बाइक रेंट के रहेंगे जो आपको ले मार्केट से बाइक मिल जाएगी"
+      }
+    },
+    {
+      "item_description": "Bike rental price per day in Manali",
+      "category": "transportation",
+      "price_range": {
+        "min_amount": 1200,
+        "max_amount": 1500
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1029.0,
+        "source_quote": "आप मनाली से बहुत ही सस्ते रेट में 1200 से ₹1500 के बीच में बाइक रेंट कर सकते हो।"
+      }
+    },
+    {
+      "item_description": "Car rental price per day for capable cars like Thar or Jimny",
+      "category": "transportation",
+      "price_range": {
+        "min_amount": 10000,
+        "max_amount": 12000
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1226.0,
+        "source_quote": "तो 10 से ₹12000 आप एक कार का रेंटल मान के चलो जो आपका दिन का लगेगा ही लगेगा"
+      }
+    },
+    {
+      "item_description": "Homestay price range per night outside Leh",
+      "category": "accommodation",
+      "price_range": {
+        "min_amount": 1500,
+        "max_amount": 2000
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2194.0,
+        "source_quote": "होम स्टेज का बेसिक सा प्राइसिंग है 1500 से 2000 के बीच में"
+      }
+    },
+    {
+      "item_description": "Luxury hotel price range per night in Leh",
+      "category": "accommodation",
+      "price_range": {
+        "min_amount": 4000,
+        "max_amount": 5000
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2199.0,
+        "source_quote": "होटल जो है अगर आप लेह में एक लग्जरी होटल भी आप लेना चाहते हो तो वो 4 5000 में अच्छा से अच्छा होटल आपको मिल जाएगा।"
+      }
+    },
+    {
+      "item_description": "Estimated food expense per day",
+      "category": "food",
+      "price_range": {
+        "min_amount": 1500,
+        "max_amount": 2000
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2203.0,
+        "source_quote": "फूड की हम बात करें तो 1500 से ₹2000 का दिन का खर्चा मान लो सफिशिएंट है।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "season": "June to September is the best time to visit Ladakh."
+      },
+      "notes": "Based strictly on the available quote evidence.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 121.0,
+        "source_quote": "भाई लद्दाख जाने का बेस्ट टाइम है जून से लेकर सितेंंबर तक।"
+      }
+    },
+    {
+      "topic": "health_advice",
+      "details": {
+        "condition": "Acute Mountain Sickness (AMS)"
+      },
+      "notes": "The source mentions Acute Mountain Sickness.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 406.0,
+        "source_quote": "एएमएस एक्यूट माउंटेन सिकनेस।"
+      }
+    },
+    {
+      "topic": "connectivity",
+      "details": {
+        "mobile_networks": "Prepaid connections do not work in Ladakh; postpaid connections are required."
+      },
+      "notes": "Postpaid connection is mandatory for safety purposes.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 711.0,
+        "source_quote": "प्रीपेड कनेक्शंस जो है वो लद्दाख में फॉर द सेफ्टी पर्पस नहीं चलेंगे। आपको लेके जाना पड़ेगा अपने साथ पोस्टपेड कनेक्शन।"
+      }
+    }
+  ],
+  "claims": []
+}

@@ -1,0 +1,585 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_video_ladakh_guide_010",
+  "metadata": {
+    "source_video_id": "unknown",
+    "title": "Ultimate Ladakh Tour Guide 2026",
+    "publisher": "Lover's Travel (Priya)",
+    "published_date": "2026",
+    "processed_at": "2026-08-28T20:51:11Z"
+  },
+  "destinations": [
+    {
+      "name": "Ladakh",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 23,
+        "source_quote": "लेह लद्दाख का रोड ट्रिप हर किसी की बकेट लिस्ट में जरूर होता है।"
+      }
+    },
+    {
+      "name": "Leh",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 136,
+        "source_quote": "वेलकम टू ले लदा"
+      }
+    },
+    {
+      "name": "Jammu",
+      "country": "India",
+      "region": "Jammu and Kashmir",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 142,
+        "source_quote": "दिल्ली से जम्मू के लिए जो कि एक कंप्लीट लॉन्ग ड्राइव रहने वाली है।"
+      }
+    },
+    {
+      "name": "Srinagar",
+      "country": "India",
+      "region": "Jammu and Kashmir",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 232,
+        "source_quote": "तो हमारी राइड स्टार्ट हो जाती है जम्मू से श्रीनगर के लिए।"
+      }
+    },
+    {
+      "name": "Sonamarg",
+      "country": "India",
+      "region": "Jammu and Kashmir",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 322,
+        "source_quote": "हमने सोनमर्ग में स्टे लिया था एंड सोनमर्ग को एक्सप्लोर किया था।"
+      }
+    },
+    {
+      "name": "Kargil",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 320,
+        "source_quote": "श्रीनगर से कारगिल के लिए।"
+      }
+    },
+    {
+      "name": "Zojila Pass",
+      "country": "India",
+      "region": "Jammu and Kashmir / Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 339,
+        "source_quote": "फिर शुरू होगा जोजिला पास का और लद्दाख का बैरन माउंटेन वाला मेन सीन।"
+      }
+    },
+    {
+      "name": "Drass",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 521,
+        "source_quote": "द्रास। द्रास में आप कारगिल वॉर मेमोरियल जरूर एक्सप्लोर करते हुए जाएं"
+      }
+    },
+    {
+      "name": "Nubra Valley",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 853,
+        "source_quote": "ले टू नोबरा वैली वाया खारदंगला"
+      }
+    },
+    {
+      "name": "Khardung La",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 854,
+        "source_quote": "वाया खारदंगला जो वन ऑफ द हाईएस्ट पाससेस में जाना जाता है"
+      }
+    },
+    {
+      "name": "Turtuk",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1102,
+        "source_quote": "नोबड़ा टू तुरतुकी या फिर थांग विलेज।"
+      }
+    },
+    {
+      "name": "Thang",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1103,
+        "source_quote": "या फिर थांग विलेज।"
+      }
+    },
+    {
+      "name": "Siachen Base Camp",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1218,
+        "source_quote": "सियाचीन बेस कैंप"
+      }
+    },
+    {
+      "name": "Panamik",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1227,
+        "source_quote": "पैनामिक और तमूर होते हुए"
+      }
+    },
+    {
+      "name": "Tamoor",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1227,
+        "source_quote": "पैनामिक और तमूर होते हुए"
+      }
+    },
+    {
+      "name": "Shyok",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1312,
+        "source_quote": "वाया शक विलेज।"
+      }
+    },
+    {
+      "name": "Pangong Lake",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1298,
+        "source_quote": "पगोंग लेक का नबड़ा टू पगोंग।"
+      }
+    },
+    {
+      "name": "Merak",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1604,
+        "source_quote": "मेरा और चिशूल विलेज"
+      }
+    },
+    {
+      "name": "Chusul",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1604,
+        "source_quote": "मेरा और चिशूल विलेज"
+      }
+    },
+    {
+      "name": "Hanle",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1553,
+        "source_quote": "पगोंग लेक टू हले।"
+      }
+    },
+    {
+      "name": "Loma",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1648,
+        "source_quote": "वापस लोमा या फिर न्यूमा"
+      }
+    },
+    {
+      "name": "Nyoma",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1650,
+        "source_quote": "न्यूमा की तरफ जाएं। नोमा में आपको एक पेट्रोल पंप"
+      }
+    },
+    {
+      "name": "Tso Moriri",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1700,
+        "source_quote": "सोमरी लेक पहुंचकर एक्सप्लोर करके"
+      }
+    },
+    {
+      "name": "Baralacha La",
+      "country": "India",
+      "region": "Ladakh / Himachal Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1740,
+        "source_quote": "वाया वारा लच्छा पास क्रॉस करते हुए"
+      }
+    },
+    {
+      "name": "Sarchu",
+      "country": "India",
+      "region": "Ladakh / Himachal Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1738,
+        "source_quote": "सरचू या जस्पा के लिए"
+      }
+    },
+    {
+      "name": "Jispa",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1738,
+        "source_quote": "सरचू या जस्पा के लिए"
+      }
+    },
+    {
+      "name": "Keylong",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1916,
+        "source_quote": "केलोंग होते हुए"
+      }
+    },
+    {
+      "name": "Atal Tunnel",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1917,
+        "source_quote": "अटल टनल क्रॉस करते हुए"
+      }
+    },
+    {
+      "name": "Sissu",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1917,
+        "source_quote": "शिसू क्रॉस करते हुए"
+      }
+    },
+    {
+      "name": "Manali",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1726,
+        "source_quote": "वाया मनाली लेह हाईवे"
+      }
+    },
+    {
+      "name": "Delhi",
+      "country": "India",
+      "region": "Delhi",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2004,
+        "source_quote": "दिल्ली वापस पहुंचे"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Delhi to Jammu Long Drive",
+      "location": "Jammu",
+      "description": "Start ride from Delhi to Jammu covering approximately 610 km via Delhi-Katra Expressway, taking 10 to 12 hours, with a night stay in Jammu.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 141,
+        "source_quote": "दिल्ली से जम्मू के लिए जो कि एक कंप्लीट लॉन्ग ड्राइव रहने वाली है। इसका डिस्टेंस अप्रोक्सिममेटली 610 कि.मी. का रहने वाला है... जम्मू में आपको लेना है नाइट स्टे।"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Jammu to Srinagar",
+      "location": "Srinagar",
+      "description": "Drive from Jammu to Srinagar (200 to 240 km), reach by afternoon, and spend evening shopping at Lal Chowk or experiencing a Shikara ride on Dal Lake.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 232,
+        "source_quote": "तो हमारी राइड स्टार्ट हो जाती है जम्मू से श्रीनगर के लिए... अप्रोक्सिममेटली 200 कि.मी. से लेके 240 कि.मी. तक का रह जाता है... शाम के टाइम आप नॉर्मली लाल चौक पे शॉपिंग कर सकते हैं या फिर डल लेक पे शिकारा राइड एक्सपीरियंस कर सकते हैं।"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Srinagar to Kargil via Sonamarg and Zojila Pass",
+      "location": "Kargil",
+      "description": "Travel from Srinagar to Kargil via Sonamarg and Zojila Pass, exploring Sonamarg and stopping at Drass to visit the Kargil War Memorial.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 320,
+        "source_quote": "श्रीनगर से कारगिल के लिए। बट इन बिटवीन दैट रूट हमने सोनमर्ग में स्टे लिया था... जोजिला पास... द्रास में आप कारगिल वॉर मेमोरियल जरूर एक्सप्लोर करते हुए जाएं"
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Kargil to Leh Sightseeing",
+      "location": "Leh",
+      "description": "Drive from Kargil to Leh covering 200-220 km, passing through Mulbekh, Namika La, Fotu La, Lamayuru (Moonland), Magnetic Hill, Gurudwara Pathar Sahib, and the Sangam point.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 595,
+        "source_quote": "कारगिल से लेह... डिस्टेंस एप्रोक्सिममेटली 25 से 220 कि.मी. होने वाला है... मूलवे आएगा... नामिका ला क्रॉस करते हुए फोटोला क्रॉस करते हुए लमायरू पहुंचेंगे... मैग्नेटिक हिल गुरुद्वारा पत्थर साहब और जं्सकर इंडस रिवर का कॉन्फ्रेंस संगम पॉइंट कवर करते हुए रात तक लेट पहुंच जाएंगे।"
+      }
+    },
+    {
+      "day_number": 5,
+      "title": "Leh Rest and Acclimatization",
+      "location": "Leh",
+      "description": "Strict rest day for acclimatization, paying inner line permit fees online, exploring Leh market, drinking plenty of water, and visiting Shanti Stupa.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 705,
+        "source_quote": "यह दिन स्ट्रिक्ट रेस्ट का रखें क्योंकि इसके बाद आप जो कवर करने वाले हैं वह हाई एटीट्यूड पाससेस होने वाले हैं... आज के दिन अपना लद्दाख का ऑनलाइन एनवायरमेंट फी पे करें... लेह मार्केट को एक्सप्लोर करें... शांति स्तूपा जैसी प्लेसेस एक्सप्लोर कर सकते हैं।"
+      }
+    },
+    {
+      "day_number": 6,
+      "title": "Leh to Nubra Valley via Khardung La",
+      "location": "Nubra Valley",
+      "description": "Drive from Leh to Nubra Valley via Khardung La Pass (approx 120-130 km), visit Diskit Monastery and the approximately 106-foot-tall Buddha statue, and enjoy double-humped camel safari at Hunder white sand dunes.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 850,
+        "source_quote": "ले टू नोबरा वैली वाया खारदंगला... ले से नब्रा की डिस्टेंस लगभग 120 से 130 किमी होने वाली है... बिस्किट विलेज में लगभग 106 फीट टॉल बुद्धा स्टैचू... Honda के वाइट सैंड ट्यूंस में डबल हैप्प्ड कैमल सफारी एंजॉय करें"
+      }
+    },
+    {
+      "day_number": 7,
+      "title": "Nubra Valley to Turtuk and Thang",
+      "location": "Turtuk",
+      "description": "Day trip from Nubra to Turtuk and Thang village near the Pakistan border, returning to Hunder/Diskit for a night stay.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1100,
+        "source_quote": "नोबड़ा टू तुरतुकी या फिर थांग विलेज... तुरतुक विलेज जाएंगे। एक कल्चरली रिच विलेज... थांग भी जा सकते हैं जो कि पाकिस्तान बॉर्डर के बिल्कुल पास है... वापस हुंडर या डिस्किट आकर स्टे करें।"
+      }
+    },
+    {
+      "day_number": 8,
+      "title": "Optional Excursion to Siachen Base Camp",
+      "location": "Siachen Base Camp",
+      "description": "Optional day trip to Siachen Base Camp via Panamik and Tamoor if extra days are available.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1218,
+        "source_quote": "सियाचीन बेस कैंप मेनली यह ऑप्शनल है... आप पैनामिक और तमूर होते हुए सियाचिन बेस कैंप जा सकते हैं।"
+      }
+    },
+    {
+      "day_number": 9,
+      "title": "Nubra Valley to Pangong Lake",
+      "location": "Pangong Lake",
+      "description": "Drive from Nubra to Pangong Lake via Shyok village (approx 7-8 hours), reach before sunset to witness color saturation, and stay in camps.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1297,
+        "source_quote": "नबड़ा टू पगोंग... वाया शक विलेज... टाइम 7 टू 8 आवर्स लग जाएगा... सनसेट से पहले ही वहां पहुंचने की कोशिश करें... पगॉक के स्टे की तो वहां पे मोस्टली आपको कैंप्स वगैरह मिल जाते हैं।"
+      }
+    },
+    {
+      "day_number": 10,
+      "title": "Pangong Lake to Hanle",
+      "location": "Hanle",
+      "description": "Drive from Pangong to Hanle via Merak and Chusul village, and enjoy stargazing at night.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1553,
+        "source_quote": "पगोंग लेक टू हले... मेरा और चिशूल विलेज होते हुए हम आगे बढ़ेंगे... हालने में आसमान के तारों का मैजिक देखें तारों के नजारे।"
+      }
+    },
+    {
+      "day_number": 11,
+      "title": "Hanle to Tso Moriri",
+      "location": "Tso Moriri",
+      "description": "Travel from Hanle towards Tso Moriri via Loma or Nyoma (refuel at Nyoma petrol pump) to explore the lake.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1646,
+        "source_quote": "हाल से वापस लोमा या फिर न्यूमा की तरफ जाएं। नोमा में आपको एक पेट्रोल पंप भी देखने को मिल जाएगी... सोमरी लेक पहुंचकर एक्सप्लोर करें"
+      }
+    },
+    {
+      "day_number": 12,
+      "title": "Tso Moriri to Sarchu / Jispa via Baralacha La",
+      "location": "Sarchu / Jispa",
+      "description": "Return journey via Manali-Leh highway crossing Baralacha La, taking 8 to 10 hours, stopping at Sarchu or Jispa for a night stay.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1726,
+        "source_quote": "वाया मनाली लेह हाईवे... सोम डेरी से आप सरचू या जस्पा के लिए वाया वारा लच्छा पास क्रॉस करते हुए... अप्रोक्सिममेटली टाइम 8 टू 10 आवर्स लग जाएगा... सरचू या फिर जस्पा में रुक सकते हैं।"
+      }
+    },
+    {
+      "day_number": 13,
+      "title": "Jispa to Manali via Atal Tunnel",
+      "location": "Manali",
+      "description": "Drive from Jispa/Sarchu, head back to Manali via Keylong, Atal Tunnel, and Sissu.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1854,
+        "source_quote": "मनाली ले हाईवे पे आए हैं... केलोंग होते हुए अटल टनल क्रॉस करते हुए शिसू क्रॉस करते हुए पहुंच जाएंगे मनाली।"
+      }
+    },
+    {
+      "day_number": 14,
+      "title": "Manali to Delhi Return",
+      "location": "Delhi",
+      "description": "Final driving stretch from Manali back to Delhi. The source describes the overall trip as a 15-day road trip, while the provided itinerary contains 14 numbered days.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2004,
+        "source_quote": "मनाली टू दिल्ली। द फाइनल स्ट्रेच... सुबह मनाली से निकलें और अपनी इस 15 डे का एपिक रोड ट्रिप की यादों के साथ दिल्ली वापस पहुंचे"
+      }
+    }
+  ],
+  "expenses": [],
+  "practical_information": [
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "season": "Summer",
+        "months": "Late May to September end"
+      },
+      "notes": "Highways and passes open, no black ice, and comfortable journey, though April offers extreme snow with careful driving.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3011,
+        "source_quote": "लद्दाख आने के लिए बेस्ट टाइम है। लेट मई से लेके सेप्टेंबर एंड तक जब हाईवेज और सभी पासेस खुल जाते हैं"
+      }
+    },
+    {
+      "topic": "clothing_packing",
+      "details": {
+        "items": "Sunscreen SPF 50+, sunglasses, hats, thermal innerwear, fleece jackets, sweaters, gloves, waterproof heavy jackets, woolen socks"
+      },
+      "notes": "Harsh UV rays during the day and freezing temperatures at night.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2593,
+        "source_quote": "सनस्क्रीन एसएफ 50 अप टू 50 प्लस... सनग्लासेस हैट... थर्मल इनर वियर... फ्रीज जैकेट्स और अच्छे से स्वेटर ग्लव्स, वाटरप्रूफ हैवी जैकेट्स... वुलिन सॉक्स"
+      }
+    },
+    {
+      "topic": "mobile_connectivity",
+      "details": {
+        "network_providers": "Jio and Airtel postpaid, BSNL"
+      },
+      "notes": "Prepaid sims stop working; Jio and Airtel postpaid work in places like Leh/Nubra, while Pangong and Hanle mostly rely on BSNL or have no network.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2835,
+        "source_quote": "लद्दाख में प्रीपेड सिम बंद हो जाते हैं। Jio और Airtel की पोस्ट पे सिम आप ले Nobra में ठीक चलेगी। पर पगोंग और हालेल में मोस्टली BSNL आता है या टोटली नो नेटवर्क जून रहता है"
+      }
+    },
+    {
+      "topic": "health_safety",
+      "details": {
+        "condition": "Acute Mountain Sickness (AMS)",
+        "prevention_advice": "Rest on arrival, avoid heavy physical activities, drink plenty of water/coconut water, and consult a doctor for Diamox tablets."
+      },
+      "notes": "High altitude can cause headaches and breathing issues, especially at Pangong and Hanle.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2496,
+        "source_quote": "एएमएस प्रकॉशंस एंड मेडिसिंस... लेह पहुंचने के बाद 1 घंटे के बाद हमें हेडेक सा फील होने लगा था... बहुत ज्यादा वहां जाकर हाई फिजिकल एक्टिविटीज वगैरह नहीं करें। रेस्ट करें... डॉक्टर के कंसल्ट से डायमॉक्सिक टैबलेट"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "clm_001",
+      "statement": "The source states that Diskit village features an approximately 106-foot-tall Buddha statue.",
+      "subject": "Diskit",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 953,
+        "source_quote": "बिस्किट विलेज में लगभग 106 फीट टॉल बुद्धा स्टैचू"
+      }
+    },
+    {
+      "claim_id": "clm_002",
+      "statement": "The source states that Thang is a village located very close to the Pakistan border.",
+      "subject": "Thang",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1119,
+        "source_quote": "थांग भी जा सकते हैं जो कि पाकिस्तान बॉर्डर के बिल्कुल पास है।"
+      }
+    }
+  ]
+}

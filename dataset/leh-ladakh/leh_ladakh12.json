@@ -1,0 +1,224 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "leh_ladakh_travel_guide_12th",
+  "metadata": {
+    "source_video_id": "12th_transcript",
+    "title": "Winter Ladakh Complete Travel Guide",
+    "publisher": "Travel with Tejaswi",
+    "published_date": null,
+    "processed_at": "2026-06-06T00:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Leh",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 18.0,
+        "source_quote": "लद्दाख देखने वो भी पीक विंटर में"
+      }
+    },
+    {
+      "name": "Khardung La Pass",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1012.0,
+        "source_quote": "अभी हम आए हैं खरदनीला पास पे 17982 फीट ऊपर है।"
+      }
+    },
+    {
+      "name": "Hunder",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1239.0,
+        "source_quote": "तो अभी हम है Honda में यहां पे सैंड यूज़ है हमारे सारे"
+      }
+    },
+    {
+      "name": "Pangong Lake",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1601.0,
+        "source_quote": "और फिर माउंटेंस के बीच से पहली बार दिखी हमें पगोंग लेक।"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Arrival in Leh",
+      "location": "Leh",
+      "description": "Arrive in Leh, check into Hotel El Castillo, and receive a traditional welcome with hot Kashmiri Kahwa.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 511.0,
+        "source_quote": "हमारा स्टे होटल एलकेस्टिलो में था... होटल पहुंचते ही ट्रेडिशनल स्कफ के साथ हमारा वेलकम हुआ और साथ में मिला गरम कश्मीरी कावा।"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Leh to Nubra Valley via Khardung La",
+      "location": "Nubra Valley",
+      "description": "Travel from Leh toward Khardung La, Diskit, and Hunder in Nubra Valley.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 918.0,
+        "source_quote": "आज लेह को टेंपरेरी गुड बाय बोलकर हम जा रहे थे खादूंगा बिस्किट और हुंडर"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Travel to Pangong Lake",
+      "location": "Pangong Lake",
+      "description": "Travel toward Pangong Lake, with the route continuing toward Umling La according to the source.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1435.0,
+        "source_quote": "डेस्टिनेशन था पगोंग लेक और उसके बाद ओलिंगला।"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Delhi to Leh flight ticket",
+      "category": "transportation",
+      "amount": 2500,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 302.0,
+        "source_quote": "बाकी अगर मैं फ्लाइट के खर्चे की बात बताऊं तो ₹2500 का हमारा टिकट हुआ है।"
+      }
+    },
+    {
+      "item_description": "Airport to hotel taxi in Leh",
+      "category": "transportation",
+      "amount": 600,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 494.0,
+        "source_quote": "एयरपोर्ट के बाहर टैक्सी स्टैंड से होटल के लिए टैक्सी बुक करी जिसने हमसे अराउंड 600 चार्ज किए।"
+      }
+    },
+    {
+      "item_description": "Hotel El Castillo room per night with breakfast",
+      "category": "accommodation",
+      "amount": 2000,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 722.0,
+        "source_quote": "होटल का रूम हमें अराउंड 2000 पर रूम इंक्लूडिंग ब्रेकफास्ट पड़ा"
+      }
+    },
+    {
+      "item_description": "Hunder local homestay with breakfast and dinner",
+      "category": "accommodation",
+      "amount": 4000,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1311.0,
+        "source_quote": "स्टे का कॉस्ट अराउंड 4000 था। ब्रेकफास्ट और डिनर के साथ।"
+      }
+    },
+    {
+      "item_description": "ATV ride in Hunder",
+      "category": "activity",
+      "amount": 600,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1496.0,
+        "source_quote": "हमने दो एटीवीज बुक किए। कॉस्ट थी अराउंड 600 पर पर्सन।"
+      }
+    },
+    {
+      "item_description": "Private taxi for 2 days circuit",
+      "category": "transportation",
+      "amount": 19000,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1723.0,
+        "source_quote": "दो दिन के लिए जो टैक्सी हमने बुक की थी उसका टोटल कॉस्ट अराउंड 19,000 था।"
+      }
+    },
+    {
+      "item_description": "Leh to Delhi return flight ticket",
+      "category": "transportation",
+      "amount": 7000,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1928.0,
+        "source_quote": "रिटर्न फ्लाइट अराउंड 7000"
+      }
+    },
+    {
+      "item_description": "Total winter Ladakh trip cost per person",
+      "category": "miscellaneous",
+      "amount": 24000,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1914.0,
+        "source_quote": "हमारी पूरी ट्रिप अप्रोक्स 24000 पर पर्सन में कंप्लीट हुई।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "health_advice",
+      "details": {
+        "acclimatization": "The source advises drinking at least 3 liters of water per day and keeping oxygen levels normal."
+      },
+      "notes": "The source advises proper hydration and maintaining normal oxygen levels at high altitude.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 620.0,
+        "source_quote": "एटलीस्ट यू हैव टू ड्रिंक वाटर एटलीस्ट थ्री लीटर्स अ डे कीप योर ऑक्सीजन लेवल नार्मल टू कीप योर बॉडी हाइड्रेटेड"
+      }
+    },
+    {
+      "topic": "seasonal_conditions",
+      "details": {
+        "weather": "Temperatures can range from approximately -5°C to -15°C, and tourist presence is very low."
+      },
+      "notes": "Winter season brings very cold temperatures and almost no tourists.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 14.0,
+        "source_quote": "टेंपरेचर कहीं -5 तो कहीं -15 रोड पर ऑलमोस्ट कोई टूरिस्ट नहीं"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_1",
+      "statement": "Khardung La Pass is at an altitude of 17,982 feet.",
+      "subject": "Khardung La Pass height",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1012.0,
+        "source_quote": "अभी हम आए हैं खरदनीला पास पे 17982 फीट ऊपर है।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+"schema_version": "1.0.0",
+"document_id": "doc_manali_guide_13",
+"metadata": {
+"source_video_id": "doc_manali_guide_13",
+"title": "Rohtang Pass Trip from Manali",
+"publisher": null,
+"published_date": "2026-08-08",
+"processed_at": "2026-08-20T00:00:00Z"
+},
+"destinations": [
+{
+"name": "Manali",
+"country": "India",
+"region": "Himachal Pradesh",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 53.0,
+"source_quote": "जा रहे हैं रोहत टाइम पास।",
+"confidence": 0.99,
+"uncertainty": "exact"
+}
+},
+{
+"name": "Naggar",
+"country": "India",
+"region": "Himachal Pradesh",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 0.0,
+"source_quote": "और मैं हूं गाइस नगर में अपने घर के पास अपने खेतों के बीच से निकल रहा हूं",
+"confidence": 0.8,
+"uncertainty": "unclear"
+}
+},
+{
+"name": "Patlikuhal",
+"country": "India",
+"region": "Himachal Pradesh",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 89.0,
+"source_quote": "पतलीपुल मनाली हाईवे कितना सुंदर लग रहा है।",
+"confidence": 0.8,
+"uncertainty": "unclear"
+}
+},
+{
+"name": "Katrain Village",
+"country": "India",
+"region": "Himachal Pradesh",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 116.0,
+"source_quote": "आज के ब्लॉग में आपको हमारा कटराई विलेज देखने को मिल रहा है।",
+"confidence": 0.8,
+"uncertainty": "unclear"
+}
+},
+{
+"name": "Beas River",
+"country": "India",
+"region": "Himachal Pradesh",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 163.0,
+"source_quote": "अभी हम ब्यास के साइड से चल पड़े हैं रोहतांग के लिए।",
+"confidence": 0.99,
+"uncertainty": "exact"
+}
+},
+{
+"name": "Gulaba",
+"country": "India",
+"region": "Himachal Pradesh",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 191.0,
+"source_quote": "तो गाइस अभी हम पहुंच गए हैं गुलाबा।",
+"confidence": 0.99,
+"uncertainty": "exact"
+}
+},
+{
+"name": "Bhrigu Lake",
+"country": "India",
+"region": "Himachal Pradesh",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 273.0,
+"source_quote": "भृगु लेक के लिए ट्रैकिंग होता है।",
+"confidence": 0.99,
+"uncertainty": "exact"
+}
+},
+{
+"name": "Madhi",
+"country": "India",
+"region": "Himachal Pradesh",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 355.0,
+"source_quote": "और नजारे देखिए गाइस मढ़ी के कितने सुंदर हैं।",
+"confidence": 0.95,
+"uncertainty": "exact"
+}
+},
+{
+"name": "Rohtang Pass",
+"country": "India",
+"region": "Himachal Pradesh",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 412.0,
+"source_quote": "अभी फाइनली हम पहुंच गए हैं रोहतांग पास गाइस।",
+"confidence": 0.99,
+"uncertainty": "exact"
+}
+}
+],
+"itinerary": [
+{
+"day_number": null,
+"title": "Start from Naggar and travel toward Rohtang Pass",
+"location": "Naggar to Manali and Rohtang Pass",
+"description": "The creator starts near his home and fields in Naggar, collects a delivery, gets the vehicle serviced, then travels from Manali toward Rohtang Pass.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 0.0,
+"source_quote": "और मैं हूं गाइस नगर में अपने घर के पास अपने खेतों के बीच से निकल रहा हूं",
+"confidence": 0.99,
+"uncertainty": "exact"
+}
+},
+{
+"day_number": null,
+"title": "Travel from Manali toward Gulaba",
+"location": "Manali to Gulaba",
+"description": "The creator travels from Manali along the Beas side toward Rohtang Pass and reaches Gulaba, where guests stop for photography and the vehicle is parked.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 163.0,
+"source_quote": "अभी हम ब्यास के साइड से चल पड़े हैं रोहतांग के लिए।",
+"confidence": 0.99,
+"uncertainty": "exact"
+}
+},
+{
+"day_number": null,
+"title": "Gulaba and mountain viewpoint",
+"location": "Gulaba",
+"description": "The creator stops at Gulaba, completes entry at a check post, and later reaches a viewpoint with views of Manali, the Beas River, and surrounding green mountains.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 209.0,
+"source_quote": "तो यहां देखिए कितना बढ़िया सा व्यू पॉइंट है। ... नीचे देखिए पूरा मनाली दिख रहा है। पूरा व्यास रिवर दिख रही है।",
+"confidence": 0.99,
+"uncertainty": "exact"
+}
+},
+{
+"day_number": null,
+"title": "Bhrigu Lake trekking area",
+"location": "Bhrigu Lake",
+"description": "The creator shows the trekking route toward Bhrigu Lake and states that the trek is approximately 7 hours.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 273.0,
+"source_quote": "भृगु लेक का। अगर कंटिन्यू चले गए एक तरफ को तो काफी अच्छा ट्रैक है गाइस।",
+"confidence": 0.92,
+"uncertainty": "approximate"
+}
+},
+{
+"day_number": null,
+"title": "Reach Rohtang Pass",
+"location": "Rohtang Pass",
+"description": "The creator reaches Rohtang Pass, photographs at the Rohtang Pass signboard, enjoys the views, observes flowers and clouds, and mentions horse riding, food, and ATV rides as available activities.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 412.0,
+"source_quote": "अभी फाइनली हम पहुंच गए हैं रोहतांग पास गाइस।",
+"confidence": 0.99,
+"uncertainty": "exact"
+}
+},
+{
+"day_number": null,
+"title": "Return from Rohtang Pass to Manali",
+"location": "Rohtang Pass to Manali",
+"description": "After spending time at Rohtang Pass, the creator prepares to return to Manali as the weather deteriorates and fog begins to appear.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 542.0,
+"source_quote": "तो अब वेदर पैक हो रहा है। तो फटाफट अब निकल जाएंगे घर के लिए।",
+"confidence": 0.99,
+"uncertainty": "exact"
+}
+}
+],
+"expenses": [],
+"practical_information": [
+{
+"topic": "road_conditions",
+"details": {
+"condition": "The road was described as completely fine, although traffic was temporarily stopped between Mandi and the Manali highway until the road was cleared."
+},
+"notes": "The creator states that traffic resumed after the road was cleared.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 35.0,
+"source_quote": "रोड बिल्कुल ठीक है। बस पिछले कल थोड़ी देर के लिए बीच में मंडी से लेकर मनाली के जो हाईवे है उसके बीच में थोड़ा सा मतलब टाइम लग रहा था निकलने के लिए। थोड़ी देर के लिए गाड़ियां रुकी हुई थी। जैसे ही रोड क्लियर कर दिया। फिर उसके बाद सब कुछ चालू हो गया।",
+"confidence": 0.97,
+"uncertainty": "exact"
+}
+},
+{
+"topic": "weather",
+"details": {
+"condition": "Weather was good during the trip, but later deteriorated at Rohtang Pass and fog appeared."
+},
+"notes": "The creator says rain should not occur for the best experience and later describes worsening weather.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 542.0,
+"source_quote": "बाकी अभी वेदर देखिए वेदर खराब हो रहा है। यहां देखिए पूरा धुंध आ गई",
+"confidence": 0.99,
+"uncertainty": "exact"
+}
+},
+{
+"topic": "rohtang_pass_conditions",
+"details": {
+"snow": "No snow was present at Rohtang Pass during the visit."
+},
+"notes": "The creator explicitly says that snow was not available/present during this visit.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 426.0,
+"source_quote": "बर्फ वगैरह यहां पे नहीं मिलेगी",
+"confidence": 0.99,
+"uncertainty": "exact"
+}
+},
+{
+"topic": "rohtang_pass_activities",
+"details": {
+"activities": [
+"horse riding",
+"eating and drinking",
+"ATV riding",
+"photography"
+]
+},
+"notes": "These activities are mentioned by the creator as options at Rohtang Pass.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 426.0,
+"source_quote": "यहां अगर आपने आना है तो हॉर्स राइड कर सकते हो कुछ खा पी सकते हो बाकी नजारे देख सकते हो",
+"confidence": 0.99,
+"uncertainty": "exact"
+}
+},
+{
+"topic": "check_post",
+"details": {
+"entry_completed": true
+},
+"notes": "The creator states that entry was made at the check post in Gulaba.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 221.0,
+"source_quote": "यहां पे हमने अपनी एंट्री कर दी है चेक पोस्ट पे।",
+"confidence": 0.99,
+"uncertainty": "exact"
+}
+},
+{
+"topic": "off_season",
+"details": {
+"claim": "During the off-season, rates may be somewhat lower and visitors can enjoy the scenery with more time."
+},
+"notes": "The creator describes this as his observation/general statement.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 297.0,
+"source_quote": "आजकल ऑफ सीजन में जो कोई भी आता है उसे रेट्स भी थोड़े से कम मिल जाते हैं और मजा भी बहुत आता है गाइस",
+"confidence": 0.93,
+"uncertainty": "approximate"
+}
+}
+],
+"claims": [
+{
+"claim_id": "claim_001",
+"statement": "The creator had been in Manali for more than one month before this experience.",
+"subject": "Manali stay duration",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 0.0,
+"source_quote": "मनाली यहां एक महीने से भी ज्यादा रहने के बाद",
+"confidence": 0.99,
+"uncertainty": "exact"
+}
+},
+{
+"claim_id": "claim_002",
+"statement": "The road was fine during the trip, while traffic had previously stopped temporarily between Mandi and the Manali highway until the road was cleared.",
+"subject": "Road conditions",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 35.0,
+"source_quote": "रोड बिल्कुल ठीक है। ... थोड़ी देर के लिए गाड़ियां रुकी हुई थी। जैसे ही रोड क्लियर कर दिया। फिर उसके बाद सब कुछ चालू हो गया।",
+"confidence": 0.97,
+"uncertainty": "exact"
+}
+},
+{
+"claim_id": "claim_003",
+"statement": "The Bhrigu Lake trekking route is described as approximately 7 hours.",
+"subject": "Bhrigu Lake trek",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 273.0,
+"source_quote": "7 घंटे का ट्रैक है ये भृगु लेक का।",
+"confidence": 0.99,
+"uncertainty": "approximate"
+}
+},
+{
+"claim_id": "claim_004",
+"statement": "The creator says the scenery around Rohtang Pass was very good during the visit.",
+"subject": "Rohtang Pass scenery",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 421.0,
+"source_quote": "बाकी मतलब व्यू देख सकते हो रास्ते का व्यू बहुत अच्छा है",
+"confidence": 0.99,
+"uncertainty": "exact"
+}
+},
+{
+"claim_id": "claim_005",
+"statement": "There was no snow at Rohtang Pass during this visit.",
+"subject": "Rohtang Pass snow conditions",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 426.0,
+"source_quote": "बर्फ वगैरह यहां पे नहीं मिलेगी",
+"confidence": 0.99,
+"uncertainty": "exact"
+}
+},
+{
+"claim_id": "claim_006",
+"statement": "The weather deteriorated later at Rohtang Pass and fog appeared, so the creator decided to leave quickly.",
+"subject": "Weather change",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 542.0,
+"source_quote": "बाकी अभी वेदर देखिए वेदर खराब हो रहा है। यहां देखिए पूरा धुंध आ गई ... तो फटाफट अब निकल जाएंगे घर के लिए।",
+"confidence": 0.99,
+"uncertainty": "exact"
+}
+}
+]
+}

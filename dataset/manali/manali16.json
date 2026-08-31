@@ -1,0 +1,1797 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_manali_guide_16",
+  "metadata": {
+    "source_video_id": "doc_manali_guide_16",
+    "title": "Manali 3 Nights 4 Days Complete Trip Guide, Tourist Places, Activities and Budget",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-20T00:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "मनाली",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "0:02",
+        "exact_claim": "मनाली के खूबसूरत नजारे सच में किसी जन्नत से कम नहीं।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "name": "चंडीगढ़",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "0:56",
+        "exact_claim": "गाइस ट्रेन की लंबी सफर करके हम लोग पहुंचे हैं चंडीगढ़",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "name": "कुल्लू",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "2:23",
+        "exact_claim": "सो गाइस अभी हम लोग हैं कुलू में",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "transcription_error_present"
+      }
+    },
+    {
+      "name": "हिडिंबा देवी मंदिर",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "5:16",
+        "exact_claim": "तो अभी है हम लोग हमारे नेक्स्ट साइड सीन पॉइंट हिरंबा देवी टेंपल।",
+        "confidence": 0.95,
+        "extraction_type": "explicit",
+        "uncertainty": "transcription_error_present"
+      }
+    },
+    {
+      "name": "मनु मंदिर",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "5:42",
+        "exact_claim": "यह एक टेंपल है जिसका नाम है मनु टेंपल। यह आपके ओल्ड मनाली में है।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "name": "ओल्ड मनाली",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "5:49",
+        "exact_claim": "यह आपके ओल्ड मनाली में है।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "name": "क्लब हाउस मनाली",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "6:02",
+        "exact_claim": "सो गाइस, अभी है हम लोग हमारा नेक्स्ट साइड सीन पॉइंट द क्लब हाउस मनाली।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "name": "वशिष्ठ मंदिर",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "6:57",
+        "exact_claim": "सो गाइस आज है हम लोग हमारा नेक्स्ट साइड सीन पॉइंट वशिष्ठ टेंपल",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "name": "मॉल रोड, मनाली",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "4:35",
+        "exact_claim": "सबसे पहले हम लोग आए हैं मनाली के फेमस मॉल रोड पे।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "name": "सोलांग वैली",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "16:53",
+        "exact_claim": "यह एक खूबसूरत सा वैली है और इस वैली का नाम है सोलांग वैली",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "name": "सेठान विलेज",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "9:33",
+        "exact_claim": "अभी हम लोग जा रहे हैं सेठान विलेज एंड हमटा पास।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "name": "हमटा पास",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "9:33",
+        "exact_claim": "अभी हम लोग जा रहे हैं सेठान विलेज एंड हमटा पास।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "name": "हमटा विलेज",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "11:58",
+        "exact_claim": "इसको हमटा विलेज भी कहते हैं।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "name": "सजला वॉटरफॉल",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "13:53",
+        "exact_claim": "यह एक बहुत ही खूबसूरत सा प्यारा सा वॉटरफॉल है और जिसका नाम है सजला वॉटरफॉल",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "name": "वन विहार",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "14:34",
+        "exact_claim": "इस जगह का नाम है वन विहार जो कि आपके मॉल रोड के एकदम सामने में है।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "name": "तिबेटियन मोनेस्ट्री",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "15:45",
+        "exact_claim": "इस मोनेस्ट्री का नाम है तिबेटियन मोनेस्ट्री।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "name": "अटल टनल",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "19:17",
+        "exact_claim": "तो अभी हम लोग पहुंच गए हैं अटल टनल",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "name": "लाहौल",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "20:08",
+        "exact_claim": "सो हम लोग अटल टनल क्रॉस करके अभी आ गए हैं लाहौल",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "name": "कोकसर",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "21:22",
+        "exact_claim": "सो गाइस अभी हम लोग हैं 10,000 फीट ऊंचाई पे और इस जगह का नाम है कोकसर।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "name": "शिशु",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "22:28",
+        "exact_claim": "सो गाइस अभी हम लोग आ गए हैं हमारा नेक्स्ट स्पॉट जो कि है शिशु।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "name": "शिशु लेक",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "22:47",
+        "exact_claim": "यहां पे आप शिशु लेक और साथ ही साथ शिशु वॉटरफॉल भी देख सकते हैं।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "name": "शिशु वॉटरफॉल",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "22:47",
+        "exact_claim": "यहां पे आप शिशु लेक और साथ ही साथ शिशु वॉटरफॉल भी देख सकते हैं।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "name": "नगर",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "27:24",
+        "exact_claim": "सो गाइस एक खूबसूरत प्लेस पे अभी हम लोग आए हैं और यह जगह है नगर में जो कि मनाली के पास है",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "name": "नगर कैसल",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "27:31",
+        "exact_claim": "इस जगह का नाम है नगर कैसल जिसका एंट्री टिकट प्राइस है ₹50 पर पर्सन",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Day 1: Chandigarh to Manali and Local Sightseeing",
+      "location": "चंडीगढ़ / कुल्लू / मनाली",
+      "description": "The creator travels from Chandigarh toward Manali by hired car, passes through Kullu, checks into a Manali hotel, and explores local sightseeing places including Mall Road, Hidimba Devi Temple, Manu Temple, Club House Manali, and Vashisht Temple.",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "0:56",
+        "exact_claim": "गाइस ट्रेन की लंबी सफर करके हम लोग पहुंचे हैं चंडीगढ़ और अभी रात के 2:00 बज रहे हैं ... यहां से हम लोग जाएंगे मनाली",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Day 2: Sethan Village and Hamta Pass",
+      "location": "सेठान विलेज / हमटा पास / सजला वॉटरफॉल / मनाली",
+      "description": "The creator travels from Manali toward Sethan Village and Hamta Pass, stops at a viewpoint, hikes through snowy terrain, visits the Hamta area, tries local food, and later visits Sajla Waterfall and other Manali sightseeing spots.",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "9:33",
+        "exact_claim": "हम लोग ब्रेकफास्ट करके निकल गए हैं और अभी हम लोग जा रहे हैं सेठान विलेज एंड हमटा पास।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Day 3: Solang Valley, Anjani Mahadev, Atal Tunnel, Koksar and Sissu",
+      "location": "सोलांग वैली / अंजनी महादेव / अटल टनल / लाहौल / कोकसर / शिशु",
+      "description": "The creator travels from Manali to Solang Valley, visits Anjani Mahadev, continues to Atal Tunnel, crosses into Lahaul, visits Koksar and Sissu, enjoys snow activities and sightseeing, and stays overnight in Sissu.",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "16:39",
+        "exact_claim": "आज हम लोग मनाली से जाएंगे सोलांग वैली, अटल टनल, शिशु एंड कॉक्स।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "transcription_error_present"
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Day 4: Sissu to Naggar Castle and Kullu",
+      "location": "शिशु / नगर कैसल / कुल्लू",
+      "description": "The creator leaves Sissu after breakfast, visits Naggar Castle near Manali, and later reaches Kullu to shop for dry fruits before discussing the overall trip budget.",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "26:22",
+        "exact_claim": "हिमाचल में आज हमारा डे फोर है और अभी हम लोग हैं अपने शिशु के होटल में। यहां पे हम लोग ब्रेकफास्ट करके जाएंगे कुछ बेस्ट टूरिस्ट प्लेसेस घूमने",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Chandigarh to Manali hired car",
+      "category": "transport",
+      "subcategory": "car_hire",
+      "amount": null,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "2:30",
+        "exact_claim": "आज हम लोगों ने एक कार हायर किए हैं हेवंस मनाली टूर से और हमारा कार का आज चार्ज पड़ा है ₹000",
+        "confidence": 0.45,
+        "extraction_type": "explicit",
+        "uncertainty": "unclear"
+      }
+    },
+    {
+      "item_description": "Sedan car hire",
+      "category": "transport",
+      "subcategory": "sedan_hire",
+      "amount": 4500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "2:39",
+        "exact_claim": "और अगर आप कोई सेडान गाड़ी बुक करते हो तो उसका कॉस्ट पड़ेगा ₹4500",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "item_description": "River rafting in Kullu",
+      "category": "activity_fee",
+      "subcategory": "river_rafting",
+      "amount": 2000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_boat",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "2:53",
+        "exact_claim": "रिवर राफ्टिंग की स्टार्टिंग प्राइस है ₹2000 फॉर वन बोट जिसमें एक साथ 4 टू 6% राफ्टिंग कर सकती हैं।",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "transcription_error_present"
+      }
+    },
+    {
+      "item_description": "Manali hotel room during off-season",
+      "category": "accommodation",
+      "subcategory": "hotel_room",
+      "amount": 2200,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_room_per_night",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "3:55",
+        "exact_claim": "इस होटल का रूम टेरीफ है ऑफ सीजन में ₹2200 विद ब्रेकफास्ट",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "item_description": "Manali hotel room during season",
+      "category": "accommodation",
+      "subcategory": "hotel_room",
+      "amount": 3000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_room_per_night",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "3:55",
+        "exact_claim": "सीजन में ₹3000",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "item_description": "Club House Manali entry",
+      "category": "entry_fee",
+      "subcategory": "attraction_entry",
+      "amount": 25,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "6:38",
+        "exact_claim": "क्लब हाउस में एंट्री टिकट प्राइस है ₹25 पर पर्सन",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "item_description": "Rabbit photo activity",
+      "category": "activity_fee",
+      "subcategory": "photo_activity",
+      "amount": 20,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_activity",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "7:24",
+        "exact_claim": "और इसका सिर्फ चार्ज है ₹20",
+        "confidence": 0.97,
+        "extraction_type": "explicit",
+        "uncertainty": "reference_unclear"
+      }
+    },
+    {
+      "item_description": "Hot air balloon ride",
+      "category": "activity_fee",
+      "subcategory": "hot_air_balloon",
+      "amount": 1500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "duration_min_minutes": 5,
+      "duration_max_minutes": 6,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "7:43",
+        "exact_claim": "यह एडवेंचर्स राइड हॉट एयर बलून जिसका हमारा चार्ज पड़ा है पर पर्सन ₹1500 जो कि आपका 5 से 6 मिनट का राइड था",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "item_description": "Angoori Gulab Jamun",
+      "category": "food",
+      "subcategory": "dessert",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_plate",
+      "quantity": "30 pieces",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "8:36",
+        "exact_claim": "अंगूरी गुलाब जामुन एक प्लेट का ₹50 और इसमें 30 पीसेस है।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "item_description": "Tandoori chicken full plate",
+      "category": "food",
+      "subcategory": "main_course",
+      "amount": 350,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_plate",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "8:50",
+        "exact_claim": "तंदूरी चिकन फुल प्लेट जिसका हमारा कॉस्ट पड़ा है ₹350।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "item_description": "Sethan Village and Hamta Pass car hire",
+      "category": "transport",
+      "subcategory": "car_hire",
+      "amount": 5000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_trip",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "13:40",
+        "exact_claim": "सेठान एंड हमटा पास जाने के लिए हम लोग जो कार बुक किए थे उसका हमारा चार्ज पड़ा है ₹5000",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "item_description": "Sedan for Sethan Village and Hamta Pass",
+      "category": "transport",
+      "subcategory": "sedan_hire",
+      "amount": 3500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_trip",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "13:47",
+        "exact_claim": "अगर आप कोई सेडान गाड़ी बुक करते हो तो उसका आपका चार्ज पड़ेगा ₹3500",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "item_description": "Sajla Waterfall entry",
+      "category": "entry_fee",
+      "subcategory": "attraction_entry",
+      "amount": 0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "14:15",
+        "exact_claim": "यहां पे आने के लिए कोई भी आपका एंट्री फ्रीज की जरूरत नहीं है।",
+        "confidence": 0.97,
+        "extraction_type": "explicit",
+        "uncertainty": "transcription_error_present"
+      }
+    },
+    {
+      "item_description": "Laphing",
+      "category": "food",
+      "subcategory": "local_food",
+      "amount": null,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_plate",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "15:19",
+        "exact_claim": "मॉल रोड से हम लोग के एक यहां की लोकल डिश लाफिंग जिसका नाम है वह ट्राई कर रहे हैं। ... और इसका कॉस्ट है पर प्लेट का ₹1",
+        "confidence": 0.45,
+        "extraction_type": "explicit",
+        "uncertainty": "unclear"
+      }
+    },
+    {
+      "item_description": "Chicken noodles",
+      "category": "food",
+      "subcategory": "main_course",
+      "amount": 350,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_plate",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "16:10",
+        "exact_claim": "यह चिकन नूडल्स का हमारा प्राइस पड़ा है ₹350।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "item_description": "Tandoor trout fish",
+      "category": "food",
+      "subcategory": "local_fish",
+      "amount": 700,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_order",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "16:25",
+        "exact_claim": "तंदूर ट्राउड फिश जो कि यहां का लोकल फिश है और इसका हमारा प्राइस पड़ा है ₹700।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "item_description": "Solang Valley ropeway",
+      "category": "activity_fee",
+      "subcategory": "ropeway",
+      "amount": 750,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "17:46",
+        "exact_claim": "रोपवे का आपका कॉस्ट है पर पर्सन ₹750",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "item_description": "Paragliding from high point with ropeway",
+      "category": "activity_fee",
+      "subcategory": "paragliding",
+      "amount": 3500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "17:53",
+        "exact_claim": "पैराग्लाइडिंग करते अलोंग वि द रोपवे तो उसका आपका चार्ज पड़ेगा ₹3500।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "item_description": "ATV ride to Anjani Mahadev",
+      "category": "activity_fee",
+      "subcategory": "ATV_ride",
+      "amount": 100,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_ride",
+      "capacity": "2 persons",
+      "driver_included": true,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "18:07",
+        "exact_claim": "हम लोग एक एटीवी लिए हैं जिसका हमारा चार्ज पड़ा है ₹100 और इसके साथ आपके एक ड्राइवर रहेंगे और टू पर्सनंस आर अलाउड।",
+        "confidence": 0.72,
+        "extraction_type": "explicit",
+        "uncertainty": "possible_transcription_error"
+      }
+    },
+    {
+      "item_description": "Horse ride to Anjani Mahadev",
+      "category": "activity_fee",
+      "subcategory": "horse_ride",
+      "amount": 600,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "18:22",
+        "exact_claim": "अगर आप चाहे तो आप हॉर्स राइड करके भी जा सकते हैं। जिसका आपका चार्ज पड़ेगा ₹600 पर पर्सन।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "item_description": "Ziplining at Anjani Mahadev",
+      "category": "activity_fee",
+      "subcategory": "zipline",
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "19:03",
+        "exact_claim": "यहां जिप लाइनिंग भी आप कर सकते हैं। जिसका आपका कॉस्ट है ₹500 पर पर्सन।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "item_description": "Skiing in Lahaul",
+      "category": "activity_fee",
+      "subcategory": "skiing",
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "20:21",
+        "exact_claim": "जैसे स्केरिंग उसका आपका प्राइस है ₹500 पर पर्सन",
+        "confidence": 0.94,
+        "extraction_type": "explicit",
+        "uncertainty": "transcription_error_present"
+      }
+    },
+    {
+      "item_description": "Tube ride in Lahaul",
+      "category": "activity_fee",
+      "subcategory": "tube_ride",
+      "amount": 300,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "20:21",
+        "exact_claim": "ट्यूब राइट जिसका आपका है ₹300 पर पर्सन",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "transcription_error_present"
+      }
+    },
+    {
+      "item_description": "Solang Valley to Koksar and Sissu car hire",
+      "category": "transport",
+      "subcategory": "car_hire",
+      "amount": 4500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_trip",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "22:11",
+        "exact_claim": "सोलांग वैली फिर आपका कॉकसर और शिशू उसके लिए हम लोग कार हायर किए हैं हेवन मनाली टूर से और हमारा आज का कार का चार्ज पड़ा है ₹4500।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "item_description": "Sissu activities",
+      "category": "activity_fee",
+      "subcategory": "various_activities",
+      "amount": null,
+      "price_range": {
+        "min": 500,
+        "max": 2000
+      },
+      "currency": "INR",
+      "unit": "per_activity",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "23:18",
+        "exact_claim": "यहां पे हर एक एक्टिविटीज की आपकी प्राइसेस स्टार्ट फ्रॉम ₹500 टू टिल ₹2000।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "item_description": "Sissu hotel room during off-season",
+      "category": "accommodation",
+      "subcategory": "hotel_room",
+      "amount": 3000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_room_per_night",
+      "includes": "complimentary breakfast",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "25:24",
+        "exact_claim": "इस रूम का रूम टेरिफ है ऑफ सीजन में 3000",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "item_description": "Sissu hotel room during season",
+      "category": "accommodation",
+      "subcategory": "hotel_room",
+      "amount": 4000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_room_per_night",
+      "includes": "complimentary breakfast",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "25:24",
+        "exact_claim": "सीजन में 4000 विद कॉम्प्लीमेंट्री ब्रेकफास्ट।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "item_description": "Naggar Castle entry",
+      "category": "entry_fee",
+      "subcategory": "historical_attraction",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "27:31",
+        "exact_claim": "इस जगह का नाम है नगर कैसल जिसका एंट्री टिकट प्राइस है ₹50 पर पर्सन",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "transport_to_manali",
+      "details": {
+        "recommended_arrival_hubs": [
+          "नई दिल्ली",
+          "चंडीगढ़"
+        ],
+        "chandigarh_to_manali_distance_km": 300,
+        "chandigarh_to_manali_bus_duration_hours_min": 5,
+        "chandigarh_to_manali_bus_duration_hours_max": 6,
+        "new_delhi_to_manali_distance_km": 550,
+        "new_delhi_to_manali_bus_duration_hours_min": 13,
+        "new_delhi_to_manali_bus_duration_hours_max": 14
+      },
+      "notes": "The creator says travelers arriving by train or flight should reach New Delhi or Chandigarh and then take a bus to Manali.",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "1:21",
+        "exact_claim": "मनाली पहुंचने के लिए अगर आप ट्रेन से आ रहे हैं या फिर फ्लाइट से आ रहे हैं तो आपको पहुंचनी पड़ेगी न्यू दिल्ली या फिर चंडीगढ़। फिर चंडीगढ़ से मनाली जाने के लिए आपको बस मिल जाएगी चंडीगढ़ बस स्टैंड से या फिर न्यू दिल्ली के आईएसबीटी कश्मीरी गेट से बस मिल जाएगी",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "topic": "bus_fares",
+      "details": {
+        "chandigarh_to_manali_fare_min": null,
+        "chandigarh_to_manali_fare_max": 900,
+        "new_delhi_to_manali_fare_min": 700,
+        "new_delhi_to_manali_fare_max": null,
+        "currency": "INR"
+      },
+      "notes": "The transcript contains corrupted fare values. Only the clearly readable endpoints are preserved; missing values are null.",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "1:55",
+        "exact_claim": "बस का टिकट फेयर है ₹00 टू ₹900 पर पर्सन।",
+        "confidence": 0.48,
+        "extraction_type": "explicit",
+        "uncertainty": "unclear"
+      }
+    },
+    {
+      "topic": "manali_hotel",
+      "details": {
+        "off_season_rate": 2200,
+        "season_rate": 3000,
+        "currency": "INR",
+        "breakfast_included": true,
+        "room_type": "mountain_view"
+      },
+      "notes": "The creator says all rooms are mountain-view rooms and breakfast is included.",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "3:48",
+        "exact_claim": "इस होटल का मेन अट्रैक्शन पॉइंट है ऑल रूम्स आर माउंटेन व्यू रूम्स। एंड इस होटल का रूम टेरीफ है ऑफ सीजन में ₹2200 विद ब्रेकफास्ट एंड सीजन में ₹3000।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "topic": "manali_local_sightseeing",
+      "details": {
+        "places": [
+          "मॉल रोड",
+          "हिडिंबा देवी मंदिर",
+          "मनु मंदिर",
+          "क्लब हाउस मनाली",
+          "वशिष्ठ मंदिर"
+        ]
+      },
+      "notes": "These locations are presented as local sightseeing points in Manali.",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "4:23",
+        "exact_claim": "मनाली के कुछ फेमस लोकल साइट सीन एक्सप्लोर करने।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "topic": "hidimba_devi_temple",
+      "details": {
+        "opening_time": "07:00",
+        "closing_time": "19:00",
+        "entry_fee": 0,
+        "currency": "INR"
+      },
+      "notes": "The transcript calls the temple 'हिरंबा देवी टेंपल'; the standardized destination name is represented as हिडिंबा देवी मंदिर while retaining the original transcript in evidence.",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "5:16",
+        "exact_claim": "तो अभी है हम लोग हमारे नेक्स्ट साइड सीन पॉइंट हिरंबा देवी टेंपल। यह काफी सुंदर खूबसूरत एक मंदिर है।",
+        "confidence": 0.95,
+        "extraction_type": "explicit",
+        "uncertainty": "transcription_error_present"
+      }
+    },
+    {
+      "topic": "manu_temple",
+      "details": {
+        "location": "ओल्ड मनाली",
+        "opening_time": "07:00",
+        "closing_time": "19:00",
+        "entry_fee": 0,
+        "currency": "INR",
+        "nearby_attraction": "ओल्ड मनाली विलेज"
+      },
+      "notes": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "5:42",
+        "exact_claim": "यह एक टेंपल है जिसका नाम है मनु टेंपल। यह आपके ओल्ड मनाली में है। यहां पर आप पीसफुल मंदिर के साथ-साथ ओल्ड मनाली विलेज भी देख सकते हैं।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "topic": "club_house",
+      "details": {
+        "entry_fee": 25,
+        "currency": "INR",
+        "opening_time": "08:00",
+        "closing_time": "18:00",
+        "activities": [
+          "ziplining",
+          "traditional_dress_photography",
+          "indoor_activities",
+          "outdoor_activities",
+          "shopping",
+          "food"
+        ]
+      },
+      "notes": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "6:08",
+        "exact_claim": "यह एक अमेजिंग पार्क है जहां पे आपको डिफरेंट टाइप ऑफ फन एक्टिविटीज करने को मिलती है। जैसे जिप लाइनिंग, यहां के ट्रेडिशनल ड्रेस पहन के आप फोटो क्लिक कर सकते हैं।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "topic": "vashisht_temple",
+      "details": {
+        "opening_time": "07:00",
+        "closing_time": "21:00",
+        "entry_fee": 0,
+        "currency": "INR",
+        "other_attraction": "hot_spring",
+        "additional_temple": "राम जी का मंदिर"
+      },
+      "notes": "The creator describes Vashisht Temple as approximately 4,000 years old.",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "6:57",
+        "exact_claim": "वशिष्ठ टेंपल जो कि मनाली का 4000 साल पुराना एक मंदिर है।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "topic": "hot_air_balloon",
+      "details": {
+        "price": 1500,
+        "currency": "INR",
+        "duration_min_minutes": 5,
+        "duration_max_minutes": 6
+      },
+      "notes": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "7:43",
+        "exact_claim": "यह एडवेंचर्स राइड हॉट एयर बलून जिसका हमारा चार्ज पड़ा है पर पर्सन ₹1500 जो कि आपका 5 से 6 मिनट का राइड था",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "topic": "hamta_pass",
+      "details": {
+        "altitude": 14000,
+        "altitude_unit": "feet",
+        "snow_present": true,
+        "snow_activity_time_min_minutes": 30,
+        "snow_activity_time_max_minutes": 60,
+        "network_availability": "difficult",
+        "offline_map_recommended": true
+      },
+      "notes": "The creator describes significant snow at Hamta Pass and recommends downloading maps in advance because phone network is difficult.",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "11:03",
+        "exact_claim": "हमटा पास में जिसकी ऊंचाई है 14,000 फीट और हमटा पास आप देख सकते हैं यहां पे इतना बर्फ है",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "topic": "hamta_sethan_distances",
+      "details": {
+        "manali_to_sethan_km": 17,
+        "manali_to_hamta_km": 20,
+        "travel_time_hours_min": 1.5,
+        "travel_time_hours_max": 1.5,
+        "road_condition": "poor"
+      },
+      "notes": "The transcript says the road was not very good and the journey involved considerable off-roading.",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "12:39",
+        "exact_claim": "मनाली से सेठ हैंडन की डिस्टेंस है लगभग 17 कि.मी. एंड हम की डिस्टेंस है लगभग 20 कि.मी. बाय कार हमें यहां पहुंचने में टाइम लगे है वन एंड एंड हाफ एन आवर क्योंकि रोड उतनी अच्छी नहीं है",
+        "confidence": 0.95,
+        "extraction_type": "explicit",
+        "uncertainty": "transcription_error_present"
+      }
+    },
+    {
+      "topic": "sethan_winter",
+      "details": {
+        "recommended_snow_season": "December to February",
+        "snow_activities_available": true,
+        "homestays_available": true,
+        "food_joints_available": true
+      },
+      "notes": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "13:22",
+        "exact_claim": "अगर आप सेठान विलेज विंटर के टाइम में आ रहे हैं मतलब दिसंबर टू फरवरी के बीच में तो आपको यहां पर बहुत स्नो मिलेगी। आप स्नो एक्टिविटीज भी कर सकते हैं",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "topic": "sajla_waterfall",
+      "details": {
+        "trek_duration_minutes": 10,
+        "entry_fee": 0,
+        "opening_time": null,
+        "closing_time": null,
+        "local_food_available": true
+      },
+      "notes": "The creator says there is no entry fee and no fixed opening or closing time mentioned in the video.",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "13:59",
+        "exact_claim": "जहां पे आपको आपकी कार उतारेगी वहां से आपको 10 मिनट्स की एक ट्रैकिंग करते हुए इस मेन वॉटरफॉल के सामने आनी पड़ेगी।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "topic": "van_vihar",
+      "details": {
+        "opening_time": "09:00",
+        "closing_time": "17:00",
+        "entry_fee": null,
+        "currency": "INR",
+        "activities": [
+          "boating",
+          "children's_park",
+          "cafeteria",
+          "traditional_dress_photography",
+          "rabbit_photography"
+        ],
+        "recommended_duration_min_minutes": 30,
+        "recommended_duration_max_minutes": 40
+      },
+      "notes": "The entry price is missing from the transcript and is therefore null.",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "14:40",
+        "exact_claim": "इस जगह का नाम है वन विहार जो कि आपके मॉल रोड के एकदम सामने में है। यहां का ओपनिंग एंड क्लोजिंग टाइम है सुबह के 9:00 बजे से लेके शाम के 5:00 बजे तक और यहां का एंट्री टिकट प्राइस है ₹ पर पर्सन।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "unclear"
+      }
+    },
+    {
+      "topic": "tibetan_monastery",
+      "details": {
+        "walking_distance_from_mall_road": "2 minutes",
+        "entry_fee": 0,
+        "currency": "INR",
+        "opening_time": "morning",
+        "closing_time": "evening"
+      },
+      "notes": "Exact opening and closing clock times were not stated.",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "15:45",
+        "exact_claim": "यह मॉल रोड से जस्ट 2 मिनट्स वॉकिंग डिस्टेंस में है। यहां पे कोई भी एंट्री टिकट प्राइस नहीं लगती है एंटर करने के लिए और यह सुबह से लेके शाम तक खुली रहती है।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "topic": "solang_valley",
+      "details": {
+        "distance_from_manali_km": 15,
+        "travel_time_hours": 0.5,
+        "altitude": 8400,
+        "altitude_unit": "feet",
+        "winter_activities": [
+          "tube_ride",
+          "paragliding",
+          "ropeway"
+        ],
+        "summer_condition": "greenery_views",
+        "trek_to": "अंजनी महादेव"
+      },
+      "notes": "The creator says activity availability depends on the season.",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "17:00",
+        "exact_claim": "सोलांग वैली जो कि आपके मनाली से 15 कि.मी. दूरी पे है ... इसका हाइट है 8400 फीट।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "topic": "anjani_mahadev",
+      "details": {
+        "access_methods": [
+          "trekking",
+          "ATV",
+          "horse_ride"
+        ],
+        "ATV_price": 100,
+        "ATV_currency": "INR",
+        "ATV_capacity": 2,
+        "ATV_driver_included": true,
+        "horse_ride_price": 600,
+        "horse_ride_currency": "INR",
+        "horse_ride_unit": "per_person",
+        "trek_after_ATV_min_minutes": 20,
+        "trek_after_ATV_max_minutes": 30,
+        "zipline_price": 500,
+        "zipline_currency": "INR",
+        "zipline_unit": "per_person"
+      },
+      "notes": "The ATV price is preserved as ₹100 because that is what the transcript states, although the transcription may contain a numerical error.",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "18:07",
+        "exact_claim": "हम लोग एक एटीवी लिए हैं जिसका हमारा चार्ज पड़ा है ₹100 और इसके साथ आपके एक ड्राइवर रहेंगे और टू पर्सनंस आर अलाउड।",
+        "confidence": 0.72,
+        "extraction_type": "explicit",
+        "uncertainty": "possible_transcription_error"
+      }
+    },
+    {
+      "topic": "atal_tunnel",
+      "details": {
+        "travel_time_from_solang_minutes": 20,
+        "snow_depth_on_route_feet_min": 5,
+        "snow_depth_on_route_feet_max": 7,
+        "snow_present": true
+      },
+      "notes": "The creator reports 5–7 feet of snow on both sides of the road while traveling toward Atal Tunnel.",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "19:17",
+        "exact_claim": "अटल टनल और सोलांग वैली से अटल टनल पहुंचने में हमें वक्त लगे हैं बाय कार 20 मिनट और आते वक्त रास्ते के दोनों साइड में कम से कम 5 से 7 फीट बर्फ थी",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "topic": "lahaul_activities",
+      "details": {
+        "skiing_price": 500,
+        "tube_ride_price": 300,
+        "currency": "INR",
+        "other_activity": "baby jumping"
+      },
+      "notes": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "20:21",
+        "exact_claim": "जैसे स्केरिंग उसका आपका प्राइस है ₹500 पर पर्सन ट्यूब राइट जिसका आपका है ₹300 पर पर्सन",
+        "confidence": 0.94,
+        "extraction_type": "explicit",
+        "uncertainty": "transcription_error_present"
+      }
+    },
+    {
+      "topic": "koksar",
+      "details": {
+        "altitude": 10000,
+        "altitude_unit": "feet",
+        "manali_to_koksar_distance_km": 50,
+        "travel_time_hours_min": 1.5,
+        "travel_time_hours_max": 2,
+        "snow_activities": "limited",
+        "main_attraction": "scenic valleys and snowy mountains"
+      },
+      "notes": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "21:22",
+        "exact_claim": "सो गाइस अभी हम लोग हैं 10,000 फीट ऊंचाई पे और इस जगह का नाम है कोकसर।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "topic": "sissu",
+      "details": {
+        "manali_to_sissu_distance_km": 30,
+        "travel_time_hours": 2,
+        "access_from_koksar_minutes": 25,
+        "activities": [
+          "ziplining",
+          "scooty_ride",
+          "other_snow_activities"
+        ],
+        "activity_price_min": 500,
+        "activity_price_max": 2000,
+        "currency": "INR",
+        "lake": "शिशु लेक",
+        "waterfall": "शिशु वॉटरफॉल"
+      },
+      "notes": "The creator says activity prices start from ₹500 and go up to ₹2000.",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "22:47",
+        "exact_claim": "यहां पे आप शिशु लेक और साथ ही साथ शिशु वॉटरफॉल भी देख सकते हैं।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "topic": "sissu_hotel",
+      "details": {
+        "off_season_rate": 3000,
+        "season_rate": 4000,
+        "currency": "INR",
+        "breakfast_included": true,
+        "hot_water_24_hours": true,
+        "free_wifi": true,
+        "heater_available": true,
+        "night_temperature_can_reach_below_zero": true
+      },
+      "notes": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "24:36",
+        "exact_claim": "यहां पे फैसिलिटी के तौर पे आपको 24 आवर्स हॉट वाटर एंड फ्री वाई-फाई भी है। और यहां पे अगर आपको हीटर की जरूरत है क्योंकि रात को यहां टेंपरेचर माइनस में भी चली जाती है तो आपको हीटर भी मिल जाएगी।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "topic": "best_time_to_visit_manali",
+      "details": {
+        "general_best_periods": [
+          "March to June",
+          "October to November"
+        ],
+        "snow_period": "December to February",
+        "snow_period_note": "Heavy snowfall can cause many roads to close."
+      },
+      "notes": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "26:44",
+        "exact_claim": "मनाली आप साल में किसी भी वक्त आ सकते हैं। बट इसका बेस्ट टाइम है मार्च टू जून एंड अक्टूबर टू नवंबर। अगर आपको स्नो पसंद है ... तो आप दिसंबर से लेके फरवरी के बीच में भी मनाली आ सकते हैं।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "topic": "naggar_castle",
+      "details": {
+        "entry_fee": 50,
+        "currency": "INR",
+        "opening_time": "09:00",
+        "closing_time": "18:00",
+        "distance_from_manali_km": 22.8,
+        "travel_time_minutes_min": 45,
+        "travel_time_minutes_max": 50,
+        "architecture": [
+          "stone",
+          "wood"
+        ],
+        "historical_place": true,
+        "overnight_stay_available": true,
+        "temple_present": true,
+        "restaurant_present": true
+      },
+      "notes": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "27:24",
+        "exact_claim": "यह जगह है नगर में जो कि मनाली के पास है और इस जगह का नाम है नगर कैसल जिसका एंट्री टिकट प्राइस है ₹50 पर पर्सन और ओपनिंग एंड क्लोजिंग टाइम है सुबह के 9:00 बजे से लेके शाम के 6:00 बजे तक।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "topic": "overall_trip_budget",
+      "details": {
+        "trip_duration": "3 nights 4 days",
+        "manali_mall_road_hotel_rate_min": 1500,
+        "manali_mall_road_hotel_rate_max": 2500,
+        "currency": "INR",
+        "food_cost_per_day_min": 800,
+        "food_cost_per_day_max": null,
+        "car_cost_min": 20000,
+        "car_cost_max": 25000,
+        "car_capacity_min": 4,
+        "car_capacity_max": 6,
+        "group_total_cost_per_person_min": null,
+        "group_total_cost_per_person_max": 15000,
+        "couple_total_cost_min": null,
+        "couple_total_cost_max": null
+      },
+      "notes": "Several budget numbers are corrupted in the transcript. Missing or ambiguous values are intentionally stored as null rather than guessed.",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "28:25",
+        "exact_claim": "मनाली मॉल रोड के आसपास 1500 से लेकर 2500 तक होटल्स मिल जाएंगे स्टे करने के लिए। फॉर थ्री नाइट एंड फोर डेज",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "topic": "car_trip_coverage",
+      "details": {
+        "route": [
+          "Chandigarh to Manali",
+          "Manali local sightseeing",
+          "Manali to Sethan and Hamta Pass",
+          "Manali to Sissu via Koksar",
+          "Sissu to Chandigarh"
+        ],
+        "total_car_cost_min": 20000,
+        "total_car_cost_max": 25000,
+        "currency": "INR",
+        "traveler_capacity_min": 4,
+        "traveler_capacity_max": 6
+      },
+      "notes": null,
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "28:46",
+        "exact_claim": "चंडीगढ़ टू मनाली मनाली के लोकल साइड सीन मनाली टू सेठन एंड हमटा पास एंड मनाली टू शीशु एट कॉक्सर फिर शीशु टू चंडीगढ़ इस पूरे ट्रिप की कार कॉस्ट होगी 20000 टू 25000 जिसमें 4 टू 6% एक साथ ट्रैवल कर सकते हैं।",
+        "confidence": 0.96,
+        "extraction_type": "explicit",
+        "uncertainty": "transcription_error_present"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "The video presents a 3-night, 4-day Manali trip plan.",
+      "subject": "Manali trip",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "0:39",
+        "exact_claim": "थ्री नाइट। फोर डेज में हम लोग पूरा मनाली ट्रिप कैसे प्लान किए?",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "The creator says travelers arriving by train or flight should reach New Delhi or Chandigarh and then travel to Manali by bus.",
+      "subject": "Travel to Manali",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "1:21",
+        "exact_claim": "मनाली पहुंचने के लिए अगर आप ट्रेन से आ रहे हैं या फिर फ्लाइट से आ रहे हैं तो आपको पहुंचनी पड़ेगी न्यू दिल्ली या फिर चंडीगढ़। फिर चंडीगढ़ से मनाली जाने के लिए आपको बस मिल जाएगी",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "claim_id": "claim_003",
+      "statement": "Chandigarh to Manali is described as approximately 300 km by bus and takes 5–6 hours.",
+      "subject": "Chandigarh to Manali",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "1:40",
+        "exact_claim": "चंडीगढ़ से मनाली की डिस्टेंस है नियर अबाउट 300 कि.मी. बाय बस चंडीगढ़ टू मनाली पहुंचने में आपको टाइम लगेगी 5 टू 6 ऑवर्स।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "claim_id": "claim_004",
+      "statement": "New Delhi to Manali is described as approximately 550 km by bus and takes 13–14 hours.",
+      "subject": "New Delhi to Manali",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "2:00",
+        "exact_claim": "न्यू दिल्ली से मनाली के डिस्टेंस है नियर अबाउट 550 कि.मी. बाय बस मनाली पहुंचने में आपको टाइम लगेंगे 13 टू 14 आवर्स।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "claim_id": "claim_005",
+      "statement": "River rafting is available in Kullu starting at ₹2000 per boat, with 4–6 people described as being able to raft together.",
+      "subject": "Kullu river rafting",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "2:53",
+        "exact_claim": "कुलू में आके रिवर राफ्टिंग भी कर सकते हैं। एंड रिवर राफ्टिंग की स्टार्टिंग प्राइस है ₹2000 फॉर वन बोट जिसमें एक साथ 4 टू 6% राफ्टिंग कर सकती हैं।",
+        "confidence": 0.96,
+        "extraction_type": "explicit",
+        "uncertainty": "transcription_error_present"
+      }
+    },
+    {
+      "claim_id": "claim_006",
+      "statement": "The Manali hotel is described as having mountain-view rooms, a restaurant, free Wi-Fi, and breakfast included in the stated room tariff.",
+      "subject": "Manali hotel",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "3:26",
+        "exact_claim": "इस होटल में आपको फैसिलिटी के तौर पे रेस्टोरेंट मिल जाएंगे और साथ ही साथ फ्री वाईफाई भी।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "claim_id": "claim_007",
+      "statement": "Mall Road is described as having food joints, shops, and hotels.",
+      "subject": "Mall Road Manali",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "4:35",
+        "exact_claim": "मनाली में आपको जैसे यहां पे फूड जॉइंट्स मिल जाएंगे, शॉप्स मिल जाएंगे और साथ ही साथ आपको बहुत सारे यहां पे होटल्स भी मिल जाएंगे।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "claim_id": "claim_008",
+      "statement": "Hidimba Devi Temple is described as being open from 7 AM to 7 PM with no entry fee.",
+      "subject": "Hidimba Devi Temple",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "5:28",
+        "exact_claim": "यह मंदिर अब सुबह 7:00 बजे से लेके शाम के 7:00 बजे तक खुली रहती है और यहां का कोई भी एंट्री टिकट प्राइस नहीं है।",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "claim_id": "claim_009",
+      "statement": "Manu Temple is described as being in Old Manali, open from 7 AM to 7 PM, with no entry fee.",
+      "subject": "Manu Temple",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "5:49",
+        "exact_claim": "यह आपके ओल्ड मनाली में है। यहां पर आप पीसफुल मंदिर के साथ-साथ ओल्ड मनाली विलेज भी देख सकते हैं। और यहां का ओपनिंग एंड क्लोजिंग टाइम है सुबह के 7:00 बजे से लेके शाम के 7:00 बजे तक और यहां पे कोई भी एंट्री टिकट प्राइस नहीं है।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "claim_id": "claim_010",
+      "statement": "Club House Manali is described as offering ziplining, traditional-dress photography, indoor and outdoor activities, shopping, and food.",
+      "subject": "Club House Manali",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "6:08",
+        "exact_claim": "यह एक अमेजिंग पार्क है जहां पे आपको डिफरेंट टाइप ऑफ फन एक्टिविटीज करने को मिलती है। जैसे जिप लाइनिंग, यहां के ट्रेडिशनल ड्रेस पहन के आप फोटो क्लिक कर सकते हैं।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "claim_id": "claim_011",
+      "statement": "Vashisht Temple is described in the video as approximately 4,000 years old and as having a hot spring and another temple dedicated to Ram.",
+      "subject": "Vashisht Temple",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "6:57",
+        "exact_claim": "वशिष्ठ टेंपल जो कि मनाली का 4000 साल पुराना एक मंदिर है। यहां पे वशिष्ठ जी के मंदिर के साथ-साथ आपको राम जी का मंदिर भी देखने को मिलेगी",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "claim_id": "claim_012",
+      "statement": "The hot air balloon ride is described as costing ₹1500 per person and lasting 5–6 minutes.",
+      "subject": "Hot air balloon",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "7:43",
+        "exact_claim": "यह एडवेंचर्स राइड हॉट एयर बलून जिसका हमारा चार्ज पड़ा है पर पर्सन ₹1500 जो कि आपका 5 से 6 मिनट का राइड था",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "claim_id": "claim_013",
+      "statement": "The creator recommends visiting Sethan Village and Hamta Pass and says Sethan has homestays and food joints.",
+      "subject": "Sethan Village and Hamta Pass",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "12:55",
+        "exact_claim": "आप लोग जब मनाली आए जरूर से हमटा पास और सेठान घूम के जाएं। अगर आप सेठान या हमटा पास के आसपास रुकना चाहते हैं तो सेठान विलेज इज द बेस्ट प्लेस टू स्टे। आपको यहां पे काफी सारी होम स्टे मिल जाएंगी। यहां पे आपको काफी सारी फूड जॉइंट्स मिल जाएंगी।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "claim_id": "claim_014",
+      "statement": "The creator says Sethan can receive substantial snow from December through February and that snow activities are available.",
+      "subject": "Sethan Village",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "13:22",
+        "exact_claim": "अगर आप सेठान विलेज विंटर के टाइम में आ रहे हैं मतलब दिसंबर टू फरवरी के बीच में तो आपको यहां पर बहुत स्नो मिलेगी। आप स्नो एक्टिविटीज भी कर सकते हैं",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "claim_id": "claim_015",
+      "statement": "Sajla Waterfall requires approximately a 10-minute trek from the point where the car drops visitors and has no stated entry fee or fixed opening and closing time.",
+      "subject": "Sajla Waterfall",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "13:59",
+        "exact_claim": "जहां पे आपको आपकी कार उतारेगी वहां से आपको 10 मिनट्स की एक ट्रैकिंग करते हुए इस मेन वॉटरफॉल के सामने आनी पड़ेगी।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "claim_id": "claim_016",
+      "statement": "The creator describes Solang Valley as approximately 15 km from Manali, at an altitude of 8,400 feet, with seasonal activities such as tube rides, paragliding, and ropeway rides.",
+      "subject": "Solang Valley",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "17:00",
+        "exact_claim": "सोलांग वैली जो कि आपके मनाली से 15 कि.मी. दूरी पे है ... इसका हाइट है 8400 फीट।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "claim_id": "claim_017",
+      "statement": "The creator describes an ATV option to reach Anjani Mahadev with a driver and two-person capacity, as well as horse rides and ziplining.",
+      "subject": "Anjani Mahadev",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "18:07",
+        "exact_claim": "हम लोग एक एटीवी लिए हैं जिसका हमारा चार्ज पड़ा है ₹100 और इसके साथ आपके एक ड्राइवर रहेंगे और टू पर्सनंस आर अलाउड।",
+        "confidence": 0.96,
+        "extraction_type": "explicit",
+        "uncertainty": "possible_transcription_error"
+      }
+    },
+    {
+      "claim_id": "claim_018",
+      "statement": "The creator reports 5–7 feet of snow along the route to Atal Tunnel.",
+      "subject": "Atal Tunnel",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "19:23",
+        "exact_claim": "आते वक्त रास्ते के दोनों साइड में कम से कम 5 से 7 फीट बर्फ थी",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "claim_id": "claim_019",
+      "statement": "Koksar is described as being at approximately 10,000 feet, with limited snow activities and scenic snowy mountain views.",
+      "subject": "Koksar",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "21:22",
+        "exact_claim": "सो गाइस अभी हम लोग हैं 10,000 फीट ऊंचाई पे और इस जगह का नाम है कोकसर।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "claim_id": "claim_020",
+      "statement": "Sissu is described as having Sissu Lake, Sissu Waterfall, ziplining, scooty rides, and other activities priced from ₹500 to ₹2000.",
+      "subject": "Sissu",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "22:47",
+        "exact_claim": "यहां पे आप शिशु लेक और साथ ही साथ शिशु वॉटरफॉल भी देख सकते हैं। ... यहां पे एक्टिविटीज के तौर पे आप जिप लाइनिंग कर सकते हैं। उसके साथ स्कूटी राइड कर सकते हैं।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "claim_id": "claim_021",
+      "statement": "The Sissu hotel is described as having 24-hour hot water, free Wi-Fi, heater availability, and room tariffs of ₹3000 off-season and ₹4000 in season with complimentary breakfast.",
+      "subject": "Sissu hotel",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "24:36",
+        "exact_claim": "यहां पे फैसिलिटी के तौर पे आपको 24 आवर्स हॉट वाटर एंड फ्री वाई-फाई भी है। ... इस रूम का रूम टेरिफ है ऑफ सीजन में 3000 एंड सीजन में 4000 विद कॉम्प्लीमेंट्री ब्रेकफास्ट।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "claim_id": "claim_022",
+      "statement": "The creator recommends March–June and October–November as the best periods to visit Manali, while December–February is recommended for visitors who want snow and cold weather.",
+      "subject": "Best time to visit Manali",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "26:44",
+        "exact_claim": "मनाली आप साल में किसी भी वक्त आ सकते हैं। बट इसका बेस्ट टाइम है मार्च टू जून एंड अक्टूबर टू नवंबर। अगर आपको स्नो पसंद है और साथ ही साथ चिल्ड वेदर पसंद है तो आप दिसंबर से लेके फरवरी के बीच में भी मनाली आ सकते हैं।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "claim_id": "claim_023",
+      "statement": "The creator says heavy snowfall between December and February can cause many roads to close.",
+      "subject": "Winter road conditions",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "26:57",
+        "exact_claim": "उस वक्त हेवी स्नोफॉल के वजह से ज्यादातर रास्ते बंद रहती है।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "claim_id": "claim_024",
+      "statement": "Naggar Castle is described as 22.8 km from Manali, taking approximately 45–50 minutes by car, with a ₹50 entry fee and opening hours from 9 AM to 6 PM.",
+      "subject": "Naggar Castle",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "27:31",
+        "exact_claim": "नगर कैसल जिसका एंट्री टिकट प्राइस है ₹50 पर पर्सन और ओपनिंग एंड क्लोजिंग टाइम है सुबह के 9:00 बजे से लेके शाम के 6:00 बजे तक। मनाली से नगर कैसल का डिस्टेंस है 22.8 कि.मी. बाय कार आपको यहां पहुंचने में वक्त लगेंगे अप्रोक्समेटली 45 मिनट्स टू 50 मिनट्स।",
+        "confidence": 0.99,
+        "extraction_type": "explicit",
+        "uncertainty": "exact"
+      }
+    },
+    {
+      "claim_id": "claim_025",
+      "statement": "The creator estimates the complete car cost for the stated multi-stop trip at ₹20,000–₹25,000 for a group of 4–6 travelers.",
+      "subject": "Trip transportation budget",
+      "evidence": {
+        "source_id": "doc_manali_guide_16",
+        "timestamp": "28:46",
+        "exact_claim": "चंडीगढ़ टू मनाली मनाली के लोकल साइड सीन मनाली टू सेठन एंड हमटा पास एंड मनाली टू शीशु एट कॉक्सर फिर शीशु टू चंडीगढ़ इस पूरे ट्रिप की कार कॉस्ट होगी 20000 टू 25000 जिसमें 4 टू 6% एक साथ ट्रैवल कर सकते हैं।",
+        "confidence": 0.96,
+        "extraction_type": "explicit",
+        "uncertainty": "transcription_error_present"
+      }
+    }
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "schema_version": "1.1.5",
+  "document_id": "meghalaya_travel_guide_009",
+  "metadata": {
+    "source_video_id": null,
+    "title": "मेघालय ट्रैवल गाइड - शिलॉन्ग, चेरापूंजी, डॉकी और अन्य स्थान",
+    "publisher": "सफर पार्थ का",
+    "published_date": null,
+    "processed_at": "2026-08-26T14:45:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Guwahati",
+      "country": "India",
+      "region": "Assam",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 47.0,
+        "source_quote": "लोकप्रिय गोबीनाथ एयरपोर्ट जो कि गोवाहाटी का इंटरनेशनल एयरपोर्ट है"
+      }
+    },
+    {
+      "name": "Shillong",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 73.0,
+        "source_quote": "हम लोग शिलोंग तक जाएंगे एंड आज और कल हम शिलोंग में रुकेंगे"
+      }
+    },
+    {
+      "name": "Umium Lake",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 218.0,
+        "source_quote": "ओमियम लेक"
+      }
+    },
+    {
+      "name": "Mawphlang Sacred Forest",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 539.0,
+        "source_quote": "मफ लंग सेक्रेड फॉरेस्ट"
+      }
+    },
+    {
+      "name": "Mawryngkhang",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 731.0,
+        "source_quote": "बैंबू ट्रैक टू मोरिंग खांग"
+      }
+    },
+    {
+      "name": "Laitlum Grand Canyon",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1139.0,
+        "source_quote": "थलम कैनन"
+      }
+    },
+    {
+      "name": "Cherrapunji",
+      "country": "India",
+      "region": "Meghalaya",
+      "related_destination": "Sohra",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1243.0,
+        "source_quote": "चेरा पुंजी आल्सो नोन एज सरा"
+      }
+    },
+    {
+      "name": "Mawsmai Cave",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1526.0,
+        "source_quote": "मॉस्माई केव्स"
+      }
+    },
+    {
+      "name": "Seven Sisters Waterfall",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1630.0,
+        "source_quote": "सेवन सिस्टर्स फॉल"
+      }
+    },
+    {
+      "name": "Nongriat",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1759.0,
+        "source_quote": "डबल डेकर लिविंग रोड ब्रिज... नोंग रियाद"
+      }
+    },
+    {
+      "name": "Mawlynnong",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2208.0,
+        "source_quote": "मलिंग नंग जो कि एशिया का क्लीनस्ट विलेज है"
+      }
+    },
+    {
+      "name": "Dawki",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2215.0,
+        "source_quote": "डॉकी रिवर"
+      }
+    },
+    {
+      "name": "Krang Suri Falls",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2618.0,
+        "source_quote": "क्रंगसुरी फॉल्स"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Arrival and Shillong Exploration",
+      "location": "Shillong",
+      "description": "Arrive near Guwahati airport, travel to Shillong via Umiam Lake, and explore Police Bazar in the evening.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 47.0,
+          "source_quote": "लोकप्रिय गोबीनाथ एयरपोर्ट जो कि गोवाहाटी का इंटरनेशनल एयरपोर्ट है"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 111.0,
+          "source_quote": "आज और कल हम शिलोंग में रुकेंगे"
+        }
+      ]
+    },
+    {
+      "day_number": 2,
+      "title": "Mawphlang Sacred Forest and Bamboo Trek",
+      "location": "Mawryngkhang",
+      "description": "Visit Mawphlang Sacred Forest, undertake the Mawryngkhang Bamboo Trek, and visit Don Bosco Square.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 539.0,
+          "source_quote": "मफ लंग सेक्रेड फॉरेस्ट एंड देन उसके बाद हम जाएंगे बैंबू ट्रैक"
+        }
+      ]
+    },
+    {
+      "day_number": 3,
+      "title": "Laitlum Grand Canyon and Cherrapunji Waterfalls",
+      "location": "Cherrapunji",
+      "description": "Visit Laitlum Grand Canyon, travel to Cherrapunji (Sohra), and explore Wei Sawdong Falls and Mawsmai Caves.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 1139.0,
+          "source_quote": "थलम कैनन"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 1243.0,
+          "source_quote": "चेरा पुंजी आल्सो नोन एज सरा"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 1526.0,
+          "source_quote": "मॉस्माई केव्स"
+        }
+      ]
+    },
+    {
+      "day_number": 4,
+      "title": "Double Decker Root Bridge Trek in Nongriat",
+      "location": "Nongriat",
+      "description": "Trek down to the Double Decker Living Root Bridge in Nongriat and visit Seven Sisters Waterfall.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 1759.0,
+          "source_quote": "सिंगल डेकर एंड डबल डेकर लिविंग रोड ब्रिज"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 1630.0,
+          "source_quote": "सेवन सिस्टर्स फॉल"
+        }
+      ]
+    },
+    {
+      "day_number": 5,
+      "title": "Mawlynnong, Dawki Boating, and Krang Suri Falls",
+      "location": "Dawki",
+      "description": "Visit Mawlynnong (Cleanest Village), do boating in the Umngot River in Dawki, and visit Krang Suri Falls.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 2208.0,
+          "source_quote": "मलिंग नंग जो कि एशिया का क्लीनस्ट विलेज है"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 2215.0,
+          "source_quote": "डॉकी रिवर"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 2618.0,
+          "source_quote": "क्रंगसुरी फॉल्स"
+        }
+      ]
+    },
+    {
+      "day_number": 6,
+      "title": "Return to Guwahati and Departure",
+      "location": "Guwahati",
+      "description": "Drive back from Jaintia hills to Guwahati for the return flight to Delhi.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 2731.0,
+          "source_quote": "इसके बाद हम सीधा निकल गए गोवा टी च वास ह फाइव आवस ड्राइव क्योंकि नेक्स्ट डे हमारी फ्लाइट थी बैक टू दिल्ली"
+        }
+      ]
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Delhi to Guwahati flight fare",
+      "category": "transportation",
+      "subcategory": "flight",
+      "amount": 10500.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 101.0,
+        "source_quote": "फ्लाइट का जो फेयर था वो था अराउंड 10.5 के"
+      }
+    },
+    {
+      "item_description": "Umiam Lake entry fee",
+      "category": "activity_fee",
+      "subcategory": "entry_ticket",
+      "amount": null,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 234.0,
+        "source_quote": "एंट्री जो फीज है वो पर पर्सन ₹ है"
+      }
+    },
+    {
+      "item_description": "Umiam Lake car entry fee",
+      "category": "transportation",
+      "subcategory": "parking",
+      "amount": 50.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_car",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 236.0,
+        "source_quote": "गाड़ी में आ रहे तो गाड़ी का भी आपको ₹50 पे करना पड़ेगा"
+      }
+    },
+    {
+      "item_description": "Umiam Lake boating",
+      "category": "activity_fee",
+      "subcategory": "boating",
+      "amount": 200.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 315.0,
+        "source_quote": "प्राइस इज अराउंड 200 पर पर्सन"
+      }
+    },
+    {
+      "item_description": "Pineapple juice at Police Bazar",
+      "category": "food",
+      "subcategory": "beverage",
+      "amount": 150.0,
+      "price_range": {
+        "min_amount": 100.0,
+        "max_amount": 150.0
+      },
+      "currency": "INR",
+      "unit": "per_item",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 521.0,
+        "source_quote": "कोस्ट है वो 150 है... 100 का भी होता है"
+      }
+    },
+    {
+      "item_description": "Mawphlang Sacred Forest entry fee",
+      "category": "activity_fee",
+      "subcategory": "entry_ticket",
+      "amount": 20.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 605.0,
+        "source_quote": "एंट्री फी इज अराउंड ₹20 पर पर्सन"
+      }
+    },
+    {
+      "item_description": "Mawphlang Sacred Forest car parking",
+      "category": "transportation",
+      "subcategory": "parking",
+      "amount": 50.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_car",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 609.0,
+        "source_quote": "एंड ₹50 फॉर कार पार्किंग"
+      }
+    },
+    {
+      "item_description": "Mawphlang Sacred Forest guide fee",
+      "category": "activity_fee",
+      "subcategory": "guide",
+      "amount": 150.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_tour",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 624.0,
+        "source_quote": "टेक अ गाइड फॉर 150 फॉर अ गाइडेड टूर"
+      }
+    },
+    {
+      "item_description": "Mawryngkhang Bamboo Track entry fee",
+      "category": "activity_fee",
+      "subcategory": "entry_ticket",
+      "amount": 100.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 836.0,
+        "source_quote": "एंट्री फी इ अराउंड ₹100 पर पर्सन"
+      }
+    },
+    {
+      "item_description": "Cherish Guest House room",
+      "category": "accommodation",
+      "subcategory": "guest_house",
+      "amount": 1500.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1789.0,
+        "source_quote": "रूम जो है दे स्टार्ट फ्रॉम लाइक 1500 में आपको डबल शेयरिंग रूम मिल जाएगा"
+      }
+    },
+    {
+      "item_description": "Mawlynnong car parking fee",
+      "category": "transportation",
+      "subcategory": "parking",
+      "amount": 50.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_car",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2328.0,
+        "source_quote": "यू हैव टू पे ₹50 पार्किंग फी फॉर योर कार"
+      }
+    },
+    {
+      "item_description": "Dawki boating fee",
+      "category": "activity_fee",
+      "subcategory": "boating",
+      "amount": 800.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_boat",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2519.0,
+        "source_quote": "प्राइस फॉर 45 मिनट्स ऑफ़ वोटिंग वाज़ 800 पर बोट"
+      }
+    },
+    {
+      "item_description": "Total trip budget per person",
+      "category": "miscellaneous",
+      "subcategory": "total_cost",
+      "amount": 27000.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2824.0,
+        "source_quote": "यह पूरी ट्रिप वास डन अंडर 27000"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "transportation",
+      "details": {
+        "mode": "Self-driven car rental",
+        "agency": "Laires (Low Confidence / Noisy ASR)",
+        "contact": "87215761"
+      },
+      "notes": "Hyundai Creta rented without security deposit. Vendor details extracted from noisy transcript segments.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 123.0,
+        "source_quote": "भैया आपका नाम बता दीजिए रूबल... लरेस... 87215761... गाड़ी हमने क्रेटा बुक कराई है"
+      }
+    },
+    {
+      "topic": "language_communication",
+      "details": {
+        "languages_general": [
+          "Hindi",
+          "English"
+        ],
+        "barrier_noted": true
+      },
+      "notes": "While Hindi and English are generally understood, the vlogger noted experiencing significant local language barriers during specific interactions.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2008.0,
+        "source_quote": "इतना लैंग्वेज बैर तो मुझे वियतनाम में फील नहीं हुआ जितना इनसे बात करके हुआ"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "Meghalaya is described as Nature's Paradise.",
+      "subject": "tourism",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 24.0,
+        "source_quote": "मेघालय चच इज नेचर्स पैराडाइस"
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "Mawlynnong is claimed to be Asia's cleanest village.",
+      "subject": "tourism",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2208.0,
+        "source_quote": "मलिंग नंग जो कि एशिया का क्लीनस्ट विलेज है"
+      }
+    }
+  ]
+}

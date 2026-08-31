@@ -1,0 +1,826 @@
+{
+  "schema_version": "1.4.1",
+  "document_id": "doc_ladakh_travel_guide_02",
+  "dataset_status": "production_ready",
+  "metadata": {
+    "source_video_id": "unknown",
+    "title": "लद्दाख ट्रेवल गाइड",
+    "publisher": "Unknown",
+    "published_date": null,
+    "processed_at": "2026-08-28T11:42:50Z",
+    "content_language": "hi",
+    "dataset_notes": [
+      "Source-derived claims are preserved without silently correcting the speaker.",
+      "Externally verified facts are separated from source claims.",
+      "Ambiguous transcriptions are not numerically interpreted.",
+      "Medical claims are retained as source claims and must not be presented as medical advice."
+    ]
+  },
+  "destinations": [
+    {
+      "name": "Leh",
+      "canonical_name": "Leh",
+      "transcribed_name": "लेह",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "supported",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 12,
+        "source_quote": "यह है लद्दाख जहां मैं घुमाने वाला हूं लेह की सिटी से लेकर खूबसूरत पंगोंग लेक।"
+      }
+    },
+    {
+      "name": "Pangong Lake",
+      "canonical_name": "Pangong Lake",
+      "transcribed_name": "पंगोंग लेक",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "supported",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 14,
+        "source_quote": "...खूबसूरत पंगोंग लेक।"
+      }
+    },
+    {
+      "name": "Khardung La Pass",
+      "canonical_name": "Khardung La Pass",
+      "transcribed_name": "खरदंगला",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "supported",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 21,
+        "source_quote": "...खरदंगला और ढेरों प्लेसेस।"
+      }
+    },
+    {
+      "name": "Leh Market",
+      "canonical_name": "Leh Market",
+      "transcribed_name": "लेह की मार्केट",
+      "country": "India",
+      "region": "Leh",
+      "source_status": "explicit",
+      "fact_check_status": "supported",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 56,
+        "source_quote": "...स्टार्ट कर सकते हैं लेह की मार्केट से।"
+      }
+    },
+    {
+      "name": "Manali",
+      "canonical_name": "Manali",
+      "transcribed_name": "मनाली",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "source_status": "explicit",
+      "fact_check_status": "supported",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 201,
+        "source_quote": "पहला हिमाचल प्रदेश के मनाली से तो दूसरा जम्मू एंड कश्मीर के श्रीनगर से।"
+      }
+    },
+    {
+      "name": "Srinagar",
+      "canonical_name": "Srinagar",
+      "transcribed_name": "श्रीनगर",
+      "country": "India",
+      "region": "Jammu and Kashmir",
+      "source_status": "explicit",
+      "fact_check_status": "supported",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 206,
+        "source_quote": "...तो दूसरा जम्मू एंड कश्मीर के श्रीनगर से।"
+      }
+    },
+    {
+      "name": "Leh Palace",
+      "canonical_name": "Leh Palace",
+      "transcribed_name": "लेह पैलेस",
+      "country": "India",
+      "region": "Leh",
+      "source_status": "explicit",
+      "fact_check_status": "supported",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 303,
+        "source_quote": "...आपको लेह पैलेस भी देखने को मिलता है।"
+      }
+    },
+    {
+      "name": "Shanti Stupa",
+      "canonical_name": "Shanti Stupa",
+      "transcribed_name": "शांति स्तूप",
+      "country": "India",
+      "region": "Leh",
+      "source_status": "explicit",
+      "fact_check_status": "supported",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 346,
+        "source_quote": "...लेह पैलेस से 4 से 5 कि.मी. दूर है शांति स्तूप।"
+      }
+    },
+    {
+      "name": "Nubra Valley",
+      "canonical_name": "Nubra Valley",
+      "transcribed_name": "नब्रा वैली",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "supported",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 420,
+        "source_quote": "...नब्रा वैली के सफर पर।"
+      }
+    },
+    {
+      "name": "Shyok River",
+      "canonical_name": "Shyok River",
+      "transcribed_name": "शोक रिवर",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "supported",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 617,
+        "source_quote": "...पहुंचा देते हैं प्लेन रोड पर शोक रिवर के किनारे..."
+      }
+    },
+    {
+      "name": "Diskit Monastery",
+      "canonical_name": "Diskit Monastery",
+      "transcribed_name": "दीक्षित मोनेस्ट्री",
+      "country": "India",
+      "region": "Nubra Valley, Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "supported",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 741,
+        "source_quote": "...पास के ही दीक्षित मोनेस्ट्री होते हुए..."
+      }
+    },
+    {
+      "name": "Durbuk",
+      "canonical_name": "Durbuk",
+      "transcribed_name": "दुर्बुक",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "supported",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 796,
+        "source_quote": "...आपको 125 कि.मी. दूर दुर्बुक में ही स्टे करना चाहिए..."
+      }
+    },
+    {
+      "name": "Chang La Pass",
+      "canonical_name": "Chang La Pass",
+      "transcribed_name": "चांगला पास",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "supported",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1042,
+        "source_quote": "...इस रास्ते में चांगला पास भी पड़ता है।"
+      }
+    },
+    {
+      "name": "Gurdwara Pathar Sahib",
+      "canonical_name": "Gurdwara Pathar Sahib",
+      "transcribed_name": "पत्थर साहिब गुरुद्वारे",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "supported",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1105,
+        "source_quote": "...यहाँ के पत्थर साहिब गुरुद्वारे में।"
+      }
+    },
+    {
+      "name": "Sangam Point",
+      "canonical_name": "Sangam Point",
+      "transcribed_name": "संगम पॉइंट",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "supported",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1148,
+        "source_quote": "...10 कि.मी. और आगे संगम पॉइंट पर भी आपको जाना चाहिए।"
+      }
+    },
+    {
+      "name": "Kargil",
+      "canonical_name": "Kargil",
+      "transcribed_name": "कारगिल",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "terminology_requires_care",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1224,
+        "source_quote": "लेह और कारगिल दोनों ही यहाँ की कैपिटल है।"
+      },
+      "verification_note": "Official Ladakh government sources use joint-capital terminology for Leh and Kargil in some government service pages, while other official tourism/administrative pages describe Leh and Kargil primarily as major administrative centres. Preserve the source wording as a source claim rather than converting it into an unqualified geographic fact."
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Leh Local Sightseeing & Rest",
+      "location": "Leh",
+      "description": "Rest in Leh for acclimatization and explore local places such as Leh Market.",
+      "source_status": "explicit",
+      "fact_check_status": "supported_with_current_advisory",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 43,
+        "source_quote": "लद्दाख में पहले दिन आकर बस रेस्ट करना चाहिए... इसलिए पहले दिन आप यहाँ के लोकल प्लेसेस कवर कर सकते हैं और स्टार्ट कर सकते हैं लेह की मार्केट से।"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Nubra Valley via Khardung La Pass",
+      "location": "Nubra Valley",
+      "description": "Travel from Leh toward Nubra Valley via Khardung La Pass, as described in the source.",
+      "source_status": "explicit",
+      "fact_check_status": "supported",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 420,
+        "source_quote": "दूसरे दिन हम जाने वाले थे लद्दाख के खरदोंगला पास होते हुए नब्रा वैली के सफर पर।"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Nubra Valley to Durbuk via Diskit Monastery",
+      "location": "Durbuk",
+      "description": "Visit Diskit Monastery in the morning, continue toward Pangong Lake, and stay in Durbuk as recommended by the source.",
+      "source_status": "explicit",
+      "fact_check_status": "source_itinerary",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 741,
+        "source_quote": "तीसरे दिन सुबह 7:00 से 8:00 बजे तक आप पास के ही दीक्षित मोनेस्ट्री होते हुए पंगोंग लेक के लिए जा सकते हैं... इसलिए आपको 125 कि.मी. दूर दुर्बुक में ही स्टे करना चाहिए"
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Pangong Lake Visit",
+      "location": "Pangong Lake",
+      "description": "Travel from Durbuk toward Pangong Lake; the source states an approximate distance of 50–60 km.",
+      "source_status": "explicit",
+      "fact_check_status": "source_distance_claim",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 811,
+        "source_quote": "फोर्थ डे लद्दाख की सबसे खूबसूरत होने वाली थी और दुर्बुक से केवल 50 से 60 कि.मी. दूर ही पंगोंग लेक पड़ता है।"
+      }
+    },
+    {
+      "day_number": 5,
+      "title": "Return from Durbuk to Leh via Chang La Pass",
+      "location": "Leh",
+      "description": "Return from Durbuk to Leh via the route described by the source, including Chang La Pass.",
+      "source_status": "explicit",
+      "fact_check_status": "source_itinerary",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1038,
+        "source_quote": "फिफ्थ डे आप दुर्बुक से वापस लेह के लिए जा सकते हैं। और इस रास्ते में चांगला पास भी पड़ता है।"
+      }
+    },
+    {
+      "day_number": 6,
+      "title": "Gurdwara Pathar Sahib & Sangam Point",
+      "location": "Leh",
+      "description": "Visit Gurdwara Pathar Sahib and continue to Sangam Point, following the source itinerary.",
+      "source_status": "explicit",
+      "fact_check_status": "source_itinerary",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1140,
+        "source_quote": "पत्थर साहिब लेह से 23 कि.मी. दूर है और छठवें दिन आप इसको अपनी आइटनरी में ऐड कर सकते हैं। और यहाँ से 10 कि.मी. और आगे संगम पॉइंट पर भी आपको जाना चाहिए।"
+      }
+    },
+    {
+      "day_number": 7,
+      "title": "Return Journey",
+      "location": null,
+      "description": "Begin the return journey home.",
+      "source_status": "explicit",
+      "fact_check_status": "source_itinerary",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1202,
+        "source_quote": "सेवंथ डे आराम से आप यहाँ से वापस अपने घर के लिए निकल सकते हैं।"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Bike rental by model",
+      "category": "equipment_rental",
+      "subcategory": "bike rental",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1200,
+        "max_amount": 2000
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "source_status": "explicit",
+      "fact_check_status": "source_price_not_currently_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 431,
+        "source_quote": "जो लद्दाख में आपको बाइक के मॉडल के अकॉर्डिंग लगभग 1200 से ₹2000 पर डे में मिल जाती है।"
+      }
+    },
+    {
+      "item_description": "Fuel cost for bike road trip",
+      "category": "transportation",
+      "subcategory": "fuel",
+      "amount": null,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_trip",
+      "source_status": "ambiguous",
+      "fact_check_status": "not_verifiable_from_transcript",
+      "data_quality": "ambiguous_transcription",
+      "amount_text": "2 से ₹500",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 296,
+        "source_quote": "बाइक से इस रोड ट्रिप में आपका 2 से ₹500 तक का फ्यूल का खर्च हो सकता है।"
+      }
+    },
+    {
+      "item_description": "Nubra Valley camp stay",
+      "category": "accommodation",
+      "subcategory": "camp",
+      "amount": null,
+      "price_range": {
+        "min_amount": 2000,
+        "max_amount": 3000
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "source_status": "explicit",
+      "fact_check_status": "source_price_not_currently_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 696,
+        "source_quote": "यहाँ स्टे के लिए कैंप्स सबसे ज्यादा पॉपुलर हैं जो 2 से ₹3000 से स्टार्ट हो जाते हैं।"
+      }
+    },
+    {
+      "item_description": "Flight from Delhi to Leh",
+      "category": "transportation",
+      "subcategory": "flight",
+      "amount": null,
+      "price_range": {
+        "min_amount": 10000,
+        "max_amount": 11000
+      },
+      "currency": "INR",
+      "unit": "one_way",
+      "source_status": "explicit_context",
+      "fact_check_status": "source_price_not_currently_verified",
+      "evidence": {
+        "data_origin": "contextual_source_reference",
+        "source_timestamp_seconds": 711,
+        "source_quote": "तो इस साल 10 से ₹11000 तक में।"
+      }
+    },
+    {
+      "item_description": "Durbuk stay",
+      "category": "accommodation",
+      "subcategory": "hotel/stay",
+      "amount": 1500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_night",
+      "source_status": "explicit",
+      "fact_check_status": "source_price_not_currently_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 798,
+        "source_quote": "और यहाँ आपको ₹1500 तक में स्टे मिल जाते हैं।"
+      }
+    },
+    {
+      "item_description": "Pangong Lake homestay",
+      "category": "accommodation",
+      "subcategory": "homestay",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1500,
+        "max_amount": 2000
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "source_status": "explicit",
+      "fact_check_status": "source_price_not_currently_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 905,
+        "source_quote": "...होम स्टे अवेलेबल है जो 1500 से ₹2000 से स्टार्ट हो जाते हैं।"
+      }
+    },
+    {
+      "item_description": "Delhi to Leh direct bus",
+      "category": "transportation",
+      "subcategory": "bus",
+      "amount": 1700,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "one_way",
+      "duration_hours": 33,
+      "source_status": "explicit",
+      "fact_check_status": "source_price_not_currently_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 921,
+        "source_quote": "दिल्ली से लेह की डायरेक्ट बस भी चलती है जो लगभग ₹1700 में आपको 33 आवर्स में लेह पहुंचा देती है"
+      }
+    },
+    {
+      "item_description": "Sharing bus from Manali to Leh",
+      "category": "transportation",
+      "subcategory": "shared transport",
+      "amount": null,
+      "price_range": {
+        "min_amount": 3000,
+        "max_amount": 4000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "source_status": "explicit",
+      "fact_check_status": "source_price_not_currently_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 937,
+        "source_quote": "मनाली के मॉल रोड से 3 से ₹4000 पर पर्सन के देकर आप बाय ट्रैवलर भी जा सकते हैं"
+      }
+    },
+    {
+      "item_description": "Sharing car from Manali to Leh",
+      "category": "transportation",
+      "subcategory": "shared car",
+      "amount": null,
+      "price_range": {
+        "min_amount": 5000,
+        "max_amount": 7000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "source_status": "explicit",
+      "fact_check_status": "source_price_not_currently_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 948,
+        "source_quote": "वहीं शेयरिंग कार के 5 से ₹7000"
+      }
+    },
+    {
+      "item_description": "Private car from Manali to Leh",
+      "category": "transportation",
+      "subcategory": "private car",
+      "amount": null,
+      "price_range": {
+        "min_amount": 20000,
+        "max_amount": 40000
+      },
+      "currency": "INR",
+      "unit": "per_trip",
+      "source_status": "explicit",
+      "fact_check_status": "source_price_not_currently_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 953,
+        "source_quote": "और प्राइवेट कार के साइज के अकॉर्डिंग 20 से लेकर ₹40000 तक लग सकते हैं।"
+      }
+    },
+    {
+      "item_description": "Council development fee",
+      "category": "permit",
+      "subcategory": "development fee",
+      "amount": 400,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "source_status": "explicit",
+      "fact_check_status": "source_claim",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1219,
+        "source_quote": "उसके अकॉर्डिंग लगभग ₹400 की काउंसिल डेवलपमेंट फीस देनी पड़ती है।"
+      }
+    },
+    {
+      "item_description": "Hotel stay in Ladakh for two adults",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": 2500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_night",
+      "occupancy": "2_adults",
+      "source_status": "explicit",
+      "fact_check_status": "source_price_not_currently_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1418,
+        "source_quote": "लद्दाख में ₹2500 पर नाइट टू एडल्ट्स में आपको अच्छे होटल मिल जाएंगे"
+      }
+    },
+    {
+      "item_description": "Meals",
+      "category": "food_beverage",
+      "subcategory": "meal",
+      "amount": 700,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "source_status": "explicit",
+      "fact_check_status": "source_price_not_currently_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1428,
+        "source_quote": "मील्स के ₹700 पर डे के हिसाब से"
+      }
+    },
+    {
+      "item_description": "Car transportation for Leh-Nubra-Pangong three-day trip",
+      "category": "transportation",
+      "subcategory": "car package",
+      "amount": 22000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_trip",
+      "source_status": "explicit",
+      "fact_check_status": "source_price_not_currently_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1435,
+        "source_quote": "ट्रांसपोर्टेशन का ले से नब्रा पंगोंग की पूरी 3 दिन की ट्रिप का लगभग ₹22,000"
+      }
+    },
+    {
+      "item_description": "Car local sightseeing",
+      "category": "transportation",
+      "subcategory": "local sightseeing",
+      "amount": null,
+      "price_range": {
+        "min_amount": 2000,
+        "max_amount": 3000
+      },
+      "currency": "INR",
+      "unit": "per_trip",
+      "source_status": "explicit",
+      "fact_check_status": "source_price_not_currently_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1441,
+        "source_quote": "तो लोकल साइड सीन का 2 से ₹3000"
+      }
+    },
+    {
+      "item_description": "Minimum bike rental",
+      "category": "equipment_rental",
+      "subcategory": "bike rental",
+      "amount": 1500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "source_status": "explicit",
+      "fact_check_status": "source_price_not_currently_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1506,
+        "source_quote": "अगर आप बाइक हायर करते हैं तो मिनिमम ₹1500 पर डे बाइक रेंट का"
+      }
+    },
+    {
+      "item_description": "Bike fuel for internal Ladakh trip",
+      "category": "transportation",
+      "subcategory": "fuel",
+      "amount": 3000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_trip",
+      "distance_range_km": {
+        "min": 500,
+        "max": 600
+      },
+      "source_status": "explicit",
+      "fact_check_status": "source_estimate",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1515,
+        "source_quote": "लगभग 500 से 600 कि.मी. बाइक चलेगी। तो लगभग ₹3000 फ्यूल पर खर्च होंगे"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "road_trip_season": {
+          "value": "April/May to October/November",
+          "status": "source_claim"
+        },
+        "flight_access": {
+          "value": "Year-round",
+          "status": "source_claim"
+        }
+      },
+      "source_status": "explicit",
+      "fact_check_status": "partially_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 143,
+        "source_quote": "लद्दाख फ्लाइट से जाने वालों के लिए तो पूरे साल भर ओपन रहता है, लेकिन रोड ट्रिप करने वालों के लिए यह अप्रैल या मई से अक्टूबर नवंबर तक ओपन रहता है।"
+      },
+      "notes": "Do not expose these seasonal statements as unconditional current availability without checking current road and weather conditions."
+    },
+    {
+      "topic": "route_information",
+      "details": {
+        "route_1": "Manali to Leh",
+        "route_2": "Srinagar to Leh",
+        "source_claimed_distance_km": 430,
+        "distance_status": "source_claim"
+      },
+      "source_status": "explicit",
+      "fact_check_status": "route_supported_distance_not_generalized",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 201,
+        "source_quote": "लद्दाख बाई रोड जाने के दो रास्ते हैं। पहला हिमाचल प्रदेश के मनाली से तो दूसरा जम्मू एंड कश्मीर के श्रीनगर से। दोनों रूट से दूरी लगभग 430 कि.मी. है।"
+      },
+      "notes": "The existence of the two routes is supported by official Ladakh tourism information. The 430 km figure should remain explicitly attributed to the source because actual road distance varies by route and starting point."
+    },
+    {
+      "topic": "bike_rules",
+      "details": {
+        "source_allowed_bikes_claim": "Ladakh-registered bikes",
+        "source_restricted_bikes_claim": "Himachal Pradesh or Kashmir rented bikes"
+      },
+      "source_status": "explicit",
+      "fact_check_status": "requires_current_regulatory_verification",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 439,
+        "source_quote": "लेकिन यहाँ एक बात ध्यान देना चाहिए कि आप केवल लद्दाख नंबर की बाइक से ही यहाँ की प्लेसेस एक्सप्लोर कर सकते हैं। हिमाचल या कश्मीर की रेंटेड बाइक यहाँ लोकल्स अलाउ नहीं करते।"
+      },
+      "notes": "Do not represent this as a universal legal rule without checking the current applicable transport regulations."
+    },
+    {
+      "topic": "health_and_safety",
+      "details": {
+        "acclimatization_hours": 48,
+        "acclimatization_status": "officially_supported",
+        "source_medication_claim": {
+          "medicine": "Diamox (acetazolamide)",
+          "dose_as_stated_by_source": "250 mg twice daily",
+          "status": "source_medical_claim",
+          "presentation_rule": "Do not present as personalized medical advice."
+        },
+        "source_water_intake_liters_per_day": {
+          "min": 2,
+          "max": 3,
+          "status": "source_claim"
+        }
+      },
+      "source_status": "explicit",
+      "fact_check_status": "medical_claim_requires_professional_context",
+      "requires_external_verification": true,
+      "risk_level": "high",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1341,
+        "source_quote": "लद्दाख की हेल्थ एडवाइज़री के अकॉर्डिंग यहाँ आने से 48 आवर्स पहले किसी हाई एटीट्यूड एरिया में एक्लमटाइज होना चाहिए। डायमोक्स की 250 एमg टेबलेट दिन में दो बार लेनी चाहिए। 2 से 3 लीटर पानी पर डे कंज्यूम करना चाहिए।"
+      },
+      "verification_note": "Current official Ladakh Tourism guidance supports at least 48 hours of acclimatization in Leh before higher-altitude travel, but medication should be treated as physician-guided rather than as a blanket instruction."
+    },
+    {
+      "topic": "mobile_connectivity",
+      "details": {
+        "leh_connectivity": "Good according to source",
+        "outer_area_connectivity": "May be slow or unavailable according to source"
+      },
+      "source_status": "explicit",
+      "fact_check_status": "source_experience_claim",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1603,
+        "source_quote": "लद्दाख में मोबाइल नेटवर्क लेह में तो अच्छा मिलता है, लेकिन इसके आउटर पार्ट्स में नेटवर्क तो रहता है, पर नेट काफी स्लो या फिर कई बार बिल्कुल ही नहीं रहता है।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_01",
+      "statement": "Leh Palace was built in the 17th century and served as the royal residence of the Namgyal dynasty.",
+      "subject": "Leh Palace",
+      "source_status": "explicit",
+      "fact_check_status": "supported",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 306,
+        "source_quote": "लेह पैलेस 17वीं शताब्दी में बना था। यह महल कभी नामगयाल राजवंश का शाही महल हुआ करता था।"
+      }
+    },
+    {
+      "claim_id": "claim_02",
+      "statement": "Shanti Stupa was built in 1991 by Japanese Buddhist monks and is associated with peace and harmony.",
+      "subject": "Shanti Stupa",
+      "source_status": "explicit",
+      "fact_check_status": "supported",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 353,
+        "source_quote": "यह सफेद रंग का स्तूप 1991 में जापानी बौद्ध भिक्षुओं द्वारा बनाया गया था। और इसे शांति और सद्भाव का प्रतीक माना जाता है।"
+      }
+    },
+    {
+      "claim_id": "claim_03",
+      "statement": "Khardung La Pass is approximately 5,600 metres above sea level.",
+      "subject": "Khardung La Pass",
+      "source_status": "explicit",
+      "fact_check_status": "approximately_supported",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 521,
+        "source_quote": "खरदंगला पास सी लेवल से लगभग 5600 मीटर की हाइट पर है।"
+      }
+    },
+    {
+      "claim_id": "claim_04",
+      "statement": "The source states that Pangong Lake is approximately 5 km wide and 134 km long, with one-third in India; the China-side fraction is unclear in the transcript.",
+      "subject": "Pangong Lake",
+      "data_quality": "ambiguous_transcription",
+      "source_status": "ambiguous",
+      "fact_check_status": "source_claim_conflicts_with_current_official_dimensions",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 839,
+        "source_quote": "पंगोंग लेक 5 कि.मी. वाइड और लगभग 134 कि.मी. लॉन्ग है। जिसका 1/3 हिस्सा इंडिया में तो 23/3 चाइना में है।"
+      },
+      "verified_context": {
+        "official_length_approx_km": 160,
+        "official_india_share": "approximately one-third",
+        "official_china_share": "approximately two-thirds"
+      },
+      "notes": "The source transcription must not be silently rewritten. Use the verified values only when generating fact-checked travel information."
+    },
+    {
+      "claim_id": "claim_05",
+      "statement": "The source states that Leh and Kargil are both capitals of Ladakh.",
+      "subject": "Leh and Kargil administrative status",
+      "source_status": "explicit",
+      "fact_check_status": "government_terminology_varies",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1224,
+        "source_quote": "लेह और कारगिल दोनों ही यहाँ की कैपिटल है।"
+      },
+      "notes": "Do not convert this source sentence into a simple unqualified fact. Current official Ladakh pages use joint-capital terminology in some government service descriptions while other official pages frame Leh and Kargil as administrative/tourism centres."
+    }
+  ],
+  "quality_control": {
+    "json_structure_reviewed": true,
+    "duplicate_destination_check": true,
+    "duplicate_claim_check": true,
+    "ambiguous_numbers_preserved": true,
+    "medical_claim_safety_reviewed": true,
+    "source_claims_separated_from_verified_facts": true,
+    "unsupported_inference_removed": true,
+    "currency_units_normalized": true,
+    "null_values_used_for_unrecoverable_numbers": true,
+    "source_evidence_preserved": true,
+    "external_verification_performed": true,
+    "production_review_status": "approved_with_source_claim_labels"
+  }
+}

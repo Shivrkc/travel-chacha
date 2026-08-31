@@ -1,0 +1,712 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "rishikesh-one-day-tour-ms-blogger",
+  "metadata": {
+    "source_video_id": "rishikesh_tour_ms_blogger",
+    "title": "ऋषिकेश टूर",
+    "publisher": "MS Blogger",
+    "published_date": null,
+    "processed_at": "2026-08-16T19:15:40Z"
+  },
+  "destinations": [
+    {
+      "name": "ऋषिकेश",
+      "country": "India",
+      "region": "Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 0,
+        "source_quote": "तो फ्रेंड्स, अभी मैं मौजूद हूं ऋषिकेश में और आज मैं आपको पूरा ऋषिकेश टूर कराऊंगा।"
+      }
+    },
+    {
+      "name": "त्रिवेणी घाट",
+      "country": "India",
+      "region": "ऋषिकेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 945,
+        "source_quote": "तो लिस्ट में नंबर 20 पर है त्रिवेणी घाट।"
+      }
+    },
+    {
+      "name": "जानकी सेतु",
+      "country": "India",
+      "region": "ऋषिकेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1144,
+        "source_quote": "लिस्ट में नंबर 19 पर है जानकी सेतु।"
+      }
+    },
+    {
+      "name": "वानप्रस्थ आश्रम",
+      "country": "India",
+      "region": "ऋषिकेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1502,
+        "source_quote": "लिस्ट में नंबर 18 पर है वानप्रस्थ आश्रम।"
+      }
+    },
+    {
+      "name": "परमार्थ निकेतन",
+      "country": "India",
+      "region": "ऋषिकेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1599,
+        "source_quote": "लिस्ट में नंबर 17 पर है परमार्थ निकेतन।"
+      }
+    },
+    {
+      "name": "गीता भवन",
+      "country": "India",
+      "region": "ऋषिकेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1797,
+        "source_quote": "लिस्ट में नंबर 16 पर है गीता भवन।"
+      }
+    },
+    {
+      "name": "स्वर्ग आश्रम",
+      "country": "India",
+      "region": "ऋषिकेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2027,
+        "source_quote": "लिस्ट में नंबर 15 पर है स्वर्ग आश्रम।"
+      }
+    },
+    {
+      "name": "प्राचीन रामेश्वर मंदिर",
+      "country": "India",
+      "region": "ऋषिकेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2120,
+        "source_quote": "लिस्ट में नंबर 14 पर है प्राचीन रामेश्वर मंदिर।"
+      }
+    },
+    {
+      "name": "राम झूला",
+      "country": "India",
+      "region": "ऋषिकेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2200,
+        "source_quote": "लिस्ट में नंबर 13 पर है राम झूला।"
+      }
+    },
+    {
+      "name": "गंगा बीच",
+      "country": "India",
+      "region": "ऋषिकेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2240,
+        "source_quote": "लिस्ट में नंबर 12 पर है गंगा बीच।"
+      }
+    },
+    {
+      "name": "शत्रुधन घाट",
+      "country": "India",
+      "region": "ऋषिकेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2641,
+        "source_quote": "लिस्ट में नंबर 11 पर है शत्रुधन घाट।"
+      }
+    },
+    {
+      "name": "तपोवन",
+      "country": "India",
+      "region": "ऋषिकेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2724,
+        "source_quote": "लिस्ट में नंबर 10 पर है तपोवन।"
+      }
+    },
+    {
+      "name": "बजरंग सेतु",
+      "country": "India",
+      "region": "ऋषिकेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2814,
+        "source_quote": "लिस्ट में नंबर नाइन पर रहेगा बजरंग सेतु जो लक्ष्मण झूला के ठीक बराबर में नया पुल बनाया गया है।"
+      }
+    },
+    {
+      "name": "त्र्यंबकेश्वर महादेव मंदिर",
+      "country": "India",
+      "region": "ऋषिकेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3105,
+        "source_quote": "लिस्ट में नंबर आठ पर है त्र्यंबकेश्वर महादेव मंदिर।"
+      }
+    },
+    {
+      "name": "नीलकंठ महादेव",
+      "country": "India",
+      "region": "ऋषिकेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3201,
+        "source_quote": "नेक्स्ट में नंबर सात पर है नीलकंठ महादेव।"
+      }
+    },
+    {
+      "name": "गुरुड़ मंदिर",
+      "country": "India",
+      "region": "ऋषिकेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3403,
+        "source_quote": "लिस्ट में नंबर छह पर है गुरुड़ मंदिर।"
+      }
+    },
+    {
+      "name": "पटना वॉटरफॉल",
+      "country": "India",
+      "region": "ऋषिकेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3422,
+        "source_quote": "लिस्ट में नंबर पांच पर है पटना वॉटरफॉल।"
+      }
+    },
+    {
+      "name": "नीर झरना",
+      "country": "India",
+      "region": "ऋषिकेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3448,
+        "source_quote": "लिस्ट में नंबर चार पर है नीर झरना।"
+      }
+    },
+    {
+      "name": "ऋषिकेश रिवर राफ्टिंग",
+      "country": "India",
+      "region": "ऋषिकेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3501,
+        "source_quote": "लिस्ट में नंबर तीन पर है ऋषिकेश की रिवर राफ्टिंग।"
+      }
+    },
+    {
+      "name": "गंगा आरती",
+      "country": "India",
+      "region": "ऋषिकेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3550,
+        "source_quote": "लिस्ट में नंबर दो पर है गंगा आरती।"
+      }
+    },
+    {
+      "name": "ऋषिकेश मार्केट्स और बाजार",
+      "country": "India",
+      "region": "ऋषिकेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3600,
+        "source_quote": "लिस्ट में नंबर एक पर है ऋषिकेश के मार्केट्स और बाजार।"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "त्रिवेणी घाट",
+      "location": "त्रिवेणी घाट",
+      "description": "Visit Triveni Ghat as ranked number 20 in the list of places.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 945,
+        "source_quote": "तो लिस्ट में नंबर 20 पर है त्रिवेणी घाट।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "जानकी सेतु",
+      "location": "जानकी सेतु",
+      "description": "Visit Janki Setu as ranked number 19 in the list of places.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1144,
+        "source_quote": "लिस्ट में नंबर 19 पर है जानकी सेतु।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "वानप्रस्थ आश्रम",
+      "location": "वानप्रस्थ आश्रम",
+      "description": "Visit Vanaprastha Ashram as ranked number 18 in the list of places.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1502,
+        "source_quote": "लिस्ट में नंबर 18 पर है वानप्रस्थ आश्रम।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "परमार्थ निकेतन",
+      "location": "परमार्थ निकेतन",
+      "description": "Visit Parmarth Niketan as ranked number 17 in the list of places.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1599,
+        "source_quote": "लिस्ट में नंबर 17 पर है परमार्थ निकेतन।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "गीता भवन",
+      "location": "गीता भवन",
+      "description": "Visit Gita Bhavan as ranked number 16 in the list of places.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1797,
+        "source_quote": "लिस्ट में नंबर 16 पर है गीता भवन।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "स्वर्ग आश्रम",
+      "location": "स्वर्ग आश्रम",
+      "description": "Visit Swarg Ashram as ranked number 15 in the list of places.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2027,
+        "source_quote": "लिस्ट में नंबर 15 पर है स्वर्ग आश्रम।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "प्राचीन रामेश्वर मंदिर",
+      "location": "प्राचीन रामेश्वर मंदिर",
+      "description": "Visit ancient Rameshwar Temple as ranked number 14 in the list of places.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2120,
+        "source_quote": "लिस्ट में नंबर 14 पर है प्राचीन रामेश्वर मंदिर।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "राम झूला",
+      "location": "राम झूला",
+      "description": "Visit Ram Jhula as ranked number 13 in the list of places.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2200,
+        "source_quote": "लिस्ट में नंबर 13 पर है राम झूला।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "गंगा बीच",
+      "location": "गंगा बीच",
+      "description": "Visit Ganga Beach as ranked number 12 in the list of places.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2240,
+        "source_quote": "लिस्ट में नंबर 12 पर है गंगा बीच।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "शत्रुधन घाट",
+      "location": "शत्रुधन घाट",
+      "description": "Visit Shatrughan Ghat as ranked number 11 in the list of places.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2641,
+        "source_quote": "लिस्ट में नंबर 11 पर है शत्रुधन घाट।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "तपोवन",
+      "location": "तपोवन",
+      "description": "Visit Tapovan as ranked number 10 in the list of places.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2724,
+        "source_quote": "लिस्ट में नंबर 10 पर है तपोवन।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "बजरंग सेतु",
+      "location": "बजरंग सेतु",
+      "description": "Visit Bajrang Setu built right next to Lakshman Jhula.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2814,
+        "source_quote": "लिस्ट में नंबर नाइन पर रहेगा बजरंग सेतु जो लक्ष्मण झूला के ठीक बराबर में नया पुल बनाया गया है।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "त्र्यंबकेश्वर महादेव मंदिर",
+      "location": "त्र्यंबकेश्वर महादेव मंदिर",
+      "description": "Visit Trimbakeshwar Mahadev Temple as ranked number 8 in the list of places.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3105,
+        "source_quote": "लिस्ट में नंबर आठ पर है त्र्यंबकेश्वर महादेव मंदिर।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "नीलकंठ महादेव",
+      "location": "नीलकंठ महादेव",
+      "description": "Visit Neelkanth Mahadev Temple situated about 22-23 km away.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3205,
+        "source_quote": "नीलकंठ महादेव मंदिर यहां से करीब 22-23 किलोमीटर की दूरी पर है।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "गुरुड़ मंदिर",
+      "location": "गुरुड़ मंदिर",
+      "description": "Visit Gurud Temple as ranked number 6 in the list of places.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3403,
+        "source_quote": "लिस्ट में नंबर छह पर है गुरुड़ मंदिर।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "पटना वॉटरफॉल",
+      "location": "पटना वॉटरफॉल",
+      "description": "Visit Patna Waterfall as ranked number 5 in the list of places.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3422,
+        "source_quote": "लिस्ट में नंबर पांच पर है पटना वॉटरफॉल।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "नीर झरना",
+      "location": "नीर झरना",
+      "description": "Visit Neer Waterfall as ranked number 4 in the list of places.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3448,
+        "source_quote": "लिस्ट में नंबर चार पर है नीर झरना।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "ऋषिकेश रिवर राफ्टिंग",
+      "location": "ऋषिकेश",
+      "description": "Experience river rafting as ranked number 3 in the list of places.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3501,
+        "source_quote": "लिस्ट में नंबर तीन पर है ऋषिकेश की रिवर राफ्टिंग।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "गंगा आरती",
+      "location": "त्रिवेणी घाट / परमार्थ निकेतन",
+      "description": "Attend Ganga Aarti as ranked number 2 in the list of places.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3550,
+        "source_quote": "लिस्ट में नंबर दो पर है गंगा आरती।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "ऋषिकेश मार्केट्स और बाजार",
+      "location": "ऋषिकेश बाजार",
+      "description": "Explore markets and bazaars as ranked number 1 in the list of places.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3600,
+        "source_quote": "लिस्ट में नंबर एक पर है ऋषिकेश के मार्केट्स और बाजार।"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Airport cab drop from Jolly Grant Airport to Rishikesh",
+      "category": "transportation",
+      "subcategory": "cab",
+      "amount": null,
+      "price_range": {
+        "min_amount": 900,
+        "max_amount": 1200
+      },
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 214,
+        "source_quote": "ड्रॉप करने का ₹900 से लेकर ₹1200 वह चार्ज करते हैं।"
+      }
+    },
+    {
+      "item_description": "Train ticket from Jalandhar, Ludhiana, Chandigarh to Old Railway Station Rishikesh",
+      "category": "transportation",
+      "subcategory": "train",
+      "amount": null,
+      "price_range": {
+        "min_amount": 185,
+        "max_amount": 1200
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 294,
+        "source_quote": "टिकट ₹185 से शुरू हो जाता है जो ₹1200 तक रहता है।"
+      }
+    },
+    {
+      "item_description": "Train ticket to Yoganagari Railway Station Rishikesh",
+      "category": "transportation",
+      "subcategory": "train",
+      "amount": null,
+      "price_range": {
+        "min_amount": 190,
+        "max_amount": 1200
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 306,
+        "source_quote": "₹190 से ₹1200 टिकट के चार्जेस रहते हैं।"
+      }
+    },
+    {
+      "item_description": "Auto rickshaw from Haridwar to Rishikesh",
+      "category": "transportation",
+      "subcategory": "auto_rickshaw",
+      "amount": null,
+      "price_range": {
+        "min_amount": 60,
+        "max_amount": 70
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 390,
+        "source_quote": "ऑटो रिक्शा वाले 60 से 70 चार्ज करते हैं हरिद्वार से ऋषिकेश के लिए।"
+      }
+    },
+    {
+      "item_description": "Uttarakhand रोडवेज bus ticket from Haridwar to Rishikesh",
+      "category": "transportation",
+      "subcategory": "bus",
+      "amount": 70,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 398,
+        "source_quote": "बसेस में करीब ₹70 का टिकट रहता है। उत्तराखंड रोडवेज की बस की मैं बात कर रहा हूं।"
+      }
+    },
+    {
+      "item_description": "Bus from Delhi ISBT to Rishikesh",
+      "category": "transportation",
+      "subcategory": "bus",
+      "amount": null,
+      "price_range": {
+        "min_amount": 445,
+        "max_amount": 800
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 425,
+        "source_quote": "दिल्ली आईबीटी से ऋषिकेश के लिए बहुत सी बसेस हैं। 6 घंटे का समय लगता है और किराया ₹445 से शुरू हो जाता है जो ₹800 तक रहता है।"
+      }
+    },
+    {
+      "item_description": "Hotel room rent in Rishikesh",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": null,
+      "price_range": {
+        "min_amount": 800,
+        "max_amount": 6000
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 806,
+        "source_quote": "होटल की किराए की बात करूं तो यहां पर ₹800 से रूम की शुरुआत हो जाती है जो ₹6000 तक जाती है।"
+      }
+    },
+    {
+      "item_description": "Camping rent in Rishikesh (Neelkanth Road)",
+      "category": "accommodation",
+      "subcategory": "camping",
+      "amount": null,
+      "price_range": {
+        "min_amount": 800,
+        "max_amount": 2000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 832,
+        "source_quote": "कैंप के किराए की बात करूं तो ₹800 से कैंप शुरू हो जाते हैं और ₹1800 ₹2000 तक पर हेड कैंप का चार्ज रहता है जिसमें ब्रेकफास्ट, लंच, इवनिंग स्नैक्स और रात का डिनर भी इंक्लूड रहता है।"
+      }
+    },
+    {
+      "item_description": "Auto rickshaw local fare within Rishikesh",
+      "category": "transportation",
+      "subcategory": "auto_rickshaw",
+      "amount": 20,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3728,
+        "source_quote": "लोकल किराए की बात करूं तो ऋषिकेश में लोकल किराया मात्र ₹20 रहता है ऑटो रिक्शा में।"
+      }
+    },
+    {
+      "item_description": "Scooty rental in Rishikesh",
+      "category": "equipment_rental",
+      "subcategory": "scooty",
+      "amount": null,
+      "price_range": {
+        "min_amount": 500,
+        "max_amount": 600
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3788,
+        "source_quote": "₹500 से ₹600 में स्कूटी रेंट पर मिल जाती है।"
+      }
+    },
+    {
+      "item_description": "Bike rental in Rishikesh",
+      "category": "equipment_rental",
+      "subcategory": "bike",
+      "amount": null,
+      "price_range": {
+        "min_amount": 800,
+        "max_amount": 1000
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3791,
+        "source_quote": "₹800 से ₹1000 में बाइक रेंट पर मिल जाती है।"
+      }
+    },
+    {
+      "item_description": "Boat ride at Shatrughan Ghat",
+      "category": "activity_fee",
+      "subcategory": "boat_ride",
+      "amount": 10,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2701,
+        "source_quote": "मात्र ₹10 में आप नाव की सवारी कर सकते हैं।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "transport",
+      "details": {
+        "nearest_airport": "Dehradun (Jolly Grant Airport)",
+        "railway_stations": "Old Railway Station and Yoganagari Railway Station"
+      },
+      "notes": "Train options include direct trains from Delhi or nearby cities, or coming via Haridwar.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 207,
+        "source_quote": "क्योंकि ऋषिकेश का नजदीकी एयरपोर्ट देहरादून में ही है। jलीग्रand एयरपोर्ट के नाम से।"
+      }
+    },
+    {
+      "topic": "accommodation",
+      "details": {
+        "best_locations": "Triveni Ghat, near Janki Setu, Ram Jhula, bus stand, Tapovan, and near Bajrang Setu"
+      },
+      "notes": "Pre-booking hotels or camps is recommended, especially during the Char Dham yatra season.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 695,
+        "source_quote": "उसमें पहली जगह है आप त्रिवेणी घाट के आसपास कहीं भी होटल ले लीजिए।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_1",
+      "statement": "Rishikesh is known as Yog Nagari and is the starting point of the journey to Char Dham Yatra.",
+      "subject": "Rishikesh overview",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 26,
+        "source_quote": "ऋषिकेश जिसे योग नगरी के नाम से भी जाना जाता है और यहीं से गंगा जी का मैदानी रास्तों पर सफर शुरू होता है और यहीं से सफर शुरू होता है चारधाम यात्रा का।"
+      }
+    },
+    {
+      "claim_id": "claim_2",
+      "statement": "Distance from Delhi to Rishikesh is 228 km, from Chandigarh it is 216 km, and from Lucknow it is 558 km.",
+      "subject": "Distances",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 194,
+        "source_quote": "दिल्ली से बात करूं तो 228 कि.मी. की दूरी पर है ऋषिकेश। चंडीगढ़ से बात करूं तो 216 कि.मी. की दूरी पर। लखनऊ से बात करूं तो 558 कि.मी. की दूरी पर है ऋषिकेश।"
+      }
+    }
+  ]
+}

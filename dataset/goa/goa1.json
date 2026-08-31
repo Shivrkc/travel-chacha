@@ -1,0 +1,354 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "GOA_TEJASWI_GUIDE_01",
+  "metadata": {
+    "source_video_id": "GOA_TEJASWI_GUIDE_01",
+    "title": "Goa Complete Travel Guide - Beaches, Nightlife, Forts & Budget",
+    "publisher": "Tejaswi",
+    "published_date": null,
+    "processed_at": "2026-08-15T12:25:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Goa",
+      "country": "India",
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 38,
+        "source_quote": "तो आज के इस वीडियो में मैं आपको गोवा के कंप्लीट टूर देने वाली हूं।"
+      }
+    },
+    {
+      "name": "North Goa",
+      "country": "India",
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 71,
+        "source_quote": "एक है नॉर्थ गोवा जहां पार्टीज, क्लब्स, फ्री मार्केट्स एंड एकदम क्राउडेड बीचेस आपको देखने मिलेंगे।"
+      }
+    },
+    {
+      "name": "South Goa",
+      "country": "India",
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 78,
+        "source_quote": "वहीं दूसरा है साउथ गोवा जिसे ओल गोवा भी कहा जाता है।"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": null,
+      "title": "North Goa Exploration",
+      "location": "North Goa",
+      "description": "Visit famous beaches like Vagator, Anjuna, Baga, Calangute, and explore the three iconic forts in North Goa.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1032,
+        "source_quote": "अगर आपका प्लान सिर्फ नॉर्थ गोवा घूमने का हो तो आप यहां के कुछ फेमस बीच लाइक बैगार, अंजूना, बागा, कलंगूट यह तो डेफिनेटली विजिट करना और साथ ही साथ यहां के तीन पोर्ट भी एक्सप्लोर करना।"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "South Goa Exploration",
+      "location": "South Goa",
+      "description": "Explore quiet beaches in South Goa including Miramar, Benaulim, Palolem, and Colva.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1062,
+        "source_quote": "अगर आप साउथ गोवा एक्सप्लोर करना चाहते हो तो यहां के बीचेस में मरामार बीच है। बेनुलम बीच, पालोम बीच, कोलवा बीच।"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Bike Rent Cost (Conflicting estimates mentioned across sections)",
+      "category": "transportation",
+      "subcategory": "rental_vehicle",
+      "amount": null,
+      "price_range": {
+        "min_amount": 400,
+        "max_amount": 500
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence_statements": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 195,
+          "source_quote": "जहां पर बाइक का कॉस्ट स्टार्ट होता है कुछ अराउंड ₹400 से"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 1165,
+          "source_quote": "बाइक रेंट पर डे कुछ ₹500"
+        }
+      ]
+    },
+    {
+      "item_description": "5-Seater Car Rent Starting Price",
+      "category": "transportation",
+      "subcategory": "rental_vehicle",
+      "amount": 1200,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 200,
+        "source_quote": "और कार का कॉस्ट होता है कुछ ₹1200 से फाइव सीटर कार का।"
+      }
+    },
+    {
+      "item_description": "Bus from Mumbai to Goa Starting Price",
+      "category": "transportation",
+      "subcategory": "intercity_bus",
+      "amount": 800,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 250,
+        "source_quote": "जिसका स्टार्टिंग कॉस्ट होता है कुछ ₹800 से फ्रॉम मुंबई।"
+      }
+    },
+    {
+      "item_description": "Water Sports Activity Starting Price",
+      "category": "activity_fee",
+      "subcategory": "water_sports",
+      "amount": 250,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_activity",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 633,
+        "source_quote": "जिसका स्टार्टिंग कॉस्ट कुछ ₹250 होता है पर एक्टिविटी का।"
+      }
+    },
+    {
+      "item_description": "Normal River Cruise Starting Price",
+      "category": "activity_fee",
+      "subcategory": "river_cruise",
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 695,
+        "source_quote": "रिवर क्रूज़ का कॉस्टिंग कुछ ₹500 से स्टार्ट होता है।"
+      }
+    },
+    {
+      "item_description": "Dinner Cruise Price Range",
+      "category": "activity_fee",
+      "subcategory": "dinner_cruise",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1500,
+        "max_amount": 1600
+      },
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 701,
+        "source_quote": "अब डिनर क्रूज का जो कॉस्ट है वो सबसे ज्यादा होता है। कुछ ₹1500 से लेकर ₹1600 के बीच रहता है"
+      }
+    },
+    {
+      "item_description": "Casino Entry Starting Fee",
+      "category": "nightlife",
+      "subcategory": "casino_entry",
+      "amount": 2500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 748,
+        "source_quote": "कसीनो में एंटर करने का कॉस्ट स्टार्ट होता है फ्रॉम ₹2500।"
+      }
+    },
+    {
+      "item_description": "Big Daddy Casino Entry Fee",
+      "category": "nightlife",
+      "subcategory": "casino_entry",
+      "amount": 4000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 756,
+        "source_quote": "बिग डैडी जो है यहां का फेमस वहां का एंट्री कुछ ₹4000 के आसपास है।"
+      }
+    },
+    {
+      "item_description": "Accommodation Starting Cost",
+      "category": "accommodation",
+      "subcategory": "hotel_room",
+      "amount": 1500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "for 1 night 2 people",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1155,
+        "source_quote": "₹1500 स्टार्टिंग से आपको स्टे मिलेगा फॉर वन नाइट टू पीपल।"
+      }
+    },
+    {
+      "item_description": "Food Cost per Day Range",
+      "category": "food_beverage",
+      "subcategory": "daily_food",
+      "amount": null,
+      "price_range": {
+        "min_amount": 700,
+        "max_amount": 1000
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1192,
+        "source_quote": "अब लास्टली अगर मैं फूड की बात करूं तो पर डे का कुछ होगा ₹700 टू ₹1000 के बीच"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "airport_transportation",
+      "details": {
+        "north_goa_airport": "Manohar International Airport (Mopa)",
+        "south_goa_airport": "Dabolim Airport",
+        "ola_uber_available": false,
+        "booking_apps": "GoaMiles"
+      },
+      "notes": "Ola and Uber services do not operate in Goa. Options include government buses, prepaid taxis, GoaMiles app, and private taxis.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 137,
+        "source_quote": "अगर आप नॉर्थ गोवा में रुकना चाहते हो तो वहां का नियरेस्ट एयरपोर्ट इज़ मनोहर इंटरनेशनल एयरपोर्ट जिसे मोपा ये नाम से भी जाना जाता है... गोवा में कहीं पर भी Ola Uber सर्विस नहीं चलती है।"
+      }
+    },
+    {
+      "topic": "train_transportation",
+      "details": {
+        "north_goa_station": "Thivim Railway Station",
+        "south_goa_station": "Madgaon Railway Station"
+      },
+      "notes": "Taxis and buses operate from both railway stations.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 155,
+        "source_quote": "अगर आप नॉर्थ गोवा आते हो बाय ट्रेन तो नियरेस्ट रेलवे स्टेशन इज थिवम रेलवे स्टेशन... अगर आप साउथ गोवा बाय ट्रेन आते हो तो नियरेस्ट रेलवे स्टेशन इज मड़गांव"
+      }
+    },
+    {
+      "topic": "vehicle_rental_rules",
+      "details": {
+        "required_number_plate_color": "Yellow",
+        "narrow_roads_warning": true
+      },
+      "notes": "Only rent vehicles with yellow commercial number plates to prevent police issues. Drive carefully as many roads are narrow.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 210,
+        "source_quote": "अब मेक श्योर करना कि आप गोवा में आके येलो नंबर प्लेट वाली ही बाइक या फिर कार एंड पर लें। अगर आपका वाइट नंबर प्लेट होगा तो आपको पुलिस से बहुत ज्यादा प्रॉब्लम हो सकती है।"
+      }
+    },
+    {
+      "topic": "seasonality_pricing",
+      "details": {
+        "high_season": "December end",
+        "off_season": "June - July",
+        "high_season_multiplier": "2x to 3x",
+        "off_season_discount": "50%"
+      },
+      "notes": "Rates for stay, rental vehicles, flights, and activities double or triple in peak season and drop by half in off-season.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 390,
+        "source_quote": "दिसंबर एंड इज द हाई सीजन यहां का जब सभी लोग यहां पर पार्टीज करें या फिर न्यू ईयर सेलिब्रेशन के टाइम पर आना पसंद करते हैं तो उस दौरान सारे रेट्स डबल ट्रिपल हो जाते हैं। वहीं अगर आप यहां पर ऑफ सीजन में आते हो दैट इज जून जुलाई के टाइम पर तो सारे रेट्स आपको हाफ दिखाई देंगे।"
+      }
+    },
+    {
+      "topic": "casino_rules",
+      "details": {
+        "location": "Mandovi River",
+        "minimum_age_gaming_zone": 21
+      },
+      "notes": "Individuals under 21 years of age are restricted from entering the gaming zone.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 786,
+        "source_quote": "और अगर आप यहां पर अपने किड्स को लेकर जाते हो तो एक चीज ध्यान में रखना एनीवन बिलो 21 इयर्स ऑफ एज को गेमिंग ज़ोन में एंट्री नहीं मिलती है।"
+      }
+    },
+    {
+      "topic": "nightclub_entry_rules",
+      "details": {
+        "stag_entry_restricted": true,
+        "cover_charge_redeemable": true
+      },
+      "notes": "Stag (all-male) entries can be more expensive or restricted. Entry fees are generally redeemable against food and drinks.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 857,
+        "source_quote": "बट अगर बॉयज ग्रुप हो यानी स्टैग एंट्री उनको थोड़ा कॉस्टली पड़ सकता है यहां की एंट्री। आल्सो कभी-कभी रिस्ट्रिक्टेड भी होती है... Also यह जो क्लब का एंट्री फीस होता है वो पार्शियली या फिर फुल्ली रिडीमेबल होता है।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM_GOA_001",
+      "statement": "Goa is divided into North Goa (famous for parties, clubs, crowded beaches, flea markets) and South Goa (Old Goa, famous for churches, peaceful vibes, less crowded beaches).",
+      "subject": "Goa Geographic Classification",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 69,
+        "source_quote": "गोवा इज डिवाइडेड इनू टू पार्ट्स। एक है नॉर्थ गोवा जहां पार्टीज, क्लब्स, फ्री मार्केट्स एंड एकदम क्राउडेड बीचेस आपको देखने मिलेंगे। वहीं दूसरा है साउथ गोवा जिसे ओल गोवा भी कहा जाता है।"
+      }
+    },
+    {
+      "claim_id": "CLM_GOA_002",
+      "statement": "River cruises on Mandovi River board from under Mandovi Bridge, Santa Monica Pier, and Shanta Durga Pier.",
+      "subject": "River Cruise Boarding Points",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 685,
+        "source_quote": "इन क्रूज़ का मेन बोर्डिंग पॉइंट जनरली मांडुई ब्रिज के नीचे होता है। और इसी के अलावा सामोनिका पीियर और शांता दुर्गा पीियर से भी यह क्रूज़ेस ऑपरेट किए जाते हैं।"
+      }
+    },
+    {
+      "claim_id": "CLM_GOA_003",
+      "statement": "Anjuna Flea Market takes place exclusively on Wednesdays.",
+      "subject": "Goa Markets",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 976,
+        "source_quote": "वहीं अंजूना का फ्ली मार्केट काफी फेमस एंड बड़ा होता है। बट देन वो सिर्फ वेडनेसडे को ही होता है।"
+      }
+    },
+    {
+      "claim_id": "CLM_GOA_004",
+      "statement": "Palolem Beach features Silent Noise Club where parties are experienced via headphones.",
+      "subject": "South Goa Nightlife",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 823,
+        "source_quote": "और तो और यहां फलोलियम बीच के पास साइलेंट नॉइज़ क्लब भी है। जहां पर हेडफोनस पर सॉन्ग लगाकर लोग एंजॉय करते हैं।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_manali_guide_20",
+  "metadata": {
+    "source_video_id": "manali_travel_guide_19",
+    "title": "Manali Travel Guide",
+    "publisher": "Travel For All",
+    "published_date": null,
+    "processed_at": "2026-08-20T21:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Hidimba Devi Temple",
+      "country": "India",
+      "region": "Manali",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 235,
+        "source_quote": "हिडिंबा देवी मंदिर जिसे हिरमा देवी मंदिर के नाम से भी जाना जाता है। मनाली हिमाचल प्रदेश में स्थित एक प्राचीन गुफा मंदिर है यह।"
+      }
+    },
+    {
+      "name": "Mall Road",
+      "country": "India",
+      "region": "Manali",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 252,
+        "source_quote": "हिडिंबा टेंपल के दर्शन के बाद फिर हम पहुंच गए द आइकॉनिक मनाली का मोल रोड।"
+      }
+    },
+    {
+      "name": "Solang Valley",
+      "country": "India",
+      "region": "Manali",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 438,
+        "source_quote": "और आज हम लोग जाने वाले हैं बर्फ देखने के लिए वो भी सोलांग वैली।"
+      }
+    },
+    {
+      "name": "Anjani Mahadev Temple",
+      "country": "India",
+      "region": "Solang Valley",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1012,
+        "source_quote": "चलो भैया हम लोग कहां जा रहे हैं अभी क्या नाम बोल रहे अंजनी महादेव"
+      }
+    },
+    {
+      "name": "Jogini Waterfall",
+      "country": "India",
+      "region": "Manali",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1146,
+        "source_quote": "जोगिनी फॉल जोगिनी फॉल जोगिनी फॉल जा रहे हैं गाइस"
+      }
+    },
+    {
+      "name": "Kasol",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1381,
+        "source_quote": "जब हम लोग कसोल के लिए जा रहे थे तो एक तरफ खाई था और एक तरफ पहाड़ था"
+      }
+    },
+    {
+      "name": "Manikaran",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1451,
+        "source_quote": "मानिकरण कुछ है यहां पे हॉट स्प्रिंग जो वाटर है ना बिल्कुल हॉट स्प्रिंग निकलता है"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 2,
+      "title": "Hidimba Temple and Mall Road",
+      "location": "Manali",
+      "description": "Visited Hidimba Temple, Mall Road, and some local sightseeing areas.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 196,
+          "source_quote": "तो गाइस डे टू में हमें ले जाया गया हिडिंबा टेंपल एंड मनाली का मॉल रोड और थोड़ा बहुत जो लोकल साइड सीन था"
+        }
+      ]
+    },
+    {
+      "day_number": 3,
+      "title": "Solang Valley",
+      "location": "Solang Valley",
+      "description": "Went to Solang Valley to see snow.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 431,
+          "source_quote": "तो गुड मॉर्निंग गाइस। आज है डे थ्री और अभी हम लोग कर रहे हैं ब्रेकफास्ट। तो गाइज़ यह रहा हमारा होटल और बाहर से कुछ ऐसा दिखता है और आज हम लोग जाने वाले हैं बर्फ देखने के लिए वो भी सोलांग वैली।"
+        }
+      ]
+    },
+    {
+      "day_number": 4,
+      "title": "Jogini Waterfall",
+      "location": "Jogini Waterfall",
+      "description": "Went to Jogini Waterfall.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 1131,
+          "source_quote": "लाइक गाइस यार सॉरी ये डे फोर है मेरे का डे फोर का ये ब्रेकफास्ट मील देख सकते हो... हम लोग सिंपल से आए अभी हम लोग वाटरफॉल जा रहे हैं... जोगिनी फॉल"
+        }
+      ]
+    },
+    {
+      "day_number": 5,
+      "title": "Kasol and Manikaran",
+      "location": "Kasol and Manikaran",
+      "description": "Traveled toward Kasol and visited Manikaran, where the creator discussed the hot springs.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 1381,
+          "source_quote": "जब हम लोग कसोल के लिए जा रहे थे तो एक तरफ खाई था और एक तरफ पहाड़ था"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 1451,
+          "source_quote": "मानिकरण कुछ है यहां पे हॉट स्प्रिंग जो वाटर है ना बिल्कुल हॉट स्प्रिंग निकलता है"
+        }
+      ]
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Eight-in-one flavor ice cream",
+      "category": "food_beverage",
+      "subcategory": "ice_cream",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_serving",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 302,
+        "source_quote": "और हमने यहां पे फर्स्ट टाइम ट्राई किया ईट इन वन फ्लेवर आइसक्रीम जिसकी कॉस्ट ओनली ₹50 थी।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "tour_package_cost",
+      "details": {
+        "total_package_cost": 5000,
+        "currency": "INR"
+      },
+      "notes": "The creator states that the tour package cost ₹5,000.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1692,
+        "source_quote": "यह जो टूर पैकेज हमें जो पड़ा था वो सिर्फ 5000 का पड़ा था।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "The creator describes the Hidimba Temple as an ancient cave temple located in Manali, Himachal Pradesh, and says it is dedicated to Goddess Hidimba.",
+      "subject": "Hidimba Devi Temple",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 235,
+        "source_quote": "हिडिंबा देवी मंदिर जिसे हिरमा देवी मंदिर के नाम से भी जाना जाता है। मनाली हिमाचल प्रदेश में स्थित एक प्राचीन गुफा मंदिर है यह। यह देवी हिडिंबा को समर्पित है"
+      }
+    }
+  ]
+}

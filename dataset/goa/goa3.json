@@ -1,0 +1,819 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "exp_goa_tour_guide_002",
+  "metadata": {
+    "source_video_id": "goa_tour_guide_video_2",
+    "title": "Goa 2, 3 and 4 Days Itinerary and Budget Guide",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-15T12:58:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Goa",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 0,
+        "exact_claim": "इस वीडियो में मैं गोवा की दो तीन और चार दिन की परफेक्ट इटनरी और उसका बजट आपसे शेयर करूंगा",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "name": "North Goa",
+      "country": null,
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 24,
+        "exact_claim": "गोवा नॉर्थ और साउथ गोवा में डिवाइडेड है और गोवा के फेमस बीचेस जैसे बाघ कलंग अंजुना और अरमोल नॉर्थ गोवा में है",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "name": "South Goa",
+      "country": null,
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 531,
+        "exact_claim": "अगर आपके पास चार दिन से ज्यादा है तो आप साउथ गोवा को एक्सप्लोर कर सकते हैं",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "name": "Baga Beach",
+      "country": null,
+      "region": "North Goa",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 24,
+        "exact_claim": "गोवा के फेमस बीचेस जैसे बाघ कलंग अंजुना और अरमोल नॉर्थ गोवा में है",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "name": "Calangute Beach",
+      "country": null,
+      "region": "North Goa",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 24,
+        "exact_claim": "गोवा के फेमस बीचेस जैसे बाघ कलंग अंजुना और अरमोल नॉर्थ गोवा में है",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "name": "Aguada Fort",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 125,
+        "exact_claim": "दूसरे दिन की शुरुआत करिए अगवाड़ा फोर्ट पे मॉर्निंग को एंजॉय करते हुए",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "name": "Sinquerim Beach",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 125,
+        "exact_claim": "यहां से पास के सिंक्रन बीच के अमेजिंग व्यूज आपको मिलते हैं",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "name": "Dolphin Point",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 132,
+        "exact_claim": "फिर जाइए अगव फोर्ट के पास ही स्थित डॉल्फिन पॉइंट पे",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "name": "Anjuna Beach",
+      "country": null,
+      "region": "North Goa",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 24,
+        "exact_claim": "गोवा के फेमस बीचेस जैसे बाघ कलंग अंजुना और अरमोल नॉर्थ गोवा में है",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "name": "Parra Road",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 206,
+        "exact_claim": "जाइए लव यू जिंदगी गाने की शूटिंग पॉइंट पारा रोड पे",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "name": "Vagator Beach",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 214,
+        "exact_claim": "पास में ही वाटर बीच है जहां आप क्विक विजिट कर सकते हैं",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "name": "Chapora Fort",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 214,
+        "exact_claim": "और डे एंड करिए फफरा फोर्ट से सनसेट व्यू को एंजॉय करते हुए",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "name": "Panjim",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 319,
+        "exact_claim": "आज का पहला स्टॉप होगा पंजिम में ही स्थित इमैकुलेट कॉन्सेप्ट चर्च",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "name": "Immaculate Conception Church",
+      "country": null,
+      "region": "Panjim",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 319,
+        "exact_claim": "आज का पहला स्टॉप होगा पंजिम में ही स्थित इमैकुलेट कॉन्सेप्ट चर्च",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "name": "Fontainhas",
+      "country": null,
+      "region": "Panjim",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 327,
+        "exact_claim": "चर्च के पास की लोकेलिटी को फनास नाम से जाना जाता है",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "name": "Old Goa",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 335,
+        "exact_claim": "इसके बाद आप ओल्ड गोवा जाइए",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "name": "Basilica of Bom Jesus",
+      "country": null,
+      "region": "Old Goa",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 335,
+        "exact_claim": "यहां आप विजिट करें बॉम जीसस बेसिलिका जो एक वर्ल्ड हेरिटेज साइट है",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "name": "Se Cathedral",
+      "country": null,
+      "region": "Old Goa",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 344,
+        "exact_claim": "उसके सामने ही स्थित है से कैथेड्रल",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "name": "Dona Paula View Point",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 353,
+        "exact_claim": "यहां से आप जाइए ना पला व्यू पॉइंट और वहां से सनसेट को एंजॉय करके आप डे एंड कर सकते हैं",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "name": "Arambol Beach",
+      "country": null,
+      "region": "North Goa",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 400,
+        "exact_claim": "नॉर्दर्न मोस्ट गोवा में आरमोल बीच ना ही सिर्फ बहुत सुंदर है",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "name": "Divar Island",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 444,
+        "exact_claim": "दीवार आइलैंड का डे ट्रिप",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "name": "Dudhsagar Falls",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 444,
+        "exact_claim": "दुध सागर फॉल्स की डे ट्रिप",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "name": "Reis Magos Fort",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 444,
+        "exact_claim": "आप रीस मैगस फोर्ट और उसके आसपास का एरिया एक्सप्लोर कर सकते हैं",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "name": "Grand Island",
+      "country": null,
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 501,
+        "exact_claim": "बोट आपको पास के आइलैंड्स पर ले जाती है जिसमें ग्रैंड आइलैंड सबसे ज्यादा पॉपुलर है",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Hotel Check-in, Baga & Calangute Beaches and Nightlife",
+      "location": null,
+      "description": "Spend first half checking into hotel near Baga or Calangute. Enjoy water sports, beach shacks, sunset views, and evening dance parties or candle-light dinners.",
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 39,
+        "exact_claim": "होटल में चेक इन करने में आपका डे वन का फर्स्ट हाफ बीच जाएगा... चेक इन करने के बाद पहुंच जाएं पास के बीच पर बाघ और कलंगुट... शाम ढलने के बाद यह बीचेस जगमग हो उठते हैं फिर डांस पार्टीज और कैंडल लाइट डिनर का माहौल बन जाता है",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Aguada Fort, Dolphin Watching, Anjuna Beach, Parra Road, Vagator & Chapora Fort Sunset",
+      "location": null,
+      "description": "Start morning at Aguada Fort and Sinquerim Beach views, take a dolphin watching boat tour, head to Anjuna Beach, visit Parra Road and Vagator Beach, watch sunset at Chapora Fort, and enjoy casinos or clubs at night.",
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 125,
+        "exact_claim": "दूसरे दिन की शुरुआत करिए अगवाड़ा फोर्ट पे... डॉल्फिन पॉइंट... अंजुना बीच... पारा रोड... फफरा फोर्ट से सनसेट व्यू... कसीनो और नाइट लाइफ",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Panjim Heritage, Old Goa Churches & Conditional Arambol Beach Extension",
+      "location": null,
+      "description": "Relax in morning by hotel pool. Visit Immaculate Conception Church and Fontainhas in Panjim, Basilica of Bom Jesus and Se Cathedral in Old Goa. If leaving on Day 3, end with sunset at Dona Paula View Point. If staying an extra night, visit Arambol Beach and Sweet Water Lake.",
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 353,
+        "exact_claim": "अगर आपकी डे थी में ही रिटर्न जर्नी है तो यहां से आप जाइए ना पला व्यू पॉइंट... अगर आपके पास एक और नाइट है तो जाइए नॉर्थ गोवा के सबसे सुंदर बीचेस में से एक आरमोल बीच पे",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "conditional logic in transcript"
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Offbeat Explorations & Water Sports Options",
+      "location": null,
+      "description": "Explore optional offbeat places such as Divar Island day trip, Dudhsagar Falls day trip, Reis Magos Fort, food cafes/bakeries, or scuba diving package at Grand Island.",
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 438,
+        "exact_claim": "चौथे दिन आप गोवा की कुछ ऑफ बीट प्लेसेस एक्सप्लोर कर सकते हैं और आपके पास बहुत ऑप्शंस है जैसे दीवार आइलैंड का डे ट्रिप या दुध सागर फॉल्स की डे ट्रिप या आप रीस मैगस फोर्ट... स्कूबा डाइविंग",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Road trip petrol and toll cost from Bangalore to Goa",
+      "category": "fuel",
+      "subcategory": "toll_and_fuel",
+      "amount": null,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 553,
+        "exact_claim": "हम बेंगलोर से रोड ट्रिप करके गोवा गए थे और पेट्रोल और टोल का खर्चा लगभग ₹1...",
+        "confidence": "low",
+        "extraction_type": "unclear",
+        "uncertainty": "STT corrupted amount"
+      }
+    },
+    {
+      "item_description": "Scooty rental average cost per day",
+      "category": "equipment_rental",
+      "subcategory": "scooty",
+      "amount": 450,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 600,
+        "exact_claim": "स्कूटी रेंट कर सकते हैं एवरेज कॉस्ट पर डे ₹450",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "item_description": "Taxi cost to/from airport or railway station to hotel",
+      "category": "transportation",
+      "subcategory": "taxi",
+      "amount": null,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 607,
+        "exact_claim": "अगर आप एयरपोर्ट या रेलवे स्टेशन से टैक्सी से होटल आ और जा रहे हैं तो लगभग ₹1500000",
+        "confidence": "low",
+        "extraction_type": "unclear",
+        "uncertainty": "STT corrupted amount (reads 1500000)"
+      }
+    },
+    {
+      "item_description": "Food cost per day per person",
+      "category": "food_beverage",
+      "subcategory": "meals",
+      "amount": 1000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person_per_day",
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 610,
+        "exact_claim": "पर डे पर पर्सन ₹1000 एक्सपेक्ट कर सकते हैं",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "item_description": "Three star hotel per night (1-2 km from beach)",
+      "category": "accommodation",
+      "subcategory": "3_star_hotel",
+      "amount": 3000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 621,
+        "exact_claim": "बीच से 1 से 2 किमी की दूरी पर थ्री स्टार होटल की कॉस्ट लगभग ₹3000 पर नाइट",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "item_description": "Casino entry package range per person",
+      "category": "nightlife",
+      "subcategory": "casino",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1000,
+        "max_amount": 5000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 630,
+        "exact_claim": "कनोज का पैकेज चार्ज 1000 से 5000 तक वैरी करता है",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "earlier timestamp garbled, verified at 6:30"
+      }
+    },
+    {
+      "item_description": "Average casino cost for 2 people",
+      "category": "nightlife",
+      "subcategory": "casino",
+      "amount": 5000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 630,
+        "exact_claim": "एवरेज कॉस्ट ₹5000 दो लोगों के लिए मान सकते हैं",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "item_description": "Club entry cost per couple",
+      "category": "nightlife",
+      "subcategory": "club",
+      "amount": 2000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_couple",
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 638,
+        "exact_claim": "क्लब्स का कॉस्ट ₹2000 पर कपल",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "item_description": "Dolphin watching boat tour per person",
+      "category": "attraction_fee",
+      "subcategory": "dolphin_watching",
+      "amount": 300,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 132,
+        "exact_claim": "यहां से आप बोट्स हायर कर सकते हैं ₹300 पर पर्सन पे",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "item_description": "Dolphin watching boat tour cost for 2 people",
+      "category": "attraction_fee",
+      "subcategory": "dolphin_watching",
+      "amount": 600,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 638,
+        "exact_claim": "और डॉल्फिन वाचिंग टूर का ₹600 दो लोगों के लिए",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "item_description": "Water sports full package per person",
+      "category": "activity_fee",
+      "subcategory": "water_sports",
+      "amount": 2500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 645,
+        "exact_claim": "आप वटर स्पोर्ट्स का पूरा पैकेज ले सकते हैं लगभग ₹2500",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "item_description": "Negotiated water sports package including scuba diving at Grand Island",
+      "category": "activity_fee",
+      "subcategory": "scuba_diving_package",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1800,
+        "max_amount": 2000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 501,
+        "exact_claim": "नेगोशिएट करके 1800 से 2000 के पैकेज में यह सारे स्पोर्ट्स विद स्कूबा डाइविंग आप कर सकते हैं",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "item_description": "Total typical itinerary budget for 2 people (inclusive of all experiences)",
+      "category": "miscellaneous",
+      "subcategory": "total_budget",
+      "amount": 50000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 645,
+        "exact_claim": "टोटल खर्चा दो लोगों के लिए ₹50000 यानी 25000 पर पर्सन",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "item_description": "Low budget itinerary alternative per person (via train/bus & avoiding clubs/casinos)",
+      "category": "miscellaneous",
+      "subcategory": "low_budget_total",
+      "amount": null,
+      "price_range": {
+        "min_amount": 10000,
+        "max_amount": 15000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 653,
+        "exact_claim": "अगर आप ट्रेन या बस से आए होटल में लो बजट ऑप्शंस लें और कनोज क्लब्स को हटा दें तो आप 10 से 15000 पर पर्सन में भी यह ट्रिप कर सकते हैं",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "dolphin_watching_timing",
+      "details": {
+        "start_time": "8:30 AM",
+        "probability": "Higher in the morning"
+      },
+      "notes": "Dolphins may not always be visible, but morning offers better probability.",
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 139,
+        "exact_claim": "डॉल्फिंस दिखें यह जरूरी नहीं लेकिन सुबह इनके दिखने की प्रोबेबिलिटी ज्यादा होती है बोट टूर 8:30 बजे शुरू हो जाते हैं",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "topic": "parra_road_restrictions",
+      "details": {
+        "vehicle_stopping": "Restricted/prohibited",
+        "traffic_rules": "Strict rules implemented or expected"
+      },
+      "notes": "Parra Road is famous from the song 'Love You Zindagi', but vehicle stopping is currently regulated.",
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 206,
+        "exact_claim": "पारा रोड पे हालांकि यहां व्हीकल रोकने पे आजकल पाबंदी लग रही है और हो सकता है आगे जाके स्ट्रिक्ट ट्रैफिक रूल्स इंप्लीमेंट हो जाएं",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "topic": "casino_dress_code",
+      "details": {
+        "dress_code": "Party Casuals",
+        "prohibited_footwear": "Flip flops or slippers"
+      },
+      "notes": "Flip flops and slippers are strictly not allowed inside casinos.",
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 238,
+        "exact_claim": "किसी भी कसीनो में जाने के लिए पार्टी कैजुअल्स ड्रेस कोड होता है और फ्लिप फ्लॉप्स या स्लिपर्स अलाउड नहीं होते",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "topic": "casino_package_inclusions",
+      "details": {
+        "food_included": true,
+        "drinks_included": true,
+        "live_entertainment_included": true,
+        "gaming_chips": "Included with package"
+      },
+      "notes": "The mentioned casino package includes food, drinks, live entertainment shows, and some gaming chips.",
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 230,
+        "exact_claim": "इसमें फूड ड्रिंक्स और लाइव एंटरटेनमेंट शोज इंक्लूडेड होते हैं कुछ गेमिंग चिप्स भी पैकेज के साथ ही मिलती हैं",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "topic": "scuba_diving_clarification",
+      "details": {
+        "corals_and_fishes_visibility": "Low / minimal"
+      },
+      "notes": "The creator says that many corals or fish may not be visible there.",
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 510,
+        "exact_claim": "हालांकि यहां आपको ज्यादा कोरल्स ऑफ फिशेज नहीं दिखेंगे",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "c001",
+      "statement": "Goa is divided into North Goa and South Goa.",
+      "subject": "Goa Division",
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 24,
+        "exact_claim": "गोवा नॉर्थ और साउथ गोवा में डिवाइडेड है",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "claim_id": "c002",
+      "statement": "North Goa has famous beaches like Baga, Calangute, Anjuna, and Arambol.",
+      "subject": "North Goa Beaches",
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 24,
+        "exact_claim": "गोवा के फेमस बीचेस जैसे बाघ कलंग अंजुना और अरमोल नॉर्थ गोवा में है",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "claim_id": "c003",
+      "statement": "Immaculate Conception Church in Panjim was built in the 16th century.",
+      "subject": "Immaculate Conception Church",
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 319,
+        "exact_claim": "इमैकुलेट कॉन्सेप्ट चर्च यह 16वीं शताब्दी में बना बहुत ही सुंदर चर्च है",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "claim_id": "c004",
+      "statement": "Basilica of Bom Jesus is a World Heritage Site.",
+      "subject": "Basilica of Bom Jesus",
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 335,
+        "exact_claim": "विजिट करें बॉम जीसस बेसिलिका जो एक वर्ल्ड हेरिटेज साइट है",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "claim_id": "c005",
+      "statement": "Arambol Beach is the northernmost beach in Goa and a favorite among Russians.",
+      "subject": "Arambol Beach",
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 400,
+        "exact_claim": "नॉर्दर्न मोस्ट गोवा में आरमोल बीच ना ही सिर्फ बहुत सुंदर है बल्कि सबसे रिलैक्स्ड वाइब्स भी यहीं मिलती हैं रशियंस का यह फेवरेट बीच है",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    },
+    {
+      "claim_id": "c006",
+      "statement": "Grand Island is the most popular among nearby islands for scuba diving boat trips.",
+      "subject": "Grand Island Scuba Diving",
+      "evidence": {
+        "source_id": "goa_tour_guide_video_2",
+        "timestamp": 501,
+        "exact_claim": "बोट आपको पास के आइलैंड्स पर ले जाती है जिसमें ग्रैंड आइलैंड सबसे ज्यादा पॉपुलर है",
+        "confidence": "high",
+        "extraction_type": "explicit",
+        "uncertainty": "none"
+      }
+    }
+  ]
+}

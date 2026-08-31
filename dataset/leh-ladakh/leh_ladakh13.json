@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "leh_ladakh_travel_guide_13th",
+  "metadata": {
+    "source_video_id": "13th_transcript",
+    "title": "Winter Ladakh Complete Travel Guide Q&A",
+    "publisher": "Travel with Tejaswi",
+    "published_date": null,
+    "processed_at": "2026-06-06T00:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Ladakh",
+      "country": "India",
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 4.0,
+        "source_quote": "भाई लद्दाख जाने का बेस्ट टाइम कौन सा है?"
+      }
+    },
+    {
+      "name": "Hunder",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 108.0,
+        "source_quote": "आज लेह को टेंपरेरी गुड बाय बोलकर हम जा रहे थे खादूंगा बिस्किट और हुंडर"
+      }
+    },
+    {
+      "name": "Pangong Lake",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 927.0,
+        "source_quote": "जब आप लेह से पगोंग जा रहे हो चेक पोस्ट होता है।"
+      }
+    }
+  ],
+  "itinerary": [],
+  "expenses": [
+    {
+      "item_description": "Ladakh permit application fee",
+      "category": "permit",
+      "amount": 400,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "notes": "Speaker states this was approximately ₹400.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 837.0,
+        "source_quote": "आई थिंक ₹400 का कुछ तो चार्ज हुआ था।"
+      }
+    },
+    {
+      "item_description": "Hotel room average price per night in peak season (June-July)",
+      "category": "accommodation",
+      "price_range": {
+        "min_amount": 1800,
+        "max_amount": 2200
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1048.0,
+        "source_quote": "एक होटल रूम का हमें एवरेजली जो प्राइस पड़ रहा था वह था 1800 से लेके 2200।"
+      }
+    },
+    {
+      "item_description": "Extra mattress charge for a third person in hotel room",
+      "category": "accommodation",
+      "price_range": {
+        "min_amount": 400,
+        "max_amount": 500
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1056.0,
+        "source_quote": "तीन लोग रह रहे हैं तो एक्स्ट्रा मैट्रेस के आई थिंक वो 400 या ₹500 लेंगे।"
+      }
+    },
+    {
+      "item_description": "Pangong and Hanle room cost per day",
+      "category": "accommodation",
+      "amount": 3500,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1111.0,
+        "source_quote": "पगोंग और हान की जो बुकिंग हमने करी थी ना उसकी आई थिंक पर डे का रूम का कॉस्ट अराउंड ₹3500 का पड़ रहा था।"
+      }
+    },
+    {
+      "item_description": "Fuel expense amount mentioned in a comment",
+      "category": "transportation",
+      "amount": 9528,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1208.0,
+        "source_quote": "भाई ने जो अमाउंट बताई है वह है ₹9528 जो कि भाई ने कमेंट किया है।"
+      }
+    },
+    {
+      "item_description": "Fuel expense mentioned by the speaker",
+      "category": "transportation",
+      "amount": 970,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1219.0,
+        "source_quote": "उसका भी एप्रोक्सिममेटली ₹970 कुछ मैंने पे किया था"
+      }
+    },
+    {
+      "item_description": "Total calculated fuel cost from Hyderabad to Ladakh",
+      "category": "transportation",
+      "amount": 14066,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1246.0,
+        "source_quote": "हैदराबाद से ले लद्दाख पूरा मतलब जो लगा है खर्चा वो है ₹14066।"
+      }
+    },
+    {
+      "item_description": "Bike shipping cost from Leh with door-to-door delivery",
+      "category": "transportation",
+      "amount": 14000,
+      "currency": "INR",
+      "unit": "per_item",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2259.0,
+        "source_quote": "बाइक शिपिंग का जो हमें कॉस्ट पड़ा है वो है ₹14,000 पर बाइक और हमने डोर टू डोर डिलीवरी बोला है घर पे।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "health_advice",
+      "details": {
+        "advice": "The source states that oxygen-related problems at high altitude can be very serious."
+      },
+      "notes": "The source emphasizes the seriousness of oxygen-related problems at high altitude.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1259.0,
+        "source_quote": "ऑक्सीजन का जो प्रॉब्लम है इज इट एक्चुअली वेरी सीरियस? तो यस इट इज़ वेरी सीरियस।"
+      }
+    },
+    {
+      "topic": "connectivity",
+      "details": {
+        "mobile_networks": "The source states that postpaid SIMs work in Ladakh, while prepaid SIMs do not."
+      },
+      "notes": "The source specifically states that postpaid connections are required.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1612.0,
+        "source_quote": "लद्दाख लद्दाख में पोस्टपेड सिम्स ही चलते हैं। प्रीपेड कोई नहीं चलते हैं।"
+      }
+    }
+  ],
+  "claims": []
+}

@@ -1,0 +1,915 @@
+{
+  "schema_version": "1.1.22",
+  "document_id": "meghalaya_travel_guide_015",
+  "source_type": "video_transcript",
+  "language": "en",
+  "country": "India",
+  "state": "Meghalaya",
+  "extraction_method": "transcript_extraction",
+  "metadata": {
+    "source_video_id": null,
+    "title": "Meghalaya Travel Guide - Itinerary & Tips",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-26T15:37:00Z"
+  },
+  "arrival": {
+    "arrival_options": [
+      {
+        "name": "Umroi Airport",
+        "type": "airport",
+        "distance_to": {
+          "destination_id": "dest_shillong",
+          "distance_km": 30,
+          "approximate": true
+        },
+        "evidence": {
+          "data_origin": "source_reported",
+          "confidence": "high",
+          "verification_status": "unverified",
+          "source_timestamp": {
+            "start": 25.0,
+            "end": 38.0
+          },
+          "source_quote": "if you are coming by plane then you have to drop at umroy airport as shillong from where it's just 30 kilometer car drive where to the central shillong"
+        }
+      },
+      {
+        "name": "Guwahati Railway Station",
+        "type": "railway_station",
+        "evidence": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "verification_status": "verified",
+          "source_timestamp": {
+            "start": 42.0,
+            "end": 50.0
+          },
+          "source_quote": "if you're coming by train then your first destination will be guwahati railway station from where you have to take a public bus and go to Bolton Bazaar"
+        }
+      }
+    ]
+  },
+  "destinations": [
+    {
+      "destination_id": "dest_guwahati",
+      "name": "Guwahati",
+      "canonical_name": "Guwahati",
+      "source_name": "Guwahati",
+      "name_status": "verified",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "verified",
+      "destination_type": "city",
+      "country": "India",
+      "state": "Assam",
+      "relationships": [],
+      "aliases": ["Guwahati"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "inferred",
+        "confidence": "medium",
+        "verification_status": "verified",
+        "source_timestamp": {
+          "start": 42.0,
+          "end": 50.0
+        },
+        "source_quote": "if you're coming by train then your first destination will be guwahati railway station"
+      }
+    },
+    {
+      "destination_id": "dest_meghalaya",
+      "name": "Meghalaya",
+      "canonical_name": "Meghalaya",
+      "source_name": "Meghalaya",
+      "name_status": "verified",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "verified",
+      "destination_type": "region",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [],
+      "aliases": ["Meghalaya"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "verification_status": "verified",
+        "source_timestamp": {
+          "start": 8.0,
+          "end": 16.0
+        },
+        "source_quote": "so um today's actually it's gonna be of meghalaya if you're planning to visit meghalaya then in this video I will try to give you a good itinerary"
+      }
+    },
+    {
+      "destination_id": "dest_shillong",
+      "name": "Shillong",
+      "canonical_name": "Shillong",
+      "source_name": "Shillong",
+      "name_status": "verified",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "verified",
+      "destination_type": "city",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [],
+      "aliases": ["Shillong"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "verification_status": "verified",
+        "source_timestamp": {
+          "start": 33.0,
+          "end": 38.0
+        },
+        "source_quote": "from where it's just 30 kilometer car drive where to the central shillong"
+      }
+    },
+    {
+      "destination_id": "dest_umroi_airport",
+      "name": "Umroi Airport",
+      "canonical_name": "Umroi Airport",
+      "source_name": "umroy airport",
+      "name_status": "transcription_variant",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "verified",
+      "destination_type": "airport",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [
+        {
+          "type": "near",
+          "destination_id": "dest_shillong",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "verification_status": "verified",
+            "source_timestamp": {
+              "start": 25.0,
+              "end": 38.0
+            },
+            "source_quote": "umroy airport as shillong from where it's just 30 kilometer car drive"
+          }
+        }
+      ],
+      "aliases": ["umroy airport"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "verification_status": "verified",
+        "source_timestamp": {
+          "start": 25.0,
+          "end": 30.0
+        },
+        "source_quote": "if you are coming by plane then you have to drop at umroy airport as shillong"
+      }
+    },
+    {
+      "destination_id": "dest_guwahati_railway_station",
+      "name": "Guwahati Railway Station",
+      "canonical_name": "Guwahati Railway Station",
+      "source_name": "guwahati railway station",
+      "name_status": "verified",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "verified",
+      "destination_type": "railway_station",
+      "country": "India",
+      "state": "Assam",
+      "relationships": [
+        {
+          "type": "located_in",
+          "destination_id": "dest_guwahati",
+          "evidence": {
+            "data_origin": "inferred",
+            "confidence": "medium",
+            "verification_status": "verified",
+            "source_timestamp": {
+              "start": 42.0,
+              "end": 48.0
+            },
+            "source_quote": "guwahati railway station"
+          }
+        }
+      ],
+      "aliases": ["guwahati railway station"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "verification_status": "verified",
+        "source_timestamp": {
+          "start": 42.0,
+          "end": 48.0
+        },
+        "source_quote": "if you're coming by train then your first destination will be guwahati railway station"
+      }
+    },
+    {
+      "destination_id": "dest_bolton_bazaar",
+      "name": "Bolton Bazaar",
+      "canonical_name": null,
+      "source_name": "Bolton Bazaar",
+      "name_status": "source_transcription_needs_verification",
+      "canonicalization_status": "unresolved",
+      "verification_status": "needs_verification",
+      "confidence": "medium",
+      "destination_type": "market",
+      "country": "India",
+      "state": null,
+      "relationships": [],
+      "aliases": ["Bolton Bazaar"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "medium",
+        "verification_status": "unverified",
+        "source_timestamp": {
+          "start": 48.0,
+          "end": 54.0
+        },
+        "source_quote": "go to Bolton Bazaar where you will get both private taxis and shared gaps that will take you to shillong"
+      }
+    },
+    {
+      "destination_id": "dest_police_bazar",
+      "name": "Police Bazar",
+      "canonical_name": "Police Bazar",
+      "source_name": "police Bazaar",
+      "name_status": "transcription_variant",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "verified",
+      "destination_type": "market",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [
+        {
+          "type": "located_in",
+          "destination_id": "dest_shillong",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "verification_status": "verified",
+            "source_timestamp": {
+              "start": 204.0,
+              "end": 210.0
+            },
+            "source_quote": "police Bazaar is the city Hub of shillong"
+          }
+        }
+      ],
+      "aliases": ["police Bazaar"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "verification_status": "verified",
+        "source_timestamp": {
+          "start": 204.0,
+          "end": 210.0
+        },
+        "source_quote": "tell the driver to drop you at a police Bazaar... police Bazaar is the city Hub of shillong"
+      }
+    },
+    {
+      "destination_id": "dest_cherrapunji",
+      "name": "Cherrapunji",
+      "canonical_name": "Cherrapunji",
+      "source_name": "charapanji",
+      "name_status": "transcription_variant",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "verified",
+      "destination_type": "town",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [],
+      "aliases": ["charapanji"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "verification_status": "verified",
+        "source_timestamp": {
+          "start": 358.0,
+          "end": 362.0
+        },
+        "source_quote": "plan your next day trip to charapanji"
+      }
+    },
+    {
+      "destination_id": "dest_wards_lake",
+      "name": "Wards Lake",
+      "canonical_name": "Wards Lake",
+      "source_name": "Wars Lake",
+      "name_status": "transcription_variant",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "verified",
+      "destination_type": "lake",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [
+        {
+          "type": "located_in",
+          "destination_id": "dest_shillong",
+          "evidence": {
+            "data_origin": "inferred",
+            "confidence": "medium",
+            "verification_status": "verified",
+            "source_timestamp": {
+              "start": 716.0,
+              "end": 719.0
+            },
+            "source_quote": "like there's a Wars Lake it's just a park"
+          }
+        }
+      ],
+      "aliases": ["Wars Lake"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "verification_status": "verified",
+        "source_timestamp": {
+          "start": 716.0,
+          "end": 719.0
+        },
+        "source_quote": "like there's a Wars Lake it's just a park"
+      }
+    },
+    {
+      "destination_id": "dest_umiam_lake",
+      "name": "Umiam Lake",
+      "canonical_name": "Umiam Lake",
+      "source_name": "bulapani Lake",
+      "name_status": "transcription_variant",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "verified",
+      "destination_type": "lake",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [],
+      "aliases": ["bulapani Lake", "Barapani Lake"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "verification_status": "verified",
+        "source_timestamp": {
+          "start": 724.0,
+          "end": 728.0
+        },
+        "source_quote": "and then there's a bulapani Lake"
+      }
+    },
+    {
+      "destination_id": "dest_docky_river",
+      "name": "docky river",
+      "canonical_name": null,
+      "source_name": "docky river",
+      "name_status": "source_transcription_needs_verification",
+      "canonicalization_status": "unresolved",
+      "verification_status": "needs_verification",
+      "confidence": "medium",
+      "destination_type": "river",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [],
+      "aliases": ["docky river"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "medium",
+        "verification_status": "unverified",
+        "source_timestamp": {
+          "start": 796.0,
+          "end": 801.0
+        },
+        "source_quote": "You heard about docky river right or you will hear if you're doing your research before coming to meghalaya"
+      }
+    },
+    {
+      "destination_id": "dest_mawsmai_cave",
+      "name": "Mawsmai Cave",
+      "canonical_name": "Mawsmai Cave",
+      "source_name": "most my caves",
+      "name_status": "transcription_variant",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "verified",
+      "destination_type": "cave",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [
+        {
+          "type": "located_in",
+          "destination_id": "dest_cherrapunji",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "verification_status": "verified",
+            "source_timestamp": {
+              "start": 989.0,
+              "end": 994.0
+            },
+            "source_quote": "firstly make sure you don't miss most my caves it's the it gave me an amazing experience"
+          }
+        }
+      ],
+      "aliases": ["most my caves"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "verification_status": "verified",
+        "source_timestamp": {
+          "start": 989.0,
+          "end": 994.0
+        },
+        "source_quote": "firstly make sure you don't miss most my caves it's the it gave me an amazing experience"
+      }
+    },
+    {
+      "destination_id": "dest_nohkalikai_falls",
+      "name": "Nohkalikai Falls",
+      "canonical_name": "Nohkalikai Falls",
+      "source_name": "no kalikai Falls",
+      "name_status": "transcription_variant",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "verified",
+      "destination_type": "waterfall",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [
+        {
+          "type": "located_in",
+          "destination_id": "dest_cherrapunji",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "verification_status": "verified",
+            "source_timestamp": {
+              "start": 1000.0,
+              "end": 1004.0
+            },
+            "source_quote": "secondly visit no kalikai Falls you cannot miss this"
+          }
+        }
+      ],
+      "aliases": ["no kalikai Falls"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "verification_status": "verified",
+        "source_timestamp": {
+          "start": 1000.0,
+          "end": 1004.0
+        },
+        "source_quote": "secondly visit no kalikai Falls you cannot miss this"
+      }
+    },
+    {
+      "destination_id": "dest_seven_sisters_falls",
+      "name": "Seven Sisters Falls",
+      "canonical_name": "Seven Sisters Falls",
+      "source_name": "Seven Sisters waterfall",
+      "name_status": "transcription_variant",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "verified",
+      "destination_type": "waterfall",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [
+        {
+          "type": "located_in",
+          "destination_id": "dest_cherrapunji",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "verification_status": "verified",
+            "source_timestamp": {
+              "start": 1045.0,
+              "end": 1050.0
+            },
+            "source_quote": "Same reason I couldn't I didn't get to enjoy the Seven Sisters waterfall because of the clouds"
+          }
+        }
+      ],
+      "aliases": ["Seven Sisters waterfall"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "verification_status": "verified",
+        "source_timestamp": {
+          "start": 1045.0,
+          "end": 1050.0
+        },
+        "source_quote": "Same reason I couldn't I didn't get to enjoy the Seven Sisters waterfall because of the clouds"
+      }
+    },
+    {
+      "destination_id": "dest_living_root_bridge",
+      "name": "Living Root Bridge",
+      "canonical_name": "Living Root Bridge",
+      "source_name": "living food Bridge",
+      "name_status": "transcription_variant",
+      "canonicalization_status": "model_normalized",
+      "verification_status": "needs_verification",
+      "confidence": "medium",
+      "destination_type": "bridge",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [],
+      "aliases": ["living food Bridge"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "medium",
+        "verification_status": "unverified",
+        "source_timestamp": {
+          "start": 1086.0,
+          "end": 1092.0
+        },
+        "source_quote": "visit both the single and double decker living food Bridge"
+      }
+    },
+    {
+      "destination_id": "dest_mawlynnong",
+      "name": "Mawlynnong",
+      "canonical_name": "Mawlynnong",
+      "source_name": "molinum Village",
+      "name_status": "transcription_variant",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "verified",
+      "destination_type": "village",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [],
+      "aliases": ["molinum Village"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "verification_status": "verified",
+        "source_timestamp": {
+          "start": 1113.0,
+          "end": 1117.0
+        },
+        "source_quote": "visit Asia's cleanest village molinum Village"
+      }
+    },
+    {
+      "destination_id": "dest_laitlum_canyons",
+      "name": "Laitlum Canyons",
+      "canonical_name": "Laitlum Canyons",
+      "source_name": "Lightroom Canyon",
+      "name_status": "transcription_variant",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "verified",
+      "destination_type": "canyon",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [
+        {
+          "type": "near",
+          "destination_id": "dest_shillong",
+          "evidence": {
+            "data_origin": "inferred",
+            "confidence": "medium",
+            "verification_status": "verified",
+            "source_timestamp": {
+              "start": 940.0,
+              "end": 949.0
+            },
+            "source_quote": "we took a cab and we hit the Lightroom Canyon and shillong Peak View Point"
+          }
+        }
+      ],
+      "aliases": ["Lightroom Canyon"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "verification_status": "verified",
+        "source_timestamp": {
+          "start": 944.0,
+          "end": 948.0
+        },
+        "source_quote": "we took a cab and we hit the Lightroom Canyon and shillong Peak View Point"
+      }
+    },
+    {
+      "destination_id": "dest_shillong_peak",
+      "name": "Shillong Peak",
+      "canonical_name": "Shillong Peak",
+      "source_name": "shillong Peak View Point",
+      "name_status": "transcription_variant",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "verified",
+      "destination_type": "viewpoint",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [
+        {
+          "type": "located_in",
+          "destination_id": "dest_shillong",
+          "evidence": {
+            "data_origin": "inferred",
+            "confidence": "medium",
+            "verification_status": "verified",
+            "source_timestamp": {
+              "start": 947.0,
+              "end": 951.0
+            },
+            "source_quote": "shillong Peak View Point"
+          }
+        }
+      ],
+      "aliases": ["shillong Peak View Point"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "verification_status": "verified",
+        "source_timestamp": {
+          "start": 947.0,
+          "end": 951.0
+        },
+        "source_quote": "shillong Peak View Point"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "starting_location_id": "dest_guwahati",
+      "primary_destination_id": "dest_shillong",
+      "overnight_location_id": "dest_shillong",
+      "title": "Arrival in Shillong & Local Bazaar",
+      "description": "Travel from Guwahati/Airport to Shillong, check in near Police Bazar, explore the local market, and try local snacks.",
+      "stop_order": [
+        {
+          "sequence": 1,
+          "destination_id": "dest_police_bazar"
+        }
+      ],
+      "activities": [
+        "Explore Police Bazar",
+        "Take pictures in front of 'I love Shillong'",
+        "Try roasted beef and baby corn"
+      ],
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "verification_status": "verified",
+          "source_timestamp": {
+            "start": 309.0,
+            "end": 392.0
+          },
+          "source_quote": "By the time you're rich shillong it will be afternoon... what you can do during that time is you can go out and explore the bazaar"
+        }
+      ]
+    },
+    {
+      "day_number": 2,
+      "starting_location_id": "dest_shillong",
+      "primary_destination_id": "dest_cherrapunji",
+      "overnight_location_id": "dest_shillong",
+      "title": "Cherrapunji Day Trip",
+      "description": "Day trip to Cherrapunji using government tourism or private cab, covering caves, waterfalls, and viewpoints.",
+      "stop_order": [
+        {
+          "sequence": 1,
+          "destination_id": "dest_mawsmai_cave"
+        },
+        {
+          "sequence": 2,
+          "destination_id": "dest_nohkalikai_falls"
+        },
+        {
+          "sequence": 3,
+          "destination_id": "dest_seven_sisters_falls"
+        }
+      ],
+      "activities": [
+        "Visit Mawsmai Caves",
+        "Visit Nohkalikai Falls",
+        "Visit Seven Sisters Falls"
+      ],
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "verification_status": "verified",
+          "source_timestamp": {
+            "start": 358.0,
+            "end": 362.0
+          },
+          "source_quote": "plan your next day trip to charapanji"
+        },
+        {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "verification_status": "verified",
+          "source_timestamp": {
+            "start": 989.0,
+            "end": 994.0
+          },
+          "source_quote": "firstly make sure you don't miss most my caves it's the it gave me an amazing experience"
+        },
+        {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "verification_status": "verified",
+          "source_timestamp": {
+            "start": 1000.0,
+            "end": 1004.0
+          },
+          "source_quote": "secondly visit no kalikai Falls you cannot miss this"
+        },
+        {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "verification_status": "verified",
+          "source_timestamp": {
+            "start": 1045.0,
+            "end": 1050.0
+          },
+          "source_quote": "Same reason I couldn't I didn't get to enjoy the Seven Sisters waterfall because of the clouds"
+        }
+      ]
+    },
+    {
+      "day_number": 3,
+      "starting_location_id": "dest_shillong",
+      "primary_destination_id": "dest_mawlynnong",
+      "overnight_location_id": "dest_shillong",
+      "title": "Mawlynnong Village & Living Root Bridges",
+      "description": "Visit Asia's cleanest village, stroll around, and explore single and double decker living root bridges.",
+      "stop_order": [
+        {
+          "sequence": 1,
+          "destination_id": "dest_living_root_bridge"
+        },
+        {
+          "sequence": 2,
+          "destination_id": "dest_mawlynnong"
+        }
+      ],
+      "order_basis": "source_sequence",
+      "activities": [
+        "Visit Living Root Bridge",
+        "Visit Mawlynnong Village"
+      ],
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "verification_status": "verified",
+          "source_timestamp": {
+            "start": 1086.0,
+            "end": 1145.0
+          },
+          "source_quote": "visit both the single and double decker living food Bridge... visit Asia's cleanest village molinum Village"
+        }
+      ]
+    },
+    {
+      "day_number": 4,
+      "starting_location_id": "dest_shillong",
+      "primary_destination_id": "dest_laitlum_canyons",
+      "overnight_location_id": "dest_shillong",
+      "title": "Laitlum Canyons & Shillong Peak",
+      "description": "Visit Laitlum Canyons and Shillong Peak View Point.",
+      "stop_order": [
+        {
+          "sequence": 1,
+          "destination_id": "dest_laitlum_canyons"
+        },
+        {
+          "sequence": 2,
+          "destination_id": "dest_shillong_peak"
+        }
+      ],
+      "order_basis": "source_sequence",
+      "activities": [
+        "Visit Laitlum Canyons",
+        "Visit Shillong Peak View Point"
+      ],
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "verification_status": "verified",
+          "source_timestamp": {
+            "start": 940.0,
+            "end": 951.0
+          },
+          "source_quote": "we took a cab and we hit the Lightroom Canyon and shillong Peak View Point"
+        }
+      ]
+    }
+  ],
+  "expenses": [
+    {
+      "category": "transportation",
+      "item_description": "Shared taxi from Guwahati/Bolton Bazaar to Shillong",
+      "amount": 500.0,
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "INR",
+      "unit": "per_head",
+      "price_type": "source_reported",
+      "price_as_of": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "verification_status": "verified",
+        "source_timestamp": {
+          "start": 54.0,
+          "end": 60.0
+        },
+        "source_quote": "the share taxes will charge you 500 rupees per head"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "best_time_to_visit",
+      "seasonal_breakdown": [
+        {
+          "period": "November",
+          "recommended_for": [
+            "Cherry Blossom Festival"
+          ],
+          "source_claim": true
+        },
+        {
+          "period": "April to June",
+          "recommended_for": [
+            "Summer travel"
+          ],
+          "source_claim": true
+        },
+        {
+          "period": "November to February",
+          "recommended_for": [
+            "Winter travel"
+          ],
+          "source_claim": true
+        }
+      ],
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "verification_status": "verified",
+        "source_timestamp": {
+          "start": 830.0,
+          "end": 918.0
+        },
+        "source_quote": "if you want to experience Cherry Blossom Festival... then the best time is November... April to June and November to February if you want to go there during Winters"
+      }
+    },
+    {
+      "topic": "trip_duration",
+      "itinerary_coverage": {
+        "days_extracted": 4,
+        "source_recommended_minimum_days": 5,
+        "arrival_departure_excluded": true
+      },
+      "details": {
+        "recommended_days": "At least 5 days (arrival and departure excluded)."
+      },
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "verification_status": "verified",
+        "source_timestamp": {
+          "start": 634.0,
+          "end": 643.0
+        },
+        "source_quote": "please I would suggest you if you want to complete most parts of meghalaya then keep at least five days in your hand arrival and departure excluded"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "Mawlynnong is described as Asia's cleanest village.",
+      "claim_type": "source_claim",
+      "verification_status": "unverified",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "verification_status": "unverified",
+        "source_timestamp": {
+          "start": 1113.0,
+          "end": 1117.0
+        },
+        "source_quote": "visit Asia's cleanest village molinum Village"
+      }
+    }
+  ]
+}

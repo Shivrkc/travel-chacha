@@ -1,0 +1,522 @@
+{
+"schema_version": "1.0.0",
+"document_id": "doc_delhi_to_leh_road_trip_007",
+"metadata": {
+"source_video_id": "transcript_07",
+"title": "Delhi to Leh Road Trip Itinerary and Budget",
+"publisher": "Semi Nation",
+"published_date": null,
+"processed_at": "2026-08-28T17:28:20Z"
+},
+"destinations": [
+{
+"name": "Delhi",
+"country": "India",
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 23,
+"source_quote": "हाल ही में मैंने डेल्ली टू ले रोड ट्रिप किया है"
+}
+},
+{
+"name": "Leh",
+"country": "India",
+"region": "Ladakh",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 23,
+"source_quote": "हाल ही में मैंने डेल्ली टू ले रोड ट्रिप किया है"
+}
+},
+{
+"name": "Manali",
+"country": "India",
+"region": "Himachal Pradesh",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 301,
+"source_quote": "डे वन पे आप निकलिए दिल्ली से मनाली के लिए"
+}
+},
+{
+"name": "Sarchu",
+"country": "India",
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 336,
+"source_quote": "डे टू प आप लोग निकल जाइए मनाली से सरचू के लिए"
+}
+},
+{
+"name": "Sissu Waterfall",
+"country": "India",
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 344,
+"source_quote": "मनाली से सरचू जाते हुए बीच में आएगा सीसु वाटरफॉल"
+}
+},
+{
+"name": "Nubra Valley",
+"country": "India",
+"region": "Ladakh",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 531,
+"source_quote": "डे फाइव पे आप लोग निकल जाइए नबरा वैली के लिए"
+}
+},
+{
+"name": "Khardung La Pass",
+"country": "India",
+"region": "Ladakh",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 541,
+"source_quote": "सबसे पहले पड़ेगा द वर्ल्ड फेमस खड़ दंगला पास"
+}
+},
+{
+"name": "Umling La",
+"country": "India",
+"region": "Ladakh",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 555,
+"source_quote": "बट अब वर्ल्ड का हाईएस्ट मोटरेबल रोड उमलिंगला हो गया है"
+}
+},
+{
+"name": "Diskit Monastery",
+"country": "India",
+"region": "Ladakh",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 604,
+"source_quote": "उसके बाद निकल जाइए आप डिस्किट मोनेस्ट्री के लिए"
+}
+},
+{
+"name": "Hunder",
+"country": "India",
+"region": "Ladakh",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 618,
+"source_quote": "निकल जाइए मेरी फेवरेट जगह honda's के लिए"
+}
+},
+{
+"name": "Pangong Lake",
+"country": "India",
+"region": "Ladakh",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 633,
+"source_quote": "डे सिक्स पे आप लोग निकल जाइए पैंगोंग लेक के लिए"
+}
+},
+{
+"name": "Srinagar",
+"country": "India",
+"region": "Jammu and Kashmir",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 711,
+"source_quote": "डे सेवन पे आप लोग निकल जाए ले से श्रीनगर के लिए"
+}
+},
+{
+"name": "Kargil",
+"country": "India",
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 722,
+"source_quote": "इस रूट पे बीच में आएगा कारगिल और द्रास"
+}
+},
+{
+"name": "Drass",
+"country": "India",
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 722,
+"source_quote": "इस रूट पे बीच में आएगा कारगिल और द्रास"
+}
+},
+{
+"name": "Jammu",
+"country": "India",
+"region": "Jammu and Kashmir",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 749,
+"source_quote": "निकल जाइए जम्मू के लिए"
+}
+}
+],
+"itinerary": [
+{
+"day_number": 1,
+"title": "Delhi to Manali",
+"location": "Manali",
+"description": "Drive from Delhi to Manali, covering approximately 580 km.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 301,
+"source_quote": "डे वन पे आप निकलिए दिल्ली से मनाली के लिए दिल्ली से मनाली टोटल डिस्टेंस है 580 किमी"
+}
+},
+{
+"day_number": 2,
+"title": "Manali to Sarchu",
+"location": "Sarchu",
+"description": "Drive from Manali to Sarchu, covering approximately 180 km, passing Sissu Waterfall along the way.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 336,
+"source_quote": "डे टू प आप लोग निकल जाइए मनाली से सरचू के लिए मनाली से सरचू टोटल 180 किमी है"
+}
+},
+{
+"day_number": 3,
+"title": "Sarchu to Leh",
+"location": "Leh",
+"description": "Drive from Sarchu to Leh, covering approximately 250 km.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 410,
+"source_quote": "डे थ्री पे आप लोग निकल सकते हैं सरचू से ले के लिए सरचू से ले टोटल डिस्टेंस है 250 किमी"
+}
+},
+{
+"day_number": 4,
+"title": "Leh Exploration",
+"location": "Leh",
+"description": "Take a relaxed morning and explore Leh.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 430,
+"source_quote": "डे फोर पे आप आराम से उठिए और उस दिन बढ़िया सा ब्रेकफास्ट करके आप लोग निकल जाइए ले एक्सप्लोर करने के लिए"
+}
+},
+{
+"day_number": 5,
+"title": "Leh to Nubra Valley",
+"location": "Nubra Valley",
+"description": "Drive from Leh to Nubra Valley, covering approximately 125 km via Khardung La Pass. Visit Diskit Monastery and Hunder.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 531,
+"source_quote": "डे फाइव पे आप लोग निकल जाइए नबरा वैली के लिए जिसका टोटल डिस्टेंस है 125 किमी"
+}
+},
+{
+"day_number": 6,
+"title": "Nubra Valley to Pangong Lake",
+"location": "Pangong Lake",
+"description": "Travel from Nubra Valley to Pangong Lake, covering approximately 165 km.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 633,
+"source_quote": "डे सिक्स पे आप लोग निकल जाइए पैंगोंग लेक के लिए... टोटल डिस्टेंस है नबरा वैली से पैंगोंग लेक 165 किमी"
+}
+},
+{
+"day_number": 7,
+"title": "Leh to Srinagar",
+"location": "Srinagar",
+"description": "Travel from Leh to Srinagar, covering approximately 420 km and passing through Kargil and Drass.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 710,
+"source_quote": "डे सेवन पे आप लोग निकल जाए ले से श्रीनगर के लिए... ले से श्रीनगर 420 किमी दूर है"
+}
+},
+{
+"day_number": 8,
+"title": "Srinagar to Jammu",
+"location": "Jammu",
+"description": "Take a Shikara ride on Dal Lake in Srinagar, then drive to Jammu, which is approximately 6 to 7 hours away.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 740,
+"source_quote": "डे एट पे आप लोग थोड़ा आराम से उठिए... श्रीनगर की डल लेक में शिकारा राइड करना... निकल जाइए जम्मू के लिए जो कि है सिर्फ और सिर्फ छ से 7 घंटा ही दूर"
+}
+},
+{
+"day_number": 9,
+"title": "Jammu to Delhi",
+"location": "Delhi",
+"description": "Travel from Jammu to Delhi.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 753,
+"source_quote": "डे नाइन पे आप लोग निकल जाइए जम्मू से दिल्ली के लिए"
+}
+}
+],
+"expenses": [
+{
+"item_description": "Fuel (Petrol for 2800 km total circuit)",
+"category": "fuel",
+"subcategory": "petrol",
+"amount": 22000,
+"price_range": null,
+"currency": "INR",
+"unit": "total_trip",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 918,
+"source_quote": "22 हजार रुपए आपका टोटल फ्यूल का खर्चा आएगा"
+}
+},
+{
+"item_description": "Hotel stay estimate mentioned in budget",
+"category": "accommodation",
+"subcategory": "hotel_room",
+"amount": 3000,
+"price_range": null,
+"currency": "INR",
+"unit": "per_day",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 941,
+"source_quote": "3000 रुपए आपका सिर्फ स्टे का खर्चा आएगा बजट के अंदर"
+}
+},
+{
+"item_description": "Permit for 4 people",
+"category": "permit",
+"subcategory": null,
+"amount": 2000,
+"price_range": null,
+"currency": "INR",
+"unit": "total_trip",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 950,
+"source_quote": "चार बंदों के लिए टोटल परमिट लगेगा अराउंड 2000 रुपए"
+}
+},
+{
+"item_description": "Toll charges",
+"category": "toll",
+"subcategory": null,
+"amount": 2000,
+"price_range": null,
+"currency": "INR",
+"unit": "total_trip",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 954,
+"source_quote": "टोटल टोल का जो खर्चा आएगा वो आपका आएगा लगभग 2000 रुपए"
+}
+},
+{
+"item_description": "Food expenses for 4 people over 9 days",
+"category": "food_beverage",
+"subcategory": null,
+"amount": 18000,
+"price_range": null,
+"currency": "INR",
+"unit": "total_trip",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1014,
+"source_quote": "वहीं अगर हम ये चार बंदों का देखें तो टोटल आपका जो बजट आएगा वो आएगा 18000 रुपए सिर्फ फूड का खर्चा"
+}
+},
+{
+"item_description": "Miscellaneous expenses",
+"category": "miscellaneous",
+"subcategory": null,
+"amount": 20000,
+"price_range": null,
+"currency": "INR",
+"unit": "total_trip",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1041,
+"source_quote": "मिसलेनियस एक्सपेंसेस आपके 20000 रुपए तक इजली पहुंच जाएंगे"
+}
+},
+{
+"item_description": "Shanti Stupa Entry Fee",
+"category": "attraction_fee",
+"subcategory": null,
+"amount": 20,
+"price_range": null,
+"currency": "INR",
+"unit": "per_person",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 441,
+"source_quote": "शांति स्तूप और उसकी एंट्री फीस सिर्फ 20 रुपए है"
+}
+},
+{
+"item_description": "Double Humped Camel Ride at Hunder",
+"category": "activity_fee",
+"subcategory": "camel_ride",
+"amount": 500,
+"price_range": null,
+"currency": "INR",
+"unit": "per_person",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 625,
+"source_quote": "डबल हम कैमल राइड का चार्ज है 500 रुपए"
+}
+},
+{
+"item_description": "Environment fee for permit",
+"category": "permit",
+"subcategory": "environment_fee",
+"amount": 400,
+"price_range": null,
+"currency": "INR",
+"unit": "per_person",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1327,
+"source_quote": "सबसे पहले आपको देना पड़ता है एनवायरमेंट फीस जो है 400 रुपए पर पर्सन"
+}
+},
+{
+"item_description": "Red Cross Donation for permit",
+"category": "permit",
+"subcategory": "donation",
+"amount": 100,
+"price_range": null,
+"currency": "INR",
+"unit": "per_person",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1331,
+"source_quote": "उसके बाद देना पड़ता है रेड क्रॉस डोनेशन जो है 100 रुपए"
+}
+},
+{
+"item_description": "Wildlife protection fee for permit",
+"category": "permit",
+"subcategory": "wildlife_fee",
+"amount": 20,
+"price_range": null,
+"currency": "INR",
+"unit": "per_day_per_person",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1335,
+"source_quote": "जितने दिन का परमिट आपको चाहिए उतना 20 रुपए पर डे आपको देनी पड़ती है वाइल्ड लाइफ प्रोटेक्शन फीस"
+}
+}
+],
+"practical_information": [
+{
+"topic": "best_time_to_visit",
+"details": {
+"best_months": "May and June",
+"highway_opening": "April end or May beginning"
+},
+"notes": "April end or May beginning Leh highway opens; May and June are best.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1403,
+"source_quote": "अप्रैल एंड या मे की स्टार्टिंग में ले हाईवे खोल दिया जाता है मेरे हिसाब से सबसे बेस्ट टाइम है मे एंड जून"
+}
+},
+{
+"topic": "sim_cards",
+"details": {
+"recommendation": "Carry a postpaid SIM for J&K/Ladakh; the source recommends Jio or Airtel."
+},
+"notes": "Prepaid sims stop working upon entering Jammu.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1438,
+"source_quote": "जैसे ही आप जम्मू में एंट्री करते हैं तो जितनी भी प्रीपेड सिम होती है वह सारी की सारी बंद हो जाती है"
+}
+},
+{
+"topic": "medication_and_health",
+"details": {
+"required_medications": "Diamox 250mg"
+},
+"notes": "Diamox 250mg is necessary due to areas with low oxygen.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1117,
+"source_quote": "डायमॉक्स 250 mg तो आप लोगों को कैरी करनी बहुत ज्यादा जरूरी है"
+}
+},
+{
+"topic": "alcohol_rules",
+"details": {
+"allowance": "2 liters",
+"bill_requirement": "Must carry purchase bill"
+},
+"notes": "2 liters of alcohol allowed with purchase bill.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1219,
+"source_quote": "2 लीटर अल्कोहल बिल्कुल अलाउड है बट जो भी अल्कोहल लेके आप जा रहे हैं अपने साथ उसका बिल कैरी करना बिल्कुल भी ना भूले"
+}
+},
+{
+"topic": "permits",
+"details": {
+"mandatory": true,
+"print_copies": "4 to 5 copies recommended"
+},
+"notes": "Permit is mandatory; carry 4 to 5 printed copies for checkposts.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1310,
+"source_quote": "परमिट लेके जाना मैंडेटरी बिल्कुल है... अपने परमिट का प्रिंट आउट निकलवा के लेके जरूर जाए एटलीस्ट चार से पांच कॉपी लेके जाए"
+}
+}
+],
+"claims": [
+{
+"claim_id": "claim_001",
+"statement": "The total distance for Delhi to Leh road trip circuit is approximately 2800 kilometers.",
+"subject": "Trip Distance",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 851,
+"source_quote": "दिल्ली से ले पूरा सर्किट कवर करने के लिए टोटल डिस्टेंस लगेगा 2800 किमी"
+}
+},
+{
+"claim_id": "claim_002",
+"statement": "The source states that Umling La is now the world's highest motorable road at an altitude of 19,300 feet and that Khardung La, previously described as the world's highest motorable road, is now second highest.",
+"subject": "Pass Altitudes and Rankings",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 543,
+"source_quote": "पहले खदरा पास वर्ल्ड का हाईएस्ट मोटरेबल रोड हुआ करता था बट अब सेकंड हाईएस्ट हो गया है... अब वर्ल्ड का हाईएस्ट मोटरेबल रोड उमलिंगला हो गया है जिसका एल्टीट्यूड है 19300 फीट"
+}
+}
+]
+}

@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "south-goa-palolem-agonda-trip",
+  "metadata": {
+    "source_video_id": "south_goa_palolem_agonda_2026",
+    "title": "South Goa Palolem Beach & Agonda Beach Vlog",
+    "publisher": "Wanderers",
+    "published_date": null,
+    "processed_at": "2026-08-15T23:23:31Z"
+  },
+  "destinations": [
+    {
+      "name": "Palolem Beach",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 20,
+        "source_quote": "the view from our room right now is an incredible view of Palolem beach."
+      }
+    },
+    {
+      "name": "Monkey Island",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1214,
+        "source_quote": "This is Monkey Island."
+      }
+    },
+    {
+      "name": "Honeymoon Beach",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1232,
+        "source_quote": "So instead of Butterfly Beach, we stopped here at Honeymoon Beach."
+      }
+    },
+    {
+      "name": "Butterfly Beach",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1407,
+        "source_quote": "So this is Butterfly Beach."
+      }
+    },
+    {
+      "name": "Agonda Beach",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1432,
+        "source_quote": "And we came to Agunda Beach. We are going to stay here for two days."
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": null,
+      "title": "Stayed at Royal Touch Resort at Palolem Beach",
+      "location": "Palolem Beach",
+      "description": "Stayed at Royal Touch Resort at Palolem Beach in a beach view cottage (sea-facing room).",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 20,
+        "source_quote": "the view from our room right now is an incredible view of Palolem beach. So as you can see, we have booked a beach resort here... Royal Touch Resort"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Room Shift to Garden View Cottage",
+      "location": "Palolem Beach",
+      "description": "Shifted from the beach view cottage to the garden view cottage downstairs.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 57,
+        "source_quote": "And the second is the garden view cottage, which we will shift to tomorrow"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Shared boat tour to Monkey Island and Honeymoon Beach, with Butterfly Beach viewed from the boat",
+      "location": "Honeymoon Beach",
+      "description": "Took a shared boat tour costing Rs 900 per person (total Rs 1800 for two people), visited Monkey Island, stopped at Honeymoon Beach, and viewed Butterfly Beach from the boat.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1116,
+        "source_quote": "900. 900. So we have to give a total of 1800... This is Monkey Island... So instead of Butterfly Beach, we stopped here at Honeymoon Beach... So this is Butterfly Beach."
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Travel to Agonda Beach",
+      "location": "Agonda Beach",
+      "description": "Checked out from Palolem and traveled to Agonda Beach to stay for two days.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1432,
+        "source_quote": "And we came to Agunda Beach. We are going to stay here for two days."
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Shared boat tour to Monkey Island and Honeymoon Beach, with Butterfly Beach viewed from the boat",
+      "category": "activity_fee",
+      "amount": 900,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1116,
+        "source_quote": "900. 900. So we have to give a total of 1800."
+      }
+    },
+    {
+      "item_description": "Royal Touch Resort accommodation",
+      "category": "accommodation",
+      "amount": null,
+      "price_range": {
+        "min_amount": 8000,
+        "max_amount": 8000
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1493,
+        "source_quote": "Its costing starts from approximately 8000 per night."
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "accommodation_details",
+      "details": {
+        "resort_name": "Royal Touch Resort",
+        "room_types": "Beach view cottage (sea-facing) and Garden view cottage"
+      },
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 44,
+        "source_quote": "So the resort we have booked has two types of rooms. One is the beach view cottage... And the second is the garden view cottage"
+      }
+    },
+    {
+      "topic": "beach_characteristics",
+      "details": {
+        "location": "Palolem Beach",
+        "atmosphere": "Calm, suitable for swimming and water activities like kayaking and surfing"
+      },
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 222,
+        "source_quote": "But this beach is so different from the North Goa. It is very calm... And this beach is perfect for swimming, water activities. Right now, in front of me, many people are doing kayaking, surfing and all those things."
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_1",
+      "statement": "The resort booked in Palolem is called Royal Touch Resort.",
+      "subject": "Royal Touch Resort",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1453,
+        "source_quote": "First of all, the name of the resort is Royal Touch Resort."
+      }
+    },
+    {
+      "claim_id": "claim_2",
+      "statement": "Royal Touch Resort room pricing starts from approximately 8000 per night.",
+      "subject": "Resort pricing",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1493,
+        "source_quote": "Its costing starts from approximately 8000 per night."
+      }
+    },
+    {
+      "claim_id": "claim_3",
+      "statement": "The boat trip cost 900 per person, totaling 1800 for two people.",
+      "subject": "Boat tour cost",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1113,
+        "source_quote": "900. 900. So we have to give a total of 1800."
+      }
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "goa_travel_guide_ismile_2026",
+  "metadata": {
+    "source_video_id": "goa_guide_ismile",
+    "title": "Goa Travel Guide",
+    "publisher": "Ismile",
+    "published_date": null,
+    "processed_at": "2026-08-15T14:20:53Z"
+  },
+  "destinations": [
+    {
+      "name": "Baga Beach",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 159,
+        "source_quote": "बीच शैक में बैठ के आप बियर वगैरह एंजॉय कर सकते हैं। और कुछ फूड वगैरह एंजॉय करना चाह रहे हैं। कुछ फूड वगैरह खाना चाह रहे हैं तो वहां बैठ के खा सकते हैं।"
+      }
+    },
+    {
+      "name": "Calangute Beach",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 136,
+        "source_quote": "अगर आप रूम लेना चाह रहे हैं तो रूम भी ले सकते हैं। आपको 1000 से ₹1200 में इज़ली कैलंगुड बीच पे रूम मिल जाएगा"
+      }
+    },
+    {
+      "name": "Candolim Beach",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 237,
+        "source_quote": "North गोवा में आप जा सकते हैं कैंडोलिम बीच के लिए, अंजना बीच के लिए, वैगेटर बीच के लिए, अरंबल बीच के लिए।"
+      }
+    },
+    {
+      "name": "Anjuna Beach",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 237,
+        "source_quote": "North गोवा में आप जा सकते हैं कैंडोलिम बीच के लिए, अंजना बीच के लिए, वैगेटर बीच के लिए, अरंबल बीच के लिए।"
+      }
+    },
+    {
+      "name": "Vagador Beach",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 237,
+        "source_quote": "North गोवा में आप जा सकते हैं कैंडोलिम बीच के लिए, अंजना बीच के लिए, वैगेटर बीच के लिए, अरंबल बीच के लिए।"
+      }
+    },
+    {
+      "name": "Arambol Beach",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 240,
+        "source_quote": "अरंबुल बीच भाई नाम तो सुना ही होगा जो कि रशियंस के नाम से काफी ज्यादा फेमस बीच है।"
+      }
+    },
+    {
+      "name": "Aguada Fort",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 257,
+        "source_quote": "5:00 से 6:00 बजे तक सारे बीचेस को घूमने के बाद अपना निकल जाना फिर फोर्ट अगवाड़ा के लिए।"
+      }
+    },
+    {
+      "name": "Colva Beach",
+      "country": "India",
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 422,
+        "source_quote": "जैसे कोलवा बीच हो गया और पैलोल बीच, बटरफ्लाई बीच, अगोडा बीच ये सभी अपना साउथ गोवा में आते हैं।"
+      }
+    },
+    {
+      "name": "Palolem Beach",
+      "country": "India",
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 422,
+        "source_quote": "जैसे कोलवा बीच हो गया और पैलोल बीच, बटरफ्लाई बीच, अगोडा बीच ये सभी अपना साउथ गोवा में आते हैं।"
+      }
+    },
+    {
+      "name": "Butterfly Beach",
+      "country": "India",
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 422,
+        "source_quote": "जैसे कोलवा बीच हो गया और पैलोल बीच, बटरफ्लाई बीच, अगोडा बीच ये सभी अपना साउथ गोवा में आते हैं।"
+      }
+    },
+    {
+      "name": "Agonda Beach",
+      "country": "India",
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 422,
+        "source_quote": "जैसे कोलवा बीच हो गया और पैलोल बीच, बटरफ्लाई बीच, अगोडा बीच ये सभी अपना साउथ गोवा में आते हैं।"
+      }
+    },
+    {
+      "name": "Panjim City",
+      "country": "India",
+      "region": "Central Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 539,
+        "source_quote": "पंजिम सिटी पहुंचने के बाद आपको क्रूज में बिठाया जाता है।"
+      }
+    },
+    {
+      "name": "Grand Island",
+      "country": "India",
+      "region": "Goa Offshore",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 622,
+        "source_quote": "मैंने अपना जो वाटर एक्टिविटीज करी थी वह करी थी ग्रैंड आइलैंड पे जहां हमने स्कूबा की थी"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "North Goa Arrival & Nightlife - Baga & Calangute",
+      "location": "Baga - Calangute",
+      "description": "Arrival in Goa, check-in at hotel near Calangute beach, and evening walk exploring Calangute and Baga beach nightlife and shacks.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 152,
+        "source_quote": "डेवन में पहुंचने के बाद अपना होटल में चेक होगा। थोड़ा बहुत रेस्ट करने के बाद शाम को आप निकल जाना कैलंगुट बीच और बाघा बीच पे नाइट लाइफ एंजॉय करने के लिए।"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "North Goa Exploration - Candolim, Anjuna, Vagador, Arambol & Aguada Fort",
+      "location": "Candolim - Anjuna - Vagator - Arambol - Aguada Fort",
+      "description": "Renting a scooter, exploring North Goa beaches including Candolim, Anjuna, Vagador, Arambol, visiting Fort Aguada for sunset, and partying at Tito's Lane.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 237,
+        "source_quote": "North गोवा में आप जा सकते हैं कैंडोलिम बीच के लिए, अंजना बीच के लिए, वैगेटर बीच के लिए, अरंबल बीच के लिए... फोर्ट अगवाड़ा के लिए।"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "South Goa Tour & Panjim Cruise Party",
+      "location": "Colva - Palolem - Butterfly - Agonda - Panjim",
+      "description": "Scooter tour covering South Goa beaches (Colva, Palolem, Butterfly, Agonda), returning by evening for a Mandvi River dinner cruise party in Panjim.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 414,
+        "source_quote": "निकल जाएंगे पूरा साउथ गोवा के टूर पे। साउथ गोवा में भी आपको काफी फेमस बीच देखने के लिए मिलेंगे... क्रूज पार्टी..."
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Water Sports, Scuba Diving & Shopping",
+      "location": "Grand Island / Calangute - Panjim",
+      "description": "Booking water activities like scuba diving and water sports at Grand Island or Calangute Beach, followed by local shopping for cashew nuts and beachwear.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 614,
+        "source_quote": "और नेक्स्ट डे के लिए आप डे फोर के लिए बुकिंग कर लेते हो वाटर स्पोर्ट्स की... शॉपिंग करने के लिए।"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Hostel stay per day (Uncertain transcript value due to ASR typo: '3300 से ₹400')",
+      "category": "accommodation",
+      "subcategory": "hostel",
+      "amount": null,
+      "price_range": {
+        "min_amount": 300,
+        "max_amount": 400
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 131,
+        "source_quote": "हॉस्टल आपको लगभग 3300 से ₹400 में इजीली मिल जाएगा पर डे के लिए।"
+      }
+    },
+    {
+      "item_description": "Hotel room near Calangute Beach per night",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1000,
+        "max_amount": 1200
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 136,
+        "source_quote": "आपको 1000 से ₹1200 में इज़ली कैलंगुड बीच पे रूम मिल जाएगा"
+      }
+    },
+    {
+      "item_description": "Total room stay for 3 nights near Calangute",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": 3000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "total",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 923,
+        "source_quote": "थ्री नाइट का हमारा रूम का हो गया ₹3000।"
+      }
+    },
+    {
+      "item_description": "Scooter rental base cost per day",
+      "category": "equipment_rental",
+      "subcategory": "scooter_rental",
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 221,
+        "source_quote": "स्कूटी रेंट कर सकते हैं जो कि आपको ₹500 में इली मिल जाएगी।"
+      }
+    },
+    {
+      "item_description": "Scooter petrol fill",
+      "category": "fuel",
+      "subcategory": "scooter_fuel",
+      "amount": null,
+      "price_range": {
+        "min_amount": 200,
+        "max_amount": 300
+      },
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 226,
+        "source_quote": "₹200 से ₹300 का उसमें पेट्रोल फिल कराना है।"
+      }
+    },
+    {
+      "item_description": "Total scooter rental and fuel cost for 2 days (Rental ₹1,000 + Petrol ₹500)",
+      "category": "equipment_rental",
+      "subcategory": "scooter_rental_fuel",
+      "amount": 1500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "total",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 927,
+        "source_quote": "दो दिन के लिए स्कूटी वेरेंट की थी नॉर्थ गोवा और साउथ गोवा के लिए जो कि हुआ था ₹1000 का। उसमें ₹500 का पेट्रोल मान सकते हो। ₹500 का पेट्रोल फिल कराने के बाद ₹1500 हो चुके हैं आपकी स्कूटी के।"
+      }
+    },
+    {
+      "item_description": "Club entry starting price with complementary beers",
+      "category": "nightlife",
+      "subcategory": "clubbing",
+      "amount": 500,
+      "price_range": {
+        "min_amount": 500,
+        "max_amount": 600
+      },
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 343,
+        "source_quote": "क्लब की एंट्री स्टार्टिंग प्राइस हो जाती है ₹500 से। ₹500 में आप एंट्री करा सकते हो जिसमें आपको तीन बियर मिलेगी।"
+      }
+    },
+    {
+      "item_description": "Dinner cruise party starting price",
+      "category": "nightlife",
+      "subcategory": "cruise_party",
+      "amount": 1000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 523,
+        "source_quote": "स्टार्टिंग प्राइस की बात करें ₹1000 से इसका स्टार्टिंग प्राइस हो जाता है जिसमें आपको अनलिमिटेड फूड मिलेगा।"
+      }
+    },
+    {
+      "item_description": "Grand Island water activities and scuba diving package",
+      "category": "activity_fee",
+      "subcategory": "water_sports",
+      "amount": 1500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 645,
+        "source_quote": "यह सभी किया था मैंने मात्र ₹1500 में।"
+      }
+    },
+    {
+      "item_description": "Veg thali starting price (Uncertain transcript value due to ASR repetition/artifacts)",
+      "category": "food_beverage",
+      "subcategory": "veg_thali",
+      "amount": 120,
+      "price_range": {
+        "min_amount": 120,
+        "max_amount": 180
+      },
+      "currency": "INR",
+      "unit": "per_meal",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 826,
+        "source_quote": "इजीली 120 से स्टार्टिंग हो जाती है वेज थाली की जिसमें आपको 120 से 180 की वेज थाली इजीली मिल जाएगी"
+      }
+    },
+    {
+      "item_description": "Daily food expense per day",
+      "category": "food_beverage",
+      "subcategory": "general_food",
+      "amount": null,
+      "price_range": {
+        "min_amount": 400,
+        "max_amount": 500
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 831,
+        "source_quote": "यानी कि मोटा-म मोटी मान सकते हो 400 से ₹500 पर डे आपका खाने का हो जाएगा।"
+      }
+    },
+    {
+      "item_description": "Total food expense for 4 days",
+      "category": "food_beverage",
+      "subcategory": "general_food",
+      "amount": 2000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "total",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 935,
+        "source_quote": "चार दिनों का अगर आपका ₹500 पर डे का खाने का माने तो चार दिनों का खाने का हो जाता है आपका ₹2000।"
+      }
+    },
+    {
+      "item_description": "Estimated total budget breakdown (₹8,000 core expenses + optional ₹2,000 extra food/drinks)",
+      "category": "miscellaneous",
+      "subcategory": "total_budget",
+      "amount": 10000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "total_for_two",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1001,
+        "source_quote": "यह टोटल हो चुके हैं ₹8,000 और ₹2000 में अगर आप कुछ खानेपीने का एक्स्ट्रा कुछ खाना पीना चाह रहे हैं, बियर वगैरह लेते हैं तो ₹2000 हमारे और एक्स्ट्रा मान के चलो। यानी कि टोटल बजट मान सकते हो ₹10,000 ₹1,000 आपका दो बंदों में डिवाइड हो जाता है"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "railway_stations",
+      "details": {
+        "nearest_railway_stations": "Thivim and Madgaon"
+      },
+      "notes": "Nearest railway stations are Thivim (for North Goa) and Madgaon.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 23,
+        "source_quote": "आपको नियरेस्ट रेलवे स्टेशन जो पड़ेगा वो पड़ेगा थीम का और मटगांव का।"
+      }
+    },
+    {
+      "topic": "airports",
+      "details": {
+        "airports": "Mopa and Dabolim"
+      },
+      "notes": "Two nearest airports are Mopa and Dabolim.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 28,
+        "source_quote": "अगर आप फ्लाइट से आना चाह रहे हैं तो गोवा में दो नियरेस्ट एयरपोर्ट पड़ेंगे। पहला पड़ेगा मोपा और दूसरा पड़ेगा जो कि है डबोल एयरपोर्ट।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "Three night four days itinerary for Goa can be planned for around 5000 to 6000 rupees per person.",
+      "subject": "Goa trip budget per person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1019,
+        "source_quote": "तो भाई इस तरह से मात्र 5 से ₹6000 में थ्री नाइट फोर डेज की गोवा की आइडरी प्लान कर सकते हैं।"
+      }
+    }
+  ]
+}

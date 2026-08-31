@@ -1,0 +1,346 @@
+{
+"schema_version": "1.0.0",
+"document_id": "rishikesh-travel-guide-travel-for-all",
+"metadata": {
+"source_video_id": "rishikesh_travel_for_all_itinerary",
+"title": "ऋषिकेश ट्रैवल गाइड (Rishikesh Travel Guide)",
+"publisher": "Travel For All",
+"published_date": null,
+"processed_at": "2026-08-16T00:00:00Z"
+},
+"destinations": [
+{
+"name": "Rishikesh",
+"country": "India",
+"region": "Uttarakhand",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 66,
+"source_quote": "Rishikesh, which is also known as the Yoga capital of the world Located near Dehradun city in Uttarakhand"
+}
+},
+{
+"name": "Dehradun",
+"country": "India",
+"region": "Uttarakhand",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 66,
+"source_quote": "Located near Dehradun city in Uttarakhand"
+}
+},
+{
+"name": "Jaipur",
+"country": "India",
+"region": "Rajasthan",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 106,
+"source_quote": "And took direct train from Jaipur to reach Rishikesh"
+}
+},
+{
+"name": "Haridwar",
+"country": "India",
+"region": "Uttarakhand",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 142,
+"source_quote": "Last time in 2016 I came till Haridwar, Now this new station eased the journey"
+}
+},
+{
+"name": "Hotel Holy Vivasa",
+"country": "India",
+"region": "Uttarakhand",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 339,
+"source_quote": "Which is approx. 2KM from Hotel Holy Vivasa"
+}
+},
+{
+"name": "Triveni Ghat",
+"country": "India",
+"region": "Uttarakhand",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 219,
+"source_quote": "Which is located very close to Triveni Ghat"
+}
+},
+{
+"name": "Ram Jhula",
+"country": "India",
+"region": "Uttarakhand",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 438,
+"source_quote": "Ram Jhula Parmarth Niketan Beatles Ashram Now plan is to go and have some breakfast"
+}
+},
+{
+"name": "Parmarth Niketan",
+"country": "India",
+"region": "Uttarakhand",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 438,
+"source_quote": "Ram Jhula Parmarth Niketan Beatles Ashram Now plan is to go and have some breakfast"
+}
+},
+{
+"name": "Beatles Ashram",
+"country": "India",
+"region": "Uttarakhand",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 438,
+"source_quote": "Ram Jhula Parmarth Niketan Beatles Ashram Now plan is to go and have some breakfast"
+}
+},
+{
+"name": "Chaurasi Kutiya",
+"country": "India",
+"region": "Uttarakhand",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 501,
+"source_quote": "And after crossing Janki bridge I went on to explore our first place of the Day which is Chaurasi Kutiya"
+}
+},
+{
+"name": "Laxman Jhula",
+"country": "India",
+"region": "Uttarakhand",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 692,
+"source_quote": "After visiting Beatles Ashram we decided to visit Laxman Jhula"
+}
+},
+{
+"name": "Freedom Cafe",
+"country": "India",
+"region": "Uttarakhand",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 722,
+"source_quote": "We came inside freedom cafe This place is just few KM away from Chaurasi Kutiya"
+}
+},
+{
+"name": "Neelkanth Mahadev Temple",
+"country": "India",
+"region": "Uttarakhand",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 882,
+"source_quote": "And in the evening will go to Neelkanth Mahadev Temple Which is 1 Hour drive away from here"
+}
+}
+],
+"itinerary": [
+{
+"day_number": 1,
+"title": "Day 1 Reaching Rishikesh & Ganga Aarti",
+"location": "Rishikesh, Hotel Holy Vivasa, Triveni Ghat",
+"description": "Started journey from Jaipur by direct train, reached Rishikesh railway station, checked into Hotel Holy Vivasa near Triveni Ghat, rested, attended Ganga Aarti at Triveni Ghat, and had dinner at a South Indian restaurant.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 106,
+"source_quote": "I planned this trip with my family in February Month And took direct train from Jaipur to reach Rishikesh... From station we directly headed towards our Hotel Which is located very close to Triveni Ghat... After Ganga Aarti we went to one South Indian Restaurant for dinner After dinner we ended our first day in Rishikesh"
+}
+},
+{
+"day_number": 2,
+"title": "Chapter 3: Day 2 Beatles Ashram",
+"location": "Beatles Ashram (Chaurasi Kutiya), Laxman Jhula, Freedom Cafe",
+"description": "Explored Beatles Ashram (Chaurasi Kutiya), visited Laxman Jhula, and had lunch at Freedom Cafe with a view of Ganga.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 402,
+"source_quote": "Today is our 2nd day in Rishikesh... And after crossing Janki bridge I went on to explore our first place of the Day which is Chaurasi Kutiya... After visiting Beatles Ashram we decided to visit Laxman Jhula... And ended our second day in Rishikesh"
+}
+},
+{
+"day_number": 3,
+"title": "Chapter 4: Day 3 Parmarth Niketan & Neelkanth Temple",
+"location": "Parmarth Niketan, Chotiwala restaurant, Neelkanth Mahadev Temple",
+"description": "Morning walk near Ram Jhula ghat, visited Parmarth Niketan Ashram, had lunch at Chotiwala restaurant, and took a shared taxi to visit Neelkanth Mahadev Temple in the evening.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 826,
+"source_quote": "Next day, I woke up early in the morning So I went for a walk near Ram Jhula ghat... I came to Parmarth Niketan... Just 1KM away there is a famous veg restaurant available Named chotiwala We went there and had our lunch... We just had a Darshana inside Neelkanth Mahadev Temple"
+}
+}
+],
+"expenses": [
+{
+"item_description": "Two-wheeler rental",
+"category": "equipment_rental",
+"amount": 400,
+"currency": "INR",
+"unit": "per_day",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 480,
+"source_quote": "I have also rented an active, which costed us 400INR for a Day"
+}
+},
+{
+"item_description": "Chaurasi Kutiya (Beatles Ashram) entry ticket for adults",
+"category": "attraction_fee",
+"amount": 200,
+"currency": "INR",
+"unit": "per_person",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 513,
+"source_quote": "Which will cost 200 INR per person"
+}
+},
+{
+"item_description": "Chaurasi Kutiya (Beatles Ashram) entry ticket for students",
+"category": "attraction_fee",
+"amount": 50,
+"currency": "INR",
+"unit": "per_person",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 513,
+"source_quote": "And if you are a student you can pay 50INR"
+}
+}
+],
+"practical_information": [
+{
+"topic": "transportation",
+"details": {
+"most_convenient_mode": "Two-wheeler",
+"rental_cost_inr": 400,
+"rental_unit": "per_day"
+},
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1308,
+"source_quote": "In Rishikesh the most convenient mode of transportation Is Two-wheeler Which is easily available everywhere in Rishikesh for rent It will cost you around 400 INR for a day"
+}
+},
+{
+"topic": "bridge_rules",
+"details": {
+"janki_bridge_allowance": "Only 2-wheeler is allowed on Janki Bridge"
+},
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 473,
+"source_quote": "Only 2-wheeler is allowed on Janki Bridge And if you don't have a 2-wheeler, You have to take an auto And go all the way upto 6km to cross the motorable bridge"
+}
+},
+{
+"topic": "budget",
+"details": {
+"overall_3_day_trip_cost_range_inr": "15000-20000"
+},
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1318,
+"source_quote": "The overall budget for the complete 3 day Trip is around 15-20K INR"
+}
+},
+{
+"topic": "ganga_aarti_timing",
+"details": {
+"triveni_ghat_aarti_time": "6 PM"
+},
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 251,
+"source_quote": "The Ganga Aarti time is around 6 PM Which I got to know from locals"
+}
+}
+],
+"claims": [
+{
+"claim_id": "claim_1",
+"statement": "Rishikesh is known as the Yoga capital of the world and is located near Dehradun city in Uttarakhand.",
+"subject": "Significance and location of Rishikesh",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 66,
+"source_quote": "Rishikesh, which is also known as the Yoga capital of the world Located near Dehradun city in Uttarakhand"
+}
+},
+{
+"claim_id": "claim_2",
+"statement": "Rishikesh is famous for being a Spiritual Hub where every year many visitors come to learn Yoga and meditation.",
+"subject": "Spiritual Hub",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 76,
+"source_quote": "Rishikesh is famous for being a Spiritual Hub Where every year many visitors Come to learn Yoga and meditation"
+}
+},
+{
+"claim_id": "claim_3",
+"statement": "Rishikesh offers adventurous activities like Rafting, Zip-lining and Bun-jee-jumping.",
+"subject": "Adventure activities",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 89,
+"source_quote": "On the other side, Rishikesh also offers Many adventurous activities like Rafting, Zip-lining and Bun-jee-jumping"
+}
+},
+{
+"claim_id": "claim_4",
+"statement": "Triveni Ghat is named due to the confluence of three rivers: Ganga, Yamuna, and Saraswati.",
+"subject": "Triveni Ghat name",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 253,
+"source_quote": "गंगा, यमुना और सरस्वती तीन नदियों के संगम के कारण इसका नाम त्रिवेणी घाट रखा गया है।"
+}
+},
+{
+"claim_id": "claim_5",
+"statement": "Ram Jhula was constructed in 1980 and is a suspension bridge.",
+"subject": "Ram Jhula details",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 308,
+"source_quote": "राम झूले का निर्माण 1980 में करवाया गया था।"
+}
+},
+{
+"claim_id": "claim_6",
+"statement": "The Beatles came to Beatles Ashram (Chaurasi Kutiya) in 1968 to learn yoga and meditation.",
+"subject": "Beatles Ashram history",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 594,
+"source_quote": "During 1968 The famous English rock band \"The Beatles\" They have also came here to learn yoga and meditation"
+}
+},
+{
+"claim_id": "claim_7A",
+"statement": "According to Hindu mythology, Lord Shiva consumed the Halahal poison that came out during the churning of the ocean and practiced meditation at Neelkanth Mahadev Temple to calm down the effect of poison.",
+"subject": "Neelkanth Mahadev Temple mythology - Poison and Meditation",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1174,
+"source_quote": "This temple is famous because According to Hindu Mythology, when there was churning of ocean happened millions of years back And from that the poison came out of churning Lord Shiva consumed that Halahal Poison And after consuming that poison, Lord Shiva came to this Place And practise meditation to calm down the effect of poison."
+}
+},
+{
+"claim_id": "claim_7B",
+"statement": "After years of meditation, Lord Shiva's throat turned blue, which is why he is known as Neelkanth and the place is named after it.",
+"subject": "Neelkanth Mahadev Temple mythology - Blue Throat",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1193,
+"source_quote": "After many years of practising meditation, the throat of Lord shiva turned blue And that's why Lord Shiva also known as Neelkanth means \"Blue Throat\" And this place also got his name due to that"
+}
+}
+]
+}

@@ -1,0 +1,518 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "exp_rishikesh_travel_guide_001",
+  "metadata": {
+    "source_video_id": "rishikesh_vlog_001",
+    "title": null,
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-16T18:52:50Z"
+  },
+  "destinations": [
+    {
+      "name": "Rishikesh",
+      "country": "India",
+      "region": "Dehradun District, Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 98,
+        "source_quote": "ऋषिकेश उत्तराखंड के देहरादून डिस्ट्रिक्ट में आता है"
+      }
+    },
+    {
+      "name": "Haridwar",
+      "country": "India",
+      "region": "Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 123,
+        "source_quote": "हरिद्वार होते हुए आप लोग ऋषिकेश आ सकते हो"
+      }
+    },
+    {
+      "name": "Ram Jhula",
+      "country": "India",
+      "region": "Rishikesh, Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 173,
+        "source_quote": "फर्स्ट प्लेस जो आपको ऋषिकेश में एक्सप्लोर करना है एंड दैट इज राम झूला"
+      }
+    },
+    {
+      "name": "Laxman Jhula",
+      "country": "India",
+      "region": "Rishikesh, Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 232,
+        "source_quote": "लेफ्ट जाएंगे तो लेफ्ट आ जाएगा आपका लक्ष्मण झूला"
+      }
+    },
+    {
+      "name": "Swarg Ashram",
+      "country": "India",
+      "region": "Rishikesh, Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 236,
+        "source_quote": "राइट जाते हैं तो राइट में है स्वर्ग आश्रम"
+      }
+    },
+    {
+      "name": "Parmarth Niketan",
+      "country": "India",
+      "region": "Swarg Ashram, Rishikesh, Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 282,
+        "source_quote": "काफी सारे बड़े और फेमस आश्रम है जैसे कि परमार्थ निकेतन हो गया"
+      }
+    },
+    {
+      "name": "Gita Bhawan",
+      "country": "India",
+      "region": "Swarg Ashram, Rishikesh, Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 282,
+        "source_quote": "काफी सारे बड़े और फेमस आश्रम है जैसे कि परमार्थ निकेतन हो गया गीता भवन"
+      }
+    },
+    {
+      "name": "Beatles Ashram (84 Kuthiya)",
+      "country": "India",
+      "region": "Rishikesh, Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 328,
+        "source_quote": "अभी हम आ गए हैं बीटल्स आश्रम में... इसका दूसरा नाम है 84 कुटिया"
+      }
+    },
+    {
+      "name": "Goa Beach",
+      "country": "India",
+      "region": "Rishikesh, Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 224,
+        "source_quote": "गोवा बीच दिखेगा जनरली यहां पर एक छोटा सा एरिया है जहां पे लोग बाग नहाते नहाते हैं"
+      }
+    },
+    {
+      "name": "Neer Garh Waterfall (Neer Waterfall)",
+      "country": "India",
+      "region": "Rishikesh, Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 701,
+        "source_quote": "अभी हम आ गए हैं नी का वाटरफॉल पे"
+      }
+    },
+    {
+      "name": "Neelkanth Mahadev Temple",
+      "country": "India",
+      "region": "Rishikesh, Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 990,
+        "source_quote": "आज हम जा रहे हैं नीलकंड महादेव मंदिर"
+      }
+    },
+    {
+      "name": "Triveni Ghat",
+      "country": "India",
+      "region": "Rishikesh, Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1126,
+        "source_quote": "वह है त्रिवेणी घाट ऐसी यहां की मान्यता है कि त्रिवेणी घाट में तीन नदियों का संगम होता है"
+      }
+    },
+    {
+      "name": "Tapovan",
+      "country": "India",
+      "region": "Rishikesh, Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 638,
+        "source_quote": "आप लोग लक्ष्मण झूला और तपोवन के आसपास ले सकते हो"
+      }
+    },
+    {
+      "name": "Shivpuri",
+      "country": "India",
+      "region": "Rishikesh, Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1306,
+        "source_quote": "शिवपुरी में कैंपिंग होती है"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Arrival in Rishikesh & Exploring Swarg Ashram Area",
+      "location": "Delhi to Rishikesh, Ram Jhula, Swarg Ashram, Beatles Ashram, Goa Beach, Parmarth Niketan",
+      "description": "Drive from Delhi to Rishikesh via Meerut, Muzaffarnagar, Roorkee, and Haridwar (4-5 hours). Cross Ram Jhula suspension bridge, visit Swarg Ashram area, explore Beatles Ashram (84 Kuthiya), watch sunset at Goa Beach, and attend Ganga Aarti at Parmarth Niketan. Lunch at Chotiwala.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 508,
+        "source_quote": "जब भी आप ऋषि केश आएंगे आप डे वन की आइट नेरी कुछ इस तरीके से प्लान कर सकते हैं सबसे पहले आप जाइए रामझूला..."
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Stay at Pebbles Resort",
+      "location": "Pebbles Resort",
+      "description": "Stay at Pebbles Resort along Heul River.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 557,
+        "source_quote": "ये जो रिवर आप जो देख रहे हो ना इसका नाम है हूल रिवर तो हमारा जो कैंप है ना उसके बैक साइड में ये रिवर पड़ती है"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Neer Garh Waterfall Trek",
+      "location": "Neer Garh Waterfall",
+      "description": "Trek 500m to Neer Garh Waterfall.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 705,
+        "source_quote": "अभी हम आ गए हैं नी का वाटरफॉल पे और आप देख सकते हो कि यह ट्रैक है और यह जो ट्रैक है ना यह करीबन आधा किलोमीटर का है"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "River Rafting",
+      "location": "Rishikesh",
+      "description": "Experience river rafting (12km - 40km options).",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 788,
+        "source_quote": "नीरगढ़ वाटरफॉल के बाद आप लोग जा सकते हो ऋषिकेश की फेमस रिवर राफ्टिंग के लिए"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Laxman Jhula Cafes and Sunset",
+      "location": "Laxman Jhula, Ganga View Cafe",
+      "description": "Visit Laxman Jhula market, cafes, and enjoy sunset at Ganga View Cafe.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 870,
+        "source_quote": "अभी हम लोग आ गए हैं गंगा व्यू कैफे में... स्पेशली लोग यहां पे सनसेट के टाइम पे आते हैं"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Heul River Morning View",
+      "location": "Heul River",
+      "description": "Morning view near Heul River.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 974,
+        "source_quote": "आज है हमारा थर्ड डे ऋषिकेश में आप लोग सोच रहे होंगे कि हम हैं कहां पे तो ये जो रिवर आप जो देख रहे हो ना इसका नाम है हूल रिवर"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Neelkanth Mahadev Temple Visit",
+      "location": "Neelkanth Mahadev Temple",
+      "description": "Drive ~20-22 km from Laxman Jhula up the hill to Neelkanth Mahadev Temple for darshan.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 984,
+        "source_quote": "आज हम जा रहे हैं नीलकंड महादेव मंदिर जो कि लक्ष्मण झूला से अराउंड 20 से 22 किलोमीटर दूर पड़ता है"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Triveni Ghat Ganga Aarti",
+      "location": "Triveni Ghat",
+      "description": "Attend divine evening Ganga Aarti at Triveni Ghat.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1126,
+        "source_quote": "तो दोस्तों ऋषिकेश में एक ऐसा घाट है आप अगर ऋषिकेश आ रहे हो तो आपको वो बिल्कुल ही मिस नहीं करना है वह है त्रिवेणी घाट... यह जो घट है यह प्रसिद्ध है अपने दिव्य आरती के लिए"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Resort stay per person (e.g. Pebbles Resort / Neelkanth road resorts)",
+      "category": "accommodation",
+      "subcategory": "resort",
+      "amount": 3500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 615,
+        "source_quote": "इसका जो रेट आपको पड़ेगा वो है 3500 पर पर्सन"
+      }
+    },
+    {
+      "item_description": "Typical resort price range on Neelkanth Road",
+      "category": "accommodation",
+      "subcategory": "resort",
+      "amount": null,
+      "price_range": {
+        "min_amount": 2500,
+        "max_amount": 4000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 621,
+        "source_quote": "आपको जनरली यही प्राइस पड़ेगा 2500 3000 3500 4000"
+      }
+    },
+    {
+      "item_description": "Budget hotels starting price around Laxman Jhula and Tapovan",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": 1000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 638,
+        "source_quote": "यहाँ पर आपको 1000 रुपये से होटल शुरू हो जाते हैं"
+      }
+    },
+    {
+      "item_description": "Hostel bed price range for solo travelers/groups near Laxman Jhula",
+      "category": "accommodation",
+      "subcategory": "hostel",
+      "amount": null,
+      "price_range": {
+        "min_amount": 500,
+        "max_amount": 800
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 647,
+        "source_quote": "लक्ष्मण झूला के पास आपको 500 से 800 रुपये के बीच में आपको हॉस्टल भी मिल जाएंगे"
+      }
+    },
+    {
+      "item_description": "Total trip budget per person (full package / luxury option with resorts & taxi)",
+      "category": "miscellaneous",
+      "subcategory": "total_trip_budget",
+      "amount": null,
+      "price_range": {
+        "min_amount": 12000,
+        "max_amount": 15000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1299,
+        "source_quote": "आपका मिनिमम आप मान के चलिए कि 12 से 15 हजार रुपये पर पर्सन तक का बजट आपका आएगा"
+      }
+    },
+    {
+      "item_description": "Rishikesh complete travel package starting price from travel companies (e.g., Fluto Holidays)",
+      "category": "miscellaneous",
+      "subcategory": "travel_package",
+      "amount": null,
+      "price_range": {
+        "min_amount": 5000,
+        "max_amount": 6000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1315,
+        "source_quote": "ऋषिकेश का पैकेज जो है वो 5000 6000 रुपये से शुरू हो जाता है"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "distance_and_route",
+      "details": {
+        "origin": "Delhi / Delhi NCR",
+        "destination": "Rishikesh",
+        "distance_km": 250,
+        "travel_time_hours": "4-5",
+        "route_via": "Meerut, Muzaffarnagar, Roorkee, Haridwar"
+      },
+      "notes": "Road conditions from Delhi NCR are very good.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 98,
+        "source_quote": "दिल्ली से अराउंड 250 किमी डिस्टेंस पे सिचुएटेड है... चार से पांच घंटे लगे हैं क्योंकि रोड्स जो है ना वो बहुत बढ़िया बन गया है"
+      }
+    },
+    {
+      "topic": "transport_options",
+      "details": {
+        "bus": "Direct Volvo buses available from nearby areas",
+        "rail_nearest_hub": "Haridwar Railway Station (approx 25 km from Rishikesh)",
+        "rail_local": "Rishikesh Railway Station",
+        "local_transit": "Taxis and auto-rickshaws available from Haridwar to Rishikesh"
+      },
+      "notes": "Haridwar has better direct train connectivity compared to Rishikesh station.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 129,
+        "source_quote": "डायरेक्ट वॉलो बस भी आपको मिल जाएगी... हरिद्वार से जो ऋषिकेश है वो हार्डली अराउंड 25 किमी है तो वहां से आपको टैक्सी मिल जाएगी ऑटोज"
+      }
+    },
+    {
+      "topic": "local_bike_rental",
+      "details": {
+        "convenience": "High, due to traffic congestion with personal cars",
+        "available_vehicles": "Activa, Sports Activa, Himalayan, Duke (60+ vehicles)",
+        "services": "Hotel drop-off and pick-up available"
+      },
+      "notes": "Contact provided for rental agency near Laxman Jhula (Shivay Bhai's shop).",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 919,
+        "source_quote": "बाइक रेंट की सर्विस मिल जाएगी और हमारे पास में 60 प्लस बाइक्स है... स्कूटी और बाइक से एक्सप्लोर करना काफी कन्वेनिएंट रहता है"
+      }
+    },
+    {
+      "topic": "rafting_details",
+      "details": {
+        "distance_options_km": "12 km, 16 km, 24 km, 40 km",
+        "best_times": "Morning or Evening",
+        "food_precaution": "Eat light food before rafting to avoid vomiting from rapids"
+      },
+      "notes": "Avoid rafting in the afternoon due to hot sun. Booking offices are concentrated around Laxman Jhula and Tapovan.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 788,
+        "source_quote": "रिवर राफ्टिंग 12 किमी 16 किमी 24 किमी और 40 किमी की होती है... राफ्टिंग के लिए जाएंगे तो आपको लाइट फूड लेना है... राफ्टिंग मॉर्निंग में कर लेना या फिर आप इवनिंग में कर लेना"
+      }
+    },
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "recommended": "Year-round except monsoon",
+        "avoid_season": "Monsoon"
+      },
+      "notes": "During monsoon, river rafting is suspended and there is a high risk of landslides.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1259,
+        "source_quote": "आप ऋषिकेश पूरे साल जा सकते हो एक्सेप्ट मानसून क्योंकि मानसून में रिवर राफ्टिंग बंद हो जाती है और इस टाइम पर लैंड स्लाइड होने का भी खतरा होता है"
+      }
+    },
+    {
+      "topic": "adventure_activities",
+      "details": {
+        "activities": "Bungee Jumping, Giant Swing, Flying Fox",
+        "operators_mentioned": "Jumping Heights, Xtreme Bungee / Sparsh Bungee",
+        "office_location": "Near Laxman Jhula"
+      },
+      "notes": "Offices for booking adventure sports are located near Laxman Jhula.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1273,
+        "source_quote": "बंजी जंपिंग जायंट स्विंग फ्लाइंग फॉक्स... जंपिंग हाइट्स और स्पर्स बंजी और इनका ऑफिस आपको लक्ष्मण झूला के पास मिल जाएगा"
+      }
+    },
+    {
+      "topic": "attraction_status",
+      "details": {
+        "location": "Laxman Jhula Bridge",
+        "status": "Closed / Under Construction"
+      },
+      "notes": "Laxman Jhula was inaccessible at the time of the video due to ongoing construction work.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 849,
+        "source_quote": "अभी आप लक्ष्मण झूला पे नहीं जा सकते क्योंकि लक्ष्मण झूला पे अभी कंस्ट्रक्शन वर्क चल रहा है"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "Rishikesh is known as the Yoga Capital of the World.",
+      "subject": "Rishikesh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 89,
+        "source_quote": "ऋषिकेश को योगा कैपिटल ऑफ द वर्ल्ड के नाम से भी जाना जाता है"
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "Swarg Ashram is the epicenter of yoga and meditation in Rishikesh, featuring ashrams like Parmarth Niketan, Gita Bhawan, and Beatles Ashram.",
+      "subject": "Swarg Ashram",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 240,
+        "source_quote": "स्वर्ग आश्रम इज अ एपी सेंटर ऑफ योगा एंड मेडिटेशन... काफी सारे बड़े और फेमस आश्रम है जैसे कि परमार्थ निकेतन हो गया गीता भवन बीटल्स आश्रम"
+      }
+    },
+    {
+      "claim_id": "claim_003",
+      "statement": "The Beatles, an English band, came to the ashram to study meditation and wrote some songs there.",
+      "subject": "Beatles Ashram",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 335,
+        "source_quote": "यहाँ पर एक बीटल्स बैंड था जो कि इंग्लिश बैंड था और वो यहां पे आए थे मेडिटेशन की स्टडी करने के लिए और उस टाइम पर उन्होंने कुछ गाने लिखे थे"
+      }
+    },
+    {
+      "claim_id": "claim_004",
+      "statement": "Neer Garh waterfall requires a trek of approximately 500 meters.",
+      "subject": "Neer Garh Waterfall",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 705,
+        "source_quote": "यह जो ट्रैक है ना यह करीबन आधा किलोमीटर का है"
+      }
+    },
+    {
+      "claim_id": "claim_005",
+      "statement": "Neelkanth Mahadev Temple is located around 20-22 km from Laxman Jhula on top of a hill, commemorating where Lord Shiva consumed poison during Samudra Manthan.",
+      "subject": "Neelkanth Mahadev Temple",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 990,
+        "source_quote": "नीलकंड महादेव मंदिर जो कि लक्ष्मण झूला से अराउंड 20 से 22 किलोमीटर दूर पड़ता है... समुद्र मंथन हुआ था उस टाइम पर जो उसमें से विष निकला था... उन्होंने वो यहीं पर ही पिया था"
+      }
+    },
+    {
+      "claim_id": "claim_006",
+      "statement": "Triveni Ghat is considered a holy confluence of three rivers: Ganga, Yamuna, and Saraswati, famous for divine evening Ganga Aarti.",
+      "subject": "Triveni Ghat",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1126,
+        "source_quote": "त्रिवेणी घाट में तीन नदियों का संगम होता है गंगा यमुना और सरस्वती यह जो घट है यह प्रसिद्ध है अपने दिव्य आरती के लिए"
+      }
+    }
+  ]
+}

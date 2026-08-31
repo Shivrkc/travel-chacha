@@ -1,0 +1,237 @@
+{
+  "schema_version": "1.1.24",
+  "document_id": "meghalaya_travel_guide_018",
+  "source_type": "video_transcript",
+  "language": "hi",
+  "country": "India",
+  "state": "Meghalaya",
+  "extraction_method": "transcript_extraction",
+  "metadata": {
+    "source_video_id": null,
+    "title": "North East Trip Series - Entering Meghalaya, Shnongpdeng Camping & Dawki Boating",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-26T15:52:10Z"
+  },
+  "arrival": {
+    "arrival_options": [
+      {
+        "name": "Shnongpdeng",
+        "type": "village",
+        "evidence": {
+          "source": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp": {
+              "start": "00:01:36",
+              "end": "00:01:45"
+            },
+            "source_quote": "यह है श्नोंगपडेंग (Shnongpdeng) तो अभी हम लोग को थोड़ा आगे जाना है यहां से ट्रैक करते हुए या फिर हमारे पास सेकंड ऑप्शन है बोटिंग"
+          },
+          "verification": {
+            "status": "source_supported",
+            "method": null,
+            "source": null
+          }
+        }
+      }
+    ]
+  },
+  "destinations": [
+    {
+      "destination_id": "dest_shnongpdeng",
+      "name": "Shnongpdeng",
+      "canonical_name": "Shnongpdeng",
+      "source_name": "श्नोंगपडेंग",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "village",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [],
+      "aliases": ["श्नोंगपडेंग", "Shnongpdeng"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:01:36",
+            "end": "00:01:45"
+          },
+          "source_quote": "यह है श्नोंगपडेंग तो अभी हम लोग को थोड़ा आगे जाना है"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_dawki",
+      "name": "Dawki",
+      "canonical_name": "Dawki",
+      "source_name": "डॉकी",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "town",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [],
+      "aliases": ["डॉकी", "Dawki"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:06:40",
+            "end": "00:06:48"
+          },
+          "source_quote": "अभी हम लोग निकल चुके हैं श्नोंगपडेंग से और अभी हम लोग जाएंगे डॉकी की तरफ"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_meghalaya",
+      "name": "Meghalaya",
+      "canonical_name": "Meghalaya",
+      "source_name": "मेघालय",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "region",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [],
+      "aliases": ["मेघालय"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:00:58",
+            "end": "00:01:05"
+          },
+          "source_quote": "हम मेघालय बॉर्डर पॉइंट एंटर कर गए"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "starting_location_id": null,
+      "primary_destination_id": "dest_shnongpdeng",
+      "overnight_location_id": null,
+      "title": "Crossing Assam-Meghalaya Border and Traveling to Shnongpdeng",
+      "description": "The travelers crossed into Meghalaya, completed entry registration, reached Shnongpdeng, and later stayed at a camp homestay slightly beyond Shnongpdeng.",
+      "stop_order": [
+        {
+          "sequence": 1,
+          "destination_id": "dest_shnongpdeng"
+        }
+      ],
+      "activities": [
+        "Crossed into Meghalaya and completed entry registration",
+        "Traveled to Shnongpdeng",
+        "Stayed overnight at a camp homestay slightly beyond Shnongpdeng"
+      ],
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:00:58",
+            "end": "00:03:50"
+          },
+          "source_quote": "आसाम वाटर से निकाले बॉर्डर प्रिंटर कर जाएंगे... यह है श्नोंगपडेंग... रात को श्नोंगपडेंग के थोड़ा आगे एक कैंप होमस्टे पर रुके हुए हैं"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "day_number": 2,
+      "starting_location_id": "dest_shnongpdeng",
+      "primary_destination_id": "dest_dawki",
+      "overnight_location_id": null,
+      "title": "Travel from Shnongpdeng to Dawki and Boating",
+      "description": "The travelers left Shnongpdeng, stopped at a local market for breakfast, reached Dawki, and went boating.",
+      "stop_order": [
+        {
+          "sequence": 1,
+          "destination_id": "dest_shnongpdeng"
+        },
+        {
+          "sequence": 2,
+          "destination_id": "dest_dawki"
+        }
+      ],
+      "activities": [
+        "Had breakfast at a local market junction after leaving Shnongpdeng",
+        "Traveled to Dawki",
+        "Went boating in Dawki"
+      ],
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:06:40",
+            "end": "00:08:56"
+          },
+          "source_quote": "अभी हम लोग निकल चुके हैं श्नोंगपडेंग से और अभी हम लोग जाएंगे डॉकी की तरफ... फाइनली हम लोग डॉकी पहुंच चुके हैं... वोटिंग करवाएंगे"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "category": "boating",
+      "amount": 800,
+      "currency": "INR",
+      "description": "Boating fee at Dawki for 3 persons, ₹800 total",
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:07:45",
+            "end": "00:07:58"
+          },
+          "source_quote": "इसका कॉस्ट पड़ा है ₹800 थ्री पर्सन का ₹800"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    }
+  ],
+  "practical_information": [],
+  "claims": []
+}

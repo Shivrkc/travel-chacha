@@ -1,0 +1,712 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "video_goa_itinerary_01",
+  "metadata": {
+    "source_video_id": "video_goa_itinerary_01",
+    "title": "Four Nights Five Days Goa Itinerary",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-15T13:36:32Z",
+    "total_duration_days": 5
+  },
+  "destinations": [
+    {
+      "name": "गोवा",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "mention_type": "explicit_mention",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 27,
+        "exact_claim": "गोवा वैसे हमारे देश की एरिया वाइज सबसे छोटी स्टेट है और गोवा की कैपिटल है पंजिम।",
+        "confidence": 0.95,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    },
+    {
+      "name": "पंजिम",
+      "country": "India",
+      "region": "गोवा",
+      "coordinates": null,
+      "mention_type": "explicit_mention",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 27,
+        "exact_claim": "गोवा वैसे हमारे देश की एरिया वाइज सबसे छोटी स्टेट है और गोवा की कैपिटल है पंजिम।",
+        "confidence": 0.95,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    },
+    {
+      "name": "नॉर्थ गोवा",
+      "country": "India",
+      "region": "गोवा",
+      "coordinates": null,
+      "mention_type": "explicit_mention",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 35,
+        "exact_claim": "एक है नॉर्थ गोवा, एक है साउथ गोवा जहां यूजली सब लोग घूमने जाते हैं।",
+        "confidence": 0.95,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    },
+    {
+      "name": "साउथ गोवा",
+      "country": "India",
+      "region": "गोवा",
+      "coordinates": null,
+      "mention_type": "explicit_mention",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 35,
+        "exact_claim": "एक है नॉर्थ गोवा, एक है साउथ गोवा जहां यूजली सब लोग घूमने जाते हैं।",
+        "confidence": 0.95,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    },
+    {
+      "name": "बागा बीच",
+      "country": "India",
+      "region": "नॉर्थ गोवा",
+      "coordinates": null,
+      "mention_type": "recommendation",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 412,
+        "exact_claim": "नॉर्थ गोवा में आप बागा बीच, कलंगुट बीच विजिट कर सकते हैं।",
+        "confidence": 0.90,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    },
+    {
+      "name": "कलंगुट बीच",
+      "country": "India",
+      "region": "नॉर्थ गोवा",
+      "coordinates": null,
+      "mention_type": "recommendation",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 412,
+        "exact_claim": "नॉर्थ गोवा में आप बागा बीच, कलंगुट बीच विजिट कर सकते हैं।",
+        "confidence": 0.90,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    },
+    {
+      "name": "अगुआडा फोर्ट",
+      "country": "India",
+      "region": "नॉर्थ गोवा",
+      "coordinates": null,
+      "mention_type": "recommendation",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 445,
+        "exact_claim": "इसके अलावा आप अगुआडा फोर्ट, चापोरा फोर्ट घूम सकते हैं।",
+        "confidence": 0.90,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    },
+    {
+      "name": "चापोरा फोर्ट",
+      "country": "India",
+      "region": "नॉर्थ गोवा",
+      "coordinates": null,
+      "mention_type": "recommendation",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 445,
+        "exact_claim": "इसके अलावा आप अगुआडा फोर्ट, चापोरा फोर्ट घूम सकते हैं।",
+        "confidence": 0.90,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    },
+    {
+      "name": "मोरजिम बीच",
+      "country": "India",
+      "region": "नॉर्थ गोवा",
+      "coordinates": null,
+      "mention_type": "recommendation",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 465,
+        "exact_claim": "मोरजिम बीच, अजुना बीच, वागातोर बीच और आर्मबोल बीच विजिट कर सकते हैं।",
+        "confidence": 0.90,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    },
+    {
+      "name": "अजुना बीच",
+      "country": "India",
+      "region": "नॉर्थ गोवा",
+      "coordinates": null,
+      "mention_type": "recommendation",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 465,
+        "exact_claim": "मोरजिम बीच, अजुना बीच, वागातोर बीच और आर्मबोल बीच विजिट कर सकते हैं।",
+        "confidence": 0.90,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    },
+    {
+      "name": "वागातोर बीच",
+      "country": "India",
+      "region": "नॉर्थ गोवा",
+      "coordinates": null,
+      "mention_type": "recommendation",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 465,
+        "exact_claim": "मोरजिम बीच, अजुना बीच, वागातोर बीच और आर्मबोल बीच विजिट कर सकते हैं।",
+        "confidence": 0.90,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    },
+    {
+      "name": "आर्मबोल बीच",
+      "country": "India",
+      "region": "नॉर्थ गोवा",
+      "coordinates": null,
+      "mention_type": "recommendation",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 465,
+        "exact_claim": "मोरजिम बीच, अजुना बीच, वागातोर बीच और आर्मबोल बीच विजिट कर सकते हैं।",
+        "confidence": 0.90,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    },
+    {
+      "name": "से कैथेड्रल चर्च",
+      "country": "India",
+      "region": "ओल्ड गोवा",
+      "coordinates": null,
+      "mention_type": "recommendation",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 530,
+        "exact_claim": "आप ओल्ड गोवा के चर्च जैसे से कैथेड्रल चर्च और बेसिलिका ऑफ बॉम जीसस चर्च विजिट कर सकते हैं।",
+        "confidence": 0.90,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    },
+    {
+      "name": "बेसिलिका ऑफ बॉम जीसस चर्च",
+      "country": "India",
+      "region": "ओल्ड गोवा",
+      "coordinates": null,
+      "mention_type": "recommendation",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 530,
+        "exact_claim": "आप ओल्ड गोवा के चर्च जैसे से कैथेड्रल चर्च और बेसिलिका ऑफ बॉम जीसस चर्च विजिट कर सकते हैं।",
+        "confidence": 0.90,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    },
+    {
+      "name": "दूधसागर वॉटरफॉल",
+      "country": "India",
+      "region": "गोवा",
+      "coordinates": null,
+      "mention_type": "recommendation",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 1395,
+        "exact_claim": "दूधसागर वॉटरफॉल विजिट करने के लिए आप दूध सागर डे टूर का पैकेज ले सकते हैं",
+        "confidence": 0.90,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    },
+    {
+      "name": "बटरफ्लाई बीच",
+      "country": "India",
+      "region": "साउथ गोवा",
+      "coordinates": null,
+      "mention_type": "recommendation",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 910,
+        "exact_claim": "साउथ गोवा में आप बटरफ्लाई बीच, पालोलेम बीच और कोला बीच विजिट कर सकते हैं।",
+        "confidence": 0.90,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    },
+    {
+      "name": "पालोलेम बीच",
+      "country": "India",
+      "region": "साउथ गोवा",
+      "coordinates": null,
+      "mention_type": "recommendation",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 910,
+        "exact_claim": "साउथ गोवा में आप बटरफ्लाई बीच, पालोलेम बीच और कोला बीच विजिट कर सकते हैं।",
+        "confidence": 0.90,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    },
+    {
+      "name": "कोला बीच",
+      "country": "India",
+      "region": "साउथ गोवा",
+      "coordinates": null,
+      "mention_type": "recommendation",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 910,
+        "exact_claim": "साउथ गोवा में आप बटरफ्लाई बीच, पालोलेम बीच और कोला बीच विजिट कर सकते हैं।",
+        "confidence": 0.90,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Day 1",
+      "location": "North Goa",
+      "activity_type": "arrival",
+      "description": "Recommended itinerary: Arrive in Goa from any state or city and check in to your hotel first.",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 641,
+        "exact_claim": "डे वन पर आप किसी भी स्टेट या सिटी से गोवा पहुंच रहे हो तो सबसे पहले आप अपने होटल में चेक इन करोगे।",
+        "confidence": 0.95,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Day 2",
+      "location": "North Goa",
+      "activity_type": "recommendation",
+      "description": "Recommended itinerary: If you want to do a dolphin tour, you can wake up early and go, starting at 8:30 AM.",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 723,
+        "exact_claim": "सो डे टू पर अगर आपको डॉल्फिन टूअर करना है तो आप सुबह जल्दी उठकर डॉल्फिन टूअर पर जा सकते हो जो कि 8:30 बजे से स्टार्ट हो जाते हैं।",
+        "confidence": 0.95,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Day 3",
+      "location": "North Goa to South Goa",
+      "activity_type": "transfer",
+      "description": "Recommended itinerary: Travel from North Goa to South Goa, taking about 2 to 2.5 hours.",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 807,
+        "exact_claim": "डे थ्री पर आप नॉर्थ गोवा से साउथ गोवा जा रहे हैं तो नॉर्थ गोवा से साउथ गोवा पहुंचने में आपको 2 से 2ाई घंटे लगेंगे",
+        "confidence": 0.95,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Day 4",
+      "location": "South Goa",
+      "activity_type": "recommendation",
+      "description": "Recommended itinerary: You can wake up in your beachside hut and enjoy the sunrise.",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 856,
+        "exact_claim": "डे फोर पर आप अपने बीच साइड हट में उठ के सनराइज एंजॉय कर सकते हैं।",
+        "confidence": 0.95,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    },
+    {
+      "day_number": 5,
+      "title": "Day 5",
+      "location": "South Goa",
+      "activity_type": "departure",
+      "description": "Recommended itinerary: Check out from your stay and return the scooter or car you took on rent.",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 1011,
+        "exact_claim": "सो डे फाइव पर आप अपने स्टे से चेक आउट करके जो भी आपने स्कूटी या गाड़ी रेंट पर ली थी वो आप रिटर्न कर सकते हैं।",
+        "confidence": 0.95,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Bus fare",
+      "category": "transportation",
+      "subcategory": "bus",
+      "amount": null,
+      "price_range": {
+        "min_amount": 600,
+        "max_amount": 700
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 141,
+        "exact_claim": "तो बस का फेयर ₹600 से ₹700 रहता है।",
+        "confidence": 0.90,
+        "extraction_type": "explicit",
+        "uncertainty": "range"
+      }
+    },
+    {
+      "item_description": "AC sleeper bus fare",
+      "category": "transportation",
+      "subcategory": "bus",
+      "amount": 800,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 145,
+        "exact_claim": "और अगर आप एसी स्लीपर बस देखते हो तो उसका 800 अप्रोक्स फेयर रहता है।",
+        "confidence": 0.90,
+        "extraction_type": "explicit",
+        "uncertainty": "approximate"
+      }
+    },
+    {
+      "item_description": "Train fare",
+      "category": "transportation",
+      "subcategory": "train",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1000,
+        "max_amount": 1500
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 155,
+        "exact_claim": "और उसका फेयर 1000 से 1500 के आसपास रहता है।",
+        "confidence": 0.90,
+        "extraction_type": "explicit",
+        "uncertainty": "range"
+      }
+    },
+    {
+      "item_description": "Flight fare",
+      "category": "transportation",
+      "subcategory": "flight",
+      "amount": null,
+      "price_range": {
+        "min_amount": 2500,
+        "max_amount": 3500
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 160,
+        "exact_claim": "और फेयर 2500 से 3500 के बीच में रहता है।",
+        "confidence": 0.90,
+        "extraction_type": "explicit",
+        "uncertainty": "range"
+      }
+    },
+    {
+      "item_description": "Scooter rental",
+      "category": "equipment_rental",
+      "subcategory": "scooter",
+      "amount": null,
+      "price_range": {
+        "min_amount": 400,
+        "max_amount": 500
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 293,
+        "exact_claim": "स्कूटी का 400 से ₹500 पर डे के हिसाब से रेंट रहता है",
+        "confidence": 0.90,
+        "extraction_type": "explicit",
+        "uncertainty": "range"
+      }
+    },
+    {
+      "item_description": "Car rental",
+      "category": "equipment_rental",
+      "subcategory": "car",
+      "amount": 1000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 298,
+        "exact_claim": "और गाड़ी का ₹1000 के आसपास पर डे के हिसाब से रेंट रहता है।",
+        "confidence": 0.90,
+        "extraction_type": "explicit",
+        "uncertainty": "approximate"
+      }
+    },
+    {
+      "item_description": "Dolphin tour ticket",
+      "category": "activity_fee",
+      "subcategory": "tour",
+      "amount": null,
+      "price_range": {
+        "min_amount": 300,
+        "max_amount": 400
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 737,
+        "exact_claim": "300 से ₹400 पर पर्सन के हिसाब से उसकी टिकट रहती है।",
+        "confidence": 0.90,
+        "extraction_type": "explicit",
+        "uncertainty": "range"
+      }
+    },
+    {
+      "item_description": "Club entry price starting from INR 800 per person",
+      "category": "nightlife",
+      "subcategory": "club_entry",
+      "amount": 800,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 1108,
+        "exact_claim": "एंड क्लब का एंट्री प्राइस ₹800 पर पर्सन से स्टार्ट हो जाता है।",
+        "confidence": 0.95,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    },
+    {
+      "item_description": "Casino entry fee",
+      "category": "nightlife",
+      "subcategory": "casino",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1000,
+        "max_amount": 2000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 1216,
+        "exact_claim": "वहाँ पर 1000 से ₹2000 पर पर्सन एंट्री फीस स्टार्ट हो जाती है।",
+        "confidence": 0.90,
+        "extraction_type": "explicit",
+        "uncertainty": "range"
+      }
+    },
+    {
+      "item_description": "Dudhsagar day tour package",
+      "category": "activity_fee",
+      "subcategory": "tour_package",
+      "amount": 1500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 1421,
+        "exact_claim": "आप दूध सागर डे टूर का पैकेज ले सकते हैं जो कि अप्रोक्सिममेटली ₹1500 पर पर्सन के हिसाब से होता है।",
+        "confidence": 0.90,
+        "extraction_type": "explicit",
+        "uncertainty": "approximate"
+      }
+    },
+    {
+      "item_description": "Dudhsagar vehicle parking fee",
+      "category": "parking",
+      "subcategory": "parking",
+      "amount": 100,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_vehicle",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 1429,
+        "exact_claim": "₹100 पर व्हीकल के हिसाब से पार्किंग हो जाती है",
+        "confidence": 0.95,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    },
+    {
+      "item_description": "Dudhsagar online booking fee",
+      "category": "permit",
+      "subcategory": "booking_fee",
+      "amount": 250,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 1441,
+        "exact_claim": "₹250 के आसपास पर पर्सन की बुकिंग होती है।",
+        "confidence": 0.90,
+        "extraction_type": "explicit",
+        "uncertainty": "approximate"
+      }
+    },
+    {
+      "item_description": "Dudhsagar jeep fare",
+      "category": "transportation",
+      "subcategory": "jeep",
+      "amount": null,
+      "price_range": {
+        "min_amount": 500,
+        "max_amount": 600
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 1447,
+        "exact_claim": "उसके अलावा जो जीप का फेयर रहता है जिस जीप से वह लेकर जाते हैं आपको वो रहता है ₹500 से ₹600 के हिसाब से।",
+        "confidence": 0.90,
+        "extraction_type": "explicit",
+        "uncertainty": "range"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "recommended_period": "November to Feb"
+      },
+      "notes": "Prices are high during this time, especially around New Year.",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 52,
+        "exact_claim": "बेस्ट टाइम टू विजिट गोवा इज नवंबर टू फेब जिसमें प्राइसेस थोड़े हाई रहते हैं。",
+        "confidence": 0.95,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    },
+    {
+      "topic": "transport_stations",
+      "details": {
+        "north_goa_railway_station": "Thivim Railway Station"
+      },
+      "notes": null,
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 222,
+        "exact_claim": "अगर आप बाय ट्रेन ट्रैवल कर रहे हैं तो आपको नॉर्थ गोवा के पास जो रेलवे स्टेशन पड़ेगा वो पड़ेगा थिवम रेलवे स्टेशन।",
+        "confidence": 0.95,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    },
+    {
+      "topic": "transport_stations",
+      "details": {
+        "south_goa_railway_station": "Madgaon Railway Station"
+      },
+      "notes": null,
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 235,
+        "exact_claim": "और अगर आप साउथ गोवा जा रहे हैं तो आपको मडगांव रेलवे स्टेशन पड़ेगा।",
+        "confidence": 0.95,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    },
+    {
+      "topic": "transport_stations",
+      "details": {
+        "north_goa_airport": "Manohar International Airport (Mopa)"
+      },
+      "notes": null,
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 248,
+        "exact_claim": "और अगर आप बाय फ्लाइट आ रहे हैं तो नॉर्थ गोवा में पड़ेगा मनोहर इंटरनेशनल एयरपोर्ट जो कि मोपा में है।",
+        "confidence": 0.95,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    },
+    {
+      "topic": "transport_stations",
+      "details": {
+        "south_goa_airport": "Dabolim Airport"
+      },
+      "notes": null,
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 260,
+        "exact_claim": "और साउथ गोवा में पड़ेगा डैबोलिम एयरपोर्ट।",
+        "confidence": 0.95,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    },
+    {
+      "topic": "local_transport_app",
+      "details": {
+        "app_name": "Goa Miles"
+      },
+      "notes": "Created by Goa government for booking cabs.",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 317,
+        "exact_claim": "गोवा माइल्स करके एक ऐप है। आप वहां से अपनी कैब्स बुक कर सकते हो। गोवा की गवर्नमेंट ने ही यह ऐप बनाई है गोवा माइल्स",
+        "confidence": 0.95,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_01",
+      "statement": "Goa is the smallest state in India by area and its capital is Panjim.",
+      "subject": "Goa geography",
+      "evidence": {
+        "source_id": "video_goa_itinerary_01",
+        "timestamp": 27,
+        "exact_claim": "गोवा वैसे हमारे देश की एरिया वाइज सबसे छोटी स्टेट है और गोवा की कैपिटल है पंजिम।",
+        "confidence": 0.95,
+        "extraction_type": "explicit",
+        "uncertainty": null
+      }
+    }
+  ]
+}

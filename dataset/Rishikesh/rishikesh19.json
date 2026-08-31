@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "rishikesh-bungee-jumping-shivpuri-2026-v3",
+  "metadata": {
+    "source_video_id": "rishikesh_bungee_jumping_new",
+    "title": "Rishikesh Bungee Jumping Guide",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-16T20:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Rishikesh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 6,
+        "source_quote": "आज हमारे दिन की सुबह हुई है योग नगरी में यानी ऋषिकेश में"
+      }
+    },
+    {
+      "name": "Shivpuri",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 30,
+        "source_quote": "अगर आपको भी ऋषिकेश में बंजी जंपिंग करना हो तो आपको शिवपुरी नामक जगह जाना पड़ेगा"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": null,
+      "title": "Travel from Ram Jhula to Shivpuri for Bungee Jumping",
+      "location": "Ram Jhula → Shivpuri",
+      "description": "Rickshaws, taxis, or buses are available from Ram Jhula to reach Shivpuri for bungee jumping.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 32,
+        "source_quote": "और उसके लिए आपको रामजुला से आसानी से रिक्शा, टैक्सी या फिर बस मिल जाती है"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Bungee Jumping at The Thrill Factory in Shivpuri",
+      "location": "Shivpuri",
+      "description": "The creator identified The Thrill Factory as their bungee jumping camp in Shivpuri and said its rates and reviews were good.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 213,
+        "source_quote": "शिवपुरी में जाने के बाद हमने हमारे बंजी जंपिंग कैंप वाले से एड्रेस लिया हमारा कैंप का नेम था द ड्रिल फैक्ट फैक्ट्री और इसके रेट और रिवु दोनों ही हमें अच्छे लगे।"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "55-meter bungee jump fee",
+      "category": "activity_fee",
+      "amount": 3000,
+      "currency": "INR",
+      "unit": "per_jump",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 228,
+        "source_quote": "मतलब अगर आप 55 मीटर की जंप करें तो आपके रेट होते हैं ₹3000"
+      }
+    },
+    {
+      "item_description": "Video shoot add-on fee for bungee jump",
+      "category": "activity_fee",
+      "amount": 800,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 232,
+        "source_quote": "और अगर आप वीडियो शूट करना चाहते हो तो ₹800 आपको अलग से देने होते हैं।"
+      }
+    },
+    {
+      "item_description": "Combined 4000 INR jump package with video included",
+      "category": "activity_fee",
+      "amount": 4000,
+      "currency": "INR",
+      "unit": "per_jump",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 238,
+        "source_quote": "एक जंप होती है 4000 जिसमें कि वीडियो इंक्लूडेड होता है"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "transport_and_booking",
+      "details": {
+        "advice": "Go directly to Shivpuri for bungee jumping, where the creator says you may get a discount; other spots may cost more because they act like middlemen."
+      },
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 39,
+        "source_quote": "और वैसे जितने भी बंजी जंपिंग कैंप है वो शिवपुरी में ही अवेलेबल है और दूसरे स्पॉट से शायद आपको ज्यादा पैसे लगे वो मिडिल मैन जैसे काम करेंगे। सो बेटर यही होगा आप शिवपुरी जाएं और वहां आपको डिस्काउंट भी हो जाएगा।"
+      }
+    },
+    {
+      "topic": "transportation_difference",
+      "details": {
+        "advice": "Unlike river rafting where booking stations at Ram Jhula provide transport vehicles to Shivpuri, you have to travel to Shivpuri on your own for bungee jumping."
+      },
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 153,
+        "source_quote": "राफ्टिंग अगर आप करते हो तो आपको राम झूला से ही बुकिंग वाले कई स्टेशन मिल जाएंगे जहां से आप कर लोगे ले और वो आपको ड्रॉप भी करते हैं शिवपुरी तक उनकी गाड़ी होती है लेकिन बंजी जंपिंग के लिए ऐसा नहीं होता है आपको खुद से शिवपुरी आना होता है"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_1",
+      "statement": "A 55-meter bungee jump costs 3000 INR, and a video shoot costs an extra 800 INR.",
+      "subject": "Bungee Jumping Pricing",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 228,
+        "source_quote": "मतलब अगर आप 55 मीटर की जंप करें तो आपके रेट होते हैं ₹3000 और अगर आप वीडियो शूट करना चाहते हो तो ₹800 आपको अलग से देने होते हैं।"
+      }
+    },
+    {
+      "claim_id": "claim_2",
+      "statement": "There is a 4000 INR jump option that includes the video, and a 107-meter jump option is also available.",
+      "subject": "Bungee Jumping Options",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 238,
+        "source_quote": "एक जंप होती है 4000 जिसमें कि वीडियो इंक्लूडेड होता है और 107 मीटर की जंप होती है।"
+      }
+    }
+  ]
+}

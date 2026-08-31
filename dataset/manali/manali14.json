@@ -1,0 +1,519 @@
+{
+"schema_version": "1.0.0",
+"document_id": "doc_manali_guide_14",
+"metadata": {
+"source_video_id": "doc_manali_guide_14",
+"title": "Kullu to Manali Road Trip and Rohtang Pass Adventure Experience",
+"publisher": null,
+"published_date": "2026-08-08",
+"processed_at": "2026-08-20T00:00:00Z"
+},
+"destinations": [
+{
+"name": "कुल्लू",
+"country": null,
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 8.0,
+"source_quote": "पहले आप जावांगे कुल्लू और उस बाद आप जावांगे मनाली"
+}
+},
+{
+"name": "मनाली",
+"country": null,
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 16.0,
+"source_quote": "उस बाद आप जावांगे मनाली"
+}
+},
+{
+"name": "मंडी",
+"country": null,
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 35.0,
+"source_quote": "मंडी से लेकर मनाली के जो हाईवे है"
+}
+},
+{
+"name": "रोहतांग पास",
+"country": null,
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 110.0,
+"source_quote": "फिर जाऊंगा रोहतांग पास"
+}
+},
+{
+"name": "गुलाबा",
+"country": null,
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 191.0,
+"source_quote": "तो गाइस अभी हम पहुंच गए हैं गुलाबा"
+}
+},
+{
+"name": "मढ़ी",
+"country": null,
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 355.0,
+"source_quote": "नजारे देखिए गाइस मढ़ी के कितने सुंदर हैं"
+}
+},
+{
+"name": "ब्यास रिवर",
+"country": null,
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 261.0,
+"source_quote": "पूरा व्यास रिवर दिख रही है"
+}
+},
+{
+"name": "भृगु लेक",
+"country": null,
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 273.0,
+"source_quote": "भृगु लेक का ट्रैक है ये"
+}
+},
+{
+"name": "अटल टनल रोहतांग",
+"country": null,
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 843.0,
+"source_quote": "सो पहुंच गए अटल टनल चेक कर सकते हो नॉर्थ पोल अटल टनल रोहतांग"
+}
+},
+{
+"name": "अंजनी महादेव टेंपल",
+"country": null,
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 878.0,
+"source_quote": "एक है अंजनी महादेव टेंपल हैगा"
+}
+},
+{
+"name": "शिमला",
+"country": null,
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 196.0,
+"source_quote": "आप शिमला भी विजिट है"
+}
+}
+],
+"itinerary": [
+{
+"day_number": 3,
+"title": "Day 3: Kullu to Manali Road Trip",
+"location": "कुल्लू / मनाली",
+"description": "The creator describes Day 3 as a road trip toward Kullu and then Manali, including mountain views, tunnels, a sugarcane juice stop, arrival in Manali, hotel check-in, local exploration, food at KFC, and return to the hotel.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 0.0,
+"source_quote": "आज है डे थ्री ... आज मनाली ... पूरी रोड ट्रिप दिखावांगे ... पहले आप जावांगे कुल्लू और उस बाद आप जावांगे मनाली"
+}
+},
+{
+"day_number": 3,
+"title": "Day 3: Rohtang Pass Trip",
+"location": "मनाली / रोहतांग पास",
+"description": "The group leaves Manali around 6:00 AM for Rohtang Pass because the season is ongoing and traffic is high. The journey includes stops for sightseeing, adventure activities, food, and views before reaching Rohtang Pass.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 461.0,
+"source_quote": "ड्राइवर ने बोला सी कि अर्ली मॉर्निंग आप निकलांगे 6:00 बजे अराउंड ताकि आप रोहतांग पास टाइम से पहुंच जदा व्यू एंजॉय कर सकिए क्योंकि इस टाइम की है सीजन चल रहा और ट्रैफिक बहुत है"
+}
+}
+],
+"expenses": [
+{
+"item_description": "Activity dress set including shoes",
+"category": "equipment_rental",
+"subcategory": "activity_dress",
+"amount": null,
+"price_range": null,
+"currency": "INR",
+"unit": "per_set",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 554.0,
+"source_quote": "आपका ड्रेस इसका हो गया जी ₹00 ₹50 का आपका एक सेट है उसप आपका शू भी है एंड आपका ड्रेस भी है।"
+}
+},
+{
+"item_description": "ATV ride to Anjani Mahadev Temple",
+"category": "activity_fee",
+"subcategory": "ATV_ride",
+"amount": 1500,
+"price_range": null,
+"currency": "INR",
+"unit": "per_ride",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 887.0,
+"source_quote": "एक है अंजनी महादेव टेंपल हैगा ... 1500"
+}
+},
+{
+"item_description": "ATV river ride",
+"category": "activity_fee",
+"subcategory": "ATV_ride",
+"amount": 1500,
+"price_range": null,
+"currency": "INR",
+"unit": "per_ride",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 887.0,
+"source_quote": "एक हैगी है रिवर राइड ओ भी 1500"
+}
+}
+],
+"practical_information": [
+{
+"topic": "departure_time",
+"details": {
+"recommended_departure": "6:00 AM"
+},
+"notes": "The driver recommended leaving around 6:00 AM because the season was ongoing and traffic was high.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 461.0,
+"source_quote": "ड्राइवर ने बोला सी कि अर्ली मॉर्निंग आप निकलांगे 6:00 बजे अराउंड ताकि आप रोहतांग पास टाइम से पहुंच जदा व्यू एंजॉय कर सकिए क्योंकि इस टाइम की है सीजन चल रहा और ट्रैफिक बहुत है"
+}
+},
+{
+"topic": "weather",
+"details": {
+"condition": "Rain occurred during the journey"
+},
+"notes": "The creator described the weather as bad at one point because of rain.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 112.0,
+"source_quote": "गड्डी बारिश आ गई है ... बारिश हो गई है बहुत ही ब वेदर हो गया है"
+}
+},
+{
+"topic": "rohtang_weather",
+"details": {
+"temperature": 18,
+"temperature_unit": "Celsius",
+"snowfall": false,
+"snow_present": true
+},
+"notes": "The creator stated that there was no snowfall but that some snow was present.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 709.0,
+"source_quote": "18 डिग्री सेल्सियस है और स्नो स्नोफॉल तो है नहीं कुछ ... बर्फ हैगी है पर वो भी कुछ खास नहीं"
+}
+},
+{
+"topic": "rohtang_altitude",
+"details": {
+"altitude": 13000,
+"unit": "feet"
+},
+"notes": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 699.0,
+"source_quote": "रोहतांग पास है अराउंड 13000 फीट होते बहुत ही हाइट हैगी है"
+}
+},
+{
+"topic": "ice_safety",
+"details": {
+"black_ice_present": true,
+"white_ice_present": true
+},
+"notes": "The creator described going onto the white ice as risky.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 730.0,
+"source_quote": "ब्लैक आइस हो चुकी है ... वाइट आइस है ... उे जाना बड़ा रिस्की"
+}
+},
+{
+"topic": "food_at_rohtang",
+"details": {
+"item": "Maggi",
+"quantity": "two plates"
+},
+"notes": "The creator ate hot Maggi at Rohtang Pass.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 775.0,
+"source_quote": "ठंडाठंडा वेदर नाल मैगी ... दो प्लेटा सा खावांगे गरमा गरम मैगी"
+}
+},
+{
+"topic": "atv_rides",
+"details": {
+"available_rides": "Two ATV ride options",
+"option_1": "Anjani Mahadev Temple",
+"option_2": "River ride",
+"price_option_1": 1500,
+"price_option_2": 1500,
+"currency": "INR"
+},
+"notes": "The creator stated that there were two ATV ride options and that both were priced at 1500.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 878.0,
+"source_quote": "एटीवी राइड दो तरह दी राइड है ... 1500 ... रिवर राइड ओ भी 1500"
+}
+},
+{
+"topic": "activity_bargaining",
+"details": {
+"recommendation": "Bargain over activity prices"
+},
+"notes": "The creator warned that activity operators may quote high prices and recommended bargaining.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1147.0,
+"source_quote": "प्राइस है उन थोड़ा करना सेट क्योंकि वो बहुत ही ओवर चार्ज कर ने हर चीज लिए तानु बहुत ज्यादा अमाउंट बोलेंगे पर बारगेनिंग"
+}
+},
+{
+"topic": "zipline",
+"details": {
+"safety_equipment": "Harness required"
+},
+"notes": "The creator described wearing a harness before going on the zipline.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1090.0,
+"source_quote": "हारनेस लगा के आप जावांगे ... जिप लाइन"
+}
+},
+{
+"topic": "zipline_recording",
+"details": {
+"recording_allowed": false
+},
+"notes": "The creator stated that recording the zipline activity was not allowed.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1125.0,
+"source_quote": "रिकॉर्डिंग ऐसी कर नहीं सी अलव नहीं है"
+}
+},
+{
+"topic": "ataltunnel",
+"details": {
+"length": 9.3,
+"length_unit": "km",
+"crossing_time": "at least half an hour"
+},
+"notes": "The creator stated that the tunnel is 9.3 km long and that crossing it takes at least half an hour.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 863.0,
+"source_quote": "9.3 कि.मी. वाह जी वाह बहुत ही लंबी है। ... कम से कम दे क्रॉस आधा घंटा लग"
+}
+},
+{
+"topic": "high_altitude",
+"details": {
+"oxygen_shortage_mentioned": true
+},
+"notes": "The transcript wording about oxygen shortage is unclear, so the claim is preserved cautiously.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 834.0,
+"source_quote": "क्योंकि ऑक्सीजन की भी थोड़ी कमी है ना साफ हो सकता है"
+}
+},
+{
+"topic": "bhrigu_lake_trek",
+"details": {
+"duration": 7,
+"duration_unit": "hours"
+},
+"notes": "The creator described the Bhrigu Lake route as a 7-hour trek.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 273.0,
+"source_quote": "भृगु लेक का ट्रैक है ये ... 7 घंटे का ट्रैक है ये भृगु लेक का"
+}
+},
+{
+"topic": "yak_ride",
+"details": {
+"duration_min_minutes": 15,
+"duration_max_minutes": 20
+},
+"notes": "The transcript appears to say 15–20 minutes for the Yak ride.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1175.0,
+"source_quote": "1520 मिनट दी राइड होएगी"
+}
+}
+],
+"claims": [
+{
+"claim_id": "claim_001",
+"statement": "The trip starts with travel toward Kullu and then Manali.",
+"subject": "Kullu and Manali",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 8.0,
+"source_quote": "पहले आप जावांगे कुल्लू और उस बाद आप जावांगे मनाली"
+}
+},
+{
+"claim_id": "claim_002",
+"statement": "The creator says that tunnels can appear every four or five kilometers during the Manali journey.",
+"subject": "Manali road journey",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 180.0,
+"source_quote": "मनाली टनल्स बहुत स ने मतलब हर जगह हर चार पांच किलोमीटर बाद टनल दिखेगी"
+}
+},
+{
+"claim_id": "claim_003",
+"statement": "The creator compares Manali favorably with Shimla based on the views and rainy weather described.",
+"subject": "Manali",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 196.0,
+"source_quote": "आप शिमला भी विजिट है शिमला तो ज्यादा मनाली ज्यादा सोना लग है क्योंकि बारिश भी हो रही है और व्यू ज्यादा सोने ने"
+}
+},
+{
+"claim_id": "claim_004",
+"statement": "There is a steep climb to the hotel after arriving in Manali.",
+"subject": "Hotel access",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 274.0,
+"source_quote": "हां भाई चढ़ाई देखो ... होटल ... चढ़ना है"
+}
+},
+{
+"claim_id": "claim_005",
+"statement": "The creator ate at KFC after exploring locally in Manali.",
+"subject": "KFC",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 288.0,
+"source_quote": "फिर आप आ गए सी केएफसी ... कुछ खा लेने"
+}
+},
+{
+"claim_id": "claim_006",
+"statement": "The hotel had a balcony with river and mountain views.",
+"subject": "Hotel",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 428.0,
+"source_quote": "बाकी देखो बालकनी व्यू ... रिवर ... और आ देखो माउंटेन"
+}
+},
+{
+"claim_id": "claim_007",
+"statement": "Rohtang Pass was described as being around 13,000 feet high.",
+"subject": "Rohtang Pass",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 699.0,
+"source_quote": "रोहतांग पास है अराउंड 13000 फीट होते बहुत ही हाइट हैगी है"
+}
+},
+{
+"claim_id": "claim_008",
+"statement": "The creator describes Rohtang Pass as having some snow, cold weather, and black and white ice.",
+"subject": "Rohtang Pass",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 709.0,
+"source_quote": "बर्फ हैगी है ... ब्लैक आइस हो चुकी है ... वाइट आइस है"
+}
+},
+{
+"claim_id": "claim_009",
+"statement": "The creator describes some ice areas at Rohtang Pass as risky.",
+"subject": "Rohtang Pass",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 730.0,
+"source_quote": "वाइट आइस है ... उे जाना बड़ा रिस्की"
+}
+},
+{
+"claim_id": "claim_010",
+"statement": "The creator describes several adventure activities, including ATV rides, ziplining, and a Yak ride.",
+"subject": "Adventure activities",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 878.0,
+"source_quote": "एटीवी राइड दो तरह दी राइड है ... जिप लाइन ... याक राइड"
+}
+},
+{
+"claim_id": "claim_011",
+"statement": "The creator says bargaining may provide an opportunity to do more activities.",
+"subject": "Adventure activities",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1147.0,
+"source_quote": "बारगेनिंग कर हो तो तानु उन्हें ही ज्यादा एक्टिविटी कर मौका मिलेगा"
+}
+},
+{
+"claim_id": "claim_012",
+"statement": "The creator says the Bhrigu Lake trek takes 7 hours.",
+"subject": "Bhrigu Lake",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 273.0,
+"source_quote": "7 घंटे का ट्रैक है ये भृगु लेक का"
+}
+},
+{
+"claim_id": "claim_013",
+"statement": "The Atal Tunnel was described as 9.3 kilometers long.",
+"subject": "Atal Tunnel",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 863.0,
+"source_quote": "9.3 कि.मी. वाह जी वाह बहुत ही लंबी है।"
+}
+}
+]
+}

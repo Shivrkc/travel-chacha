@@ -1,0 +1,442 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_haridwar_rishikesh_01",
+  "metadata": {
+    "source_video_id": "rise_of_journey_haridwar_rishikesh",
+    "title": "Haridwar and Rishikesh Complete Travel Guide",
+    "publisher": "Rise of Journey",
+    "published_date": null,
+    "processed_at": "2026-08-16T17:44:26Z"
+  },
+  "destinations": [
+    {
+      "name": "Haridwar",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 19,
+        "source_quote": "हरिद्वार और ऋषिकेश घूमने की संपूर्ण जानकारी देंगे"
+      }
+    },
+    {
+      "name": "Rishikesh",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 19,
+        "source_quote": "हरिद्वार और ऋषिकेश घूमने की संपूर्ण जानकारी देंगे"
+      }
+    },
+    {
+      "name": "Dehradun",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 83,
+        "source_quote": "देहरादून के जॉली ग्रांट एयरपोर्ट तक आना होगा"
+      }
+    },
+    {
+      "name": "Har Ki Pauri",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 121,
+        "source_quote": "हर की पौड़ी पर स्नान"
+      }
+    },
+    {
+      "name": "Mansa Devi Temple",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 159,
+        "source_quote": "माता मंशा देवी के दर्शन"
+      }
+    },
+    {
+      "name": "Chandi Devi Temple",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 190,
+        "source_quote": "चंडी देवी मंदिर में भी दर्शन जरूर करें"
+      }
+    },
+    {
+      "name": "Pawan Dham Sheesh Mahal",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 214,
+        "source_quote": "पावन धाम शीश महल"
+      }
+    },
+    {
+      "name": "Shantikunj",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 234,
+        "source_quote": "शांतिकुंज"
+      }
+    },
+    {
+      "name": "Vaishno Devi Temple",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 266,
+        "source_quote": "माता वैष्णो देवी मंदिर"
+      }
+    },
+    {
+      "name": "Bharat Mata Mandir",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 280,
+        "source_quote": "भारत माता मंदिर"
+      }
+    },
+    {
+      "name": "Shri Ram Mandir",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 294,
+        "source_quote": "श्री राम मंदिर भी बना हुआ है"
+      }
+    },
+    {
+      "name": "Ram Jhula",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 398,
+        "source_quote": "राम झूला"
+      }
+    },
+    {
+      "name": "Parmarth Niketan",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 418,
+        "source_quote": "परमात्र निकेतन"
+      }
+    },
+    {
+      "name": "Gita Bhawan",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 446,
+        "source_quote": "गीता भवन भी बना हुआ है"
+      }
+    },
+    {
+      "name": "Neelkanth Mahadev Temple",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 464,
+        "source_quote": "नीलकंठ महादेव जी के दर्शन"
+      }
+    },
+    {
+      "name": "13-Storied Temple",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 515,
+        "source_quote": "13 मंजिला मंदिर के भी दर्शन कर सकते हैं"
+      }
+    },
+    {
+      "name": "Beatles Ashram",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 523,
+        "source_quote": "बिटल आश्रम भी जा सकते हैं"
+      }
+    },
+    {
+      "name": "Triveni Ghat",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 528,
+        "source_quote": "त्रिवेणी घाट भी घूमकर दर्शन कर सकते हैं"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": null,
+      "title": "Haridwar and Rishikesh Tour",
+      "location": "Haridwar and Rishikesh",
+      "description": "Recommended overall duration to cover Haridwar and Rishikesh is 3 days and 2 nights.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 550,
+        "source_quote": "हरिद्वार और ऋषिकेश दोनों प्लेस को कवर करने के लिए आपको कम से कम 3 दिन और दो रात का प्लान बनाना चाहिए"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Dharamshala room in Haridwar",
+      "category": "accommodation",
+      "amount": 300,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 111,
+        "source_quote": "धर्मशाला की रेट की बात करें तो ₹300 से स्टार्ट हो जाते हैं"
+      }
+    },
+    {
+      "item_description": "Hotel room in Haridwar",
+      "category": "accommodation",
+      "price_range": {
+        "min_amount": 700,
+        "max_amount": 1500
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 115,
+        "source_quote": "होटल की रेट की बात करें तो ₹700 से ₹1500 के बजट में आपको बहुत अच्छे होटल मिल जाएंगे"
+      }
+    },
+    {
+      "item_description": "Ropeway ticket for Mansa Devi",
+      "category": "attraction_fee",
+      "amount": 119,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 178,
+        "source_quote": "रोफे टिकट मनसा देवी के लिए ₹119 है"
+      }
+    },
+    {
+      "item_description": "Ropeway ticket from Mansa Devi to Chandi Devi",
+      "category": "attraction_fee",
+      "amount": 329,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 184,
+        "source_quote": "मनसा देवी से चंडी देवी के लिए ₹329 है"
+      }
+    },
+    {
+      "item_description": "Auto or e-rickshaw for local Haridwar sightseeing (3-4 hours)",
+      "category": "transportation",
+      "price_range": {
+        "min_amount": 300,
+        "max_amount": 500
+      },
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 209,
+        "source_quote": "ऑटो या ई रिक्शा वाला आपसे 300 से ₹500 चार्ज करता है"
+      }
+    },
+    {
+      "item_description": "Transit from Haridwar to Rishikesh (bus, taxi, auto, tempo, or train)",
+      "category": "transportation",
+      "price_range": {
+        "min_amount": 30,
+        "max_amount": 100
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 326,
+        "source_quote": "आप बस, टैक्सी, ऑटो, टेमो या ट्रेन के माध्यम से आप यहां तक पहुंच सकते हैं और यहां तक पहुंचने के लिए ₹30 से लेकर ₹100 तक का किराया लगता है"
+      }
+    },
+    {
+      "item_description": "Dharamshala in Rishikesh",
+      "category": "accommodation",
+      "price_range": {
+        "min_amount": 800,
+        "max_amount": 1500
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 381,
+        "source_quote": "धर्मशाला की रेट की बात करें तो आपको ₹800 से ₹1500 के बजट में अच्छी धर्मशालाएं मिल जाएगी"
+      }
+    },
+    {
+      "item_description": "Hotel in Rishikesh",
+      "category": "accommodation",
+      "price_range": {
+        "min_amount": 1000,
+        "max_amount": 2000
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 390,
+        "source_quote": "होटल की रेट की बात करें तो 1000 से लेकर 2000 के बजट में बहुत अच्छे ऑप्शन मिल जाएंगे"
+      }
+    },
+    {
+      "item_description": "Bolero ride from Ram Jhula Taxi Station to Neelkanth Mahadev Temple and back",
+      "category": "transportation",
+      "price_range": {
+        "min_amount": 150,
+        "max_amount": 200
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 474,
+        "source_quote": "रामझूला टैक्सी स्टेशन के पास से ही आपको Blero मिल जाती है जो आने जाने का ₹150 से ₹200 तक चार्ज करती है"
+      }
+    },
+    {
+      "item_description": "Total budget per person for 3 days and 2 nights",
+      "category": "miscellaneous",
+      "price_range": {
+        "min_amount": 4000,
+        "max_amount": 5000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 583,
+        "source_quote": "अगर आप थ्री डेज और टू नाइट का प्लान बनाते हैं तो 4000 से ₹5000 प्रति व्यक्ति बजट में आप बहुत ही अच्छे तरीके से इन दोनों जगहों को कवर कर सकते हैं"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "transportation",
+      "details": {
+        "nearest_airport": "Dehradun (Jolly Grant Airport)",
+        "distance_from_airport_km": 38
+      },
+      "notes": "Nearest airport is in Dehradun, approximately 38 km away, from where you can take a bus or taxi to Haridwar.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 83,
+        "source_quote": "फ्लाइट की बात करें तो यहां का नियरेस्ट एयरपोर्ट है देहरादून में जो यहां से लगभग 38 कि.मी. की दूरी पर स्थित है"
+      }
+    },
+    {
+      "topic": "accommodation",
+      "details": {
+        "free_stay_locations": "Shantikunj Ashram (Haridwar), Parmarth Niketan (Rishikesh), Gita Bhawan (Rishikesh)"
+      },
+      "notes": "Free stay is mentioned at Shantikunj, Parmarth Niketan, and Gita Bhawan. Free langar is specifically mentioned at Shantikunj.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 234,
+          "source_quote": "आप यहां पर फ्री ऑफ कॉस्ट भी रुक सकते हैं"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 446,
+          "source_quote": "कॉस्ट भी रुक सकते हैं।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 454,
+          "source_quote": "अगर आप यहां रुकना चाहे तो आप यहां पर आराम से फ्री में रुक सकते हैं"
+        }
+      ]
+    },
+    {
+      "topic": "weather_advice",
+      "details": {
+        "best_months": "December, January, February, May, June"
+      },
+      "notes": "Best time to visit is during December, January, February, May, or June.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 563,
+        "source_quote": "लेकिन आप दिसंबर, जनवरी, फरवरी या मई और जून में यहां घूमने आ सकते हैं। यह समय यहां घूमने के लिए सबसे बेस्ट माना जाता है"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_har_ki_pauri_distance",
+      "statement": "Har Ki Pauri is located approximately 2 km away from the Haridwar railway station.",
+      "subject": "Har Ki Pauri",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 130,
+        "source_quote": "हर की पौड़ी पर जो स्टेशन से लगभग 2 किमी की दूरी पर स्थित है"
+      }
+    },
+    {
+      "claim_id": "claim_ganga_aarti_timing",
+      "statement": "Ganga Aarti at Har Ki Pauri takes place at 6:00 PM, with crowds gathering from 4:00 PM.",
+      "subject": "Ganga Aarti",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 141,
+        "source_quote": "शाम को यहां पर 6:00 बजे दिव्य और भव्य गंगा आरती का आयोजन होता है... शाम को 4:00 बजे से ही आरती को आगे से देखने के लिए भीड़ लगना शुरू हो जाती है"
+      }
+    },
+    {
+      "claim_id": "claim_rishikesh_distance",
+      "statement": "Rishikesh is situated about 28 km away from Haridwar.",
+      "subject": "Rishikesh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 316,
+        "source_quote": "ऋषिकेश हरिद्वार से लगभग 28 कि.मी. की दूरी पर स्थित है"
+      }
+    },
+    {
+      "claim_id": "claim_char_dham_starting_point",
+      "statement": "The Yatra for Char Dham (Yamunotri, Gangotri, Kedarnath, and Badrinath) starts from Haridwar.",
+      "subject": "Char Dham Yatra",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 618,
+        "source_quote": "हरिद्वार से ही इन चारधाम की यात्रा शुरू होती है"
+      }
+    }
+  ]
+}

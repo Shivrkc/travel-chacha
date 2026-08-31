@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_ladakh_trip_guide_020",
+  "metadata": {
+    "source_video_id": "transcript_20",
+    "title": "Ladakh Trip Planning Guide - Day 2",
+    "publisher": "Creator",
+    "published_date": null,
+    "processed_at": "2026-08-29T08:53:24Z"
+  },
+  "destinations": [
+    {
+      "name": "Sham Valley",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 28.0,
+        "source_quote": "Today we're going to Sham Valley and visit a bunch of tourist places."
+      }
+    },
+    {
+      "name": "Leh",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 49.0,
+        "source_quote": "Our first stop on Day 2 of our Leh trip is the Hall of Fame."
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 2,
+      "title": "Sham Valley & Leh Local Sightseeing",
+      "description": "Day 2 trip exploring tourist spots in Sham Valley and around Leh including Hall of Fame, Sangam River, Magnetic Hill, Shanti Stupa, and Leh Palace.",
+      "activities": [
+        "Hall of Fame",
+        "Sangam River viewpoint and confluence",
+        "Magnetic Hill",
+        "Shanti Stupa",
+        "Leh Palace"
+      ],
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 28.0,
+        "source_quote": "Today we're going to Sham Valley and visit a bunch of tourist places."
+      }
+    }
+  ],
+  "expenses": [],
+  "practical_information": [
+    {
+      "topic": "facilities",
+      "details": {
+        "restrooms": "Available at many tourist places and other normal spots"
+      },
+      "notes": "Restroom facilities are available at many tourist places and normal spots across Ladakh.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1044.0,
+        "source_quote": "one thing that's good about Ladakh overall is that, at many tourist places, and in fact in other normal spots too, there are restroom facilities."
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "The speaker states that at Magnetic Hill, the Earth's gravitational force or a so-called magnetic force is supposed to pull vehicles.",
+      "subject": "Magnetic Hill phenomenon",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 634.0,
+        "source_quote": "So the thing about this place is that apparently the Earth's gravitational force, or this so-called magnetic force, is supposed to pull you."
+      }
+    }
+  ]
+}

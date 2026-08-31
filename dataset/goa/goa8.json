@@ -1,0 +1,1000 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "video_goa_itinerary_01",
+  "metadata": {
+    "source_video_id": "video_goa_itinerary_01",
+    "title": "Four Nights Five Days Goa Itinerary",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-15T14:01:05Z"
+  },
+  "destinations": [
+    {
+      "name": "गोवा",
+      "normalized_name": "Goa",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 27,
+        "source_quote": "गोवा वैसे हमारे देश की एरिया वाइज सबसे छोटी स्टेट है और गोवा की कैपिटल है पंजिम।"
+      }
+    },
+    {
+      "name": "पंजिम",
+      "normalized_name": "Panjim",
+      "country": "India",
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 27,
+        "source_quote": "गोवा वैसे हमारे देश की एरिया वाइज सबसे छोटी स्टेट है और गोवा की कैपिटल है पंजिम।"
+      }
+    },
+    {
+      "name": "नॉर्थ गोवा",
+      "normalized_name": "North Goa",
+      "country": "India",
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 35,
+        "source_quote": "एक है नॉर्थ गोवा, एक है साउथ गोवा जहां यूजली सब लोग घूमने जाते हैं।"
+      }
+    },
+    {
+      "name": "साउथ गोवा",
+      "normalized_name": "South Goa",
+      "country": "India",
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 35,
+        "source_quote": "एक है नॉर्थ गोवा, एक है साउथ गोवा जहां यूजली सब लोग घूमने जाते हैं।"
+      }
+    },
+    {
+      "name": "डेबुलिम एयरपोर्ट",
+      "normalized_name": "Dabolim Airport",
+      "country": "India",
+      "region": "South Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 121,
+        "source_quote": "सबसे पहला ऑप्शन है बाय एयर डेबुलिम एयरपोर्ट या मोपा एयरपोर्ट।"
+      }
+    },
+    {
+      "name": "मोपा एयरपोर्ट",
+      "normalized_name": "Mopa Airport",
+      "country": "India",
+      "region": "North Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 121,
+        "source_quote": "सबसे पहला ऑप्शन है बाय एयर डेबुलिम एयरपोर्ट या मोपा एयरपोर्ट।"
+      }
+    },
+    {
+      "name": "मडगांव स्टेशन",
+      "normalized_name": "Madgaon Station",
+      "country": "India",
+      "region": "South Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 201,
+        "source_quote": "आप गोवा के मडगांव स्टेशन या फिर वास्को स्टेशन पे उतर सकते हैं।"
+      }
+    },
+    {
+      "name": "वास्को स्टेशन",
+      "normalized_name": "Vasco Station",
+      "country": "India",
+      "region": "South Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 201,
+        "source_quote": "आप गोवा के मडगांव स्टेशन या फिर वास्को स्टेशन पे उतर सकते हैं।"
+      }
+    },
+    {
+      "name": "मापोसा",
+      "normalized_name": "Mapusa",
+      "country": "India",
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 210,
+        "source_quote": "आपको गोवा में बस स्टॉप मिलेगा या तो मापोसा पर, पंजिम पर या वास्को पर।"
+      }
+    },
+    {
+      "name": "पंजिम",
+      "normalized_name": "Panjim",
+      "country": "India",
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 210,
+        "source_quote": "आपको गोवा में बस स्टॉप मिलेगा या तो मापोसा पर, पंजिम पर या वास्को पर।"
+      }
+    },
+    {
+      "name": "वास्को",
+      "normalized_name": "Vasco",
+      "country": "India",
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 210,
+        "source_quote": "आपको गोवा में बस स्टॉप मिलेगा या तो मापोसा पर, पंजिम पर या वास्को पर।"
+      }
+    },
+    {
+      "name": "कालांगुट बीच",
+      "normalized_name": "Calangute Beach",
+      "country": "India",
+      "region": "North Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 245,
+        "source_quote": "सबसे बढ़िया जगह जहां आप होटल ले सकते हैं वो है यहां का गोवा का कालांगुट बीच या फिर बाघा बीच"
+      }
+    },
+    {
+      "name": "बाघा बीच",
+      "normalized_name": "Baga Beach",
+      "country": "India",
+      "region": "North Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 245,
+        "source_quote": "सबसे बढ़िया जगह जहां आप होटल ले सकते हैं वो है यहां का गोवा का कालांगुट बीच या फिर बाघा बीच"
+      }
+    },
+    {
+      "name": "पेलम बीच",
+      "normalized_name": "Palolem Beach",
+      "country": "India",
+      "region": "South Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 254,
+        "source_quote": "अगर आप साउथ गोवा जा रहे हैं तो आप होटल ले सकते हैं पेलम बीच या फिर बोगबालो बीच पे।"
+      }
+    },
+    {
+      "name": "बोगबालो बीच",
+      "normalized_name": "Bogmalo Beach",
+      "country": "India",
+      "region": "South Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 254,
+        "source_quote": "अगर आप साउथ गोवा जा रहे हैं तो आप होटल ले सकते हैं पेलम बीच या फिर बोगबालो बीच पे।"
+      }
+    },
+    {
+      "name": "पैलेलम बीच",
+      "normalized_name": "Palolem Beach",
+      "country": "India",
+      "region": "South Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 338,
+        "source_quote": "सबसे पहले घूमने गए थे साउथ गोवा का पैलेलम बीच।"
+      }
+    },
+    {
+      "name": "बटरफ्लाई बीच",
+      "normalized_name": "Butterfly Beach",
+      "country": "India",
+      "region": "South Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 410,
+        "source_quote": "पैरेललम बीच के बगल में ही आपको देखने को मिलेगा वहां का बटरफ्लाई बीच।"
+      }
+    },
+    {
+      "name": "कोबाद रामा फोर्ट",
+      "normalized_name": "Cabo de Rama Fort",
+      "country": "India",
+      "region": "South Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 418,
+        "source_quote": "जैसे यहां का कोबाद रामा फोर्ट या फिर यहां का हनुमान बीच।"
+      }
+    },
+    {
+      "name": "हनुमान बीच",
+      "normalized_name": "Hanuman Beach",
+      "country": "India",
+      "region": "South Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 418,
+        "source_quote": "जैसे यहां का कोबाद रामा फोर्ट या फिर यहां का हनुमान बीच।"
+      }
+    },
+    {
+      "name": "लेपर्ड वैली",
+      "normalized_name": "Leopard Valley",
+      "country": "India",
+      "region": "South Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 430,
+        "source_quote": "साउथ गोवा में पॉलीम बीच के पास पड़ता है लेपर्ड वैली।"
+      }
+    },
+    {
+      "name": "बोगमालो बीच",
+      "normalized_name": "Bogmalo Beach",
+      "country": "India",
+      "region": "South Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 490,
+        "source_quote": "लेकिन रास्ते में हम कवर करेंगे बोगमालो बीच।"
+      }
+    },
+    {
+      "name": "कोलवा बीच",
+      "normalized_name": "Colva Beach",
+      "country": "India",
+      "region": "South Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 535,
+        "source_quote": "रास्ते में पड़ने वाले कोलवा बीच के बूमर एंड कैफे पे।"
+      }
+    },
+    {
+      "name": "बूमर एंड कैफे",
+      "normalized_name": "Boomerang Cafe",
+      "country": "India",
+      "region": "South Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 535,
+        "source_quote": "रास्ते में पड़ने वाले कोलवा बीच के बूमर एंड कैफे पे।"
+      }
+    },
+    {
+      "name": "फाउंटेनस ले",
+      "normalized_name": "Fontainhas",
+      "country": "India",
+      "region": "Panjim",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 622,
+        "source_quote": "वो होगा पंजीब का फेमस वाइट चर्च और वहां का फाउंटेनस ले।"
+      }
+    },
+    {
+      "name": "दूध सागर वॉटरफॉल",
+      "normalized_name": "Dudhsagar Waterfall",
+      "country": "India",
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 750,
+        "source_quote": "और इस वॉटरफॉल का नाम है दूध सागर वॉटरफॉल।"
+      }
+    },
+    {
+      "name": "ओल्ड गोवा चर्च",
+      "normalized_name": "Old Goa Church (Basilica of Bom Jesus)",
+      "country": "India",
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 810,
+        "source_quote": "रास्ते में देख सकते हैं गोवा का फेमस ओल्ड गोवा चर्च जिसे बेसिलिका ऑफ बॉम्ब जीसस भी बोला जाता है।"
+      }
+    },
+    {
+      "name": "डोना पावला",
+      "normalized_name": "Dona Paula",
+      "country": "India",
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 815,
+        "source_quote": "शाम को जा सकते हैं गोवा का फेमस डोना पावला देखने के लिए।"
+      }
+    },
+    {
+      "name": "अंजना बीच",
+      "normalized_name": "Anjuna Beach",
+      "country": "India",
+      "region": "North Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 844,
+        "source_quote": "नॉर्थ गोवा का फेमस अंजना बीच।"
+      }
+    },
+    {
+      "name": "आरबोल बीच",
+      "normalized_name": "Arambol Beach",
+      "country": "India",
+      "region": "North Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 918,
+        "source_quote": "निकलने के बाद उसी के थोड़ी आगे जाकर आपको मिलेगा नॉर्थ गोवा का सबसे अमेजिंग बीच जिसका नाम है आरबोल बीच।"
+      }
+    },
+    {
+      "name": "टीटोज़ लेन",
+      "normalized_name": "Tito's Lane",
+      "country": "India",
+      "region": "North Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1122,
+        "source_quote": "नॉर्थ गोवा के फेमस टीटोज़ लेन पे जो कि नॉर्थ गोवा की सबसे हैपनिंग मार्केट और पार्टी लेन है।"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Day 1 - South Goa (Palolem)",
+      "location": "South Goa (Palolem)",
+      "description": "Visited Palolem Beach, visited Butterfly Beach, explored Cabo de Rama/Hanuman Beach, and spent the night partying at Leopard Valley.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 338,
+          "source_quote": "अब डे वन की आइटिनरी कुछ इस तरीके से दिखेगी जिसमें हम साउथ गोवा से शुरू करके नॉर्थ गोवा तक पूरा गोवा दर्शन करेंगे। अब डे वन में हम सबसे पहले घूमने गए थे साउथ गोवा का पैलेलम बीच।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 410,
+          "source_quote": "पैरेललम बीच के बगल में ही आपको देखने को मिलेगा वहां का बटरफ्लाई बीच।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 418,
+          "source_quote": "जैसे यहां का कोबाद रामा फोर्ट या फिर यहां का हनुमान बीच।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 430,
+          "source_quote": "साउथ गोवा में पॉलीम बीच के पास पड़ता है लेपर्ड वैली।"
+        }
+      ]
+    },
+    {
+      "day_number": 2,
+      "title": "Day 2 - Central Goa (Panjim)",
+      "location": "Panjim / Bogmalo Beach / Colva Beach",
+      "description": "Passed by Colva Beach and Boomerang Cafe, passed through/covered Bogmalo Beach, checked into a Panjim hotel, visited the white church and Fontainhas, and enjoyed casino cruises at night.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 492,
+          "source_quote": "अब डे टू में हम निकल पड़ेंगे पंजीजिम के लिए लेकिन रास्ते में हम कवर करेंगे बोगमालो बीच।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 535,
+          "source_quote": "रास्ते में पड़ने वाले कोलवा बीच के बूमर एंड कैफे पे।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 622,
+          "source_quote": "वो होगा पंजीब का फेमस वाइट चर्च और वहां का फाउंटेनस ले।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 718,
+          "source_quote": "और डे टू की रात आप बिताएंगे पंजिम में जहां पे आपका होटल ₹2500 से लेकर ₹300 तक आपको मिल सकता है और आप जा सकते हैं कसीनो क्रूज़ पे।"
+        }
+      ]
+    },
+    {
+      "day_number": 3,
+      "title": "Day 3 - Doodhsagar Waterfall",
+      "location": "Doodhsagar Waterfall / Old Goa Church / Dona Paula",
+      "description": "Visited Doodhsagar Waterfall, saw Old Goa Church (Basilica of Bom Jesus), and visited Dona Paula.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 745,
+          "source_quote": "अब समय है आपके डे थ्री का जिसमें आप सेंट्रल गोवा के आसपास पड़ने वाली जगह घूमेंगे... और इस वॉटरफॉल का नाम है दूध सागर वॉटरफॉल।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 810,
+          "source_quote": "रास्ते में देख सकते हैं गोवा का फेमस ओल्ड गोवा चर्च जिसे बेसिलिका ऑफ बॉम्ब जीसस भी बोला जाता है।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 815,
+          "source_quote": "शाम को जा सकते हैं गोवा का फेमस डोना पावला देखने के लिए।"
+        }
+      ]
+    },
+    {
+      "day_number": 4,
+      "title": "Day 4 - North Goa",
+      "location": "North Goa (Anjuna Beach, Arambol Beach, Tito's Lane)",
+      "description": "Visited Anjuna Beach, Arambol Beach, and spent the evening at Tito's Lane.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 840,
+          "source_quote": "अब होगा आपका डे फोर। डे फोर में दिन होगा नॉर्थ गोवा घूमने का और सुबह-सुबह ही आप घूमने निकल पड़ेंगे नॉर्थ गोवा का फेमस अंजना बीच।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 918,
+          "source_quote": "निकलने के बाद उसी के थोड़ी आगे जाकर आपको मिलेगा नॉर्थ गोवा का सबसे अमेजिंग बीच जिसका नाम है आरबोल बीच।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 1122,
+          "source_quote": "नॉर्थ गोवा के फेमस टीटोज़ लेन पे जो कि नॉर्थ गोवा की सबसे हैपनिंग मार्केट और पार्टी लेन है।"
+        }
+      ]
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Delhi to Goa return flight",
+      "category": "transportation",
+      "subcategory": "flight",
+      "amount": null,
+      "price_range": {
+        "min_amount": 8000,
+        "max_amount": 12000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 186,
+        "source_quote": "अगर आप दिल्ली से गोवा की आने और जाने की फ्लाइट बुक करते हैं तो वो आपको तकरीबन ₹8000 से लेकर ₹12,000 तक पड़ सकती है।"
+      }
+    },
+    {
+      "item_description": "Average 3/4 star hotel room (normalized from corrupted ASR range)",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1500,
+        "max_amount": 3000
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "uncertainty_flag": true,
+      "uncertainty_reason": "ASR transcript says '3 से ₹300' which is corrupted/ambiguous, normalized to ₹1,500–₹3,000 based on context.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 230,
+        "source_quote": "तो वो आपको 3 से ₹300 पर नाइट में मिल सकता है। हालांकि ये रूम ₹1500 से भी शुरू हो जाते हैं।"
+      }
+    },
+    {
+      "item_description": "Leopard valley entry/expense for two people",
+      "category": "nightlife",
+      "subcategory": "party_spot",
+      "amount": 2000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 432,
+        "source_quote": "और यहां भी दो जनों का खर्चा हो सकता है तकरीबन ₹2000।"
+      }
+    },
+    {
+      "item_description": "Palolem beach beach cottages",
+      "category": "accommodation",
+      "subcategory": "beach_cottage",
+      "amount": 3500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 441,
+        "source_quote": "जिसमें आपको बीच कॉटेजेस मिल जाएंगे तकरीबन ₹3500 पर नाइट में"
+      }
+    },
+    {
+      "item_description": "Palolem beach inner hotel room (range normalized from reversed transcript)",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": null,
+      "price_range": {
+        "min_amount": 500,
+        "max_amount": 1500
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "uncertainty_flag": true,
+      "uncertainty_reason": "Transcript states range in reverse ('1500 से ₹500'), normalized to logical range ₹500–₹1,500.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 445,
+        "source_quote": "और अगर आप अंदर की तरफ कोई होटल लेते हैं तो वो 1500 से ₹500 पर नाइट में आपको मिल जाएगा।"
+      }
+    },
+    {
+      "item_description": "Scooter rental",
+      "category": "equipment_rental",
+      "subcategory": "scooter",
+      "amount": 300,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 515,
+        "source_quote": "₹300 पर डे से स्कूटी का किराया शुरू होता है।"
+      }
+    },
+    {
+      "item_description": "Car rental (range normalized from ASR artifact)",
+      "category": "equipment_rental",
+      "subcategory": "car",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1200,
+        "max_amount": 2500
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "uncertainty_flag": true,
+      "uncertainty_reason": "Transcript contains ASR artifact '₹000 2500', normalized to ₹1,200–₹2,500.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 524,
+        "source_quote": "₹1200 से गाड़ी शुरू हो जाती है।... तो ₹000 2500 पर डे तक जाती है।"
+      }
+    },
+    {
+      "item_description": "Jet ski water sport",
+      "category": "activity_fee",
+      "subcategory": "water_sports",
+      "amount": 400,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 609,
+        "source_quote": "अगर आप सारे वॉटर स्पोर्ट्स सेपरेटली करना चाहते हैं तो आपको जेट्स की के लगेंगे ₹400"
+      }
+    },
+    {
+      "item_description": "Parasailing water sport",
+      "category": "activity_fee",
+      "subcategory": "water_sports",
+      "amount": 800,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 610,
+        "source_quote": "पैराग्लाइडिंग के ₹800"
+      }
+    },
+    {
+      "item_description": "Banana boat water sport",
+      "category": "activity_fee",
+      "subcategory": "water_sports",
+      "amount": 200,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 612,
+        "source_quote": "बनाना बूट के ₹200"
+      }
+    },
+    {
+      "item_description": "Bumper ride water sport",
+      "category": "activity_fee",
+      "subcategory": "water_sports",
+      "amount": 300,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 613,
+        "source_quote": "बंपर राइड के ₹300"
+      }
+    },
+    {
+      "item_description": "Water sports combined package",
+      "category": "activity_fee",
+      "subcategory": "water_sports_package",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1500,
+        "max_amount": 1800
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 615,
+        "source_quote": "इन सारी एक्टिविटीज का कंबाइंड पैकेज आपको पड़ सकता है ₹1,500 से ₹1800 का।"
+      }
+    },
+    {
+      "item_description": "Panjim hotel room",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": null,
+      "price_range": {
+        "min_amount": 2500,
+        "max_amount": 3000
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 734,
+        "source_quote": "डे टू की रात आप बिताएंगे पंजिम में जहां पे आपका होटल ₹2500 से लेकर ₹300 तक आपको मिल सकता है।"
+      }
+    },
+    {
+      "item_description": "Kings Casino cruise ticket",
+      "category": "activity_fee",
+      "subcategory": "casino",
+      "amount": 2500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 718,
+        "source_quote": "किंग्स कसीनो का प्राइस है ₹2500।"
+      }
+    },
+    {
+      "item_description": "Majestic Pride casino cruise ticket",
+      "category": "activity_fee",
+      "subcategory": "casino",
+      "amount": 1500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 720,
+        "source_quote": "मैजेस्टिक प्राइड का प्राइस है ₹1500"
+      }
+    },
+    {
+      "item_description": "Deltin Jack casino cruise ticket",
+      "category": "activity_fee",
+      "subcategory": "casino",
+      "amount": 2500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 720,
+        "source_quote": "डेल्टन जैक का है 2500"
+      }
+    },
+    {
+      "item_description": "Big Daddy casino cruise ticket",
+      "category": "activity_fee",
+      "subcategory": "casino",
+      "amount": 3500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 722,
+        "source_quote": "बिग डैडी का ₹3500"
+      }
+    },
+    {
+      "item_description": "Deltin Royal casino cruise ticket",
+      "category": "activity_fee",
+      "subcategory": "casino",
+      "amount": 3500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 724,
+        "source_quote": "और डेल्टन रॉयल का ₹3500"
+      }
+    },
+    {
+      "item_description": "Dudhsagar jeep safari",
+      "category": "transportation",
+      "subcategory": "jeep_safari",
+      "amount": 650,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 800,
+        "source_quote": "दूध सागर वॉटरफॉल में जीप सफारी के द्वारा जाने की टोटल कॉस्ट ₹650 की लगेगी और यदि आप पैदल वहां तक जाना चाहते हैं तो वो आपको फ्री ऑफ कॉस्ट पड़ेगा।"
+      }
+    },
+    {
+      "item_description": "Paramotoring up to 1000 feet",
+      "category": "activity_fee",
+      "subcategory": "adventure_sport",
+      "amount": 3500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1008,
+        "source_quote": "इस एक्टिविटी का खर्चा आपका हो सकता है 1000 फीट तक ₹3500"
+      }
+    },
+    {
+      "item_description": "Paramotoring up to 1500 feet",
+      "category": "activity_fee",
+      "subcategory": "adventure_sport",
+      "amount": 4500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1010,
+        "source_quote": "और 1500 फीट तक ₹4500।"
+      }
+    },
+    {
+      "item_description": "Bungee jumping with HD video",
+      "category": "activity_fee",
+      "subcategory": "adventure_sport",
+      "amount": 4850,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1045,
+        "source_quote": "यहां के प्राइस है ₹4850 जिसमें आपको एक एचडी वीडियो भी बना के दी जाती है आपके जंप की।"
+      }
+    },
+    {
+      "item_description": "Train ticket",
+      "category": "transportation",
+      "subcategory": "train",
+      "amount": 1800,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1317,
+        "source_quote": "यहीं ट्रेन की टिकट तकरीबन 1800 की।"
+      }
+    },
+    {
+      "item_description": "Hotel cost per night in budget sheet",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": null,
+      "price_range": {
+        "min_amount": 2500,
+        "max_amount": 3000
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1319,
+        "source_quote": "होटल आपको गोवा में पड़ेंगे ढाई से ₹3,000 पर नाइट के।"
+      }
+    },
+    {
+      "item_description": "Attraction and transportation cost for 4-5 days",
+      "category": "transportation",
+      "subcategory": "local_transport",
+      "amount": null,
+      "price_range": {
+        "min_amount": 2500,
+        "max_amount": 3000
+      },
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1323,
+        "source_quote": "अब गोवा की अट्रैक्शन और ट्रांसपोर्टेशन का खर्चा आपका 4 से 5 दिन का हो सकता है तकरीबन ढाई से 3000 का।"
+      }
+    },
+    {
+      "item_description": "Food and beverage cost for 4-5 days",
+      "category": "food_beverage",
+      "subcategory": "food",
+      "amount": null,
+      "price_range": {
+        "min_amount": 4000,
+        "max_amount": 5000
+      },
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1327,
+        "source_quote": "और गोवा का 4 से 5 दिन का खाने-पीने का खर्चा होगा 4 से 5000 का।"
+      }
+    },
+    {
+      "item_description": "Total estimated 4-5 day trip expense",
+      "category": "miscellaneous",
+      "subcategory": "total_budget",
+      "amount": null,
+      "price_range": {
+        "min_amount": 15000,
+        "max_amount": 20000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1331,
+        "source_quote": "इस हिसाब से आपका गोवा का खर्चा हो सकता है 15 से 20,000 में।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "how_to_reach",
+      "details": {
+        "by_air": "Dabolim Airport or Mopa Airport",
+        "by_train": "Madgaon Station or Vasco Station",
+        "by_bus": "Mapusa, Panjim, or Vasco bus stops"
+      },
+      "notes": null,
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 110,
+          "source_quote": "गोवा पहुंचने के तीन सबसे कारगर तरीके हैं। बाय फ्लाइट, बाय ट्रेन और बाय बस।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 121,
+          "source_quote": "सबसे पहला ऑप्शन है बाय एयर डेबुलिम एयरपोर्ट या मोपा एयरपोर्ट।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 201,
+          "source_quote": "आप गोवा के मडगांव स्टेशन या फिर वास्को स्टेशन पे उतर सकते हैं।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 210,
+          "source_quote": "आपको गोवा में बस स्टॉप मिलेगा या तो मापोसा पर, पंजिम पर या वास्को पर।"
+        }
+      ]
+    },
+    {
+      "topic": "transportation",
+      "details": {
+        "app_cabs": "Uber app does not operate in Goa.",
+        "local_transport": "Local taxis, self-drive cars, or self-drive two-wheelers (scooters)."
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 290,
+        "source_quote": "तो गोवा में Uber ऐप नहीं चलते हैं। यहां आपको लोकल टैक्सीस या बेस्ट एंड बजट फ्रेंडली ऑप्शन सेल्फ ड्राइव कार या सेल्फ ड्राइव टू व्हीलर मिलती है।"
+      }
+    },
+    {
+      "topic": "food_and_culture",
+      "details": {
+        "food_scene": "Cozy shacks, beach-side cafes, and authentic Goan thalis in South Goa."
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 314,
+        "source_quote": "साउथ गोवा का फूड सीन नॉर्थ गोवा की तरह थोड़ा फ्लैशी नहीं है। यहां आपको मिलेगा कोजी, शक, बीच साइड कैफेस और ऑथेंटिक गोवा थालीज।"
+      }
+    },
+    {
+      "topic": "mobile_network",
+      "details": {
+        "good_networks": "Jio and Airtel",
+        "avoid_network": "BSNL"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1002,
+        "source_quote": "तो Jio और Airtel का काफी अच्छा नेटवर्क आता है साउथ गोवा में। BSNL थोड़ा अवॉइड करें।"
+      }
+    },
+    {
+      "topic": "shopping_markets",
+      "details": {
+        "markets": "Anjuna Flea Market and Saturday Night Market"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1136,
+        "source_quote": "गोवा की सबसे बड़ी मार्केट्स में अंजना फ्ली मार्केट और सैटरडे नाइट मार्केट भी आती है"
+      }
+    },
+    {
+      "topic": "packing_essentials",
+      "details": {
+        "clothing": "Half sleeves T-shirts or shirts"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1254,
+        "source_quote": "क्योंकि गोवा एक कोस्टल एरिया है तो वहां ठंड कभी नहीं पड़ती। इसलिए आपको हाफ स्लीव्स टीशर्ट या शर्ट गोवा में पहनने के लिए चाहिए।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_01",
+      "statement": "Goa is the smallest state in India by area and its capital is Panjim.",
+      "subject": "Geography",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 27,
+        "source_quote": "गोवा वैसे हमारे देश की एरिया वाइज सबसे छोटी स्टेट है और गोवा की कैपिटल है पंजिम।"
+      }
+    }
+  ]
+}

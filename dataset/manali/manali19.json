@@ -1,0 +1,289 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_manali_guide_19",
+  "metadata": {
+    "source_video_id": "manali_travel_guide_19",
+    "title": "Manali Travel Guide",
+    "publisher": "Travel For All",
+    "published_date": null,
+    "processed_at": "2026-08-20T21:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Atal Tunnel",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 121,
+        "source_quote": "Today we 're starting from the Atal Tunnel. Here's the Atal Tunnel behind me."
+      }
+    },
+    {
+      "name": "Sissu",
+      "country": "India",
+      "region": "Lahaul and Spiti",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 145,
+        "source_quote": "And Manali hasn't seen much snow. But don't worry, we'll go straight to Sisu from here."
+      }
+    },
+    {
+      "name": "Vaishno Devi Shrine",
+      "country": "India",
+      "region": "Kullu",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 237,
+        "source_quote": "So, on Day One, we visited the Vaishno Devi Shrine."
+      }
+    },
+    {
+      "name": "Beas River",
+      "country": "India",
+      "region": "Kullu",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 248,
+        "source_quote": "After the darshan, we saw the Beas River and its small stall on the opposite side."
+      }
+    },
+    {
+      "name": "Koksar",
+      "country": "India",
+      "region": "Lahaul and Spiti",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 882,
+        "source_quote": "This place where we're standing is called Koksar."
+      }
+    },
+    {
+      "name": "Gramphu",
+      "country": "India",
+      "region": "Lahaul and Spiti",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 918,
+        "source_quote": "you can go to another place called Gramphu."
+      }
+    },
+    {
+      "name": "Rohtang Pass",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 984,
+        "source_quote": "Rohtang Pass will open in May. Rohtang Pass is currently closed."
+      }
+    },
+    {
+      "name": "Solang Valley",
+      "country": "India",
+      "region": "Manali",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1041,
+        "source_quote": "So, as of today, here's Solang Valley."
+      }
+    },
+    {
+      "name": "Anjani Mahadev Temple",
+      "country": "India",
+      "region": "Solang Valley",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1095,
+        "source_quote": "There's a temple of Anjani Mahadev there."
+      }
+    },
+    {
+      "name": "Vashisht Temple",
+      "country": "India",
+      "region": "Vashisht Village",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1290,
+        "source_quote": "we started with the Vashishtha Temple, which isn't in Old Manali but is located a little outside Manali, in Vashishtha Village."
+      }
+    },
+    {
+      "name": "Hidimba Devi Temple",
+      "country": "India",
+      "region": "Old Manali",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1488,
+        "source_quote": "Next stop is Old Manali's most popular place, Hidimba Devi Temple."
+      }
+    },
+    {
+      "name": "Dhungiri Forest Park",
+      "country": "India",
+      "region": "Old Manali",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1634,
+        "source_quote": "The forest you see all around is also known as the Dhungiri Forest Park."
+      }
+    },
+    {
+      "name": "Manu Temple",
+      "country": "India",
+      "region": "Old Manali",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1830,
+        "source_quote": "That is Manu Temple, and what you see is Manu Road."
+      }
+    },
+    {
+      "name": "Mall Road",
+      "country": "India",
+      "region": "Manali",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2212,
+        "source_quote": "And our last location today is The Mall Road."
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Vaishno Devi Shrine and Beas River",
+      "location": "Kullu",
+      "description": "Visited the Vaishno Devi Shrine and then saw the Beas River after darshan.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 237,
+          "source_quote": "So, on Day One, we visited the Vaishno Devi Shrine."
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 248,
+          "source_quote": "After the darshan, we saw the Beas River and its small stall on the opposite side."
+        }
+      ]
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Fridge magnet",
+      "category": "shopping",
+      "subcategory": "magnet",
+      "amount": 100,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1429,
+        "source_quote": "This one. Yes, ₹100 for ₹100 only."
+      }
+    },
+    {
+      "item_description": "Auto ride to Manu Road",
+      "category": "transportation",
+      "subcategory": "auto_rickshaw",
+      "amount": 150,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1838,
+        "source_quote": "Cars don't come here, so we had to ditch our car and take an auto. He charged ₹150"
+      }
+    },
+    {
+      "item_description": "Ice cream on Mall Road",
+      "category": "food_beverage",
+      "subcategory": "ice_cream",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2433,
+        "source_quote": "₹50 for any flavor, any flavor, or all of them in one package."
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "transportation_options",
+      "details": {
+        "delhi_manali_volvo": {
+          "advance_booking": "reasonable prices",
+          "short_notice_booking": {
+            "min_amount": 1500,
+            "max_amount": 2000,
+            "currency": "INR"
+          }
+        }
+      },
+      "notes": "The creator says Volvo buses booked in advance are available at reasonable prices, while booking one or two days in advance costs between ₹1,500 and ₹2,000.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 221,
+        "source_quote": "Volvo buses, if booked in advance, are available at reasonable prices. But if you book a day or two in advance, you 'll have to pay between ₹1,500 and ₹2,000."
+      }
+    },
+    {
+      "topic": "clothing_advice",
+      "details": {
+        "recommended_layers": "2 or 3 layers"
+      },
+      "notes": "The creator recommends wearing two or three layers because of the cold weather.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1017,
+        "source_quote": "It's very cold. So, if you're packing, wearing two or three layers is mandatory."
+      }
+    },
+    {
+      "topic": "rohtang_pass_status",
+      "details": {
+        "status": "currently closed",
+        "expected_opening": "May"
+      },
+      "notes": "According to the creator at the time of the video, Rohtang Pass was closed and was expected to open in May.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 984,
+        "source_quote": "Rohtang Pass will open in May. Rohtang Pass is currently closed."
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "The creator describes the Atal Tunnel as the world's highest highway tunnel.",
+      "subject": "Atal Tunnel",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 708,
+        "source_quote": "This Atal Tunnel is the world's highest highway tunnel. Nowhere in the world is there a tunnel this long or high above a highway at the highest altitude."
+      }
+    }
+  ]
+}

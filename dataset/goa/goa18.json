@@ -1,0 +1,562 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "south-goa-travel-viking-001",
+  "metadata": {
+    "source_video_id": "goa_south_tour_01",
+    "title": "South Goa Travel Guide",
+    "publisher": "Being Romers",
+    "published_date": null,
+    "processed_at": "2026-08-15T11:00:54Z"
+  },
+  "destinations": [
+    {
+      "name": "Calangute Beach",
+      "country": null,
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1006,
+        "source_quote": "सबसे पहला हमारा स्टॉप होगा कैलंगूट बीच जो कि स्टार्टर पॉइंट ऑफ़ नॉर्थ गोवा में है।"
+      }
+    },
+    {
+      "name": "Baga Beach",
+      "country": null,
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1027,
+        "source_quote": "इसके बाद यहां से थोड़ी ही दूर पे है नॉर्थ गोवा का सबसे फेमस बीच जिसका नाम है बाघा बीच।"
+      }
+    },
+    {
+      "name": "Anjuna Beach",
+      "country": null,
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1153,
+        "source_quote": "शाम होते ही सीधा निकल जाओ अंजूना बीच।"
+      }
+    },
+    {
+      "name": "Panjim",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1249,
+        "source_quote": "सुबह-सुबह बढ़िया सा ब्रेकफास्ट करके निकल जाओ गोवा के कैपिटल पंजिम के लिए।"
+      }
+    },
+    {
+      "name": "Church of Our Lady of Immaculate Conception",
+      "country": null,
+      "region": "Panjim",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1254,
+        "source_quote": "जहाँ हम देखेंगे यहाँ के कुछ फेमस चर्चेस जैसे कि चर्चेस ऑफ़ लेडी ऑफ़ इमैकुलेट कॉनसेप्शन"
+      }
+    },
+    {
+      "name": "Fountain House",
+      "country": null,
+      "region": "Panjim",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1301,
+        "source_quote": "और उसके बाद निकल जाओ यहाँ का फेमस फाउंटेन हाउस"
+      }
+    },
+    {
+      "name": "Divar Island",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1316,
+        "source_quote": "You can explore दीवार या फिर शराव आइलैंड जहाँ पे आप फेरी से जा सकते हो"
+      }
+    },
+    {
+      "name": "Chorao Island",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1316,
+        "source_quote": "You can explore दीवार या फिर शराव आइलैंड जहाँ पे आप फेरी से जा सकते हो"
+      }
+    },
+    {
+      "name": "Dona Paula",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1330,
+        "source_quote": "शाम में आप मेनलैंड गोवा आके एकदम बढ़िया सनसेट दोनापोला में एंजॉय कर लो।"
+      }
+    },
+    {
+      "name": "Coco Beach",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1403,
+        "source_quote": "और ब्रेकफास्ट करके निकल जाओ कोको बीच के लिए जहाँ हम जाने वाले हैं डॉल्फिन वॉचिंग टूर पे।"
+      }
+    },
+    {
+      "name": "Arambol Beach",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1417,
+        "source_quote": "वापस आओ स्कूटर उठाओ और निकल जाओ आराम बॉल बीच के लिए।"
+      }
+    },
+    {
+      "name": "Chapora Fort",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1441,
+        "source_quote": "एंड उसके बाद हेड बैक टू शब्बोरा फोर्ट इवनिंग में।"
+      }
+    },
+    {
+      "name": "Vagator Beach",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1451,
+        "source_quote": "पिक्चर परफेक्ट। सनसेट एंजॉय करने। वेगेटर बीच पे।"
+      }
+    },
+    {
+      "name": "Parra Road",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1526,
+        "source_quote": "और पहुँच जाओ पारा रोड में जहाँ पे भाई बहुत ही सुंदर पिक्चर्स आएँगी"
+      }
+    },
+    {
+      "name": "Cola Beach",
+      "country": null,
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1551,
+        "source_quote": "सबसे पहले पहुँच जाओ कोला बीच जहाँ पे आपको स्कूटर पार्क करके थोड़ा सा चलना होगा"
+      }
+    },
+    {
+      "name": "Cabo De Rama",
+      "country": null,
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1605,
+        "source_quote": "सनसेट देखने के लिए आप हमारी फेवरेट लोकेशन यानी कि काबोदरामा पहुँच जाओ।"
+      }
+    },
+    {
+      "name": "Palolem Beach",
+      "country": null,
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1631,
+        "source_quote": "डे फाइव पे हम घूमने वाले हैं साउथ गोवा के सबसे सुंदर बीचेस में से एक पैलोलम बीच।"
+      }
+    },
+    {
+      "name": "Butterfly Beach",
+      "country": null,
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1645,
+        "source_quote": "हम जाने वाले हैं बटरफ्लाई बीच हनीमून बीच को एक्सप्लोर करने।"
+      }
+    },
+    {
+      "name": "Honeymoon Beach",
+      "country": null,
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1645,
+        "source_quote": "हम जाने वाले हैं बटरफ्लाई बीच हनीमून बीच को एक्सप्लोर करने।"
+      }
+    },
+    {
+      "name": "Netravali Wildlife Sanctuary",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1657,
+        "source_quote": "दोपहर में टू बीट द हीट आप जा सकते हो नेत्रावली वाइल्ड लाइफ सेंचुरी में"
+      }
+    },
+    {
+      "name": "Betul Beach",
+      "country": null,
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1716,
+        "source_quote": "शाम में एक और लेस एक्सप्लर्ड बीचेस बीचेस में से एक बेतूल बीच चले जाओ"
+      }
+    },
+    {
+      "name": "Dudhsagar Waterfalls",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1733,
+        "source_quote": "और अगर आपके पास एक और दिन है और आप दूध सागर वॉटरफॉल्स एक्सप्लोर करना चाहते हो"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "North Goa Beach Vibes & Sunset",
+      "location": "Calangute Beach / Baga Beach / Anjuna Beach",
+      "description": "Checked into hotel, rented a scooter, visited Calangute Beach, explored Baga Beach for water sports, and headed to Anjuna Beach for sunset and the flea market.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 986,
+        "source_quote": "तो हम यह अस्यूम कर रहे हैं कि आपने पहला स्टे नॉर्थ गोवा में ही बुक कराया होगा। तो आज का दिन होगा फुल ऑन बीच वाइब्स, वाटर स्पोर्ट्स और लेड बैक सनसेट मोड का एक परफेक्ट कॉम्बो।"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Panjim Churches, Fountain House, and Casinos",
+      "location": "Panjim / Dona Paula",
+      "description": "Visited Panjim capital, churches, Fountain House, took a ferry to either Divar Island or Chorao Island as an alternative option, watched the sunset at Dona Paula, and enjoyed a casino party.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1316,
+        "source_quote": "You can explore दीवार या फिर शराव आइलैंड जहाँ पे आप फेरी से जा सकते हो"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Dolphin Watching, Arambol, and Chapora Fort",
+      "location": "Coco Beach / Arambol Beach / Chapora Fort / Vagator Beach",
+      "description": "Went on a dolphin watching tour at Coco Beach, took a walk to Arambol jungle for a mud bath and sweet water lake, visited Chapora Fort, and watched the sunset at Vagator Beach.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1402,
+        "source_quote": "तो अब बात करते हैं हम डे थ्री की आइटिनरी की। तो डे थ्री पे सुबह जल्दी-जल्दी उठ जाओ और ब्रेकफास्ट करके निकल जाओ कोको बीच के लिए जहाँ हम जाने वाले हैं डॉल्फिन वॉचिंग टूर पे।"
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Parra Road and Transition to South Goa",
+      "location": "Parra Road / South Goa",
+      "description": "Visited Parra Road in the morning, had breakfast, packed, and traveled to South Goa to check into a hotel in Colva or Benulim, followed by visiting Cola Beach and Cabo De Rama for sunset.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1514,
+        "source_quote": "आज है डे फोर और हम लोग नॉर्थ गोवा को अलविदा कहने वाले हैं और जाने वाले हैं मैजिकल साउथ गोवा को एक्सप्लोर करने।"
+      }
+    },
+    {
+      "day_number": 5,
+      "title": "Palolem Beach, Butterfly Beach, Netravali, and Betul Beach",
+      "location": "Palolem Beach / Butterfly Beach / Netravali Wildlife Sanctuary / Betul Beach",
+      "description": "Explored Palolem Beach, took a boat ride to Butterfly Beach and Honeymoon Beach, visited Netravali Wildlife Sanctuary, and watched the sunset at Betul Beach.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1623,
+        "source_quote": "तो आज है हमारा गोवा में आखिरी दिन और डे फाइव पे हम घूमने वाले हैं साउथ गोवा के सबसे सुंदर बीचेस में से एक पैलोलम बीच।"
+      }
+    },
+    {
+      "day_number": 6,
+      "title": "Dudhsagar Waterfalls Day Trip",
+      "location": "Dudhsagar Waterfalls",
+      "description": "Optional day trip to Dudhsagar Waterfalls using a trusted taxi service if an extra day is available.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1733,
+        "source_quote": "और अगर आपके पास एक और दिन है और आप दूध सागर वॉटरफॉल्स एक्सप्लोर करना चाहते हो तो आप डे सिक्स पे यह प्लान कर सकते हो।"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Paraselling at Baga Beach",
+      "category": "activity_fee",
+      "amount": 1200,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1116,
+        "source_quote": "एक पैरासेलिंग का ये ₹1200 चार्ज करते हैं"
+      }
+    },
+    {
+      "item_description": "Jet ski at Baga Beach",
+      "category": "activity_fee",
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1120,
+        "source_quote": "अगर आप जेट्स की करते हो तो ₹500"
+      }
+    },
+    {
+      "item_description": "Boat ride and bumper ride at Baga Beach",
+      "category": "activity_fee",
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1123,
+        "source_quote": "बोट राइड और बंपर राइड का भी ₹500 पर पर्सन है।"
+      }
+    },
+    {
+      "item_description": "Casino party entry fee",
+      "category": "nightlife",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1500,
+        "max_amount": 2000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1346,
+        "source_quote": "दोस्तों इन कसीनो पार्टीज में एंट्रीज अराउंड ₹1500 से ₹2000 तक की होती है"
+      }
+    },
+    {
+      "item_description": "Estimated total flight cost (round trip per person)",
+      "category": "transportation",
+      "amount": 6000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1832,
+        "source_quote": "अगर मैं बात करूं फ्लाइट की दोस्तों तो आने जाने का 3 * 2 यानी ₹6000 लगेगा एक इंसान का।"
+      }
+    },
+    {
+      "item_description": "Estimated hotel cost for 5 nights (resort option)",
+      "category": "accommodation",
+      "amount": 7500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "total",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1837,
+        "source_quote": "होटल अगर आप पांच नाइट्स की बात करूं तो ₹1500 मैंने कंसीडर किया है जो कि ₹7500 आईएआर लगेगा।"
+      }
+    },
+    {
+      "item_description": "Hostel stay cost per day",
+      "category": "accommodation",
+      "amount": null,
+      "price_range": {
+        "min_amount": 600,
+        "max_amount": 700
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1845,
+        "source_quote": "अगर आप हॉस्टल लेते हो तो ₹600 से ₹700 पर डेज के हिसाब से मान लो।"
+      }
+    },
+    {
+      "item_description": "Estimated food and drink cost for 5 days",
+      "category": "food_beverage",
+      "amount": 7500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "total",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1849,
+        "source_quote": "फूड में मैंने ₹1500 रखा है जिसमें फूड एंड ड्रिंक दोनों शामिल है और यह भी पांच दिनों के लिए ₹7500"
+      }
+    },
+    {
+      "item_description": "Estimated water activities cost",
+      "category": "activity_fee",
+      "amount": 2500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "total",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1856,
+        "source_quote": "वाटर एक्टिविटीज का मैंने ₹2500 रखा है।"
+      }
+    },
+    {
+      "item_description": "Estimated scooter rental and petrol cost",
+      "category": "transportation",
+      "amount": 3000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "total",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1904,
+        "source_quote": "स्कूटर और पेट्रोल का मैंने ₹3000 रखा है।"
+      }
+    },
+    {
+      "item_description": "Estimated local transportation and taxi transfer cost",
+      "category": "transportation",
+      "amount": 4000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "total",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1914,
+        "source_quote": "लोकल ट्रांसपोर्टेशन में मैंने जैसे कि आप एयरपोर्ट से अपने होटल जा रहे हो या फिर नॉर्थ गोवा से साउथ गोवा का ट्रांसफर ले रहे हो तो मैंने ₹4000 रखा है टैक्सी का"
+      }
+    }
+  ],
+  "promotional_offers": [
+    {
+      "item_description": "Topmate custom itinerary consultation link",
+      "amount": 100,
+      "currency": "INR",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1813,
+        "source_quote": "तो आप नीचे दिए हुए टॉपमेट वाले लिंक को क्लिक कर लो और मात्र ₹100 में आप गोवा की एक परफेक्ट आइटनरी हमसे ले लो"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "bus_travel_cost",
+      "details": {
+        "route": "Major cities such as Hyderabad, Pune, Bangalore and Mangalore to Goa",
+        "cost": "₹1,000 to ₹1,200",
+        "timing": "Overnight bus"
+      },
+      "notes": "Easy overnight bus availability from major southern/western cities.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 236,
+        "source_quote": "तीसरा ऑप्शन है बस का। तो अगर आप मेजर सिटीज साउथ की यानी कि हैदराबाद, बोर या फिर वेस्टर्न साइड में अगर पुणे, बेंगलोर, मगलोर में रहते हो तो वहां से आपको बस ओवरनाइट मिल जाती है ईजीली ₹1,000 से ₹1200 में आप गोवा पहुंच सकते हो।"
+      }
+    },
+    {
+      "topic": "local_transportation",
+      "details": {
+        "taxi_availability": "No Ola or Uber operates in Goa"
+      },
+      "notes": "You need to book local taxis or take local public buses.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 251,
+        "source_quote": "गोवा पहुंचने के बाद आपको टैक्सी बुक कर लेनी है। क्योंकि गोवा में कोई olलाa uber नहीं चलता है।"
+      }
+    },
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "peak_season": "October to February (dry season)",
+        "summer_season": "March to April",
+        "monsoon_season": "Monsoon"
+      },
+      "notes": "Dry season has clean beaches and water sports; summer has less crowd and cheaper hotels; monsoon is great for waterfalls and greenery.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 315,
+        "source_quote": "तो गोवा जाने का बेस्ट टाइम बेसिकली यहां पे ड्राई सीजन में ही होता है जो कि अक्टूबर से फरवरी में होता है और इसे पीक सीजन भी कहते हैं।"
+      }
+    },
+    {
+      "topic": "hostel_pricing",
+      "details": {
+        "cost_range": "₹800 to ₹1,000 per night"
+      },
+      "notes": "Popular hostels include Go Staps and The Hostellers.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 607,
+        "source_quote": "गोवा में बहुत सारे हॉस्टल्स हैं जैसे कि गो स्टॉप्स या फिर द हॉस्टलर्स। ऐसे ऐसे बहुत सारे हॉस्टल्स हैं जहां ईज़ली आपको इससे ₹800 ₹900 से ₹1000 तक में ईजीली मिल जाएगा।"
+      }
+    },
+    {
+      "topic": "self_drive_rental",
+      "details": {
+        "car_rental_cost": "₹1,500 to ₹2,000 per day"
+      },
+      "notes": "Cars like Baleno or Thar can be rented easily.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 916,
+        "source_quote": "आपको 1500 से 2000 पर डे तक के कॉस्ट में आपको सेल्फ ड्राइव रेंटल कार मिल जाएगी।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim-001",
+      "statement": "Goa is divided into two parts namely North Goa and South Goa.",
+      "subject": "Goa Geography",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 110,
+        "source_quote": "तो दोस्तों, गोवा दो पार्ट्स में डिवाइडेड है नेमली नॉर्थ गोवा एंड साउथ गोवा।"
+      }
+    },
+    {
+      "claim_id": "claim-002",
+      "statement": "Dona Paula is the location where the movie Singham was shot.",
+      "subject": "Dona Paula",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1330,
+        "source_quote": "यह वही जगह है जहाँ सिंघम मूवी की शूटिंग भी हुई थी।"
+      }
+    },
+    {
+      "claim_id": "claim-003",
+      "statement": "Chapora Fort is the location where the movie Dil Chahta Hai was shot.",
+      "subject": "Chapora Fort",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1443,
+        "source_quote": "यह वही फोर्ट है जहाँ पे दिल चाहता है मूवी की शूटिंग भी हुई थी।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "rishikesh-2-day-travel-guide-2026",
+  "metadata": {
+    "source_video_id": "rishikesh_2_day_tour_01",
+    "title": "Rishikesh 2 Day Travel Guide",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-16T19:25:25Z"
+  },
+  "destinations": [
+    {
+      "name": "Dehradun",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 31,
+        "source_quote": "We left for Dehradun early in the morning."
+      }
+    },
+    {
+      "name": "Rispana",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 32,
+        "source_quote": "For Rispana, from where buses go to Haridwar and Rishikesh"
+      }
+    },
+    {
+      "name": "Haridwar",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 33,
+        "source_quote": "For Rispana, from where buses go to Haridwar and Rishikesh"
+      }
+    },
+    {
+      "name": "Rishikesh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 33,
+        "source_quote": "For Rispana, from where buses go to Haridwar and Rishikesh"
+      }
+    },
+    {
+      "name": "Tapovan",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 91,
+        "source_quote": "The place is called Tapovan in Rishikesh"
+      }
+    },
+    {
+      "name": "Ram Jhula",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 99,
+        "source_quote": "We are leaving straight for Ram Jhula"
+      }
+    },
+    {
+      "name": "Laxman Jhula",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 158,
+        "source_quote": "from Ram Jhula to Laxman Jhula"
+      }
+    },
+    {
+      "name": "Janaki Jhula",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 163,
+        "source_quote": "you can go to Ram Jhula and Janaki Jhula"
+      }
+    },
+    {
+      "name": "Beatles Ashram",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 207,
+        "source_quote": "you can visit all these places like Beatles Ashram"
+      }
+    },
+    {
+      "name": "Neer Waterfall",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 208,
+        "source_quote": "Neer Waterfall"
+      }
+    },
+    {
+      "name": "Patna Waterfall",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 209,
+        "source_quote": "Patna Waterfall"
+      }
+    },
+    {
+      "name": "Neelkanth Mahadev Temple",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 210,
+        "source_quote": "Neelkanth Mahadev Temple, which is a little far from Rishikesh."
+      }
+    },
+    {
+      "name": "Parmarth Niketan",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 299,
+        "source_quote": "we are going to Parmarth Niketan"
+      }
+    },
+    {
+      "name": "Triveni Ghat",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 596,
+        "source_quote": "Like we left for Triveni Ghat early in the morning"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Arrival from Dehradun to Rishikesh and Evening Exploration",
+      "location": "Rishikesh",
+      "description": "Left Dehradun early morning via Rispana, took an auto and then a bus to Rishikesh ISBT, reached Tapovan hostel, visited Ram Jhula, explored local markets, street food, and attended Ganga Aarti.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 31,
+          "source_quote": "We left for Dehradun early in the morning. For Rispana, from where buses go to Haridwar and Rishikesh, but since it was Saturday, no bus was available and we had to travel half the way by auto, but we got a bus midway and took the bus to Rishikesh's ISBT."
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 99,
+          "source_quote": "We are leaving straight for Ram Jhula"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 250,
+          "source_quote": "we explored the local markets and tried some street food"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 299,
+          "source_quote": "we are going to Parmarth Niketan"
+        }
+      ]
+    },
+    {
+      "day_number": 2,
+      "title": "Second Day Sightseeing and Boating",
+      "location": "Rishikesh",
+      "description": "Started day 2 at 6:00 AM, ate at Choti Wala Restaurant, explored local spots, and took a boat ride.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 712,
+          "source_quote": "Day 2 started at 6:00 in the morning but we missed breakfast. Then we saw that this is The Famous. Choti Wala Restaurant"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 653,
+          "source_quote": "the ticket for the boat ride is one way, it was only worth ₹40 so this is only a 10 minute boat ride"
+        }
+      ]
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Hostel dorm bed (range)",
+      "category": "accommodation",
+      "price_range": {
+        "min_amount": 600,
+        "max_amount": 800
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 120,
+        "source_quote": "Dorms also cost Rs 600 to 800."
+      }
+    },
+    {
+      "item_description": "Private AC room with balcony at hostel booked last minute",
+      "category": "accommodation",
+      "amount": 1800,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 125,
+        "source_quote": "so it cost me Rs 1800 which is very expensive for a hostel"
+      }
+    },
+    {
+      "item_description": "Tuk-tuk ride from Tapovan to Triveni Ghat",
+      "category": "transportation",
+      "amount": 500,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 605,
+        "source_quote": "From Tapovan to Triveni Ghat, he took Rs. 500 from us."
+      }
+    },
+    {
+      "item_description": "Tuk-tuk ride from Ram Jhula to Tapovan",
+      "category": "transportation",
+      "amount": 200,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 612,
+        "source_quote": "we were coming from Ram Jhula to Tapovan, even then he took Rs. 200."
+      }
+    },
+    {
+      "item_description": "One way boat ride ticket",
+      "category": "activity_fee",
+      "amount": 40,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 653,
+        "source_quote": "the ticket for the boat ride is one way, it was only worth ₹40"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "traffic_and_crowds",
+      "details": {
+        "weekend_congestion": true,
+        "advisory": "Take leave and visit on weekdays to avoid severe traffic and crowds."
+      },
+      "notes": "Saturdays and Sundays have heavy traffic congestion taking hours to cover short distances.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 63,
+        "source_quote": "then the first advice would be to take leave and come on week days only."
+      }
+    },
+    {
+      "topic": "accommodation_booking",
+      "details": {
+        "advance_booking_recommended": true
+      },
+      "notes": "Last-minute private rooms in hostels can cost more (e.g. ₹1800).",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 130,
+        "source_quote": "so I would advise you to book in advance."
+      }
+    },
+    {
+      "topic": "transportation_options",
+      "details": {
+        "delhi_to_rishikesh": "Come from Delhi by train to Haridwar, then take a bus or cab to Rishikesh.",
+        "dehradun_to_rishikesh": "Local buses and tempos available from Dehradun.",
+        "airport": "Jolly Grant Airport is situated between Rishikesh and Dehradun, about 16 km from Rishikesh."
+      },
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 320,
+          "source_quote": "If you are coming from Delhi, obviously come from Delhi only by train. You can come to Haridwar and then from there by bus or cab, you can easily come to Rishikesh."
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 330,
+          "source_quote": "If you are coming from Dehradun, many local buses like tempo etc. are also available from Dehradun to come to Rishikesh"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 345,
+          "source_quote": "and if you are coming by flight. If you are staying then Jolly Grant Airport is situated between Rishikesh and Dehradun from where I have come, Rishikesh is only 16 km from Jolly Grant Airport"
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_1",
+      "statement": "Rishikesh is known as the Yoga Capital of the World.",
+      "subject": "Rishikesh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 0,
+        "source_quote": "Hello from the Yoga Capital of the World where people from all over the world come to learn meditation and seek peace"
+      }
+    },
+    {
+      "claim_id": "claim_2",
+      "statement": "The travel time from Dehradun to Rishikesh ISBT took about one and a half hours, but from ISBT to the hostel in Tapovan took almost two hours due to Saturday traffic.",
+      "subject": "Travel time",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 47,
+        "source_quote": "it took about one and a half hour to reach Rishikesh from Dehradun but it took almost two hours to reach the hostel from ISBT"
+      }
+    },
+    {
+      "claim_id": "claim_3",
+      "statement": "Ram Jhula is under repair and closed.",
+      "subject": "Ram Jhula",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 180,
+        "source_quote": "Ram Jhula is under repair, it is under repair, so it is closed."
+      }
+    },
+    {
+      "claim_id": "claim_3_b",
+      "statement": "Laxman Jhula had at least a thousand people and was very crowded.",
+      "subject": "Laxman Jhula",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 170,
+        "source_quote": "there are at least thousand people in Laxman Jhula"
+      }
+    },
+    {
+      "claim_id": "claim_4",
+      "statement": "Parmarth Niketan Ganga Aarti features a Havan, bhajans, and recitation of the Hanuman Chalisa.",
+      "subject": "Ganga Aarti",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 415,
+        "source_quote": "Havan will be held here now... Just before the Aarti, along with the Havan, Bhajans are also sung here and just before the Aarti, we all together recited Hanuman Chalisa"
+      }
+    },
+    {
+      "claim_id": "claim_5",
+      "statement": "Beetles Ashram is about 18 kilometers away from the center, and Neelkanth is about 30 kilometers away.",
+      "subject": "Attraction distances",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 540,
+        "source_quote": "if you want to go to Beatles Ashram, it is about 18 kilometers away from the center and if If you want to go to Neelkanth continent, then that too is about 30 kilometers away from Rishikesh"
+      }
+    },
+    {
+      "claim_id": "claim_6",
+      "statement": "Choti Wala Restaurant was established in 1958 and is considered a very famous restaurant of Uttarakhand.",
+      "subject": "Choti Wala Restaurant",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 712,
+        "source_quote": "Choti Wala means it is not the real Choti Wala because this restaurant was established in 1958 and it is considered to be a very famous restaurant of Uttarakhand."
+      }
+    }
+  ]
+}

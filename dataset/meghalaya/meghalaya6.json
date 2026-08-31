@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.1.4",
+  "document_id": "meghalaya_travel_guide_006",
+  "metadata": {
+    "source_video_id": null,
+    "title": "मेघालय शिलॉन्ग ट्रैवल गाइड - खर्च और प्लानिंग",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-26T14:12:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Meghalaya",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 26.0,
+        "source_quote": "मेघालय में ट्रेवल किया है"
+      }
+    },
+    {
+      "name": "Shillong",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 31.0,
+        "source_quote": "हमने जो मेघालय में ट्रेवल किया है... पटना से शिलंग, शिलंग से पूरा मेघालय"
+      }
+    },
+    {
+      "name": "Sohra",
+      "country": "India",
+      "region": "Meghalaya",
+      "related_destination": "Cherrapunji",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 435.0,
+        "source_quote": "सोरा में एक चेरापूंजी जगह है।"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": null,
+      "title": "Meghalaya Road Trip via Shillong and Sohra",
+      "location": "Meghalaya",
+      "description": "A solo motorcycle trip from Patna to Shillong, exploring Meghalaya including Sohra and surrounding areas, and returning to Patna, covering approximately 2200–2300 km.",
+      "trip_distance_km": {
+        "min": 2200,
+        "max": 2300
+      },
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 160.0,
+        "source_quote": "लगभग हमने बाइक से पटना से शिलंग, शिलंग से पूरा मेघालय हम एक्सप्लोर किया और फिर वापस पटना आया। लगभग हमने 2300 कि.मी. या 2200 कि.मी. के बीच में हमारी बाइक चली।"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Total petrol expense for 2200-2300 km bike trip",
+      "category": "transportation",
+      "subcategory": "fuel",
+      "amount": 7500.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "total_trip",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 737.0,
+        "source_quote": "हमारा जो पेट्रोल का खर्च हुआ है वो हुआ है ₹7500।"
+      }
+    },
+    {
+      "item_description": "Total accommodation expense for the trip",
+      "category": "accommodation",
+      "subcategory": "hotel_hostel",
+      "amount": 5900.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "total_trip",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 791.0,
+        "source_quote": "होटल लिया। टेंट तो हमने एक दिन भी लगाया ही नहीं। तो हमारा जो रहने का जो खर्च आया वह हमारा आया ₹5,900"
+      }
+    },
+    {
+      "item_description": "Total food expense for the trip",
+      "category": "food",
+      "subcategory": "meals",
+      "amount": 2200.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "total_trip",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 921.0,
+        "source_quote": "खाने का हमारा लगभग ₹2200 खर्च हुआ"
+      }
+    },
+    {
+      "item_description": "Hostel bed in Shillong (Raj Bhai's Hostel)",
+      "category": "accommodation",
+      "subcategory": "hostel",
+      "amount": 500.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person_per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 644.0,
+        "source_quote": "एक बंदे का ₹500 है अगर आप कपल्स हैं या दो दोस्त हैं तो वैसे सिचुएशन में भी आप वो रूम शेयर कर सकते हैं ₹500 ₹500 करके मिलेगा आपको ₹1000 में आपका काम हो जाएगा।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "best_months": [
+          "October",
+          "November",
+          "December"
+        ]
+      },
+      "notes": "According to the source, October, November, and December have clearer weather after the rainy season.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 540.0,
+        "source_quote": "अक्टूबर का महीना शुरू हो चुका है और अक्टूबर नवंबर दिसंबर ये पूरा जो मौसम है खुला रहेगा।"
+      }
+    },
+    {
+      "topic": "language_communication",
+      "details": {
+        "primary_languages": [
+          "Khasi",
+          "English"
+        ],
+        "hindi_usage": "Low"
+      },
+      "notes": "Locals speak Khasi or English; Hindi is less commonly spoken.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1092.0,
+        "source_quote": "वहां पर लोग हिंदी कम समझते हैं। हिंदी कम बोलते हैं। इंग्लिश में मोस्टली बात करते हैं लोग या फिर वहां का जो एक कल्चर है खासी लैंग्वेज वो इस्तेमाल करते हैं"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "According to the source, the total trip cost for a 12-day solo bike trip from Patna was ₹15,600.",
+      "subject": "budget",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 924.0,
+        "source_quote": "तो टोटल हमारा जो खर्च हुआ वो हुआ ₹15600 12 दिन का ट्रिप"
+      }
+    }
+  ]
+}

@@ -1,0 +1,555 @@
+{
+  "schema_version": "1.1.2",
+  "document_id": "meghalaya_6_day_tour_002",
+  "metadata": {
+    "source_video_id": "meghalaya_6_day_tour_002",
+    "title": "मेघालय भारत के पूर्वोत्तर में बसे सबसे खूबसूरत राज्यों में से एक है",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-26T13:39:24Z"
+  },
+  "destinations": [
+    {
+      "name": "Guwahati",
+      "country": "India",
+      "region": "Assam",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "00:54",
+        "normalized_claim": "Guwahati city in Assam is about 100 km away from the capital Shillong.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 54,
+        "source_quote": "आसाम का गुवाहाटी शहर मेघालय की राजधानी शिलंग से करीब 100 कि.मी. की दूरी पर है।"
+      }
+    },
+    {
+      "name": "Shillong",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "00:56",
+        "normalized_claim": "Shillong is the capital of Meghalaya and is about 100 km from Guwahati.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 56,
+        "source_quote": "मेघालय की राजधानी शिलंग से करीब 100 कि.मी. की दूरी पर है।"
+      }
+    },
+    {
+      "name": "Kamakhya Temple",
+      "country": "India",
+      "region": "Assam",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "02:01",
+        "normalized_claim": "Visitors can visit Kamakhya Temple if they reach Guwahati early in the morning.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 121,
+        "source_quote": "आप चाहें तो यहां का फेमस कामाख्या टेंपल भी विजिट कर सकते हैं।"
+      }
+    },
+    {
+      "name": "Umiam Lake",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "02:08",
+        "normalized_claim": "Umiam Lake is seen on the way just before reaching Shillong.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 128,
+        "source_quote": "रास्ते में शिलंग पहुंचने से जस्ट पहले आपको ओमियम लेक देखने को मिलेगा।"
+      }
+    },
+    {
+      "name": "Police Bazar",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "02:27",
+        "normalized_claim": "It is recommended to book a hotel near Police Bazar in Shillong.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 147,
+        "source_quote": "शिलंग में मैं रेकमेंड करूंगा कि आप अपना होटल पुलिस बाजार के पास ही बुक करें।"
+      }
+    },
+    {
+      "name": "Laitlum Canyons",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "03:36",
+        "normalized_claim": "The creator recommends visiting Laitlum Canyons first.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 216,
+        "source_quote": "सबसे पहले आप विजिट कीजिए लैथम कैनियंस।"
+      }
+    },
+    {
+      "name": "Fifi Falls",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "04:07",
+        "normalized_claim": "The creator recommends leaving for Fifi Falls.",
+        "confidence": 0.80,
+        "extraction_type": "explicit",
+        "uncertainty": "transcription_variant",
+        "source_timestamp_seconds": 247,
+        "source_quote": "आप निकल जाइए फीफी वॉटरफॉल्स के लिए।"
+      }
+    },
+    {
+      "name": "Dawki River",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "05:43",
+        "normalized_claim": "The creator recommends going to Dawki River for camping at the end of the day; the preceding place name is unclear in the transcript.",
+        "confidence": 0.75,
+        "extraction_type": "explicit",
+        "uncertainty": "transcription_corrupted",
+        "source_timestamp_seconds": 343,
+        "source_quote": "डे एंड पर चले जाइए शॉन्ग पिटिंग डॉकी रिवर पे कैंपिंग के लिए"
+      }
+    },
+    {
+      "name": "Mawlynnong Village",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "07:10",
+        "normalized_claim": "Mawlynnong Village is often called Asia's cleanest village.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 430,
+        "source_quote": "मोलिनोंग विलेज जिसे अक्सर एशियास क्लीनेस्ट विलेज कहा जाता है।"
+      }
+    },
+    {
+      "name": "Cherrapunji",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "08:34",
+        "normalized_claim": "Leave for Cherrapunji for an overnight stay.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 514,
+        "source_quote": "निकल जाइए चेरापूंजी ओवरनाइट स्टे के लिए"
+      }
+    },
+    {
+      "name": "Tyrna Village",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "09:10",
+        "normalized_claim": "The double-decker root bridge trek starts from a small village named Tyrna.",
+        "confidence": 0.90,
+        "extraction_type": "explicit",
+        "uncertainty": "phonetic_spelling",
+        "source_timestamp_seconds": 550,
+        "source_quote": "डबल डेकर रूट ब्रिजेस का ट्रैक स्टार्ट होता है टिना नाम के एक छोटे से गांव से।"
+      }
+    },
+    {
+      "name": "Mawsmai Caves",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "12:16",
+        "normalized_claim": "Go to visit Mawsmai Caves first.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 736,
+        "source_quote": "सबसे पहले आप चले जाइए मौसमाई केव्स को विजिट करने।"
+      }
+    },
+    {
+      "name": "Nohkalikai Waterfall",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "13:35",
+        "normalized_claim": "Visit Nohkalikai Waterfall in Cherrapunji.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 815,
+        "source_quote": "आप निकल जाइए मेघालय के एक और फेमस वॉटरफॉल नोखालेकाई वॉटरफॉल को विजिट करने के लिए।"
+      }
+    },
+    {
+      "name": "Lingsier Falls",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "15:05",
+        "normalized_claim": "Visit Lingsier Waterfalls.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "transcription_variant",
+        "source_timestamp_seconds": 905,
+        "source_quote": "आप निकल जाइए लिंगसियार वॉटरफॉल्स को विजिट करने।"
+      }
+    },
+    {
+      "name": "Kaziranga",
+      "country": "India",
+      "region": "Assam",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "17:12",
+        "normalized_claim": "The creator stayed one night in Kaziranga on their group tour.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 1032,
+        "source_quote": "जिसमें हमने एक नाइट काजीरंगा में भी स्टे किया था"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Arrival in Guwahati and Travel to Shillong",
+      "location": "Guwahati to Shillong",
+      "description": "Start day one from Guwahati with an optional early morning visit to Kamakhya Temple, pass Umiam Lake, and head to Shillong.",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "01:56",
+        "normalized_claim": "Start day one from Guwahati. If you arrive early morning, you can visit Kamakhya Temple, or head directly to Shillong, passing Umiam Lake.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 116,
+        "source_quote": "डे वन की शुरुआत करेंगे गुवाहाटी से। अगर आप अर्ली मॉर्निंग गुवाहाटी पहुंच जाते हैं तो आप चाहें तो यहां का फेमस कामाख्या टेंपल भी विजिट कर सकते हैं। नहीं तो डायरेक्टली निकल जाइए शिलॉन्ग के लिए। रास्ते में शिलंग पहुंचने से जस्ट पहले आपको ओमियम लेक देखने को मिलेगा।"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Laitlum Canyons, Fifi Falls & Dawki Camping",
+      "location": "Shillong to Laitlum, Fifi Falls, and Dawki",
+      "description": "Visit Laitlum Canyons, proceed to Fifi Falls, and head to Dawki River for camping.",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "03:28",
+        "normalized_claim": "On day two, the creator recommends exploring two spots, first Laitlum Canyons and then Fifi Falls, followed by camping at Dawki River.",
+        "confidence": 0.85,
+        "extraction_type": "explicit",
+        "uncertainty": "transcription_variant",
+        "source_timestamp_seconds": 208,
+        "source_quote": "डे टू में अर्ली मॉर्निंग होटल से चेक आउट करके आप निकल जाइए मेघालय के दो फेमस स्टोरेज स्पॉट्स को एक्सप्लोर करने के लिए। सबसे पहले आप विजिट कीजिए लैथम कैनियंस... आप निकल जाइए फीफी वॉटरफॉल्स के लिए... जिसके बाद आप डे एंड पर चले जाइए शॉन्ग पिटिंग डॉकी रिवर पे कैंपिंग के लिए"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Dawki River Activities & Mawlynnong Village",
+      "location": "Dawki to Mawlynnong and Cherrapunji",
+      "description": "Enjoy boat rides and other water activities at Dawki River, visit Mawlynnong Village, and travel to Cherrapunji for an overnight stay.",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "05:51",
+        "normalized_claim": "On day three, enjoy boat rides and other water activities in Dawki River, then visit Mawlynnong Village and head to Cherrapunji.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 351,
+        "source_quote": "डे थ्री पर आप ब्रेकफास्ट करके निकल जाइए डॉकी रिवर में बोट राइड और दूसरी वाटर एक्टिविटीज को एंजॉय करने के लिए... मोलिनोंग विलेज... निकल जाइए चेरापूंजी ओवरनाइट स्टे के लिए"
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Double Decker Living Root Bridges Trek",
+      "location": "Tyrna Village to Double Decker Living Root Bridges",
+      "description": "Trek to the Double Decker Living Root Bridges starting from Tyrna village.",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "08:41",
+        "normalized_claim": "On day four, leave for the trek to the double-decker living root bridges starting from a small village named Tyrna.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 521,
+        "source_quote": "डे फोर पे आप अर्ली मॉर्निंग ब्रेकफास्ट करके निकल जाइए चेरापूंजी के फेमस डबल डेकर लिविंग रूट ब्रिजेस के ट्रैक पे... डबल डेकर रूट ब्रिजेस का ट्रैक स्टार्ट होता है टिना नाम के एक छोटे से गांव से।"
+      }
+    },
+    {
+      "day_number": 5,
+      "title": "Mawsmai Caves, Nohkalikai Waterfall & Lingsier Falls",
+      "location": "Cherrapunji",
+      "description": "Visit Mawsmai Caves, Nohkalikai Waterfall, and Lingsier Falls.",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "12:08",
+        "normalized_claim": "On day five, visit Mawsmai Caves, Nohkalikai Waterfall, and Lingsier Falls.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 728,
+        "source_quote": "डे फाइव में आप ब्रेकफास्ट करने के बाद होटल से चेक आउट करके निकल जाइए चेरापूंजी के कुछ और फेमस स्टोरी स्पॉट्स को कवर करने के लिए। सबसे पहले आप चले जाइए मौसमाई केव्स को विजिट करने... नोखालेकाई वॉटरफॉल... लिंगसियार वॉटरफॉल्स"
+      }
+    },
+    {
+      "day_number": 6,
+      "title": "Return Journey to Guwahati",
+      "location": "Return to Guwahati",
+      "description": "Return to Guwahati to board a return flight or train.",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "15:41",
+        "normalized_claim": "On day six, leave back for Guwahati to board your return flight or train.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 941,
+        "source_quote": "डे सिक्स में आप निकल जाइए वापस गुवाहाटी अपनी रिटर्न फ्लाइट या ट्रेन को बोर्ड करने के लिए"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Guwahati to Shillong Bus Fare",
+      "category": "transportation",
+      "subcategory": "bus",
+      "amount": 250,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "01:47",
+        "normalized_claim": "Bus fare is approximately 250 rupees per person.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 107,
+        "source_quote": "बस का किराया आपको लगभग ₹250 पर पर्सन पड़ेगा।"
+      }
+    },
+    {
+      "item_description": "Guwahati to Shillong Shared Taxi Fare",
+      "category": "transportation",
+      "subcategory": "shared_taxi",
+      "amount": null,
+      "price_range": {
+        "min_amount": 500,
+        "max_amount": 600
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "01:52",
+        "normalized_claim": "Shared taxi costs about 500 to 600 rupees per person.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 112,
+        "source_quote": "और अगर आप शेयर टैक्सी लेते हैं तो करीब ₹500 से ₹600 पर पर्सन पड़ेगा।"
+      }
+    },
+    {
+      "item_description": "Laitlum Canyons Entry Fee",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 20,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "03:43",
+        "normalized_claim": "Entry charges for Laitlum are 20 rupees per person.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 222,
+        "source_quote": "एंट्री के चार्जेस ₹20 पर पर्सन है।"
+      }
+    },
+    {
+      "item_description": "Total Cost for Standard 6-Day Tour",
+      "category": "miscellaneous",
+      "subcategory": "total_cost",
+      "amount": 25000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "approximate_total",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "17:01",
+        "normalized_claim": "Total cost will come to approximately 25,000 rupees.",
+        "confidence": 0.90,
+        "extraction_type": "explicit",
+        "uncertainty": "approximate",
+        "source_timestamp_seconds": 1021,
+        "source_quote": "टोटल कॉस्ट अप्रोक्सिममेटली ₹25,000 के आसपास आएगा।"
+      }
+    },
+    {
+      "item_description": "Group Tour Cost including One Night in Kaziranga and Jungle Safari",
+      "category": "miscellaneous",
+      "subcategory": "total_cost",
+      "amount": 28000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "approximate_total",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "17:16",
+        "normalized_claim": "The group tour including a night in Kaziranga and jungle safari cost approximately 28,000 rupees.",
+        "confidence": 0.90,
+        "extraction_type": "explicit",
+        "uncertainty": "approximate",
+        "source_timestamp_seconds": 1036,
+        "source_quote": "जिसमें हमने एक नाइट काजीरंगा में भी स्टे किया था एंड द जंगल सफारी वाज़ आल्सो इंक्लूडेड एंड इट कॉस्टेड मी अप्रोक्सिममेटली ₹28,000।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "best_months": "October to April"
+      },
+      "notes": "Meghalaya can be visited year-round, but October to April is best.",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "01:00",
+        "normalized_claim": "The best season to travel to Meghalaya is October to April, but you can visit anytime throughout the year.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 39,
+        "source_quote": "वैसे तो मेघालय ट्रैवल करने का बेस्ट सीजन है अक्टूबर टू अप्रैल लेकिन आप मेघालय थ्रू आउट द ईयर कभी भी विजिट कर सकते हैं।"
+      }
+    },
+    {
+      "topic": "transport_recommendation",
+      "details": {
+        "vehicle_types": "Bike or self-driving car",
+        "rental_duration_days": 4,
+        "rental_hub": "Shillong"
+      },
+      "notes": "Renting a bike or self-driving car from Shillong for 4 days is recommended for exploring Meghalaya.",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "03:14",
+        "normalized_claim": "It is recommended to rent a bike or self-driving car for four days from Shillong to explore Meghalaya.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 194,
+        "source_quote": "मेघालय को एक्सप्लोर करने के लिए मैं आप लोगों को रेकमेंड करूंगा कि आप बाइक या सेल्फ ड्राइविंग कार चार दिन के लिए रेंट पे ले लें।"
+      }
+    },
+    {
+      "topic": "trekking_details",
+      "details": {
+        "location": "Double Decker Living Root Bridges",
+        "starting_point": "Tyrna village",
+        "stairs_count": 3200
+      },
+      "notes": "Descending 3,200 stairs is required to reach the destination from Tyrna village.",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "09:16",
+        "normalized_claim": "You have to go down 3200 stairs after reaching Tyrna village to reach the final destination.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 550,
+        "source_quote": "टिरणा विलेज पहुंचने के बाद आपको अपनी फाइनल डेस्टिनेशन तक पहुंचने के लिए 3200 सीढ़ियां नीचे जाना होगा।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "Meghalaya literally means 'house of clouds' and is also known as the 'abode of clouds'.",
+      "subject": "Name meaning",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "00:06",
+        "normalized_claim": "Meghalaya literal meaning is house of clouds and is known as the abode of clouds.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 6,
+        "source_quote": "मेघालय का लिटरल मीनिंग होता है बादलों का घर और इसी वजह से इसे अ बोर्ड ऑफ क्लाउड्स के नाम से भी जाना जाता है।"
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "Laitlum means 'End of the World' in the local language.",
+      "subject": "Laitlum meaning",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "03:44",
+        "normalized_claim": "In local language, Laitlum means End of the World.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 224,
+        "source_quote": "यहां के लोकल लैंग्वेज में लैथम का मतलब होता है एंड ऑफ द वर्ल्ड।"
+      }
+    },
+    {
+      "claim_id": "claim_003",
+      "statement": "Nohkalikai Waterfall is one of India's highest waterfalls, falling 1,115 feet from a cliff.",
+      "subject": "Nohkalikai Waterfall",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_002",
+        "timestamp": "13:38",
+        "normalized_claim": "Nohkalikai Waterfalls located in Cherrapunji is one of India's highest waterfalls, falling 1115 feet down from a cliff.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 818,
+        "source_quote": "चेरापुंजी में लोकेटेड नोखालेकाई वॉटरफॉल्स इंडिया के हाईएस्ट वॉटरफॉल्स में से एक है जो एक क्लिफ से पूरे 1115 फीट नीचे गिरता है।"
+      }
+    }
+  ]
+}

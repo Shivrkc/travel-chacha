@@ -1,0 +1,239 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_ladakh_bike_trip_guide_018",
+  "metadata": {
+    "source_video_id": "transcript_18",
+    "title": "Ladakh Trip Planning Guide",
+    "publisher": "Kunal ke Vlogs",
+    "published_date": null,
+    "processed_at": "2026-08-29T08:44:44Z"
+  },
+  "destinations": [
+    {
+      "name": "Ladakh",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 0.0,
+        "source_quote": "लद्दाख सूखे पहाड़ों का एक रेगिस्तान जहां इंडिया और चाइना बॉर्डर को आप बहुत करीब से देख सकते हैं"
+      }
+    },
+    {
+      "name": "Nubra Valley",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 57.0,
+        "source_quote": "जैसे नब्रा वैली, हानले और यहां की है मोस्ट ब्यूटीफुल पगोंग लेक।"
+      }
+    },
+    {
+      "name": "Hanle",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 57.0,
+        "source_quote": "जैसे नब्रा वैली, हानले और यहां की है मोस्ट ब्यूटीफुल पगोंग लेक।"
+      }
+    },
+    {
+      "name": "Pangong Lake",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 57.0,
+        "source_quote": "जैसे नब्रा वैली, हानले और यहां की है मोस्ट ब्यूटीफुल पगोंग लेक।"
+      }
+    },
+    {
+      "name": "Leh",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 100.0,
+        "source_quote": "और लद्दाख की कैपिटल है यह लेयर सिटी। यहीं से आपको अपना ट्रिप स्टार्ट करना होता है।"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Leh Local Sightseeing",
+      "description": "Explore Leh city; the day's journey is approximately 80 km.",
+      "activities": [
+        "Explore Leh city"
+      ],
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 320.0,
+        "source_quote": "तो दोस्तों डे वन में ही सुबह जल्दी उठकर आपको निकल जाना है इस लेयर सिटी को एक्सप्लोर करने और पहले दिन का यह पूरा सफर लगभग 80 कि.मी. का है।"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Leh to Nubra Valley",
+      "description": "Travel from Leh to Nubra Valley.",
+      "activities": [
+        "Travel from Leh to Nubra Valley"
+      ],
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 801.0,
+        "source_quote": "तो दोस्तों डे टू में सुबह होटल में ब्रेकफास्ट कर लेना है जो आपके पैकेज में ही इंक्लूड रहेगा और फिर होटल चेक आउट करके सीधा निकल जाना है नब्रा वैली के लिए"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Nubra Valley to Pangong Lake",
+      "description": "Travel from Nubra Valley to Pangong Lake.",
+      "activities": [
+        "Travel from Nubra Valley to Pangong Lake"
+      ],
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1191.0,
+        "source_quote": "सो गुड मॉर्निंग दोस्तों। आज है हमारा डे थर्ड और हम निकल रहे हैं नबरा वैली से पगोंग लेक के लिए।"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "category": "Flight",
+      "amount": 4000.0,
+      "currency": "INR",
+      "description": "Direct flight ticket from Delhi airport to Kushok Bakula Rimpochee Airport in Leh.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 133.0,
+        "source_quote": "और इसकी टिकट आपको दिल्ली एयरपोर्ट से मात्र ₹4000 में मिल जाएगी।"
+      }
+    },
+    {
+      "category": "Bike Rental",
+      "amount": 1200.0,
+      "currency": "INR",
+      "description": "Per day rental cost for a bike (such as a Himalayan).",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 264.0,
+        "source_quote": "₹1200 ₹1200 पर डे और हिमालयन ली आपने।"
+      }
+    },
+    {
+      "category": "Car Rental / Tour Package",
+      "amount": 35000.0,
+      "currency": "INR",
+      "description": "Scorpio/tour package cost of ₹35,000 for 5 nights and 6 days for 5 people.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 284.0,
+        "source_quote": "पर यहां पर हमको फाइव नाइट सिक्स डे के लिए पड़ी है ₹35,000। ₹35,000 में पूरा घूमने वाले हैं पांच लोग पूरा लद्दाख।"
+      }
+    },
+    {
+      "category": "Permit",
+      "amount": 500.0,
+      "currency": "INR",
+      "description": "Permit cost per person for visiting restricted areas in Ladakh.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 409.0,
+        "source_quote": "और यह परमिट मात्र ₹500 पर पर्सन में बनता है जिसकी लिंक मैंने स्क्रीन पर दे दी है"
+      }
+    },
+    {
+      "category": "Camel Ride",
+      "amount": 490.0,
+      "currency": "INR",
+      "description": "Bactrian camel ride cost per person.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 985.0,
+        "source_quote": "और दोस्तों बात करें यहां कैमल राइड की तो पर पर्सन आपके ₹490 लगने वाले हैं।"
+      }
+    },
+    {
+      "category": "Telescope / Star Gazing",
+      "amount": 300.0,
+      "currency": "INR",
+      "description": "Telescope viewing cost per person in Hanle for star gazing.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1609.0,
+        "source_quote": "और इसके लिए आपको ₹300 पर पर्सन देना होंगे।"
+      }
+    },
+    {
+      "category": "Tour Package Extension",
+      "amount": 4000.0,
+      "currency": "INR",
+      "description": "Extra cost per person to extend the package for visiting Hanle.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1533.0,
+        "source_quote": "तो ₹4000 पर पर्सन हमारी एक्स्ट्रा कॉस्टिंग लगी है।"
+      }
+    },
+    {
+      "category": "Tour Package",
+      "amount": 34000.0,
+      "currency": "INR",
+      "description": "Tour plan cost of ₹34,000 per person for the stated 5-night, 6-day trip.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 223.0,
+        "source_quote": "तो ये था गाइस पूरा टूर प्लान। ... ₹34,000 पर पर्सन में हमें काफी मजा आया"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "airport",
+      "details": {
+        "airport_name": "Kushok Bakula Rimpochee Airport"
+      },
+      "notes": "Speaker claims direct flights can be booked from airports in India to Kushok Bakula Rimpochee Airport in Leh city.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 115.0,
+        "source_quote": "आप इंडिया के किसी भी एयरपोर्ट से लेयर सिटी के कुशोक बकुला रिमपोचे एयरपोर्ट तक की डायरेक्ट फ्लाइट बुक कर सकते हो।"
+      }
+    },
+    {
+      "type": "permit_information",
+      "topic": "permits",
+      "details": {
+        "cost": "500 INR per person",
+        "booking_method": "Online via link or through travel agency"
+      },
+      "notes": "A permit is required to visit places in Ladakh for both cars and bikes.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 407.0,
+        "source_quote": "वैसे दोस्तों यहां लद्दाख घूमने के लिए एक परमिट लगता है। फिर चाहे वह कार हो या बाइक और यह परमिट मात्र ₹500 पर पर्सन में बनता है"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "The speaker states that Pangong Lake is split between China (50%), India (40%), and 10% disputed territory.",
+      "subject": "Pangong Lake territory division",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1338.0,
+        "source_quote": "पर इसका 50% हिस्सा चीन के पास है और 40% भारत के पास। बाकी 10% हिस्सा विवादित है।"
+      }
+    }
+  ]
+}

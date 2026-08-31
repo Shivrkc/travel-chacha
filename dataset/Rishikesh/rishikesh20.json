@@ -1,0 +1,281 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "jaipur-to-rishikesh-travel-tapovan-2026-v5",
+  "metadata": {
+    "source_video_id": "jaipur_to_rishikesh_travel_video",
+    "title": "Jaipur to Rishikesh Travel Guide",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-16T21:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Jaipur",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 20,
+        "source_quote": "अभी मैं जयपुर के सिंधी कैंप बस स्टैंड पे खड़ा हूँ"
+      }
+    },
+    {
+      "name": "Rishikesh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 26,
+        "source_quote": "यहाँ से मैं जा रहा हूँ ऋषिकेश।"
+      }
+    },
+    {
+      "name": "Tapovan",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 226,
+        "source_quote": "तो अभी हम यहाँ पे तपोवन जाएँगे और वहाँ पे कोई होटल वग़ैरह देखेंगे।"
+      }
+    },
+    {
+      "name": "Janki Jhula",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 306,
+        "source_quote": "अभी हम यहाँ पे जानकी झूला के पास में उतर गए हैं"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": null,
+      "title": "Bus journey from Jaipur to Nepali Farm near Rishikesh",
+      "location": "Jaipur (Sindhi Camp Bus Stand) → Nepali Farm",
+      "description": "Boarded a bus booked online from Sindhi Camp Bus Stand in Jaipur heading to Rishikesh, arriving at Nepali Farm.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 20,
+        "source_quote": "अभी मैं जयपुर के सिंधी कैंप बस स्टैंड पे खड़ा हूँ और यह हमारी बस है। यहाँ से मैं जा रहा हूँ ऋषिकेश।"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Auto ride from Nepali Farm toward Rishikesh",
+      "location": "Nepali Farm → Rishikesh",
+      "description": "Took an auto from Nepali Farm (where the bus dropped off passengers, 14 km from Rishikesh) toward Rishikesh.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 202,
+          "source_quote": "अभी हम ऋषिकेश पहुँच चुके हैं। यह नेपाली फार्म के नाम से कोई जगह है। यहाँ पे हमारे को उतारा है... तो यहाँ से जो ऋषिकेश है, वह 14 कि.मी. है। तो, ऑटो लेके हम यहाँ से निकलते हैं।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 238,
+          "source_quote": "यहाँ पे आपको काफ़ी सारे यह जो नीले कलर के ऑटो है यह मिल जाते हैं। यह आपको ऋषिकेश में कोई सी भी जगह जाना हो तो यह आपको छोड़ देते हैं।"
+        }
+      ]
+    },
+    {
+      "day_number": null,
+      "title": "Renting a bike and finding a hotel near Janki Jhula and Tapovan",
+      "location": "Janki Jhula / Tapovan",
+      "description": "Rented a bike near Janki Jhula, faced an online hotel booking issue where the booked hotel claimed no rooms were available, and ultimately booked a hotel room in Tapovan.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 306,
+          "source_quote": "अभी हम यहाँ पे जानकी झूला के पास में उतर गए हैं और यहाँ से हम स्कूटी रेंट पे करेंगे और उसके बाद में हम कोई होटल वग़ैरह ढूँढेंगे।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 334,
+          "source_quote": "यह हंटर है। यह हमारे को ₹900 पड़ी है। हमसे यह ₹1200 माँगे थे।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 515,
+          "source_quote": "सालों ने बुकिंग तो ले ली और अब बोल रहे हैं कि होटल नहीं है हमारे पास में..."
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 529,
+          "source_quote": "दोस्तों, अभी हम दूसरे होटल के अंदर आ गए हैं और यह मैंने रूम ले लिया है। यह रूम है जो मेरे को ₹1000 में मिला है। यह हम तपोवन के अंदर है अभी"
+        }
+      ]
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Bus ticket from Jaipur to Rishikesh",
+      "category": "transportation",
+      "amount": 150,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 30,
+        "source_quote": "और इसमें जो मेरे टिकट हुआ है वह ₹150 का हुआ है।"
+      }
+    },
+    {
+      "item_description": "Auto ride from Nepali Farm to Rishikesh",
+      "category": "transportation",
+      "amount": 100,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 216,
+        "source_quote": "यह यहाँ से ₹100 ले रहा है ऋषिकेश के पर पर्सन के।"
+      }
+    },
+    {
+      "item_description": "Scooty rental starting price",
+      "category": "equipment_rental",
+      "amount": 400,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 348,
+        "source_quote": "स्कूटी का जो प्राइस है वह ₹400 से स्टार्ट हो जाता है"
+      }
+    },
+    {
+      "item_description": "Bike rental price (Hunter model rented for 900 INR after bargaining from 1200 INR)",
+      "category": "equipment_rental",
+      "amount": 900,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 334,
+        "source_quote": "यह हंटर है। यह हमारे को ₹900 पड़ी है। हमसे यह ₹1200 माँगे थे।"
+      }
+    },
+    {
+      "item_description": "Bike rental security deposit",
+      "category": "equipment_rental",
+      "amount": 2000,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 344,
+        "source_quote": "और इसका ₹2000 हमने सिक्योरिटी अमाउंट दिया है"
+      }
+    },
+    {
+      "item_description": "Hotel room in Tapovan",
+      "category": "accommodation",
+      "amount": 1000,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 530,
+        "source_quote": "यह रूम है जो मेरे को ₹1000 में मिला है। यह हम तपोवन के अंदर है अभी"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "bus_drop_off_point",
+      "details": {
+        "location": "Nepali Farm",
+        "description": "Buses coming from Jaipur or Delhi drop passengers at Nepali Farm, which is 14 km away from Rishikesh."
+      },
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 234,
+          "source_quote": "दोस्तों अगर आप जयपुर या दिल्ली से आ रहे हो तो आपको बस है वो यहीं पे उतारेगी। यह जो नेपाली फार्म नाम से यह जगह है"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 204,
+          "source_quote": "अभी हम ऋषिकेश पहुँच चुके हैं। यह नेपाली फार्म के नाम से कोई जगह है। यहाँ पे हमारे को उतारा है... तो यहाँ से जो ऋषिकेश है, वह 14 कि.मी. है।"
+        }
+      ]
+    },
+    {
+      "topic": "local_transport",
+      "details": {
+        "description": "Blue-colored autos are available at Nepali Farm and can take travelers to different places in Rishikesh."
+      },
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 238,
+        "source_quote": "यहाँ पे आपको काफ़ी सारे यह जो नीले कलर के ऑटो है यह मिल जाते हैं। यह आपको ऋषिकेश में कोई सी भी जगह जाना हो तो यह आपको छोड़ देते हैं।"
+      }
+    },
+    {
+      "topic": "bike_and_scooty_rental",
+      "details": {
+        "description": "Scooties start from 400 INR, bikes start from 1000 INR (though negotiated to 900 INR). Shops require security deposit and documents like a driving license and [Aadhaar Redacted]."
+      },
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 345,
+        "source_quote": "और एक [Aadhaar Redacted] और एक ड्राइविंग लाइसेंस इनको दिया है तो आप यहाँ पे आपको काफ़ी सारी शॉप वग़ैरह मिल जाती है... स्कूटी का जो प्राइस है वह ₹400 से स्टार्ट हो जाता है और बाइक का जो प्राइस है वह ₹1000 से स्टार्ट हो जाता है।"
+      }
+    },
+    {
+      "topic": "accommodation_prices",
+      "details": {
+        "description": "Hotels in Tapovan start around 700 to 800 INR in the off-season, and good hotels are available for around 1000 INR in the season."
+      },
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 630,
+        "source_quote": "तपोवन के अंदर जो होटल का प्राइस है वह ₹800 से स्टार्ट हो जाता है। ₹700 ₹800 से अगर ऑफ़ सीजन में आते हैं। सीजन में आते हैं तो आपको ₹1000 में अच्छे होटल्स मिल जाते हैं यहाँ पे।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_1",
+      "statement": "The bus ticket from Jaipur Sindhi Camp Bus Stand to Rishikesh cost 150 INR.",
+      "subject": "Bus Travel Cost",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 30,
+        "source_quote": "और इसमें जो मेरे टिकट हुआ है वह ₹150 का हुआ है।"
+      }
+    },
+    {
+      "claim_id": "claim_2",
+      "statement": "The creator states that buses coming from Jaipur or Delhi drop passengers at Nepali Farm, which is 14 km from Rishikesh.",
+      "subject": "Bus Drop-off Location",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 234,
+          "source_quote": "दोस्तों अगर आप जयपुर या दिल्ली से आ रहे हो तो आपको बस है वो यहीं पे उतारेगी। यह जो नेपाली फार्म नाम से यह जगह है"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 204,
+          "source_quote": "अभी हम ऋषिकेश पहुँच चुके हैं। यह नेपाली फार्म के नाम से कोई जगह है। यहाँ पे हमारे को उतारा है... तो यहाँ से जो ऋषिकेश है, वह 14 कि.मी. है।"
+        }
+      ]
+    },
+    {
+      "claim_id": "claim_3",
+      "statement": "Blue autos from Nepali Farm charge 100 INR per person to go to Rishikesh.",
+      "subject": "Auto Fare",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 216,
+        "source_quote": "यह यहाँ से ₹100 ले रहा है ऋषिकेश के पर पर्सन के।"
+      }
+    },
+    {
+      "claim_id": "claim_4",
+      "statement": "A Hunter bike was rented for 900 INR with a 2000 INR security deposit and submission of a driving license and [Aadhaar Redacted].",
+      "subject": "Bike Rental Details",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 339,
+        "source_quote": "यह हंटर है। यह हमारे को ₹900 पड़ी है। हमसे यह ₹1200 माँगे थे... और इसका ₹2000 हमने सिक्योरिटी अमाउंट दिया है और एक [Aadhaar Redacted] और एक ड्राइविंग लाइसेंस इनको दिया है"
+      }
+    }
+  ]
+}

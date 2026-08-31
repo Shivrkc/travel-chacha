@@ -1,0 +1,298 @@
+{
+  "schema_version": "1.1.9",
+  "document_id": "meghalaya_travel_guide_013",
+  "metadata": {
+    "source_video_id": null,
+    "title": "Meghalaya Travel Guide & Mistakes to Avoid",
+    "publisher": "सफर पार्थ का",
+    "published_date": null,
+    "processed_at": "2026-08-26T15:01:33Z"
+  },
+  "destinations": [
+    {
+      "name": "Meghalaya",
+      "destination_type": "region",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3.0,
+        "source_quote": "last year I went to meala by the way one of the most breathtaking trips"
+      }
+    },
+    {
+      "name": "Cherrapunji",
+      "destination_type": "town",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 33.0,
+        "source_quote": "places like cherapunji are some of the wetest on Earth"
+      }
+    },
+    {
+      "name": "Shillong",
+      "destination_type": "city",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 218.0,
+        "source_quote": "blooming around in whole of the shillong and cherapunji area"
+      }
+    },
+    {
+      "name": "Dawki River",
+      "destination_type": "river",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 248.0,
+        "source_quote": "this is the best time to visit doy River because it is famous for its crystal clear waters"
+      }
+    },
+    {
+      "name": "Mawlynnong",
+      "destination_type": "village",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1445.0,
+        "source_quote": "Asia's cleanest Village molong it is known for its cleanliness"
+      }
+    },
+    {
+      "name": "David Scott Trail",
+      "destination_type": "trail",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1817.0,
+        "source_quote": "on the third day of your trip you can go to David Scot Trail"
+      }
+    },
+    {
+      "name": "Rainbow Falls",
+      "destination_type": "waterfall",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1838.0,
+        "source_quote": "after living rout Bridge there is another track from living rout Bridge which is going to take you Rainbow Falls"
+      }
+    },
+    {
+      "name": "Sacred Forest",
+      "destination_type": "forest",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1817.0,
+        "source_quote": "on the third day of your trip you can go to David Scot Trail and explore the morong secret Forest"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Arrival in Guwahati & Travel to Shillong",
+      "location": "Shillong",
+      "description": "Land in Guwahati, travel to Shillong, check into the hotel, take rest, and explore Police Bazar in the evening.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 1794.0,
+          "source_quote": "on the day one land in guadi come to shalong check into your hotel and you are going to take rest... in the evening you can go around police Bazar"
+        }
+      ]
+    },
+    {
+      "day_number": 2,
+      "title": "Shillong Full Day Tour",
+      "location": "Shillong",
+      "description": "Go to a full day tour of Shillong covering local destinations.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 1807.0,
+          "source_quote": "the next day and go to a full day tour of shilong where you can cover all the destinations that I covered earlier in this video"
+        }
+      ]
+    },
+    {
+      "day_number": 3,
+      "title": "David Scott Trail & Sacred Forest",
+      "location": "David Scott Trail / Sacred Forest",
+      "description": "Explore the Sacred Forest and take on the David Scott Trail.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 1817.0,
+          "source_quote": "on the third day of your trip you can go to David Scot Trail and explore the morong secret Forest"
+        }
+      ]
+    },
+    {
+      "day_number": 4,
+      "title": "Cherrapunji Waterfalls and Caves",
+      "location": "Cherrapunji",
+      "description": "Travel early to Cherrapunji and explore hidden waterfalls and caves for the whole day.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 1823.0,
+          "source_quote": "the fourth day you are going to go to cherapunji you can start early in the morning and for the whole day we going to explore all of the beautiful hidden waterfalls and caves in cherapunji"
+        }
+      ]
+    },
+    {
+      "day_number": 5,
+      "title": "Living Root Bridge Trek",
+      "location": "Cherrapunji",
+      "description": "Take the Living Root Bridge trek; another trail from the Living Root Bridge leads to Rainbow Falls.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 1838.0,
+          "source_quote": "the next day go to the track of Living Root bridge... after living rout Bridge there is another track from living rout Bridge which is going to take you Rainbow Falls"
+        }
+      ]
+    }
+  ],
+  "expenses": [
+    {
+      "category": "transportation",
+      "item_description": "Private taxi four-seater from Guwahati airport to Shillong",
+      "amount": 3000.0,
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "INR",
+      "unit": "single_trip",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 430.0,
+        "source_quote": "four seater car private taxi it is 3,000 rupees"
+      }
+    },
+    {
+      "category": "transportation",
+      "item_description": "Shared cab from Guwahati airport to Shillong",
+      "amount": 1000.0,
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 441.0,
+        "source_quote": "for shared cab it is 1,000 rupees per person"
+      }
+    },
+    {
+      "category": "transportation",
+      "item_description": "Local private taxi hire",
+      "amount": null,
+      "amount_min": 2000.0,
+      "amount_max": 4000.0,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 586.0,
+        "source_quote": "average cost per day to hire a private taxi is between 2 to 4,000 rupees"
+      }
+    },
+    {
+      "category": "accommodation",
+      "item_description": "Hotel accommodation in Cherrapunji",
+      "amount": 15000.0,
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2087.0,
+        "source_quote": "it was around 15,000 per night"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "june_to_september": "Heavy monsoon rainfall; the source recommends avoiding this period.",
+        "october": "The monsoon starts fading; waterfalls are still lush.",
+        "november": "Cherry blossom season and the Cherry Blossom Festival around mid-November.",
+        "december_to_february": "Winter season; the source says rainfall decreases and rivers/waters become pristine and clear."
+      },
+      "notes": "The source breaks down travel timing by specific months and associated conditions.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 121.0,
+          "source_quote": "Monsoon from June to September where the area receives very heavy rainfall so I would recommend not to go in monsoons"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 137.0,
+          "source_quote": "October where the monsoon season starts fading away and the witer season starts coming in... waterfalls are still going to be very Lush"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 212.0,
+          "source_quote": "Meghalaya is one of the few places in India where you can experience cherry blossom season... Cherry Blossom Festival which is around mid November"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 232.0,
+          "source_quote": "After November till February it comes the winter season so rainfall and the rivers are going to be very clean and all the waters become very pristine clear"
+        }
+      ]
+    },
+    {
+      "topic": "packing_essentials",
+      "details": {
+        "items": [
+          "Umbrella",
+          "Raincoat",
+          "Waterproof bag",
+          "Quick-drying towels and clothing",
+          "Waterproof shoes"
+        ]
+      },
+      "notes": "The source lists items to pack to avoid a soggy trip, explicitly mentioning rain gear and waterproof shoes.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2121.0,
+        "source_quote": "umbrella rain coat... waterproof bag take extra quick drying towels quick drying clothings yes do not miss waterproof shoes"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "The source states that pre-booked cabs can cost approximately INR 15,000 to INR 25,000 for a 7-day trip.",
+      "subject": "transportation",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 731.0,
+        "source_quote": "if you prebook your caps before coming to meala they can cost as less as 15,000 rupees... can go up to 25,000 rupees for cabs for a 7day of trip"
+      }
+    }
+  ]
+}

@@ -1,0 +1,559 @@
+{
+"schema_version": "1.0.0",
+"document_id": "doc_manali_guide_08",
+"metadata": {
+"source_video_id": "doc_manali_guide_08",
+"title": "Manali Travel Guide and 5-Day Itinerary",
+"publisher": null,
+"published_date": null,
+"processed_at": "2026-08-20T19:10:37Z"
+},
+"destinations": [
+{
+"name": "Manali",
+"country": "India",
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 0,
+"source_quote": "मनाली यहां एक महीने से भी ज्यादा रहने के बाद वी हैव कम टू नो दिस चार्मिंग माउंटेन टाउन",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+},
+{
+"name": "Old Manali",
+"country": "India",
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 8,
+"source_quote": "स्ट्रीट्स ऑफ ओल्ड मनाली",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+},
+{
+"name": "Atal Tunnel",
+"country": "India",
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 15,
+"source_quote": "अनफॉरगेटेबल डे ट्रिप्स थ्रू अटल टनल",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+},
+{
+"name": "Sissu",
+"country": "India",
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 15,
+"source_quote": "सिसू सेथन एंड हमटा वैली",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+},
+{
+"name": "Sethan",
+"country": "India",
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 15,
+"source_quote": "सिसू सेथन एंड हमटा वैली",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+},
+{
+"name": "Hamta Valley",
+"country": "India",
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 15,
+"source_quote": "सिसू सेथन एंड हमटा वैली",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+},
+{
+"name": "Hidimba Devi Temple",
+"country": "India",
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 32,
+"source_quote": "वी विल स्टार्ट विद द सोल ऑफ मनाली हडिंबा देवी टेंपल",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+},
+{
+"name": "Manu Temple",
+"country": "India",
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 87,
+"source_quote": "और यहां आए हो तो डोंट मिस मनु टेंपल।",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+},
+{
+"name": "Mall Road",
+"country": "India",
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 118,
+"source_quote": "शाम में मेक योर वे टुवर्ड्स मॉल रोड।",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+},
+{
+"name": "Rohtang Pass",
+"country": "India",
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 142,
+"source_quote": "इफ रोहतांग पास इज ओपन ड्यूरिंग योर विजिट इट्स अब्सोलुटली वर्थ इट।",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+},
+{
+"name": "Solang Valley",
+"country": "India",
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 321,
+"source_quote": "नाउ टू सलान वैली।",
+"confidence": 0.95,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+},
+{
+"name": "Lahaul Valley",
+"country": "India",
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 303,
+"source_quote": "द वास्ट लैंडस्केप्स ऑफ लाहौल वैली।",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+},
+{
+"name": "Vashisht",
+"country": "India",
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 499,
+"source_quote": "फॉर योर फाइनल डे, स्टार्ट बाय एक्सप्लोरिंग बशिश।",
+"confidence": 0.85,
+"extraction_type": "explicit",
+"uncertainty": "unclear"
+}
+},
+{
+"name": "Jogini Falls",
+"country": "India",
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 518,
+"source_quote": "टुवर्ड्स जोगिनी फॉल्स",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+},
+{
+"name": "Beas River",
+"country": "India",
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 532,
+"source_quote": "यू हैव टू ट्राई दिस क्वाइट स्पॉट स्पोर्ट अलोंग द ब्यास रिवर।",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+}
+],
+"itinerary": [
+{
+"day_number": 1,
+"title": "Local Manali and Old Manali Exploration",
+"location": "Manali and Old Manali",
+"description": "Start at Hidimba Devi Temple, use the short walking shortcut to Old Manali, explore local streets and shops, visit Sabali Cafe, Manu Temple and Rocky's Cafe, then head to Mall Road, Dana Coffee House, Buddhist Monastery and Raju Lama.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 32,
+"source_quote": "वी विल स्टार्ट विद द सोल ऑफ मनाली हडिंबा देवी टेंपल",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+},
+{
+"day_number": 2,
+"title": "Rohtang Pass",
+"location": "Rohtang Pass",
+"description": "Head high into the mountains toward Rohtang Pass. The creator recommends going early to avoid traffic and crowds, and says the pass is worth visiting if it is open during the visit. Return to Manali and end the day at Darjeeling Steamers.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 142,
+"source_quote": "इफ रोहतांग पास इज ओपन ड्यूरिंग योर विजिट इट्स अब्सोलुटली वर्थ इट।",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+},
+{
+"day_number": 3,
+"title": "Atal Tunnel, Sissu and Solang Valley",
+"location": "Atal Tunnel, Sissu and Solang Valley",
+"description": "Start around 7:30 to 8:00 in the morning and head toward Atal Tunnel. Cross the tunnel and continue to Sissu village and Sissu Waterfall, then take a short break at Atal Cafe, visit Sissu Monastery and continue to Solang Valley. Activities mentioned at Solang Valley include relaxing, having a picnic and paragliding.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 207,
+"source_quote": "अराउंड 7:30 और 8 इन द मॉर्निंग एंड हेड टुवर्ड्स अटल टनल।",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+},
+{
+"day_number": 4,
+"title": "Sethan and Hamta Pass",
+"location": "Sethan and Hamta Pass",
+"description": "Start slowly with brunch at Patt Plate, which the creator says opens around noon. Head toward Sethan, described as quieter and less crowded than some popular attractions around Manali, then continue onward to Hamta Pass. On the way back, stop at Mountain Story for views and food.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 375,
+"source_quote": "कंपेयर टू सम ऑफ़ द मोस्ट पॉपुलर अट्रैक्शंस अराउंड मनाली। सेथन फील्स क्वाइटर, स्लोअर, एंड फार लेस क्राउडेड।",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+},
+{
+"day_number": 5,
+"title": "Vashisht and Beas River",
+"location": "Vashisht and Beas River",
+"description": "Explore Vashisht, eat at Kiyaru House, head toward Jogini Falls for a short track if desired, and finish the trip at a quiet spot along the Beas River.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 499,
+"source_quote": "फॉर योर फाइनल डे, स्टार्ट बाय एक्सप्लोरिंग बशिश।",
+"confidence": 0.85,
+"extraction_type": "explicit",
+"uncertainty": "unclear"
+}
+}
+],
+"expenses": [
+{
+"item_description": "Cab charge for Rohtang Pass",
+"category": "transportation",
+"subcategory": "cab",
+"amount": null,
+"price_range": {
+"min_amount": 2500,
+"max_amount": 3500
+},
+"currency": "INR",
+"unit": "flat_fee",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 173,
+"source_quote": "कैप्स चार्ज एनीवेयर अराउंड 2500 टू 3500।",
+"confidence": 0.9,
+"extraction_type": "explicit",
+"uncertainty": "range"
+}
+}
+],
+"practical_information": [
+{
+"topic": "Old Manali walking shortcut",
+"details": {
+"walking_time": "around 10 minutes",
+"direction": "from Hidimba Devi Temple toward Old Manali"
+},
+"notes": "The creator says the shortcut leads directly into Old Manali and saves time, and suggests asking a local for help finding it.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 53,
+"exact_claim": "यहां से एक शॉर्टकट लीड्स स्ट्रेट इन टू ओल्ड मनाली। इट टेक्स अराउंड 10 मिनट ऑन फुट एंड सेव्स यू अ लॉट ऑफ़ टाइम। आस्क एनी लोकल दे विल हेल्प यू।",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "approximate"
+}
+},
+{
+"topic": "Rohtang Pass accessibility",
+"details": {
+"condition": "open during the visit"
+},
+"notes": "The creator specifically says Rohtang Pass is worth visiting if it is open during the visit.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 142,
+"exact_claim": "इफ रोहतांग पास इज ओपन ड्यूरिंग योर विजिट इट्स अब्सोलुटली वर्थ इट।",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+},
+{
+"topic": "Rohtang Pass departure timing",
+"details": {
+"recommendation": "leave early"
+},
+"notes": "The creator says leaving early helps avoid both traffic and crowds.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 171,
+"exact_claim": "जल्दी निकलने से ट्रैफिक और क्राउड्स दोनों अवॉइड कर सकते हो।",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+},
+{
+"topic": "Scooter rental",
+"details": {
+"recommendation": "rent a scooter if staying for additional days"
+},
+"notes": "The creator recommends renting a scooter for travelers staying for more days.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 198,
+"exact_claim": "और अगर आप और दिन के लिए रुकने वाले हो देन रेंट अ स्कूटी।",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+},
+{
+"topic": "Sissu Waterfall access",
+"details": {
+"access_method": "ropeway followed by a short hike"
+},
+"notes": "The transcript states that reaching Sissu Waterfall requires crossing by ropeway and then taking a short route to the waterfall.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 236,
+"exact_claim": "यू हैव टू टेक द रोपवे अक्रॉस एंड देन डू अ शॉर्ट ह टू रीच द वॉटरफॉल।",
+"confidence": 0.85,
+"extraction_type": "explicit",
+"uncertainty": "unclear"
+}
+},
+{
+"topic": "Solang Valley crowd conditions",
+"details": {
+"observation": "views are especially beautiful later in the day when the crowd is somewhat lower"
+},
+"notes": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 325,
+"exact_claim": "द व्यूज हियर आर ब्यूटीफुल स्पेशली लेटर इन द डे जब क्राउच थोड़ा कम हो जाता है।",
+"confidence": 0.9,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+},
+{
+"topic": "Sethan crowd level",
+"details": {
+"observation": "quieter, slower and less crowded than some popular attractions around Manali"
+},
+"notes": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 391,
+"exact_claim": "सेथन फील्स क्वाइटर, स्लोअर, एंड फार लेस क्राउडेड।",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+},
+{
+"topic": "Patt Plate opening time",
+"details": {
+"opening_time": "around noon"
+},
+"notes": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 375,
+"exact_claim": "पैट प्लेट ओपन्स अराउंड नून।",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "approximate"
+}
+}
+],
+"claims": [
+{
+"claim_id": "claim_001",
+"statement": "The creators stayed in Manali for more than one month before making this travel experience.",
+"subject": "Manali stay duration",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 0,
+"exact_claim": "मनाली यहां एक महीने से भी ज्यादा रहने के बाद वी हैव कम टू नो दिस चार्मिंग माउंटेन टाउन",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+},
+{
+"claim_id": "claim_002",
+"statement": "Hidimba Devi Temple is surrounded by deodar trees and is described as one of the most iconic places in town.",
+"subject": "Hidimba Devi Temple",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 32,
+"exact_claim": "वी विल स्टार्ट विद द सोल ऑफ मनाली हडिंबा देवी टेंपल सराउंडेड बाय देवदार ट्रीज। दिस इज़ वन ऑफ द मोस्ट आइकॉनिक प्लेसेस इन टाउन",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+},
+{
+"claim_id": "claim_003",
+"statement": "Sabali Cafe is described as one of the creators' favorite cafes in Manali, with food, drinks and desserts.",
+"subject": "Sabali Cafe",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 72,
+"exact_claim": "ग्रेट फूड, ड्रिंक्स, डेजर्ट्स एंड इजीली वन ऑफ आवर फेवरेट कैफेस इन मनाली।",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+},
+{
+"claim_id": "claim_004",
+"statement": "Rocky's Cafe is recommended for its views rather than its food.",
+"subject": "Rocky's Cafe",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 101,
+"exact_claim": "वी वुडन्ट नेसेसरली रेकमेंडेड इट फॉर द फ़ूड, बट द व्यूज आर अब्सोलुटली वर्थ इट।",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+},
+{
+"claim_id": "claim_005",
+"statement": "The creators personally skipped Lama Dog because they considered there to be better places to visit with limited time in Manali.",
+"subject": "Lama Dog",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 109,
+"exact_claim": "वन प्लेस वी पर्सनली स्किप इज लेस डॉग। इट्स पॉपुलर बट विथ लिमिटेड टाइम इन मनाली इससे बेटर प्लेसेस हैं।",
+"confidence": 0.8,
+"extraction_type": "explicit",
+"uncertainty": "unclear"
+}
+},
+{
+"claim_id": "claim_006",
+"statement": "Mall Road has shopping, street food and a lot of city energy, and the creator says it is usually crowded.",
+"subject": "Mall Road",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 118,
+"exact_claim": "दिस इस वेयर यू विल फाइंड शॉपिंग, स्ट्रीट फूड एंड अ लॉट ऑफ़ सिटीज एनर्जी। यहां हमेशा भीड़ होगी।",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+},
+{
+"claim_id": "claim_007",
+"statement": "The creators did not consider paragliding at Solang Valley one of their favorite experiences, but describe it as a popular place to try paragliding for someone who has never done it before.",
+"subject": "Paragliding at Solang Valley",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 358,
+"exact_claim": "वी ट्राइड इट एंड ऑनेस्टली इट वाज़ंट आवर फेवरेट एक्सपीरियंस इन मनाली। बट इफ यू हैव नेवर डन इट बिफोर, दिस इज वन ऑफ़ द मोस्ट पॉपुलर प्लेसेस टू ट्राई इट।",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+},
+{
+"claim_id": "claim_008",
+"statement": "Sethan is described as quieter, slower and much less crowded than some of the popular attractions around Manali.",
+"subject": "Sethan",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 391,
+"exact_claim": "सेथन फील्स क्वाइटर, स्लोअर, एंड फार लेस क्राउडेड।",
+"confidence": 1.0,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+},
+{
+"claim_id": "claim_009",
+"statement": "The creators describe sitting beside the Beas River and simply listening to the water as some of their favorite memories in Manali.",
+"subject": "Beas River experience",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 540,
+"exact_claim": "सम ऑफ़ आवर फेवरेट मेमोरीज़ इन मनाली वर्ट एट फेमस अट्रैक्शंस। देयर वर मोमेंट्स लाइक दिस। सिटींग बाई द रिवर लिसनिंग टू द वाटर एंड डूइंग अब्सोलुटली नथिंग।",
+"confidence": 0.9,
+"extraction_type": "explicit",
+"uncertainty": "exact"
+}
+}
+]
+}

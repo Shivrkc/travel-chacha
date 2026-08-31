@@ -1,0 +1,339 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "goa-north-20-places-001",
+  "metadata": {
+    "source_video_id": "goa_north_tour_01",
+    "title": "Top 20 Places to Visit in North Goa",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-15T10:54:09Z"
+  },
+  "destinations": [
+    {
+      "name": "Arambol Beach",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 50,
+        "source_quote": "Arambol! ... Arambol beach is filled with so many shacks"
+      }
+    },
+    {
+      "name": "Baga Beach",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 231,
+        "source_quote": "Watersports at Baga Beach & Calangute Beach"
+      }
+    },
+    {
+      "name": "Calangute Beach",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 231,
+        "source_quote": "Calangute beach and Baga beach are next to each other."
+      }
+    },
+    {
+      "name": "Anjuna Beach",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 329,
+        "source_quote": "Anjuna beach is one of the happening beaches in Goa."
+      }
+    },
+    {
+      "name": "Vagator Beach",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 410,
+        "source_quote": "Vagator is a popular beach in north Goa"
+      }
+    },
+    {
+      "name": "Ozran Beach",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 425,
+        "source_quote": "Next to Vagator beach is Ozran beach also called the little Vagator."
+      }
+    },
+    {
+      "name": "Ashvem Beach",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 467,
+        "source_quote": "Ashvem beach is one of them."
+      }
+    },
+    {
+      "name": "Old Goa Churches",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 520,
+        "source_quote": "Old Goa Churches"
+      }
+    },
+    {
+      "name": "Panjim Church",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 622,
+        "source_quote": "Panjim Church"
+      }
+    },
+    {
+      "name": "Facade of old Sancoale Church",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 716,
+        "source_quote": "Facade of old Sancoale Church"
+      }
+    },
+    {
+      "name": "Divar Island",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 755,
+        "source_quote": "Divar Island"
+      }
+    },
+    {
+      "name": "Chorao Island & Salim Ali Bird Sanctuary",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 897,
+        "source_quote": "Chorao Island & Salim Ali Bird Sanctuary"
+      }
+    },
+    {
+      "name": "Reis Magos Fort",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 944,
+        "source_quote": "Reis Magos Fort"
+      }
+    },
+    {
+      "name": "Aguada Fort & Aguada Jail",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1051,
+        "source_quote": "Aguada Fort & Aguada Jail"
+      }
+    },
+    {
+      "name": "Chapora Fort",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1211,
+        "source_quote": "Chapora Fort"
+      }
+    },
+    {
+      "name": "Harvalem Waterfalls, Amona Bridge & Namazgah",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1250,
+        "source_quote": "Harvalem Waterfalls, Amona Bridge & Namazgah"
+      }
+    },
+    {
+      "name": "Parra Road",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1391,
+        "source_quote": "Parra Road"
+      }
+    },
+    {
+      "name": "Fontainhas, Panjim",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1438,
+        "source_quote": "Fontainhas, Panjim"
+      }
+    },
+    {
+      "name": "Temples of Goa",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1536,
+        "source_quote": "Temples of Goa"
+      }
+    },
+    {
+      "name": "Casinos in Goa",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1627,
+        "source_quote": "Casinos in Goa"
+      }
+    },
+    {
+      "name": "Houses of Goa Museum",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1734,
+        "source_quote": "Houses of Goa Museum"
+      }
+    },
+    {
+      "name": "Dona Paula",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1824,
+        "source_quote": "Dona Paula"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Rent a bed by the lake",
+      "category": "equipment_rental",
+      "amount": 100,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 205,
+        "source_quote": "It is a good idea to rent a bed for about Rs. 100"
+      }
+    },
+    {
+      "item_description": "Watersports package (Jet ski, banana ride, bumper ride, boat ride and parasailing)",
+      "category": "activity_fee",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1200,
+        "max_amount": 2000
+      },
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 303,
+        "source_quote": "The prices of these packages can vary from 1200 rupees to 2000 rupees"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "lake_swimming",
+      "details": {
+        "lake_depth_min_feet": 4,
+        "lake_depth_max_feet": 5
+      },
+      "notes": "Arambol Sweet Water Lake depth is 4 to 5 feet, ideal to swim even if you don't know swimming.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 192,
+        "source_quote": "the depth of the lake is 4 to 5 feet which is ideal place to swim even if you don't know swimming."
+      }
+    },
+    {
+      "topic": "ferry_transport",
+      "details": {
+        "passengers_fare": 0,
+        "two_wheeler_fare": 0,
+        "four_wheeler_fare": "minimal"
+      },
+      "notes": "Ferry to Divar Island does not charge for passengers or two-wheelers; minimal charge for four-wheelers.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 821,
+        "source_quote": "And the surprising thing is that they don't charge a single penny for passengers or two-wheelers. There is a minimal charge for four-wheelers."
+      }
+    },
+    {
+      "topic": "alcohol_info",
+      "details": {
+        "local_alcohol": "fenny",
+        "made_from": "cashew",
+        "status": "not exported outside the state"
+      },
+      "notes": "Fenny is a local alcohol made from cashew, not exported outside Goa.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 929,
+        "source_quote": "fenny is a local alcohol in Goa made from cashew... it is not exported outside the state."
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim-001",
+      "statement": "Goa is the party capital of the country with great beaches, shacks and pubs.",
+      "subject": "Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 0,
+        "source_quote": "Goa! The party capital of the country. No doubt it has got great beaches, shacks and pubs."
+      }
+    },
+    {
+      "claim_id": "claim-002",
+      "statement": "Arambol sweet water lake is a 20 minutes walk from Arambol beach.",
+      "subject": "Arambol Sweet Water Lake",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 138,
+        "source_quote": "It is a 20 minutes walk from the beach to the sweet water lake."
+      }
+    },
+    {
+      "claim_id": "claim-003",
+      "statement": "Basilica of Bom Jesus houses the mortal remains of Saint Francis Xavier, whose body hasn't decayed for the past 400 years.",
+      "subject": "Basilica of Bom Jesus",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 535,
+        "source_quote": "One of the very famous churches in Goa is the Basilica of Bom Jesus... it houses the mortal remains of Saint Francis Xavier... It is a miracle that his body hasn't decayed for the past 400 years."
+      }
+    }
+  ]
+}

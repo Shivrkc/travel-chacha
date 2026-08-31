@@ -1,0 +1,344 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "exp_goa_budget_trip_001",
+  "metadata": {
+    "source_video_id": "goa_budget_series_ep1",
+    "title": null,
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-15T13:02:15Z"
+  },
+  "destinations": [
+    {
+      "name": "Goa",
+      "country": "India",
+      "region": "Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 0,
+        "source_quote": "गोवा हम इंडियंस के बकेट लिस्ट में नंबर वन रैंक करने वाली जगह"
+      }
+    },
+    {
+      "name": "North Goa",
+      "country": "India",
+      "region": "Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 16,
+        "source_quote": "नॉर्थ गोवा प्लस साउथ गोवा कैसे सिर्फ 6000 के बजट में कर सकते हैं"
+      }
+    },
+    {
+      "name": "South Goa",
+      "country": "India",
+      "region": "Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 16,
+        "source_quote": "नॉर्थ गोवा प्लस साउथ गोवा कैसे सिर्फ 6000 के बजट में कर सकते हैं"
+      }
+    },
+    {
+      "name": "Karmali",
+      "country": "India",
+      "region": "Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 56,
+        "source_quote": "अगर उतरो ग करमाली तो करमाली के आसपास मिलेगा नहीं स्कूटी"
+      }
+    },
+    {
+      "name": "Panjim",
+      "country": "India",
+      "region": "Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 64,
+        "source_quote": "पंजिम के लिए बस कहां से मिलेगी"
+      }
+    },
+    {
+      "name": "Madgaon",
+      "country": "India",
+      "region": "Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 135,
+        "source_quote": "मैं ट्रेन पकड़ के मडगांव ही जा रहा हूं"
+      }
+    },
+    {
+      "name": "Morjim Beach",
+      "country": "India",
+      "region": "Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 530,
+        "source_quote": "सो मैं अभी खड़ा हूं मोरजिम बीच प"
+      }
+    },
+    {
+      "name": "Arambol Beach",
+      "country": "India",
+      "region": "Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 701,
+        "source_quote": "तो भाई लोग मैं आ गया हूं आरामबोल बीच पे"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Travel from Mumbai to Goa and explore Morjim & Arambol Beaches",
+      "location": "Goa",
+      "description": "Took a late night train from Mumbai, arrived in Madgaon, rented a scooter, ate a veg thali, drove ~80 km north, checked into hostel, visited Morjim Beach and Arambol Beach.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 39,
+        "source_quote": "लेट नाइट मुंबई से ट्रेन पकड़ने के बाद... सो यह था मेरा फर्स्ट डे इन गोवा जहां मैंने 80 किमी बाइक राइड की"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Total trip budget claim",
+      "category": "miscellaneous",
+      "subcategory": "budget",
+      "amount": 6000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 16,
+        "source_quote": "नॉर्थ गोवा प्लस साउथ गोवा कैसे सिर्फ 6000 के बजट में कर सकते हैं"
+      }
+    },
+    {
+      "item_description": "Scooter daily rent offer",
+      "category": "equipment_rental",
+      "subcategory": "scooter_rent",
+      "amount": null,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 220,
+        "source_quote": "एक 5g बोल रहा है कि 00 पर डे"
+      }
+    },
+    {
+      "item_description": "Scooter rent negotiated for 4 days",
+      "category": "equipment_rental",
+      "subcategory": "scooter_rent",
+      "amount": 1500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 228,
+        "source_quote": "चार दिन मेरे को रुकना है तो मैंने 1500 में बात किया है"
+      }
+    },
+    {
+      "item_description": "Petrol for scooter",
+      "category": "fuel",
+      "subcategory": null,
+      "amount": null,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 293,
+        "source_quote": "स्कूटी में डाल दिया है 00 का पेट्रोल"
+      }
+    },
+    {
+      "item_description": "Veg Thali meal",
+      "category": "food_beverage",
+      "subcategory": "lunch",
+      "amount": null,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 301,
+        "source_quote": "यह पड़ी है 0 की"
+      }
+    },
+    {
+      "item_description": "Hostel room bed (4 sharing bunk bed with AC)",
+      "category": "accommodation",
+      "subcategory": "hostel",
+      "amount": 470,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 520,
+        "source_quote": "यह पड़ा है मेरे को 470 के आसपास"
+      }
+    },
+    {
+      "item_description": "Gulab Jamun dessert",
+      "category": "food_beverage",
+      "subcategory": "dessert",
+      "amount": 10,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 827,
+        "source_quote": "मेन्यू कार्ड तो आ गया है अपना गुलाब जो कि है ₹10 का"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "scooter_rental_karmali",
+      "details": {
+        "available_at_karmali_station": false,
+        "alternative": "Take bus to Panjim or continue train to Madgaon"
+      },
+      "notes": "Scooters are not readily available around Karmali railway station.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 56,
+        "source_quote": "अगर उतरो ग करमाली तो करमाली के आसपास मिलेगा नहीं स्कूटी"
+      }
+    },
+    {
+      "topic": "police_checking_helmet",
+      "details": {
+        "helmet_required": true,
+        "strict_checking_location": "Arambol road"
+      },
+      "notes": "Police do strict checking and catch riders on rental scooters. Always wear a helmet.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 749,
+        "source_quote": "हेलमेट पहन के रखना अरमोल वाले रोड प इतने सारे पुलिस वाले थे और बहुत खतरनाक चेकिंग कर रहे थे"
+      }
+    },
+    {
+      "topic": "water_sports_seasonality",
+      "details": {
+        "active_in_mid_june": false,
+        "reason_speculated": "High tide / monsoon season"
+      },
+      "notes": "Water activities were closed. Creator inferred high tide and monsoon as the probable cause.",
+      "evidence": {
+        "data_origin": "inferred",
+        "source_timestamp_seconds": 637,
+        "source_quote": "वाटर एक्टिविटी कोई भी नहीं हो रही है फिलहाल तो मेरे सामने सब बंद है Because of मुझे लग रहा है हाई टाइड और मानसून में सब बंद भी हो जाता है"
+      }
+    },
+    {
+      "topic": "beach_characteristics",
+      "details": {
+        "sand_type": "Black sand",
+        "water_color": "Muddy color"
+      },
+      "notes": "Morjim and Arambol beaches feature dark/blackish sand and non-blue water unlike Varkala or Bhet Dwarka.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 597,
+        "source_quote": "सैंड यहां पे ब्लैक ही है और पानी का कलर भी वही अपना मिट्टी वाला कलर है"
+      }
+    },
+    {
+      "topic": "language_and_menus",
+      "details": {
+        "russian_language_used": true
+      },
+      "notes": "Hotels and restaurants near Arambol have menus written in Russian along with English.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 818,
+        "source_quote": "इंग्लिश में तो लिखा ही है साथ में रशियंस में लिखा है... मेन्यू कार्ड में भी रशियन भाषा में लिखी हुई है"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "c001",
+      "statement": "Entire Goa trip (North + South Goa) can be done on a 6000 INR budget.",
+      "subject": "Goa Budget",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 16,
+        "source_quote": "नॉर्थ गोवा प्लस साउथ गोवा कैसे सिर्फ 6000 के बजट में कर सकते हैं"
+      }
+    },
+    {
+      "claim_id": "c002",
+      "statement": "Scooters are not available right near Karmali railway station.",
+      "subject": "Karmali Scooter Rental",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 56,
+        "source_quote": "अगर उतरो ग करमाली तो करमाली के आसपास मिलेगा नहीं स्कूटी"
+      }
+    },
+    {
+      "claim_id": "c003",
+      "statement": "Creator rented a scooter for 4 days at 1500 INR near Madgaon Railway Station.",
+      "subject": "Scooter Rental",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 228,
+        "source_quote": "चार दिन मेरे को रुकना है तो मैंने 1500 में बात किया है"
+      }
+    },
+    {
+      "claim_id": "c004",
+      "statement": "Creator stayed in a 4-sharing AC bunk bed hostel room for around 470 INR.",
+      "subject": "Accommodation",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 520,
+        "source_quote": "यह पड़ा है मेरे को 470 के आसपास"
+      }
+    },
+    {
+      "claim_id": "c005",
+      "statement": "Morjim beach sand is blackish and water is muddy in mid-June.",
+      "subject": "Morjim Beach",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 597,
+        "source_quote": "सैंड यहां पे ब्लैक ही है और पानी का कलर भी वही अपना मिट्टी वाला कलर है"
+      }
+    },
+    {
+      "claim_id": "c006",
+      "statement": "Arambol beach was more crowded and dirtier compared to Morjim beach.",
+      "subject": "Arambol Beach",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 717,
+        "source_quote": "आरामबोल बीच काफी गंदा भी है मोरजिम से कंपेयर करें तो"
+      }
+    },
+    {
+      "claim_id": "c007",
+      "statement": "Creator rode 80 km on bike/scooter on Day 1.",
+      "subject": "Travel Distance Day 1",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 844,
+        "source_quote": "मैंने 80 किमी बाइक राइड की और मैं पहुंचा मोरजिम"
+      }
+    }
+  ]
+}

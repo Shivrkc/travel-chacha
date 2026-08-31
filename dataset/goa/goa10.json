@@ -1,0 +1,460 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "goa_travel_guide_ismile_2026",
+  "metadata": {
+    "source_video_id": "goa_guide_ismile",
+    "title": "Goa Travel Guide",
+    "publisher": "Ismile",
+    "published_date": null,
+    "processed_at": "2026-08-15T14:20:53Z"
+  },
+  "destinations": [
+    {
+      "name": "Baga Beach",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 51,
+        "source_quote": "Places number one and two are the Baga beach and Kalangod beach."
+      }
+    },
+    {
+      "name": "Calangute Beach",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 51,
+        "source_quote": "Places number one and two are the Baga beach and Kalangod beach."
+      }
+    },
+    {
+      "name": "Candolim Beach",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 195,
+        "source_quote": "Next up, we have the Candlem Beach, which is just 2 km south from the Kaling Good Beach"
+      }
+    },
+    {
+      "name": "Sinquerim Beach",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 224,
+        "source_quote": "The [music] next two spots are Sinquarim beach and the fort."
+      }
+    },
+    {
+      "name": "Aguada Fort",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 300,
+        "source_quote": "Next, we have the Auada Fort. Above the hill, right next to the Sinquirim beach"
+      }
+    },
+    {
+      "name": "Anjuna Beach",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 330,
+        "source_quote": "Now we go to Anjuna [music] beach and the flea market."
+      }
+    },
+    {
+      "name": "Vagador Beach",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 403,
+        "source_quote": "First we go to Vagadore and the Ozan beaches."
+      }
+    },
+    {
+      "name": "Chapora Fort",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 427,
+        "source_quote": "And now we head to Fort Chapora."
+      }
+    },
+    {
+      "name": "Palolem Beach",
+      "country": "India",
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1810,
+        "source_quote": "We start at Palm Beach, which is a beautiful crescent-shaped beach"
+      }
+    },
+    {
+      "name": "Butterfly Beach",
+      "country": "India",
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1849,
+        "source_quote": "That takes us to the next spot which is the butterfly beach."
+      }
+    },
+    {
+      "name": "Agonda Beach",
+      "country": "India",
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1912,
+        "source_quote": "Agunda beach is the next spot which is a little north to Palolm."
+      }
+    },
+    {
+      "name": "Cabo de Rama Fort",
+      "country": "India",
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1932,
+        "source_quote": "Then there is the Cabo diama fort."
+      }
+    },
+    {
+      "name": "Cola Beach",
+      "country": "India",
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2123,
+        "source_quote": "A little south from Kabodama, we reach the Cola Beach and the lagoon."
+      }
+    },
+    {
+      "name": "Dudhsagar Falls",
+      "country": "India",
+      "region": "Interiors of Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2446,
+        "source_quote": "The most popular spot is the Dud Saga Falls."
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": null,
+      "title": "North Goa Exploration - Pocket 1 (Baga, Calangute, Candolim, Sinquerim, Anjuna, Vagador)",
+      "location": "North Goa",
+      "description": "We start this journey in North Goa. The first pocket is right here which has some of the most popular beaches and party places across Goa.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 37,
+        "source_quote": "We start this journey in North Goa. The first pocket is right here which has some of the most popular beaches and party places across Goa."
+      }
+    },
+    {
+      "day_number": null,
+      "title": "North Goa Exploration - Pocket 2 (Arambol, Morjim, Mandrem)",
+      "location": "Arambol - Morjim - Mandrem",
+      "description": "Now we move few more kilometers in the extreme north of Goa to the next pocket... Aramul Mojim pocket.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 602,
+        "source_quote": "Now we move few more kilometers in the extreme north of Goa to the next pocket... Aramul Mojim pocket."
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Panjim and Old Goa Exploration",
+      "location": "Panjim & Old Goa",
+      "description": "Now we come down closer to the center of Goa towards the capital city of Panji.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 836,
+        "source_quote": "Now we come down closer to the center of Goa towards the capital city of Panji."
+      }
+    },
+    {
+      "day_number": null,
+      "title": "South Goa Exploration - Palolem to Cabo de Rama",
+      "location": "Palolem - Cabo de Rama",
+      "description": "I'm broadly dividing South Goa into two pockets. The popular pocket of Palolm to Kabo Dama is in the extreme south",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1801,
+        "source_quote": "I'm broadly dividing South Goa into two pockets. The popular pocket of Palolm to Kabo Dama is in the extreme south"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "South Goa Shoreline - Benaulim to Varca",
+      "location": "Benaulim - Varca",
+      "description": "And now I take you to the last cluster on the shoreline which is technically exactly central part of Goa... extends from Vasco Deama... down all the way to Cabo.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2304,
+        "source_quote": "And now I take you to the last cluster on the shoreline which is technically exactly central part of Goa... extends from Vasco Deama... down all the way to Cabo."
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Interiors of Goa",
+      "location": "Interiors of Goa",
+      "description": "And now we are going to the last pocket which I have divided which is all the interiors of Goa.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2427,
+        "source_quote": "And now we are going to the last pocket which I have divided which is all the interiors of Goa."
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Casino entry / package starting cost (food and alcohol included)",
+      "category": "nightlife",
+      "subcategory": "casino",
+      "amount": 2500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1417,
+        "source_quote": "If you are into this or want to go try then the costs start at around 2500 with food and alcohol and some of it can be converted to chips."
+      }
+    },
+    {
+      "item_description": "Open ocean kayaking in Palolem",
+      "category": "activity_fee",
+      "subcategory": "kayaking",
+      "amount": null,
+      "price_range": {
+        "min_amount": 200,
+        "max_amount": 300
+      },
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1827,
+        "source_quote": "costs only 200 to 300 rupees."
+      }
+    },
+    {
+      "item_description": "Dudhsagar shared jeep ride",
+      "category": "transportation",
+      "subcategory": "jeep_transfer",
+      "amount": 600,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2501,
+        "source_quote": "It costs 600 per person in a shared jeep"
+      }
+    },
+    {
+      "item_description": "Dudhsagar forest entry fee",
+      "category": "permit",
+      "subcategory": "forest_entry",
+      "amount": 260,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2504,
+        "source_quote": "and another 260 rupees goes to the forest entry."
+      }
+    },
+    {
+      "item_description": "Cola Beach jeep ride drop",
+      "category": "transportation",
+      "subcategory": "jeep_transfer",
+      "amount": null,
+      "price_range": {
+        "min_amount": 100,
+        "max_amount": 200
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2189,
+        "source_quote": "charges about 100 to 200 per person to drop you down at the beach in a 15-minute jeep ride."
+      }
+    },
+    {
+      "item_description": "Scooter rental with fuel",
+      "category": "equipment_rental",
+      "subcategory": "scooter_rental",
+      "amount": 700,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3221,
+        "source_quote": "Transport and commute will be about 700 for a scooter with fuel."
+      }
+    },
+    {
+      "item_description": "Scooter rental base cost",
+      "category": "equipment_rental",
+      "subcategory": "scooter_rental",
+      "amount": null,
+      "price_range": {
+        "min_amount": 400,
+        "max_amount": 500
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3014,
+        "source_quote": "The scooters will start at about 400 to 500 per day"
+      }
+    },
+    {
+      "item_description": "Car rental base cost",
+      "category": "equipment_rental",
+      "subcategory": "car_rental",
+      "amount": 1200,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3017,
+        "source_quote": "and the cars start at around 1,200 per day across Goa."
+      }
+    },
+    {
+      "item_description": "Hostel stay",
+      "category": "accommodation",
+      "subcategory": "hostel",
+      "amount": 1200,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3215,
+        "source_quote": "Your stay in a host might cost you about 1,200 per day."
+      }
+    },
+    {
+      "item_description": "Food and drinks",
+      "category": "food_beverage",
+      "subcategory": "general_food",
+      "amount": 1500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3218,
+        "source_quote": "Food and drinks per person can come up to 1,500 per day."
+      }
+    },
+    {
+      "item_description": "Tickets, parking, and miscellaneous expenses",
+      "category": "attraction_fee",
+      "subcategory": "miscellaneous_entry",
+      "amount": 150,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3226,
+        "source_quote": "Tickets and miscellaneous expenses like parkings and entry tickets might be about 150 per day."
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "transportation",
+      "details": {
+        "app_based_taxi": "Goa Miles",
+        "ola_uber_rapido_status": "Restricted from operating as of January 2026"
+      },
+      "notes": "Goa Miles is the state's app-based service for booking taxis online. Ola, Uber, Rapido have faced heavy backlashes... and hence haven't been allowed to function as of our visit in January 2026.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3067,
+        "source_quote": "Goa Miles is the state's app-based service for booking taxis online. Ola, Uber, Rapido have faced heavy backlashes... and hence haven't been allowed to function as of our visit in January 2026."
+      }
+    },
+    {
+      "topic": "grocery_delivery",
+      "details": {
+        "zomato_swiggy_available": true,
+        "blinkit_zepto_available": false
+      },
+      "notes": "Zomato and Swiggy operate in all the popular parts of Goa, but Blinkit and Zepto do not as of the creator's January 2026 visit.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2930,
+        "source_quote": "Somato and Swiggy operate in all the popular parts of Goa but Blinket and Zeppto don't as of January 2026 on my visit."
+      }
+    },
+    {
+      "topic": "weather_seasons",
+      "details": {
+        "monsoon_months": "June to September"
+      },
+      "notes": "June to September is monsoons which is completely offseason. Goa receives heavy rainfall. All the beaches, activities in the waters will be closed down.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3418,
+        "source_quote": "June to September is monsoons which is completely offseason. Goa receives heavy rainfall. All the beaches, activities in the waters will be closed down."
+      }
+    },
+    {
+      "topic": "payment_methods",
+      "details": {
+        "payment_mode": "Cash only at Dudhsagar Falls area"
+      },
+      "notes": "Only form of payment is cash at the Dudhsagar Falls area, where mobile network signals may also be poor.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2506,
+        "source_quote": "Only form of payment [music] is cash and you might not get good mobile network signal here."
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "Mostly everyone divides Goa in two with the north having more parties, water sports, and a bustling vibe, and the south with its scenic beaches and laid-back atmosphere.",
+      "subject": "Goa regions general vibe",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 18,
+        "source_quote": "Mostly everyone divides Goa in two with north having more of parties, water sports and a bustling wbe and south with its scenic beaches and laid-back atmosphere."
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "For the four days that we were in Goa, we stayed with Bloom Suites Calangute. This property gave me the best combo of a great location with perfect vibes.",
+      "subject": "Bloom Suites Calangute",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1408,
+        "source_quote": "For the four days that we were in Goa, we stayed with Bloom Suites Kalangu. This property gave me the best combo of a great location with perfect vibes."
+      }
+    }
+  ]
+}

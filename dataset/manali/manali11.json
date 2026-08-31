@@ -1,0 +1,988 @@
+{
+"schema_version": "1.0.0",
+"document_id": "doc_manali_guide_11",
+"metadata": {
+"source_video_id": "doc_manali_guide_11",
+"title": "Manali and Kasol Travel Guide",
+"publisher": null,
+"published_date": null,
+"processed_at": "2026-08-20T00:00:00Z"
+},
+"destinations": [
+{
+"name": "Manali",
+"country": "India",
+"region": "Himachal Pradesh",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 117.0,
+"source_quote": "मनाली हिमाचल प्रदेश के कुल्लू डिस्ट्रिक्ट में लोकेटेड है"
+}
+},
+{
+"name": "Kullu",
+"country": "India",
+"region": "Himachal Pradesh",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 117.0,
+"source_quote": "मनाली हिमाचल प्रदेश के कुल्लू डिस्ट्रिक्ट में लोकेटेड है जो कुल्लू से 40 कि.मी. की दूरी पर है।"
+}
+},
+{
+"name": "Bhuntar Airport",
+"country": "India",
+"region": "Himachal Pradesh",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 155.0,
+"source_quote": "मनाली का सबसे नियरेस्ट एयरपोर्ट है कुल्लू मनाली एयरपोर्ट जिसको भुंदर एयरपोर्ट भी कहा जाता है।"
+}
+},
+{
+"name": "Chandigarh",
+"country": "India",
+"region": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 180.0,
+"source_quote": "मनाली का सबसे नियरेस्ट रेलवे स्टेशन है चंडीगढ़।"
+}
+},
+{
+"name": "Delhi",
+"country": "India",
+"region": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 172.0,
+"source_quote": "अगर आप दिल्ली से सीधा मनाली आना चाहते हो तो आपको दिल्ली के कश्मीरी गेट से डायरेक्ट मनाली के लिए बस मिल जाएगी।"
+}
+},
+{
+"name": "Kashmiri Gate",
+"country": "India",
+"region": "Delhi",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 202.0,
+"source_quote": "आपको दिल्ली के कश्मीरी गेट से डायरेक्ट मनाली के लिए बस मिल जाएगी।"
+}
+},
+{
+"name": "Atal Tunnel",
+"country": "India",
+"region": "Himachal Pradesh",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 323.0,
+"source_quote": "अटल टनल मॉडर्न इंजीनियरिंग का एक ऐसा बेहतरीन एग्जांपल है"
+}
+},
+{
+"name": "Lahaul-Spiti Valley",
+"country": "India",
+"region": "Himachal Pradesh",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 358.0,
+"source_quote": "यह टनल तकरीबन 9 कि.मी. लंबी है जो मनाली को लाहोलस्फीति घाटी से जोड़ती है।"
+}
+},
+{
+"name": "Sissu",
+"country": "India",
+"region": "Lahaul Valley",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 421.0,
+"source_quote": "यह है शीशू। लाहौल घाटी का एक छोटा सा गांव"
+}
+},
+{
+"name": "Chandra River",
+"country": "India",
+"region": "Sissu",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 449.0,
+"source_quote": "नीला आसमान, बहती चंद्रा नदी और यह बर्फ किसी पेंटिंग जैसी लगती है।"
+}
+},
+{
+"name": "Solang Valley",
+"country": "India",
+"region": "Himachal Pradesh",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 518.0,
+"source_quote": "बीच में आप सोलांग वैली एक्सप्लोर कर सकते हो।"
+}
+},
+{
+"name": "Mount Phatu",
+"country": "India",
+"region": "Solang Valley",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 581.0,
+"source_quote": "यह रोपवे आपको 3200 मीटर की ऊंचाई पर माउंट फथू पर ले जाता है"
+}
+},
+{
+"name": "Anjani Mahadev Mandir",
+"country": "India",
+"region": "Solang Valley",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 673.0,
+"source_quote": "सोलालंग वैली के पास स्थित अंजनी महादेव मंदिर भी जा सकते हैं।"
+}
+},
+{
+"name": "Hadimba Devi Temple",
+"country": "India",
+"region": "Manali",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 785.0,
+"source_quote": "डे टू की शुरुआत आप हिडिंबा देवी मंदिर से कर सकते हैं।"
+}
+},
+{
+"name": "Dungri",
+"country": "India",
+"region": "Manali",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 801.0,
+"source_quote": "हिडिंबा देवी मंदिर मनाली के डूंगरी क्षेत्र में है"
+}
+},
+{
+"name": "Van Vihar",
+"country": "India",
+"region": "Manali",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 868.0,
+"source_quote": "मंदिर में दर्शन करने के बाद आप इसी के पास स्थित वनविहार जा सकते हैं।"
+}
+},
+{
+"name": "Manu Temple",
+"country": "India",
+"region": "Manali",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 917.0,
+"source_quote": "वन विहार को एक्सप्लोर करने के बाद आप मनु टेंपल जा सकते हो"
+}
+},
+{
+"name": "Beas River",
+"country": "India",
+"region": "Manali",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 965.0,
+"source_quote": "यहां से आप ब्यास नदी से शानदार नजारों को भी देख सकते हैं।"
+}
+},
+{
+"name": "Tibetan Monastery",
+"country": "India",
+"region": "Manali",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1009.0,
+"source_quote": "उसके बाद आप तिब्बेियन मोनेस्ट्री जो मनु टेंपल से तकरीबन 4 किमी की दूरी पर है। यहां जा सकते हैं।"
+}
+},
+{
+"name": "Mall Road",
+"country": "India",
+"region": "Manali",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1078.0,
+"source_quote": "सनसेट होते ही आप मनाली का मॉल रोड एक्सप्लोर करने जा सकते हो।"
+}
+},
+{
+"name": "Naggar Castle",
+"country": "India",
+"region": "Himachal Pradesh",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1152.0,
+"source_quote": "डे थ्री की शुरुआत आप मनाली से 20 कि.मी. की दूरी पर स्थित नागरकासल से कर सकते हैं।"
+}
+},
+{
+"name": "Jogini Waterfall",
+"country": "India",
+"region": "Manali",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1260.0,
+"source_quote": "नागरकासल के बाद आप मनाली वापस आकर जोगिनी वाटरफॉल जा सकते हैं।"
+}
+},
+{
+"name": "Vashisht Village",
+"country": "India",
+"region": "Manali",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1388.0,
+"source_quote": "यह मंदिर मनाली में जहां पर है उसे वशिष्ठ गांव कहते हैं।"
+}
+},
+{
+"name": "Vashisht Temple",
+"country": "India",
+"region": "Manali",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1375.0,
+"source_quote": "जोगनी वॉटरफॉल से ट्रैक करके वापस आते टाइम आप वशिष्ठ टेंपल जरूर जाएं।"
+}
+},
+{
+"name": "Kasol",
+"country": "India",
+"region": "Himachal Pradesh",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1472.0,
+"source_quote": "डे फोर में आप मनाली से चेक आउट करके कसोल जा सकते हैं"
+}
+},
+{
+"name": "Kullu",
+"country": "India",
+"region": "Himachal Pradesh",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1479.0,
+"source_quote": "क्योंकि आपको कसोल कुल्लू होकर जाना पड़ेगा।"
+}
+},
+{
+"name": "Parvati Valley",
+"country": "India",
+"region": "Himachal Pradesh",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1501.0,
+"source_quote": "कसोल पार्वती घाटी की गोद में बसा हुआ एक छोटा सा गांव है।"
+}
+},
+{
+"name": "Parvati River",
+"country": "India",
+"region": "Kasol",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1524.0,
+"source_quote": "यह टेंट यूजली पार्वती नदी के किनारे यहां के जंगल में लोकेटेड है"
+}
+},
+{
+"name": "Manikaran",
+"country": "India",
+"region": "Himachal Pradesh",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1534.0,
+"source_quote": "कसोल पहुंचकर आप मणिक जरूर जाएं जो कि कसोल से 3 कि.मी. की दूरी पर है।"
+}
+},
+{
+"name": "Kasol Local Market",
+"country": "India",
+"region": "Kasol",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1599.0,
+"source_quote": "इसके बाद आप कसोल का लोकल मार्केट एक्सप्लोर करने जा सकते हैं।"
+}
+},
+{
+"name": "Kasol Nature Park",
+"country": "India",
+"region": "Kasol",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1612.0,
+"source_quote": "कसोल मार्केट के पास ही आप नेचर पार्क भी विजिट कर सकते हैं।"
+}
+}
+],
+"itinerary": [
+{
+"day_number": 1,
+"title": "Atal Tunnel, Sissu and Solang Valley",
+"location": "Atal Tunnel / Sissu / Solang Valley",
+"description": "Start early, visit Atal Tunnel, explore Sissu village and its snow activities, continue toward Solang Valley, take the ropeway to Mount Phatu, and optionally visit Anjani Mahadev Mandir.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 323.0,
+"source_quote": "डेविन की शुरुआत आप अटल टनल, सीशू विलेज, सोलांग वैली, हॉट एयर बलून करके एक्सप्लोर कर सकते हैं।"
+}
+},
+{
+"day_number": 2,
+"title": "Hadimba Temple, Van Vihar, Manu Temple, Tibetan Monastery and Mall Road",
+"location": "Manali",
+"description": "Begin at Hadimba Devi Temple, visit Van Vihar, continue to Manu Temple, then Tibetan Monastery near Mall Road, and explore Mall Road in the evening.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 785.0,
+"source_quote": "डे टू की शुरुआत आप हिडिंबा देवी मंदिर से कर सकते हैं।"
+}
+},
+{
+"day_number": 3,
+"title": "Naggar Castle, Jogini Waterfall and Vashisht Temple",
+"location": "Naggar Castle / Jogini Waterfall / Vashisht",
+"description": "Start at Naggar Castle, return toward Manali, trek to Jogini Waterfall, then visit Vashisht Temple and its hot water spring.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1152.0,
+"source_quote": "डे थ्री की शुरुआत आप मनाली से 20 कि.मी. की दूरी पर स्थित नागरकासल से कर सकते हैं।"
+}
+},
+{
+"day_number": 4,
+"title": "Manali to Kasol and Manikaran",
+"location": "Manali / Kullu / Kasol / Manikaran",
+"description": "Check out from Manali and travel to Kasol via Kullu. The creator mentions an optional one-hour river rafting activity before Kullu, followed by Kasol, Manikaran, the Kasol local market, Kasol Nature Park and time beside the Parvati River.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1472.0,
+"source_quote": "डे फोर में आप मनाली से चेक आउट करके कसोल जा सकते हैं जो मनाली से 75 कि.मी. की दूरी पर है।"
+}
+}
+],
+"expenses": [
+{
+"item_description": "Delhi to Manali direct bus ticket",
+"category": "transportation",
+"subcategory": "bus",
+"amount": null,
+"price_range": {
+"min_amount": 600,
+"max_amount": 1000
+},
+"currency": "INR",
+"unit": "per_person",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 202.0,
+"source_quote": "जिसका टिकट 600 से तो ₹1000 में रहता है"
+}
+},
+{
+"item_description": "Solang Valley ropeway",
+"category": "activity",
+"subcategory": "ropeway",
+"amount": 750,
+"price_range": null,
+"currency": "INR",
+"unit": "per_person",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 566.0,
+"source_quote": "रोपवे का कॉस्ट ₹750 पर पर्सन है जो कि मुझे काफी ज्यादा लगा।"
+}
+},
+{
+"item_description": "Horse ride or ATV ride to Anjani Mahadev",
+"category": "activity",
+"subcategory": "horse_atv_ride",
+"amount": null,
+"price_range": {
+"min_amount": 500,
+"max_amount": 800
+},
+"currency": "INR",
+"unit": "per_person",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 690.0,
+"source_quote": "हॉर्स राइड या एटीवी राइड का कॉस्ट 500 से 800 पर पर्सन रह सकता है।"
+}
+},
+{
+"item_description": "Hot air balloon ride",
+"category": "activity",
+"subcategory": "hot_air_balloon",
+"amount": null,
+"price_range": {
+"min_amount": 1000,
+"max_amount": 2000
+},
+"currency": "INR",
+"unit": "per_person",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 751.0,
+"source_quote": "इसका चार्ज 1000 से 2000 के बीच पर पर्सन रहता है"
+}
+},
+{
+"item_description": "Naggar Castle entry ticket",
+"category": "entry_fee",
+"subcategory": "castle_entry",
+"amount": 50,
+"price_range": null,
+"currency": "INR",
+"unit": "per_person",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1180.0,
+"source_quote": "यहां का टिकट ₹50 पर पर्सन है।"
+}
+}
+],
+"practical_information": [
+{
+"topic": "best_time_to_visit",
+"details": {
+"recommended_period": "March to June"
+},
+"notes": "The creator describes March to June as the best time to visit and says this period offers snow-capped mountains, greenery, waterfalls, rivers, and snow adventure activities.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 123.0,
+"source_quote": "और यहां विजिट करने का सबसे अच्छा टाइम मार्च से टू जून तक का रहता है।"
+}
+},
+{
+"topic": "duration_required",
+"details": {
+"days": 3
+},
+"notes": "The creator states that three days are enough to explore Manali, while the described Manali and Kasol package lasts three nights and four days.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 135.0,
+"source_quote": "और मनाली को एक्सप्लोर करने के लिए थ्री डेज काफी है।"
+}
+},
+{
+"topic": "flight_access",
+"details": {
+"airport": "Bhuntar Airport",
+"distance_to_manali_km": 50,
+"transport_from_airport": [
+"bus",
+"taxi"
+],
+"travel_time_hours": "1.5 to 2"
+},
+"notes": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 147.0,
+"source_quote": "भुंदर एयरपोर्ट से मनाली की दूरी तकरीबन 50 कि.मी. है और यहां से आपको मनाली जाने के लिए बस या टैक्सी आसानी से मिल जाती है जो आपको 1ढ़ से 2 घंटे में मनाली पहुंचा देती है।"
+}
+},
+{
+"topic": "train_access",
+"details": {
+"manali_has_railway_station": false,
+"nearest_railway_station": "Chandigarh",
+"distance_chandigarh_to_manali_km": 265,
+"transport_from_chandigarh": [
+"bus",
+"private_taxi"
+]
+},
+"notes": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 180.0,
+"source_quote": "मनाली में कोई रेलवे स्टेशन नहीं है। मनाली का सबसे नियरेस्ट रेलवे स्टेशन है चंडीगढ़।"
+}
+},
+{
+"topic": "road_access_from_delhi",
+"details": {
+"starting_point": "Kashmiri Gate",
+"destination": "Manali",
+"travel_time_hours": "8 to 10"
+},
+"notes": "The creator says direct buses to Manali are available from Kashmiri Gate.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 202.0,
+"source_quote": "दिल्ली के कश्मीरी गेट से डायरेक्ट मनाली के लिए बस मिल जाएगी।"
+}
+},
+{
+"topic": "accommodation",
+"details": {
+"options": [
+"luxury resorts",
+"homestays",
+"camping sites",
+"hotels"
+],
+"cost": null
+},
+"notes": "The creator says accommodation cost varies according to location.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 197.0,
+"source_quote": "यहां आकर आप लग्जरी रिसोर्ट से लेकर होम स्टे, कैंपिंग साइट्स और होटल्स में रुक सकते हो। जिसका कॉस्ट लोकेशन के हिसाब से अलग-अलग हो सकता है।"
+}
+},
+{
+"topic": "traffic",
+"details": {
+"recommendation": "Start the day's sightseeing before 8:30 AM"
+},
+"notes": "The creator says Manali has a lot of traffic and recommends starting the day before 8:30 AM.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 337.0,
+"source_quote": "आपको अपने दिन की शुरुआत 8:30 बजे के पहले तुरंत कर लेनी चाहिए।"
+}
+},
+{
+"topic": "sissu",
+"details": {
+"recommended_time_hours": "3 to 4",
+"activities": [
+"skiing",
+"sky cycling",
+"zip line"
+],
+"parking": "The creator says visitors can park their vehicle and enjoy snow activities."
+},
+"notes": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 437.0,
+"source_quote": "आप यहां अपने तीन से 4 घंटे पीसफुली स्पेंड कर सकते हो।"
+}
+},
+{
+"topic": "solang_valley",
+"details": {
+"distance_from_manali_km": 13,
+"activities": [
+"paragliding",
+"zorbing",
+"snow activities",
+"ropeway"
+],
+"ropeway_destination": "Mount Phatu",
+"ropeway_altitude_m": 3200,
+"ropeway_length_km": 1.5
+},
+"notes": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 518.0,
+"source_quote": "सोलांग वैली मनाली से तकरीबन 13 कि.मी. दूर एक घाटी है"
+}
+},
+{
+"topic": "anjani_mahadev",
+"details": {
+"track_distance_km": 3,
+"access_methods": [
+"walking",
+"horse ride",
+"ATV ride"
+],
+"recommended_time_hours": 1
+},
+"notes": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 683.0,
+"source_quote": "यह 3 कि.मी. का ट्रैक है जो कि पैदल हॉर्स राइड या एटीवी राइड करके भी किया जा सकता है।"
+}
+},
+{
+"topic": "manu_temple",
+"details": {
+"distance_from_van_vihar_km": 1.5,
+"view": "The creator says views of the Beas River can be seen from the surrounding area."
+},
+"notes": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 917.0,
+"source_quote": "मनु टेंपल जा सकते हो जो वन विहार से तकरीबन 1.5 किलोमीटर की दूरी पर है।"
+}
+},
+{
+"topic": "tibetan_monastery",
+"details": {
+"distance_from_manu_temple_km": 4,
+"location_note": "Located near Mall Road",
+"network": null
+},
+"notes": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1009.0,
+"source_quote": "तिब्बेियन मोनेस्ट्री जो मनु टेंपल से तकरीबन 4 किमी की दूरी पर है।"
+}
+},
+{
+"topic": "jogini_waterfall_track",
+"details": {
+"distance_km": 3,
+"track_time": "45 minutes to 1 hour",
+"starting_area": "Vashisht Temple",
+"age_recommendation": "Not recommended for elderly people"
+},
+"notes": "The creator describes the track as passing through small restaurants, forest and rocks.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1263.0,
+"source_quote": "यहां आपको 45 मिनट्स टू 1 ऑवर का ट्रैक करके जाना होता है। यह ट्रैक वशिष्ठ मंदिर के पास की गलियों से स्टार्ट होता है जो कि 3 कि.मी. का है। यह ट्रैक एज्ड लोगों के लिए रिकमेंडेड नहीं है।"
+}
+},
+{
+"topic": "jogini_waterfall",
+"details": {
+"height_feet": 150,
+"recommended_total_time_hours": "3 to 4"
+},
+"notes": "The creator describes a rainbow forming near the waterfall under sunlight.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1323.0,
+"source_quote": "जोगनी वॉटरफॉल एक्सप्लोर करने के लिए आपको टोटल थ्री टू फोर आवर्स आराम से लग जाएंगे।"
+}
+},
+{
+"topic": "vashisht_hot_spring",
+"details": {
+"natural_hot_water_spring": true,
+"sulfur_mentioned": true
+},
+"notes": "The creator says the hot spring water is considered sacred and contains sulfur.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1443.0,
+"source_quote": "इस हॉट स्प्रिंग के पानी को काफी पवित्र माना जाता है। इस पानी में सल्फर पाया जाता है"
+}
+},
+{
+"topic": "kasol",
+"details": {
+"distance_from_manali_km": 75,
+"route": "via Kullu",
+"recommended_stay": "Tent stay"
+},
+"notes": "The creator says tent accommodation was included in the travel package and describes tents near the Parvati River.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1472.0,
+"source_quote": "डे फोर में आप मनाली से चेक आउट करके कसोल जा सकते हैं जो मनाली से 75 कि.मी. की दूरी पर है।"
+}
+},
+{
+"topic": "river_rafting",
+"details": {
+"duration_hours": 1,
+"location": "Before Kullu on the route to Kasol"
+},
+"notes": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1486.0,
+"source_quote": "तो आप कुल्लू के पहले वन आवर की रिवर राफ्टिंग भी कर सकते हैं।"
+}
+},
+{
+"topic": "manikaran",
+"details": {
+"distance_from_kasol_km": 3,
+"features": [
+"Hindu temple",
+"Gurdwara",
+"hot water spring"
+],
+"recommended_time_hours": "2 to 3"
+},
+"notes": "The creator says the hot water is sufficiently hot to cook rice.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1534.0,
+"source_quote": "कसोल से 3 कि.मी. की दूरी पर है।"
+}
+},
+{
+"topic": "kasol_nature_park",
+"details": {
+"recommended_time_hours": 1,
+"location_note": "Near Kasol Market"
+},
+"notes": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1639.0,
+"source_quote": "जहां आप एक घंटा आराम से अपना स्पेंड कर सकते हो।"
+}
+},
+{
+"topic": "kasol_nightlife",
+"details": {
+"activities": [
+"campfire",
+"dinner",
+"music"
+],
+"location": "Tent stays"
+},
+"notes": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1650.0,
+"source_quote": "अक्सर टूरिस्ट टेंट स्टे में कैंप फायर विद डिनर एंड म्यूजिक एंजॉय करते हैं।"
+}
+}
+],
+"claims": [
+{
+"claim_id": "claim_01",
+"statement": "The creator describes Manali as being in Kullu district of Himachal Pradesh and approximately 40 km from Kullu.",
+"subject": "Manali location",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 117.0,
+"source_quote": "मनाली हिमाचल प्रदेश के कुल्लू डिस्ट्रिक्ट में लोकेटेड है जो कुल्लू से 40 कि.मी. की दूरी पर है।"
+}
+},
+{
+"claim_id": "claim_02",
+"statement": "The creator recommends March to June as the best time to visit Manali.",
+"subject": "Best time to visit",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 123.0,
+"source_quote": "और यहां विजिट करने का सबसे अच्छा टाइम मार्च से टू जून तक का रहता है।"
+}
+},
+{
+"claim_id": "claim_03",
+"statement": "The creator says three days are enough to explore Manali.",
+"subject": "Recommended duration",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 135.0,
+"source_quote": "और मनाली को एक्सप्लोर करने के लिए थ्री डेज काफी है।"
+}
+},
+{
+"claim_id": "claim_04",
+"statement": "Bhuntar Airport is approximately 50 km from Manali and buses or taxis can take approximately 1.5 to 2 hours.",
+"subject": "Airport access",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 147.0,
+"source_quote": "वंदर एयरपोर्ट से मनाली की दूरी तकरीबन 50 कि.मी. है और यहां से आपको मनाली जाने के लिए बस या टैक्सी आसानी से मिल जाती है जो आपको 1ढ़ से 2 घंटे में मनाली पहुंचा देती है।"
+}
+},
+{
+"claim_id": "claim_05",
+"statement": "Manali does not have a railway station; Chandigarh is described as the nearest railway station and is approximately 265 km from Manali.",
+"subject": "Rail access",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 180.0,
+"source_quote": "मनाली में कोई रेलवे स्टेशन नहीं है। मनाली का सबसे नियरेस्ट रेलवे स्टेशन है चंडीगढ़। तो आपको सबसे पहले चंडीगढ़ आना होगा। चंडीगढ़ से मनाली की दूरी तकरीबन 265 कि.मी. है।"
+}
+},
+{
+"claim_id": "claim_06",
+"statement": "A direct bus from Delhi Kashmiri Gate to Manali costs approximately ₹600 to ₹1000 and takes approximately 8 to 10 hours.",
+"subject": "Delhi to Manali bus",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 202.0,
+"source_quote": "जिसका टिकट 600 से तो ₹1000 में रहता है और यह बस आपको मात्र 8 से 10 घंटे के अंदर मनाली पहुंचा देती है।"
+}
+},
+{
+"claim_id": "claim_07",
+"statement": "The creator says Atal Tunnel is approximately 9 km long and connects Manali with Lahaul-Spiti Valley.",
+"subject": "Atal Tunnel",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 355.0,
+"source_quote": "यह टनल तकरीबन 9 कि.मी. लंबी है जो मनाली को लाहोलस्फीति घाटी से जोड़ती है।"
+}
+},
+{
+"claim_id": "claim_08",
+"statement": "The creator says the Atal Tunnel construction started in 2010 and took approximately 10 years to complete.",
+"subject": "Atal Tunnel construction",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 379.0,
+"source_quote": "दोस्तों अटल टनल का निर्माण 2010 में शुरू हुआ और इसे पूरा होने में तकरीबन 10 साल लगे।"
+}
+},
+{
+"claim_id": "claim_09",
+"statement": "The creator describes Sissu as a small village in Lahaul Valley with the Chandra River and snow-covered mountains.",
+"subject": "Sissu",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 421.0,
+"source_quote": "यह है शीशू। लाहौल घाटी का एक छोटा सा गांव जहां बर्फ से ढके पहाड़ आपके स्वागत में खड़े होते हैं। नीला आसमान, बहती चंद्रा नदी"
+}
+},
+{
+"claim_id": "claim_10",
+"statement": "The creator says visitors can spend three to four peaceful hours in Sissu.",
+"subject": "Sissu duration",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 405.0,
+"source_quote": "आप यहां अपने तीन से 4 घंटे पीसफुली स्पेंड कर सकते हो।"
+}
+},
+{
+"claim_id": "claim_11",
+"statement": "The creator says Solang Valley is approximately 13 km from Manali.",
+"subject": "Solang Valley distance",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 525.0,
+"source_quote": "सोलांग वैली मनाली से तकरीबन 13 कि.मी. दूर एक घाटी है"
+}
+},
+{
+"claim_id": "claim_12",
+"statement": "The Solang Valley ropeway costs ₹750 per person and takes visitors to Mount Phatu at an altitude of 3200 metres over a 1.5 km ride.",
+"subject": "Solang Valley ropeway",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 566.0,
+"source_quote": "रोपवे का कॉस्ट ₹750 पर पर्सन है... यह रोपवे आपको 3200 मीटर की ऊंचाई पर माउंट फथू पर ले जाता है जो 1.5 कि.मी. लॉन्ग राइड होती है।"
+}
+},
+{
+"claim_id": "claim_13",
+"statement": "The creator says the Anjani Mahadev track is 3 km and can be completed by walking, horse ride or ATV ride.",
+"subject": "Anjani Mahadev",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 683.0,
+"source_quote": "यह 3 कि.मी. का ट्रैक है जो कि पैदल हॉर्स राइड या एटीवी राइड करके भी किया जा सकता है।"
+}
+},
+{
+"claim_id": "claim_14",
+"statement": "The creator says horse ride or ATV ride to Anjani Mahadev may cost ₹500 to ₹800 per person.",
+"subject": "Anjani Mahadev activity cost",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 690.0,
+"source_quote": "हॉर्स राइड या एटीवी राइड का कॉस्ट 500 से 800 पर पर्सन रह सकता है।"
+}
+},
+{
+"claim_id": "claim_15",
+"statement": "The creator says the hot air balloon ride costs ₹1000 to ₹2000 per person and lasts approximately 12 to 15 minutes.",
+"subject": "Hot air balloon ride",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 751.0,
+"source_quote": "इसका चार्ज 1000 से 2000 के बीच पर पर्सन रहता है जो आपको 12 से 15 मिनट"
+}
+},
+{
+"claim_id": "claim_16",
+"statement": "The creator says Manu Temple is approximately 1.5 km from Van Vihar.",
+"subject": "Manu Temple distance",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 917.0,
+"source_quote": "मनु टेंपल जा सकते हो जो वन विहार से तकरीबन 1.5 किलोमीटर की दूरी पर है।"
+}
+},
+{
+"claim_id": "claim_17",
+"statement": "The creator says Tibetan Monastery is approximately 4 km from Manu Temple and is near Mall Road.",
+"subject": "Tibetan Monastery",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1009.0,
+"source_quote": "तिब्बेियन मोनेस्ट्री जो मनु टेंपल से तकरीबन 4 किमी की दूरी पर है। यहां जा सकते हैं। यह मोनेस्ट्री मनाली में एकदम मॉल रोड के पास ही लोकेटेड है।"
+}
+},
+{
+"claim_id": "claim_18",
+"statement": "The creator says Naggar Castle is approximately 20 km from Manali and its entry ticket is ₹50 per person.",
+"subject": "Naggar Castle",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1152.0,
+"source_quote": "मनाली से 20 कि.मी. की दूरी पर स्थित नागरकासल से कर सकते हैं।"
+}
+},
+{
+"claim_id": "claim_19",
+"statement": "The creator says Jogini Waterfall requires a 45-minute to 1-hour trek and the track is approximately 3 km.",
+"subject": "Jogini Waterfall trek",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1263.0,
+"source_quote": "यहां आपको 45 मिनट्स टू 1 ऑवर का ट्रैक करके जाना होता है। यह ट्रैक वशिष्ठ मंदिर के पास की गलियों से स्टार्ट होता है जो कि 3 कि.मी. का है।"
+}
+},
+{
+"claim_id": "claim_20",
+"statement": "The creator says the Jogini Waterfall is approximately 150 feet high.",
+"subject": "Jogini Waterfall",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1313.0,
+"source_quote": "लगभग 150 फीट की ऊंचाई से गिरता हुआ यह वॉटरफॉल"
+}
+},
+{
+"claim_id": "claim_21",
+"statement": "The creator says Kasol is approximately 75 km from Manali via Kullu.",
+"subject": "Manali to Kasol",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1472.0,
+"source_quote": "कसोल जा सकते हैं जो मनाली से 75 कि.मी. की दूरी पर है। क्योंकि आपको कसोल कुल्लू होकर जाना पड़ेगा।"
+}
+},
+{
+"claim_id": "claim_22",
+"statement": "The creator says Manikaran is approximately 3 km from Kasol and can be explored for two to three hours.",
+"subject": "Manikaran",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1534.0,
+"source_quote": "कसोल से 3 कि.मी. की दूरी पर है।"
+}
+},
+{
+"claim_id": "claim_23",
+"statement": "The creator describes a three-night, four-day Manali and Kasol trip.",
+"subject": "Trip duration",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1675.0,
+"source_quote": "यह थी मनाली एंड कसोल की थ्री नाइट्स इन फोर डेज की ट्रिप।"
+}
+}
+]
+}

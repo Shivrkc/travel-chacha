@@ -1,0 +1,392 @@
+{
+"schema_version": "1.0.0",
+"document_id": "doc_video_ladakh_guide_008",
+"metadata": {
+"source_video_id": "unknown",
+"title": "लद्दाख से जुड़ी हर एक छोटी बड़ी जानकारी (Ladakh Travel Guide)",
+"publisher": "Adventure on the Way",
+"published_date": null,
+"processed_at": "2026-08-28T19:55:46Z"
+},
+"destinations": [
+{
+"name": "Ladakh",
+"country": "India",
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 118,
+"source_quote": "लद्दाख भारत का सबसे ऊंचा पठारी इलाका है और साथ ही यह देश की सबसे ऊंची यूनियन टेरिटरी भी है।"
+}
+},
+{
+"name": "Leh",
+"country": "India",
+"region": "Ladakh",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 143,
+"source_quote": "लेह शहर करीब 11,400 फीट की ऊंचाई पर"
+}
+},
+{
+"name": "Khardung La Pass",
+"country": "India",
+"region": "Ladakh",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 142,
+"source_quote": "खरदंगला पास लगभग 18,000 फीट ऊंचा"
+}
+},
+{
+"name": "Chang La Pass",
+"country": "India",
+"region": "Ladakh",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 142,
+"source_quote": "चांगला पास करीब 17,400 फीट ऊंचा"
+}
+},
+{
+"name": "Pangong Lake",
+"country": "India",
+"region": "Ladakh",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 143,
+"source_quote": "पगोंग लेक लगभग 13,800 फीट ऊंचा"
+}
+},
+{
+"name": "Nubra Valley",
+"country": "India",
+"region": "Ladakh",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 143,
+"source_quote": "नुब्रावेली के सैंड ड्यूंस करीब 10,300 फीट की ऊंचाई पर स्थित है।"
+}
+},
+{
+"name": "Kargil",
+"country": "India",
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 264,
+"source_quote": "पहला कारगिल जिला और दूसरा लेह जिला।"
+}
+},
+{
+"name": "Turtuk",
+"country": "India",
+"region": null,
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 984,
+"source_quote": "नॉर्थ लद्दाख के सबसे आखिरी गांव तुक के लिए होंगी"
+}
+}
+],
+"itinerary": [
+{
+"day_number": 1,
+"title": "Arrival in Leh & Acclimatization",
+"location": "Leh",
+"description": "Arrive in Ladakh, rest for the whole day to adjust to high altitude, visit Leh market in the evening and have dinner.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 802,
+"source_quote": "डे वन में सबसे पहले आप लद्दाख पहुंचेंगे और पूरे दिन होटल में आराम करेंगे... शाम को आप लेह सिटी के फेमस मार्केट में घूमने जाएं।"
+}
+},
+{
+"day_number": 2,
+"title": "Local Sightseeing & Sangam Viewpoint",
+"location": "Leh / Sangam",
+"description": "Visit Hall of Fame, Gurudwara Shri Pathar Sahib, Magnetic Hill, and Sangam Viewpoint. Enjoy water rafting and visit Spituk Monastery.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 852,
+"source_quote": "डे टू में आप ब्रेकफास्ट करने के बाद लद्दाख में स्कूटी या बाइक हायर कर ले... संगम व्यू पॉइंट की तरफ"
+}
+},
+{
+"day_number": 3,
+"title": "Leh to Nubra Valley via Khardung La",
+"location": "Nubra Valley",
+"description": "Travel to Nubra Valley via Khardung La Pass, visit Diskit Monastery, Buddha Statue, and enjoy double-humped camel ride at sand dunes.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 918,
+"source_quote": "डे थ्री की यात्रा आपके नॉर्थ लद्दाख की तरफ होंगी... नबरा वैली के लिए"
+}
+},
+{
+"day_number": 4,
+"title": "Turtuk Excursion",
+"location": "Turtuk",
+"description": "Visit Turtuk village, Balti Heritage Museum, army bunkers, and Yabgo Palace Museum.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 984,
+"source_quote": "डे फोर की यात्रा नॉर्थ लद्दाख के सबसे आखिरी गांव तुक के लिए होंगी।"
+}
+},
+{
+"day_number": 5,
+"title": "Nubra Valley to Pangong Lake & Return to Leh",
+"location": "Pangong Lake",
+"description": "Travel from Nubra Valley to Pangong Lake, view the lake, and return to Leh via Chang La Pass, visiting Hemis, Thiksey, and Shey Palace.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1054,
+"source_quote": "डे फाइव में आप घूमेंगे लद्दाख का सबसे फेमस पगोंग लैक।"
+}
+},
+{
+"day_number": 6,
+"title": "Departure / Return Journey",
+"location": "Leh",
+"description": "Departure by flight or return journey by road.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1112,
+"source_quote": "डे सिक्स आपका वापसी का दिन होगा।"
+}
+}
+],
+"expenses": [
+{
+"item_description": "Delhi to Leh flight ticket",
+"category": "transportation",
+"subcategory": "flight",
+"amount": 10000,
+"price_range": null,
+"currency": "INR",
+"unit": "per_person",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 294,
+"source_quote": "दिल्ली से लेह की सीधी फ्लाइट मिल जाती है जिसकी कीमत लगभग ₹10,000 तक होती है।"
+}
+},
+{
+"item_description": "Delhi to Ladakh bus ticket",
+"category": "transportation",
+"subcategory": "bus",
+"amount": null,
+"price_range": {
+"min_amount": 1000,
+"max_amount": 1400
+},
+"currency": "INR",
+"unit": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 323,
+"source_quote": "यह बस सेवा करीब ₹100 कि.मी. का सफर तय करती है और टिकट की कीमत ₹1000 से शुरू होती है"
+}
+},
+{
+"item_description": "Scooty rental",
+"category": "equipment_rental",
+"subcategory": "scooty",
+"amount": 1000,
+"price_range": null,
+"currency": "INR",
+"unit": "per_day",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 532,
+"source_quote": "आमतौर पर स्कूटी का रेंट ₹1000 प्रतिदिन के आसपास मिलता है"
+}
+},
+{
+"item_description": "Bike rental",
+"category": "equipment_rental",
+"subcategory": "bike",
+"amount": null,
+"price_range": {
+"min_amount": 2000,
+"max_amount": 2500
+},
+"currency": "INR",
+"unit": "per_day",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 532,
+"source_quote": "और बाइक रेंट लगभग ₹2000 से ₹2500 प्रतिदिन"
+}
+},
+{
+"item_description": "Full triangle taxi package (Leh, Nubra, Pangong) for 3-4 days",
+"category": "transportation",
+"subcategory": "taxi",
+"amount": null,
+"price_range": {
+"min_amount": 25000,
+"max_amount": null
+},
+"currency": "INR",
+"unit": "3_to_4_days",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 572,
+"source_quote": "3 से 4 दिन के लिए टैक्सी का पूरा खर्च होगा 25 से ₹00 के आसपास आता है।"
+}
+},
+{
+"item_description": "Local daily trips taxi rental",
+"category": "transportation",
+"subcategory": "taxi",
+"amount": null,
+"price_range": {
+"min_amount": 5000,
+"max_amount": 8000
+},
+"currency": "INR",
+"unit": "per_day",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 594,
+"source_quote": "एक दिन के लिए टैक्सी का किराया 5 से ₹8,000 तक हो सकता है।"
+}
+},
+{
+"item_description": "Luxury hotel stay in Leh",
+"category": "accommodation",
+"subcategory": "hotel",
+"amount": null,
+"price_range": {
+"min_amount": null,
+"max_amount": 45000
+},
+"currency": "INR",
+"unit": "per_night",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1141,
+"source_quote": "लेह सिटी में आपको फाइव स्टार होटल भी मिल जाएंगे। जिनकी कीमत ₹000 से ₹45,000 तक हो सकती है।"
+}
+},
+{
+"item_description": "Normal hotel stay in Leh",
+"category": "accommodation",
+"subcategory": "hotel",
+"amount": 2000,
+"price_range": null,
+"currency": "INR",
+"unit": "per_night",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1150,
+"source_quote": "नॉर्मल होटल की कीमत लगभग 2000 से शुरू होती है"
+}
+},
+{
+"item_description": "Homestay stay in Leh",
+"category": "accommodation",
+"subcategory": "homestay",
+"amount": null,
+"price_range": {
+"min_amount": 800,
+"max_amount": 1000
+},
+"currency": "INR",
+"unit": "per_night",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1150,
+"source_quote": "सबसे सस्ता ऑप्शन होता है होम स्टे जिसकी कीमत ₹800 से ₹1000 के बीच होती है।"
+}
+},
+{
+"item_description": "Pangong Lake camp stay",
+"category": "accommodation",
+"subcategory": "camp",
+"amount": 2000,
+"price_range": null,
+"currency": "INR",
+"unit": "per_night",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1173,
+"source_quote": "पगोंग लेक के कैंप्स की कीमत ₹2000 से शुरू होती है।"
+}
+}
+],
+"practical_information": [
+{
+"topic": "best_time_to_visit",
+"details": {
+"season": "Summer",
+"months": "May to September"
+},
+"notes": "The source states that the tourism season runs from May to September.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 224,
+"source_quote": "लद्दाख का पर्यटन सीजन मई से शुरू होकर सितंबर तक चलता है।"
+}
+},
+{
+"topic": "inner_line_permit",
+"details": {
+"mandatory_for": "Domestic and international tourists for sensitive border areas",
+"issuing_authority": "DC Office Ladakh"
+},
+"notes": "Required for visiting areas outside Leh.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 619,
+"source_quote": "यह परमिट डोमेस्टिक टूरिस्ट यानी भारत के नागरिक के लिए अनिवार्य है... सीधे लद्दाख के डीसी ऑफिस से जारी होता है"
+}
+},
+{
+"topic": "health_safety",
+"details": {
+"condition": "AMS (Acute Mountain Sickness)",
+"prevention_advice": "Rest for the first day upon arrival"
+},
+"notes": "The source advises keeping the first day for rest.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 716,
+"source_quote": "लद्दाख पहुंचने पर सलाह दी जाती है कि पहले दिन को आराम के लिए ही रखें"
+}
+}
+],
+"claims": [
+{
+"claim_id": "clm_001",
+"statement": "Ladakh became a separate Union Territory of India on October 31, 2019.",
+"subject": "Ladakh Union Territory",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 185,
+"source_quote": "लद्दाख 31 अक्टूबर 2019 को जम्मू कश्मीर की रिऑर्गेनाइजेशन एक्ट के तहत भारत की एक अलग यूनियन टेरिटरी बना।"
+}
+},
+{
+"claim_id": "clm_002",
+"statement": "The source states that Khardung La Pass is approximately 18,000 feet high.",
+"subject": "Khardung La Pass",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 142,
+"source_quote": "खरदंगला पास लगभग 18,000 फीट ऊंचा"
+}
+}
+]
+}

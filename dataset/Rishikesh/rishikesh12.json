@@ -1,0 +1,441 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "rishikesh_one_day_travel_guide_01",
+  "metadata": {
+    "source_video_id": "RISHIKESH_1_DAY_GUIDE_01",
+    "title": "ऋषिकेश वन डे ट्रैवल गाइड",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-16T18:48:23Z"
+  },
+  "destinations": [
+    {
+      "name": "ऋषिकेश",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 29,
+        "source_quote": "अभी हम पहुंच चुके हैं योगा कैपिटल ऑफ द वर्ल्ड ऋषिकेश में।"
+      }
+    },
+    {
+      "name": "दिल्ली आईएसबीटी",
+      "country": "India",
+      "region": "Delhi",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 71,
+        "source_quote": "आपको इजीली दिल्ली आईएसबीटी से मिल जाएंगी स्लीपर बसेस ऋषिकेश के लिए"
+      }
+    },
+    {
+      "name": "देहरादून एयरपोर्ट",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 89,
+        "source_quote": "जो नियरेस्ट एयरपोर्ट होने वाला है वो है देहरादून का एयरपोर्ट"
+      }
+    },
+    {
+      "name": "त्रिवेणी घाट",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 170,
+        "source_quote": "सुबह के उजाले के साथ हम पहुंचते हैं त्रिवेणी घाट जहाँ शोर नहीं सिर्फ शांति बोलती है।"
+      }
+    },
+    {
+      "name": "लक्ष्मण झूला",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 243,
+        "source_quote": "अभी हम आ चुके हैं ऋषिकेश की आइडेंटिटी लक्ष्मण झूला पर।"
+      }
+    },
+    {
+      "name": "नीलकंठ महादेव मंदिर",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 350,
+        "source_quote": "अभी हम जा रहे हैं ऋषिकेश के सबसे प्रसिद्ध और पवित्र मंदिर नीलकंठ महादेव मंदिर।"
+      }
+    },
+    {
+      "name": "बीटलेस आश्रम",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 608,
+        "source_quote": "यह जगह है बीटलेस आश्रम जिसे महर्षि महेश योगी आश्रम भी कहा जाता है।"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Morning at Triveni Ghat",
+      "location": "त्रिवेणी घाट",
+      "description": "Start the day at 6:00 AM at Triveni Ghat for a peaceful morning experience.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 170,
+        "source_quote": "लेट नाइट की ट्रेन पकड़ के आप आ जाइए ऋषिकेश क्योंकि हम अपनी जर्नी शुरू करेंगे सुबह 6:00 बजे से। सुबह के उजाले के साथ हम पहुंचते हैं त्रिवेणी घाट"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "Exploring Lakshman Jhula and Cafes",
+      "location": "लक्ष्मण झूला",
+      "description": "Walk across Lakshman Jhula and visit nearby river-view cafes for breakfast.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 243,
+        "source_quote": "अभी हम आ चुके हैं ऋषिकेश की आइडेंटिटी लक्ष्मण झूला पर।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "Visit Neelkanth Mahadev Temple",
+      "location": "नीलकंठ महादेव मंदिर",
+      "description": "Travel to Neelkanth Mahadev Temple for darshan and exploring the surrounding area.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 350,
+        "source_quote": "अभी हम जा रहे हैं ऋषिकेश के सबसे प्रसिद्ध और पवित्र मंदिर नीलकंठ महादेव मंदिर।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "Adventure Activities",
+      "location": "ऋषिकेश",
+      "description": "Engage in adventure activities like river rafting, bungee jumping, and ziplining.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 504,
+        "source_quote": "अब हम बात करते हैं ऋषिकेश के मोस्ट एक्साइटिंग पार्ट की। दैट इज़ एडवेंचर।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "Beatles Ashram",
+      "location": "बीटलेस आश्रम",
+      "description": "Explore the Beatles Ashram (Maharishi Mahesh Yogi Ashram) for its history, art, and peaceful vibes.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 608,
+        "source_quote": "यह जगह है बीटलेस आश्रम जिसे महर्षि महेश योगी आश्रम भी कहा जाता है।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "Ganga Aarti and Local Market",
+      "location": "ऋषिकेश",
+      "description": "Witness the Ganga Aarti in the evening followed by exploring the local market.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 700,
+          "source_quote": "यह है गंगा आरती। अब टाइम है ऋषिकेश के मोस्ट मैजिकल एक्सपीरियंस का गंगा आरती।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 738,
+          "source_quote": "गंगा आरती के बाद आप जा सकते हैं लोकल मार्केट को एक्सप्लोर करने के लिए।"
+        }
+      ]
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Sleeper bus from Delhi ISBT to Rishikesh",
+      "category": "transportation",
+      "subcategory": "bus",
+      "amount": null,
+      "price_range": {
+        "min_amount": 800,
+        "max_amount": 1000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 83,
+        "source_quote": "जो आपको बस के चार्जेस पड़ेंगे वह होंगे अप्रोक्समेटली ₹800 से ₹1000 पर पर्सन।"
+      }
+    },
+    {
+      "item_description": "Auto rickshaw from railway station to Ram Jhula",
+      "category": "transportation",
+      "subcategory": "auto_rickshaw",
+      "amount": 30,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 108,
+        "source_quote": "जो आपको ऑटो के चार्जेस पड़ेंगे वो होंगे ₹30 पर पर्सन।"
+      }
+    },
+    {
+      "item_description": "Non-AC rooms near Ram Jhula",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": null,
+      "price_range": {
+        "min_amount": 600,
+        "max_amount": 700
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 144,
+        "source_quote": "आपको ईजीली नॉन एसी रूम्स मिल जाएंगे 600 से 700 के रेंज में"
+      }
+    },
+    {
+      "item_description": "AC rooms near Ram Jhula",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": 1000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 152,
+        "source_quote": "और वहीं एसी रूम्स 1000 के अप्रोक्स।"
+      }
+    },
+    {
+      "item_description": "Dharamshala stay for large groups",
+      "category": "accommodation",
+      "subcategory": "dharamshala",
+      "amount": null,
+      "price_range": {
+        "min_amount": 300,
+        "max_amount": 400
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 159,
+        "source_quote": "वहीं अगर आप एक बड़े ग्रुप में ट्रैवल कर रहे हो तो आप धर्मशाला की तरफ भी जा सकते हैं जो कि आपको ईजीली 300 से ₹400 में मिल जाएंगी।"
+      }
+    },
+    {
+      "item_description": "Breakfast at a river view cafe",
+      "category": "food_beverage",
+      "subcategory": "cafe",
+      "amount": null,
+      "price_range": {
+        "min_amount": 300,
+        "max_amount": 500
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 318,
+        "source_quote": "एवरेज कॉस्ट जो आपको पड़ेगी अप्रोक्समेटली ₹300 से ₹500 पर पर्सन।"
+      }
+    },
+    {
+      "item_description": "Cab/Taxi to Neelkanth Mahadev Temple",
+      "category": "transportation",
+      "subcategory": "cab",
+      "amount": null,
+      "price_range": {
+        "min_amount": 250,
+        "max_amount": 300
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 373,
+        "source_quote": "जो आपको कैब के चार्जेस पड़ेंगे वो होंगे अप्रोक्समेटली 250 से ₹300 पर पर्सन।"
+      }
+    },
+    {
+      "item_description": "River rafting",
+      "category": "activity_fee",
+      "subcategory": "rafting",
+      "amount": null,
+      "price_range": {
+        "min_amount": 600,
+        "max_amount": 1500
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 525,
+        "source_quote": "रिवर राफ्टिंग ₹600 से ₹1500 पर पर्सन"
+      }
+    },
+    {
+      "item_description": "Bungee jumping",
+      "category": "activity_fee",
+      "subcategory": "bungee_jumping",
+      "amount": 3500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 534,
+        "source_quote": "बंजी जंपिंग अप्रोक्समेटली ₹3500 पर पर्सन"
+      }
+    },
+    {
+      "item_description": "Zipline",
+      "category": "activity_fee",
+      "subcategory": "zipline",
+      "amount": 1500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 534,
+        "source_quote": "एंड जिप लाइन अप्रोक्समेटली ₹1500 पर पर्सन।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "transportation_options",
+      "details": {
+        "modes": "train, bus, air"
+      },
+      "notes": "Nearest railway station is Yog Nagari Rishikesh. Sleeper buses available from Delhi ISBT taking 5-6 hours. Nearest airport is Dehradun airport (20-30 km away).",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 60,
+          "source_quote": "आप ऋषिकेश बाय ट्रेन, बाय बस और बाय एयर आ सकते हैं। जो नियरेस्ट रेलवे स्टेशन होने वाला है वो है योग नगरी ऋषिकेश का।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 78,
+          "source_quote": "आपको अप्रोक्समेटली 5 से 6 घंटे में पहुंचा देंगी ऋषिकेश तक।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 83,
+          "source_quote": "जो आपको बस के चार्जेस पड़ेंगे वह होंगे अप्रोक्समेटली ₹800 से ₹1000 पर पर्सन।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 89,
+          "source_quote": "जो नियरेस्ट एयरपोर्ट होने वाला है वह है देहरादून का एयरपोर्ट जो कि ऋषिकेश से अप्रोक्समेटली 20 से 30 कि.मी. के डिस्टेंस पर है।"
+        }
+      ]
+    },
+    {
+      "topic": "lakshman_jhula_status",
+      "details": {
+        "length_feet": 450,
+        "open_for_vehicles": false
+      },
+      "notes": "Lakshman Jhula is permanently closed for vehicles and is only accessible for walking.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 243,
+          "source_quote": "अभी हम आ चुके हैं ऋषिकेश की आइडेंटिटी लक्ष्मण झूला पर।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 243,
+          "source_quote": "यह ब्रिज ऑलमोस्ट 450 फीट लंबा है..."
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 290,
+          "source_quote": "अभी लक्ष्मण झूला व्हीकल्स के लिए परमानेंटली क्लोज है। आप यहां पर सिर्फ वोक करने के लिए आ सकते हैं।"
+        }
+      ]
+    },
+    {
+      "topic": "neelkanth_mahadev_temple_timings",
+      "details": {
+        "opening_time": "5:00 AM",
+        "closing_time": "6:00 PM"
+      },
+      "notes": "Crowds are higher on Saturdays, Sundays, and Mondays. During the month of Sawan, long lines of 2-3 kilometers can be seen.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 404,
+          "source_quote": "मंदिर सुबह 5:00 बजे खुलता है और शाम को 6:00 बजे बंद होता है।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 412,
+          "source_quote": "बेसिकली सैटरडे, संडे और मंडे को आपको ज्यादा भीड़ देखने को मिल सकती है।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 420,
+          "source_quote": "सावन के महीने में तो आपको 2 से 3 किलोमीटर लंबी लाइन भी देखने को मिल सकती है।"
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "Dehradun airport is approximately 20 to 30 kilometers away from Rishikesh.",
+      "subject": "Airport distance",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 89,
+        "source_quote": "जो नियरेस्ट एयरपोर्ट होने वाला है वो है देहरादून का एयरपोर्ट जो कि ऋषिकेश से अप्रोक्समेटली 20 से 30 कि.मी. के डिस्टेंस पर है।"
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "The railway station is approximately 5 kilometers away from Ram Jhula.",
+      "subject": "Distance to Ram Jhula",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 108,
+        "source_quote": "रेलवे स्टेशन से लीजिए ऑटो रामझूला के लिए जो कि अप्रोक्समेटली रेलवे स्टेशन से 5 कि.मी. के डिस्टेंस पर है।"
+      }
+    },
+    {
+      "claim_id": "claim_003",
+      "statement": "The walking trek to Neelkanth Mahadev Temple is approximately 12 kilometers and takes 5 to 6 hours.",
+      "subject": "Temple trek",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 357,
+        "source_quote": "या तो आप पैदल यात्रा से जा सकते हैं जो कि अप्रोक्समेटली 12 कि.मी. की है। आप 5 से 6 घंटे में पहुंच जाएंगे"
+      }
+    },
+    {
+      "claim_id": "claim_004",
+      "statement": "The Beatles Ashram was visited by the famous band The Beatles in 1968 to learn meditation.",
+      "subject": "Beatles Ashram history",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 624,
+        "source_quote": "यह वही प्लेस है जहां पर फेमस बन बीटलेस 1968 में मेडिटेशन सीखने के लिए आए थे।"
+      }
+    }
+  ]
+}

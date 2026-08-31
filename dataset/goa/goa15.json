@@ -1,0 +1,448 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "goa_3n4d_travel_itinerary_1",
+  "metadata": {
+    "source_video_id": "9",
+    "title": "गोवा की कम्प्लीट थ्री नाईट फोर डेज़ आइटनरी",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-15T15:05:45Z"
+  },
+  "destinations": [
+    {
+      "name": "Baga Beach",
+      "country": null,
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 29,
+        "source_quote": "अभी मैं खड़ा हूं गोवा की शान बाघा बीच पर।"
+      }
+    },
+    {
+      "name": "Calangute Beach",
+      "country": null,
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 530,
+        "source_quote": "तो दोस्तों, अभी चल रहे हैं हम अपने कलंगोट बीच के लिए।"
+      }
+    },
+    {
+      "name": "Anjuna Beach",
+      "country": null,
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1146,
+        "source_quote": "और अपना अंजना बीच भाई इतनी इतनी ऊंची ऊंची वेव्स के लिए फेमस है भाई"
+      }
+    },
+    {
+      "name": "Miramar Beach",
+      "country": null,
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2433,
+        "source_quote": "यह जो मंदिर बना हुआ है, यह अपना मीरामार बीच के बिल्कुल ठीक पास में बना हुआ है।"
+      }
+    },
+    {
+      "name": "Dona Paula Beach",
+      "country": null,
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2746,
+        "source_quote": "और दोस्तों अब हम आ चुके हैं अपनी अगली प्लेस पर डोनापोला बीच"
+      }
+    },
+    {
+      "name": "Chapora Fort",
+      "country": null,
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3543,
+        "source_quote": "तो दोस्तों अभी हम आ चुके हैं अपने अगले स्पॉट पर जो कि रहने वाला है शपुरा फोर्ट गोवा में।"
+      }
+    },
+    {
+      "name": "Vagator Beach",
+      "country": null,
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3838,
+        "source_quote": "ये आ गए हम वैगिटर बीच पर।"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": null,
+      "title": "बाघा बीच",
+      "location": "Baga Beach",
+      "description": "बाघा बीच पर खड़े होना।",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 25,
+        "source_quote": "अभी मैं खड़ा हूं गोवा की शान बाघा बीच पर।"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "कलंगुट बीच",
+      "location": "Calangute Beach",
+      "description": "कलंगुट बीच के लिए चलना।",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 530,
+        "source_quote": "तो दोस्तों, अभी चल रहे हैं हम अपने कलंगोट बीच के लिए।"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "अंजुना बीच",
+      "location": "Anjuna Beach",
+      "description": "अंजुना बीच ऊंची-ऊंची वेव्स के लिए फेमस है।",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1146,
+        "source_quote": "और अपना अंजना बीच भाई इतनी इतनी ऊंची ऊंची वेव्स के लिए फेमस है भाई"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "टीटोस लेन",
+      "location": "Tito's Lane",
+      "description": "टीटोस लेन।",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1146,
+        "source_quote": "टीटोस लेन"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "दिवजा सर्किल",
+      "location": "Divja Circle",
+      "description": "दिवजा सर्किल देखना।",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1830,
+        "source_quote": "दोस्तों ये है यहां का दिवजा सर्किल जो आप नीचे सर्किल देख रहे हो ना कि काफी बड़ा सर्किल है ये"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "अटल सेतु",
+      "location": "Atal Setu",
+      "description": "अटल सेतु।",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1830,
+        "source_quote": "अटल सेतु"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "फाउंटेंस",
+      "location": "Fontainhas",
+      "description": "फाउंटेंस।",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1830,
+        "source_quote": "फाउंटेंस"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "चर्च",
+      "location": "Church",
+      "description": "चर्च।",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1830,
+        "source_quote": "चर्च"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "मीरामार बीच",
+      "location": "Miramar Beach",
+      "description": "मीरामार बीच के बिल्कुल ठीक पास मंदिर बना हुआ है।",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2433,
+        "source_quote": "यह जो मंदिर बना हुआ है, यह अपना मीरामार बीच के बिल्कुल ठीक पास में बना हुआ है।"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "डोनापोला बीच",
+      "location": "Dona Paula Beach",
+      "description": "डोनापोला बीच आना।",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2746,
+        "source_quote": "और दोस्तों अब हम आ चुके हैं अपनी अगली प्लेस पर डोनापोला बीच"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "कसीनो",
+      "location": "Casino",
+      "description": "कसीनो।",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1830,
+        "source_quote": "कसीनो"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "छपोरा फोर्ट",
+      "location": "Chapora Fort",
+      "description": "शपुरा फोर्ट गोवा में आना।",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3543,
+        "source_quote": "तो दोस्तों अभी हम आ चुके हैं अपने अगले स्पॉट पर जो कि रहने वाला है शपुरा फोर्ट गोवा में।"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "वैगिटर बीच",
+      "location": "Vagator Beach",
+      "description": "वैगिटर बीच पर आना।",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3838,
+        "source_quote": "ये आ गए हम वैगिटर बीच पर।"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "पैरासेलिंग",
+      "category": "activity_fee",
+      "subcategory": null,
+      "amount": 800,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 214,
+        "source_quote": "यह कुछ प्राइस रहने वाले हैं यहां पर पैरा सेलिंग के ₹800 रहते हैं।"
+      }
+    },
+    {
+      "item_description": "जेट स्की",
+      "category": "activity_fee",
+      "subcategory": null,
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 214,
+        "source_quote": "जेट्सकी के 500"
+      }
+    },
+    {
+      "item_description": "बनाना राइड",
+      "category": "activity_fee",
+      "subcategory": null,
+      "amount": 1000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 214,
+        "source_quote": "बनाना राइड के ₹1000 रहते हैं।"
+      }
+    },
+    {
+      "item_description": "बंपर राइड",
+      "category": "activity_fee",
+      "subcategory": null,
+      "amount": 600,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 214,
+        "source_quote": "बंपर राइड के अपना ₹600 रहते हैं।"
+      }
+    },
+    {
+      "item_description": "बोट राइड",
+      "category": "activity_fee",
+      "subcategory": null,
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 214,
+        "source_quote": "और बोट राइड के अपना ₹500 रहते हैं। और यह कुछ यहां पर बोट राइड बोट राइड ये वाली... इसका प्राइस रहता है ₹500 पर पर्सन।"
+      }
+    },
+    {
+      "item_description": "वाटर एक्टिविटीज पैकेज (कलंगुट बीच)",
+      "category": "activity_fee",
+      "subcategory": null,
+      "amount": 1500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 632,
+        "source_quote": "और वो आपको कुल ₹1500 में प्रोवाइड करा देंगे ये सारी राइड जिसमें आपकी पांच से छह राइड होती"
+      }
+    },
+    {
+      "item_description": "साइकिल रेंट",
+      "category": "equipment_rental",
+      "subcategory": null,
+      "amount": 200,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "half_hour",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1048,
+        "source_quote": "₹200 आधे घंटे का चार्ज करते हैं वो।"
+      }
+    },
+    {
+      "item_description": "स्कूटी रेंट",
+      "category": "equipment_rental",
+      "subcategory": null,
+      "amount": null,
+      "price_range": {
+        "min_amount": 500,
+        "max_amount": 600
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3497,
+        "source_quote": "जिसका प्राइस आपको ₹500 से ₹600 पर डे पड़ने वाला है।"
+      }
+    },
+    {
+      "item_description": "स्कूटी ईंधन (Fuel)",
+      "category": "fuel",
+      "subcategory": null,
+      "amount": null,
+      "price_range": {
+        "min_amount": 20,
+        "max_amount": 300
+      },
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3500,
+        "source_quote": "फ्यूल"
+      }
+    },
+    {
+      "item_description": "नॉर्थ या साउथ गोवा बस ट्रिप",
+      "category": "transportation",
+      "subcategory": null,
+      "amount": null,
+      "price_range": {
+        "min_amount": 500,
+        "max_amount": 600
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3490,
+        "source_quote": "और दोस्तों इस बस का प्राइस रहने वाला है आपका ₹500 से ₹600 पर पर्सन।"
+      }
+    },
+    {
+      "item_description": "फोर्ट पार्किंग टिकट",
+      "category": "parking",
+      "subcategory": null,
+      "amount": 20,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3605,
+        "source_quote": "और अपने पार्किंग का टिकट कटा लिया। यह था अपना ₹20 का।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "safety",
+      "details": {
+        "swimming_timing": "7:00 PM"
+      },
+      "notes": "7:00 बजे के बाद बीच पर नहाना बिल्कुल बंद हो जाता है और कोस्ट गार्ड की गाड़ियां आ जाती हैं।",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1530,
+        "source_quote": "7:00 बजे के बाद यहां पर बिल्कुल नहाना बंद हो जाता है। मैं दिखाता हूं सामने आपको कोस्ट गार्ड की गाड़ी किस तरीके से आ रही है।"
+      }
+    },
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "best_months": "October to March"
+      },
+      "notes": "गोवा घूमने का सबसे बढ़िया टाइम अक्टूबर से मार्च के बीच में रहता है।",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3540,
+        "source_quote": "तो गोवा घूमे का सबसे बढ़िया टाइम रहता है अपना अक्टूबर से मार्च के बीच में।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "c1",
+      "statement": "बाघा बीच पर कुछ water rides लगभग 30–40 सेकंड की होती हैं और वहां काफी rush रहता है.",
+      "subject": "Water activities at Baga Beach",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 290,
+        "source_quote": "बाघा बीच पर बहुत ज्यादा रश रहता है... मुश्किल से मुश्किल हर कुछ राइड आपकी 30 सेकंड 40 सेकंड की होती है।"
+      }
+    },
+    {
+      "claim_id": "c2",
+      "statement": "गोवा घूमने का सबसे बढ़िया समय अक्टूबर से मार्च के बीच है।",
+      "subject": "Best time to visit Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3540,
+        "source_quote": "तो गोवा घूमे का सबसे बढ़िया टाइम रहता है अपना अक्टूबर से मार्च के बीच में।"
+      }
+    }
+  ]
+}

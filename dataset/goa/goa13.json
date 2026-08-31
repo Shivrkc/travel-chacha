@@ -1,0 +1,663 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "goa_travel_guide_ismile_2026",
+  "metadata": {
+    "source_video_id": "goa_guide_ismile",
+    "title": "Goa Travel Guide",
+    "publisher": "Ismile",
+    "published_date": null,
+    "processed_at": "2026-08-15T14:20:53Z"
+  },
+  "destinations": [
+    {
+      "name": "Palolem Beach",
+      "country": "India",
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 542,
+        "source_quote": "डे वन की शुरुआत आप साउथ गोवा में पेलम बीच से कर सकते हैं"
+      }
+    },
+    {
+      "name": "Butterfly Beach",
+      "country": "India",
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 701,
+        "source_quote": "पैलोलम बीच के बाद आप बटरफ्लाई बीच देखने जा सकते हैं"
+      }
+    },
+    {
+      "name": "Honeymoon Beach",
+      "country": "India",
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 812,
+        "source_quote": "फेरी वाले आपको हनीमून बीच भी ले जाते हैं।"
+      }
+    },
+    {
+      "name": "Agonda Beach",
+      "country": "India",
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 938,
+        "source_quote": "और बटरफ्लाई बीच से 7 कि.मी. की दूरी पर है अगोंडा बीच।"
+      }
+    },
+    {
+      "name": "Cola Beach",
+      "country": "India",
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1018,
+        "source_quote": "कोला बीच जा सकते हैं जो अकोंडा बीच से 9 कि.मी. की दूरी पर है।"
+      }
+    },
+    {
+      "name": "Colva Beach",
+      "country": "India",
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1312,
+        "source_quote": "तो डे वन की इवनिंग पे मैं निकल पड़ा कोलवा बीच को एक्सप्लोर करने के लिए।"
+      }
+    },
+    {
+      "name": "Cabo de Rama Fort",
+      "country": "India",
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1390,
+        "source_quote": "आप काबोरामा फोर्ट, काबुदेरामा बीच और कैकुलम बीच को अपने लिस्ट में जरूर इंक्लूड करें"
+      }
+    },
+    {
+      "name": "Betalbatim Beach",
+      "country": "India",
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1455,
+        "source_quote": "बेताल बातिनम बीच ये कोलवा से 3 कि.मी. की दूरी पर है"
+      }
+    },
+    {
+      "name": "Majorda Beach",
+      "country": "India",
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1550,
+        "source_quote": "बेताल बातिन बीच से 5 किलोमीटर की दूरी पर आप मजरदार बीच जा सकते हैं।"
+      }
+    },
+    {
+      "name": "Arossim Beach",
+      "country": "India",
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1625,
+        "source_quote": "हाफ एन आवर स्पेंड करके आप 2 कि.मी. की दूरी पर एरोसिम बीच जा सकते हैं।"
+      }
+    },
+    {
+      "name": "Immaculate Conception Church",
+      "country": "India",
+      "region": "Panjim",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1729,
+        "source_quote": "ओल्ड गोवा पहुंचकर सबसे पहले आप विजिट कर सकते हैं इमैककुलेट कंसेप्शन चर्च।"
+      }
+    },
+    {
+      "name": "Fontainhas",
+      "country": "India",
+      "region": "Panjim",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1827,
+        "source_quote": "चर्च से हार्डली 1 कि.मी. की दूरी पर आप फाउंटेन हैस जा सकते हैं।"
+      }
+    },
+    {
+      "name": "Parshuram Statue",
+      "country": "India",
+      "region": "Panjim",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2002,
+        "source_quote": "फाउंटेन हैस से 1.5 किलोमीटर की दूरी पर आप परशुराम स्टैचू एक्सप्लोर कर सकते हैं।"
+      }
+    },
+    {
+      "name": "Dona Paula",
+      "country": "India",
+      "region": "Panjim",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2041,
+        "source_quote": "परशुराम स्टैचू के बाद आप 6 कि.मी. की दूरी पर लोकेटेड डोनापोला जा सकते हैं।"
+      }
+    },
+    {
+      "name": "Se Cathedral",
+      "country": "India",
+      "region": "Old Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2135,
+        "source_quote": "डोनाला के बाद आप नॉट ओनली गोवा बल्कि वर्ल्ड फेमस चर्च सी कैथेड्रल एंड पैसिलिका ऑफ बॉम्ब जीसस देखने जा सकते हैं"
+      }
+    },
+    {
+      "name": "Basilica of Bom Jesus",
+      "country": "India",
+      "region": "Old Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2136,
+        "source_quote": "पैसिलिका ऑफ बॉम्ब जीसस देखने जा सकते हैं जो 19 कि.मी. की दूरी पर है।"
+      }
+    },
+    {
+      "name": "Reis Magos Fort",
+      "country": "India",
+      "region": "Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2378,
+        "source_quote": "इस चर्च को एक्सप्लोर करने के बाद आप 14 कि.मी. की दूरी पर रीस मैगोस फोर्ट देखने जा सकते हैं।"
+      }
+    },
+    {
+      "name": "Para Road",
+      "country": "India",
+      "region": "Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2496,
+        "source_quote": "इस फोर्ट से 12 कि.मी. की दूरी पर आप पैरा रोड जा सकते हैं।"
+      }
+    },
+    {
+      "name": "Coco Beach",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2701,
+        "source_quote": "डे थ्री पर आप नॉर्थ गोवा में कोको बीच पर बोटिंग करने जा सकते हैं।"
+      }
+    },
+    {
+      "name": "Aguada Fort",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2748,
+        "source_quote": "बोटिंग के बाद आप एगवाड़ा फोर्ट देखने जा सकते हैं।"
+      }
+    },
+    {
+      "name": "Sinquerim Beach",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2906,
+        "source_quote": "और एगवाड़ा फोर्ट देखने के बाद आप इसी के बाजू में लोकेटेड सिंक्वेरियम बीच देखने जा सकते हैं।"
+      }
+    },
+    {
+      "name": "Baga Beach",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2946,
+        "source_quote": "सिंकेरियन बीच के बाद आप नॉर्थ गोवा का मोस्ट फेमस एंड आइकॉनिक बीच यानी बाघा बीच एक्सप्लोर कर सकते हैं।"
+      }
+    },
+    {
+      "name": "Calangute Beach",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3025,
+        "source_quote": "सिमिलरली आप सनसेट के लिए कैलिंगट बीच, अंजना बीच भी जा सकते हैं"
+      }
+    },
+    {
+      "name": "Anjuna Beach",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3027,
+        "source_quote": "कैलिंगट बीच, अंजना बीच भी जा सकते हैं जो काफी पास है।"
+      }
+    },
+    {
+      "name": "Chapora Fort",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3122,
+        "source_quote": "डे फोर पर आप चापोरा फोर्ट जा सकते हैं।"
+      }
+    },
+    {
+      "name": "Morjim Beach",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3220,
+        "source_quote": "दोस्तों इस फोर्ट के बाद आप नॉर्थ गोवा के बाकी बीचेस जैसे मोर्जिम, अश्वेम और मेंड्रम बीच विजिट कर सकते हैं।"
+      }
+    },
+    {
+      "name": "Ashwem Beach",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3222,
+        "source_quote": "मोर्जिम, अश्वेम और मेंड्रम बीच विजिट कर सकते हैं।"
+      }
+    },
+    {
+      "name": "Mandrem Beach",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3224,
+        "source_quote": "अश्वेम और मेंड्रम बीच विजिट कर सकते हैं।"
+      }
+    },
+    {
+      "name": "Arambol Beach",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3239,
+        "source_quote": "और हां, नॉर्थ गोवा में आपको आरंबोल बीच जरूर विजिट करना चाहिए।"
+      }
+    },
+    {
+      "name": "Keri Beach",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3317,
+        "source_quote": "आरंभोल से 9 कि.मी. की दूरी पर आप कैरी बीच भी विजिट कर सकते हैं"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "South Goa Exploration: Palolem, Butterfly, Agonda, Cola & Colva",
+      "location": "Palolem - Butterfly - Agonda - Cola - Colva",
+      "description": "Visiting Palolem Beach, Butterfly Beach via sharing ferry, Agonda Beach, Cola Beach with lagoon kayaking, and exploring Colva Beach in the evening.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 542,
+          "source_quote": "डे वन की शुरुआत आप साउथ गोवा में पेलम बीच से कर सकते हैं"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 701,
+          "source_quote": "पैलोलम बीच के बाद आप बटरफ्लाई बीच देखने जा सकते हैं"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 938,
+          "source_quote": "और बटरफ्लाई बीच से 7 कि.मी. की दूरी पर है अगोंडा बीच।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 1018,
+          "source_quote": "कोला बीच जा सकते हैं जो अकोंडा बीच से 9 कि.मी. की दूरी पर है।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 1312,
+          "source_quote": "तो डे वन की इवनिंग पे मैं निकल पड़ा कोलवा बीच को एक्सप्लोर करने के लिए।"
+        }
+      ]
+    },
+    {
+      "day_number": 2,
+      "title": "South & Central Goa: Betalbatim, Panjim, Old Goa Churches & Reis Magos",
+      "location": "Betalbatim - Majorda - Arossim - Panjim - Old Goa - Reis Magos - Para Road",
+      "description": "Early morning visit to Betalbatim, Majorda, and Arossim beaches, followed by Panjim and Old Goa heritage sightseeing including Immaculate Conception Church, Fontainhas, Parshuram Statue, Dona Paula, Se Cathedral & Basilica of Bom Jesus, Reis Magos Fort, and Para Road.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 1455,
+          "source_quote": "बेताल बातिनम बीच ये कोलवा से 3 कि.मी. की दूरी पर है"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 1550,
+          "source_quote": "बेताल बातिन बीच से 5 किलोमीटर की दूरी पर आप मजरदार बीच जा सकते हैं।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 1625,
+          "source_quote": "हाफ एन आवर स्पेंड करके आप 2 कि.मी. की दूरी पर एरोसिम बीच जा सकते हैं।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 1729,
+          "source_quote": "ओल्ड गोवा पहुंचकर सबसे पहले आप विजिट कर सकते हैं इमैककुलेट कंसेप्शन चर्च।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 1827,
+          "source_quote": "चर्च से हार्डली 1 कि.मी. की दूरी पर आप फाउंटेन हैस जा सकते हैं।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 2002,
+          "source_quote": "फाउंटेन हैस से 1.5 किलोमीटर की दूरी पर आप परशुराम स्टैचू एक्सप्लोर कर सकते हैं।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 2041,
+          "source_quote": "परशुराम स्टैचू के बाद आप 6 कि.मी. की दूरी पर लोकेटेड डोनापोला जा सकते हैं।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 2135,
+          "source_quote": "डोनाला के बाद आप नॉट ओनली गोवा बल्कि वर्ल्ड फेमस चर्च सी कैथेड्रल एंड पैसिलिका ऑफ बॉम्ब जीसस देखने जा सकते हैं"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 2378,
+          "source_quote": "इस चर्च को एक्सप्लोर करने के बाद आप 14 कि.मी. की दूरी पर रीस मैगोस फोर्ट देखने जा सकते हैं।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 2496,
+          "source_quote": "इस फोर्ट से 12 कि.मी. की दूरी पर आप पैरा रोड जा सकते हैं।"
+        }
+      ]
+    },
+    {
+      "day_number": 3,
+      "title": "North Goa: Coco Beach Boating, Aguada Fort, Baga & Tito's Lane",
+      "location": "Coco Beach - Aguada Fort - Sinquerim - Baga - Calangute - Tito's Lane",
+      "description": "Checking into North Goa hotel, boating at Coco Beach, visiting Aguada Fort, Sinquerim Beach, Baga Beach, Calangute/Anjuna beaches, and experiencing Tito's Lane nightlife.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 2701,
+          "source_quote": "डे थ्री पर आप नॉर्थ गोवा में कोको बीच पर बोटिंग करने जा सकते हैं।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 2748,
+          "source_quote": "बोटिंग के बाद आप एगवाड़ा फोर्ट देखने जा सकते हैं।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 2906,
+          "source_quote": "और एगवाड़ा फोर्ट देखने के बाद आप इसी के बाजू में लोकेटेड सिंक्वेरियम बीच देखने जा सकते हैं।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 2946,
+          "source_quote": "सिंकेरियन बीच के बाद आप नॉर्थ गोवा का मोस्ट फेमस एंड आइकॉनिक बीच यानी बाघा बीच एक्सप्लोर कर सकते हैं।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 3025,
+          "source_quote": "सिमिलरली आप सनसेट के लिए कैलिंगट बीच, अंजना बीच भी जा सकते हैं"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 3118,
+          "source_quote": "इन क्लब्स की एंट्री ₹1000 टू ₹3000 पर पर्सन रह सकती है।"
+        }
+      ]
+    },
+    {
+      "day_number": 4,
+      "title": "North Goa: Chapora Fort, Morjim, Ashwem, Mandrem & Arambol Sunset",
+      "location": "Chapora Fort - Morjim - Ashwem - Mandrem - Arambol - Keri Beach",
+      "description": "Visiting Chapora Fort on Day 4, followed by Morjim, Ashwem, Mandrem beaches, sunset at Arambol Beach, and Keri Beach.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 3122,
+          "source_quote": "डे फोर पर आप चापोरा फोर्ट जा सकते हैं।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 3220,
+          "source_quote": "दोस्तों इस फोर्ट के बाद आप नॉर्थ गोवा के बाकी बीचेस जैसे मोर्जिम, अश्वेम और मेंड्रम बीच विजिट कर सकते हैं।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 3239,
+          "source_quote": "और हां, नॉर्थ गोवा में आपको आरंबोल बीच जरूर विजिट करना चाहिए।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 3317,
+          "source_quote": "आरंभोल से 9 कि.मी. की दूरी पर आप कैरी बीच भी विजिट कर सकते हैं"
+        }
+      ]
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Butterfly Beach sharing ferry boat per person",
+      "category": "transportation",
+      "subcategory": "ferry",
+      "amount": 1000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 732,
+        "source_quote": "इस बोटिंग के आपको देने होंगे ₹1000 पर पर्सन।"
+      }
+    },
+    {
+      "item_description": "Cola Beach lagoon kayaking per person",
+      "category": "activity_fee",
+      "subcategory": "kayaking",
+      "amount": 400,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1113,
+        "source_quote": "कयाकिंग के आपको एक घंटे के देने होते हैं ₹400 फॉर वन पर्सन।"
+      }
+    },
+    {
+      "item_description": "Scooty rental per day",
+      "category": "transportation",
+      "subcategory": "scooty_rental",
+      "amount": null,
+      "price_range": {
+        "min_amount": 400,
+        "max_amount": 500
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1414,
+        "source_quote": "इसका रेंट ₹400 टू ₹500 पर डे रहता है।"
+      }
+    },
+    {
+      "item_description": "Betalbatim beach shack rent per hour",
+      "category": "rental",
+      "subcategory": "beach_shack",
+      "amount": null,
+      "price_range": {
+        "min_amount": 50,
+        "max_amount": 100
+      },
+      "currency": "INR",
+      "unit": "per_hour",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1521,
+        "source_quote": "यहाँ भी आपको बीच शेक्स मिल जाएगी जिसका रेंट 50 टू 100 पर आवर रहता है।"
+      }
+    },
+    {
+      "item_description": "Reis Magos Fort entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "fort",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2390,
+        "source_quote": "रीस मैगोस फोर्ट की एंट्री टिकट ₹50 है।"
+      }
+    },
+    {
+      "item_description": "Casino entry cost per person",
+      "category": "nightlife",
+      "subcategory": "casino",
+      "amount": null,
+      "price_range": {
+        "min_amount": 2000,
+        "max_amount": 5000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2634,
+        "source_quote": "इनका कॉस्ट 2000 टू 5000 के बीच पर पर्सन रह सकता है।"
+      }
+    },
+    {
+      "item_description": "Coco Beach dolphin boating ticket",
+      "category": "activity_fee",
+      "subcategory": "boating",
+      "amount": 300,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2710,
+        "source_quote": "कोको बीच पर बोटिंग करने जा सकते हैं। जिसका टिकट ₹300 पर हेड रहता है।"
+      }
+    },
+    {
+      "item_description": "Aguada Fort entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "fort",
+      "amount": 25,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2795,
+        "source_quote": "इस फोर्ट का टिकट ₹25 पर पर्सन है।"
+      }
+    },
+    {
+      "item_description": "Club entry in Tito's Lane per person",
+      "category": "nightlife",
+      "subcategory": "club",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1000,
+        "max_amount": 3000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3118,
+        "source_quote": "इन क्लब्स की एंट्री ₹1000 टू ₹3000 पर पर्सन रह सकती है।"
+      }
+    },
+    {
+      "item_description": "V4 Travels 3 Nights and 4 Days Goa travel package per person",
+      "category": "travel_package",
+      "subcategory": "goa_package",
+      "amount": 1500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 530,
+        "source_quote": "V4 ट्रेवल्स के मेरे थ्री नाइट्स एंड फोर डेज का पैकेज कॉस्ट था ₹1,500 पर पर्सन।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "best_months": "October to March"
+      },
+      "notes": "Climate becomes soothing during winter. April to June is very hot, and monsoon makes Goa lush green but beach activities are limited.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 344,
+        "source_quote": "गोवा विजिट करने का बेस्ट टाइम अक्टूबर टू मार्च रहता है। तब यहां का क्लाइमेट काफी सूदिंग हो जाता है।"
+      }
+    },
+    {
+      "topic": "casino_entry_requirement",
+      "details": {
+        "minimum_age": 21
+      },
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2621,
+        "source_quote": "कसीनो में एंट्री के लिए मिनिमम 21 एज रिक्वायर्ड है।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "Goa's ancient name was Gomantak, which means a fertile land, and Portuguese changed it to Goa in 1510.",
+      "subject": "History of Goa name",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 41,
+        "source_quote": "गोवा का प्राचीन नाम गोमंतक था जिसका मतलब है एक फर्टाइल लैंड। और जब पोर्चुगीज़ 1510 में यहां आए तो उन्होंने समय के साथ गोमंतक शब्द को छोटा करके इसे गोवा कर दिया।"
+      }
+    }
+  ]
+}

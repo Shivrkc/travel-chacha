@@ -1,0 +1,233 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "leh_ladakh_travel_guide_15th",
+  "metadata": {
+    "source_video_id": "15th_transcript",
+    "title": "7N 8D Ladakh Complete Travel Guide",
+    "publisher": "Gaurav with Kloud Holidays",
+    "published_date": null,
+    "processed_at": "2026-06-06T00:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Ladakh",
+      "country": "India",
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 4.0,
+        "source_quote": "लद्दाख"
+      }
+    },
+    {
+      "name": "Leh",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 11.0,
+        "source_quote": "लेह"
+      }
+    },
+    {
+      "name": "Nubra",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 6.0,
+        "source_quote": "Nubra"
+      }
+    },
+    {
+      "name": "Pangong",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 6.0,
+        "source_quote": "Pangong"
+      }
+    },
+    {
+      "name": "Tso Moriri",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 331.0,
+        "source_quote": "Tso Moriri"
+      }
+    },
+    {
+      "name": "Turtuk",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 741.0,
+        "source_quote": "तुरतुक"
+      }
+    },
+    {
+      "name": "Hanle",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1428.0,
+        "source_quote": "Hanle"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "location": "Leh",
+      "description": "Arrive in Leh around afternoon, check in to the hotel, have lunch, and take proper rest for acclimatization.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 416.0,
+        "source_quote": "आप दोपहर के आसपास Leh उतरते हैं... हमारा लोकल रिप्रेजेंटेटिव आपको पिकअप करेगा। होटल तक ले जाएगा। आज आपका काम सिंपल है। चेक इन, लंच और सीधा रेस्ट।"
+      }
+    },
+    {
+      "day_number": 2,
+      "location": "Sham Valley, Sangam, Magnetic Hill & Alchi",
+      "description": "Visit Sangam (confluence of Indus and Zanskar rivers), Magnetic Hill, Gurudwara Pathar Sahib, Alchi Monastery, and Hall of Fame army museum.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 491.0,
+        "source_quote": "आज ब्रेकफास्ट के बाद आप निकलते हैं संगम की तरफ... रास्ते में आता है मैग्नेटिक हिल... गुरुद्वारा पत्थर साहिब... अलची मोनेस्ट्री... हॉल ऑफ फेम"
+      }
+    },
+    {
+      "day_number": 3,
+      "location": "Nubra Valley via Khardung La",
+      "description": "Travel from Leh to Nubra Valley via Khardung La pass (17,582 ft), followed by rest and evening sky watching in Nubra.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 604.0,
+        "source_quote": "आज का Route लेह से लगभग 115 कि.मी. दूर Nubra वैली तक जाता है... Khardung La टॉप... हाइट 17582 फीट"
+      }
+    },
+    {
+      "day_number": 4,
+      "location": "Turtuk",
+      "description": "Travel from Nubra to Turtuk, explore Turtuk, and return to Nubra by evening.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 740.0,
+        "source_quote": "आज आप Nubra से और आगे तुरतुक की तरफ जाते हैं... शाम तक आप वापस Nubra आ जाते हैं।"
+      }
+    },
+    {
+      "day_number": 5,
+      "location": "Diskit, Hunder & Pangong",
+      "description": "Visit Diskit Monastery and Hunder sand dunes, then drive along the Shyok River toward Pangong Lake.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 839.0,
+        "source_quote": "सुबह सबसे पहले आप डिस्किट मोनेस्ट्री जाएंगे... हुंदर सैंड ड्यूंस... दोपहर के बाद आप शोक नदी के साथ-साथ पगोंग की तरफ ड्राइव करते हैं।"
+      }
+    },
+    {
+      "day_number": 6,
+      "location": "Pangong, Chang La, Thiksey & Hemis",
+      "description": "Experience Pangong sunrise, cross Chang La pass back to Leh, stopping at Thiksey Monastery, Hemis Monastery, and Rancho School, returning to Leh by late afternoon.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 948.0,
+        "source_quote": "सुबह 5:00 बजे का अलार्म... चांगला पास क्रॉस करते हुए वापस लेह के लिए निकलते हैं... थिकसे मोनेस्ट्री... हेमिस... रेंचो स्कूल"
+      }
+    },
+    {
+      "day_number": 7,
+      "location": "Leh Palace, Shanti Stupa & Leh Market",
+      "description": "Visit Leh Palace and Shanti Stupa in the afternoon and evening, then explore Leh Market.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1109.0,
+        "source_quote": "दोपहर के आसपास आप लेह पैलेस जा सकते हैं... शाम को गोल्डन आवर में शांतिस्तूपा में ऊपर बैठ जाइए... लेह में मार्केट जा सकते हैं।"
+      }
+    },
+    {
+      "day_number": 8,
+      "location": "Leh (Departure / Buffer Day)",
+      "description": "Light breakfast and departure from Leh airport, with a recommendation to keep a buffer day for onward journeys.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1240.0,
+        "source_quote": "सुबह लाइट ब्रेकफास्ट करके एयरपोर्ट के लिए निकल जाइए... आगे की जर्नीज के बीच एक बफर डे जरूर रखिएगा।"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Cash to carry for safety outside Leh (ATMs and card machines unreliably available in Nubra and Pangong)",
+      "category": "miscellaneous",
+      "price_range": {
+        "min_amount": 20000,
+        "max_amount": 25000
+      },
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1445.0,
+        "source_quote": "लेह के बाहर कार्ड मशीनंस और एटीएम्स अनरिलायबल हो सकते हैं। 20 से 25,000 कैश रखना सेफ साइड है। स्पेशली Nubra एंड pangong नाइट्स के लिए।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "season": "May to September is the safest window for first-time travelers and families."
+      },
+      "notes": "Based strictly on the available quote evidence.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 218.0,
+        "source_quote": "फर्स्ट टाइम ट्रेवलर्स के लिए सबसे सेफ विंडो मई से सितember होता है।"
+      }
+    },
+    {
+      "topic": "health_advice",
+      "details": {
+        "acclimatization": "Leh is approximately 11,500 feet above sea level. The source recommends resting in Leh on Day 1 for acclimatization."
+      },
+      "notes": "The source emphasizes rest on the first day after arriving in Leh.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 299.0,
+        "source_quote": "लेह लगभग 11,500 फुट की ऊंचाई पे है... सेफ पैटर्न यह है कि डे वन पे सिर्फ रेस्ट लेना है लेह में... तीन गोल्डन रूल्स जरूर याद रखने हैं..."
+      }
+    },
+    {
+      "topic": "permits",
+      "details": {
+        "requirements": "Inner line permits are required for Nubra, Pangong, Turtuk, and extra permissions may be needed for areas like Hanle and Tso Moriri."
+      },
+      "notes": "Permits can be arranged or handled for travelers.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1424.0,
+        "source_quote": "Nubra, pangong, तुरतुक के लिए इनर लाइन परमिट्स लगते हैं। Hanle, Tso Moriri जैसे एरियाज के लिए एक्स्ट्रा परमिशंस हो सकते हैं।"
+      }
+    },
+    {
+      "topic": "packing_tips",
+      "details": {
+        "items": "Thermals, jackets, woolen cap, scarf, gloves, woolen socks, sunglasses, sunscreen, lip balm, reusable water bottle or small thermos, power banks, extra SD cards, multiplug charger, and important personal medicines."
+      },
+      "notes": "Items recommended by the source for the trip.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1504.0,
+        "source_quote": "थर्मल्स, जैकेट, वुलन कैप, स्कार्फ, ग्लव्स, वुलन सॉक्स, सनग्लासेस, सनस्क्रीन, लिप बाम, रयूजेबल वाटर बॉटल या छोटा थर्मस, पावर बैंक्स, एक्स्ट्रा एसडी कार्ड्स, मल्टीप्लग चार्जर और सबसे इंपॉर्टेंट, अपनी मेडिसिंस।"
+      }
+    }
+  ],
+  "claims": []
+}

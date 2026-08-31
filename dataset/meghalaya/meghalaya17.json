@@ -1,0 +1,312 @@
+{
+  "schema_version": "1.1.24",
+  "document_id": "meghalaya_travel_guide_017",
+  "source_type": "video_transcript",
+  "language": "hi",
+  "country": "India",
+  "state": "Assam",
+  "extraction_method": "transcript_extraction",
+  "metadata": {
+    "source_video_id": null,
+    "title": "North East Trip Series - Missed Train & Journey via Kishanganj to Guwahati",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-26T15:45:05Z"
+  },
+  "arrival": {
+    "arrival_options": [
+      {
+        "name": "Guwahati",
+        "type": "city",
+        "evidence": {
+          "source": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp": {
+              "start": "00:07:00",
+              "end": "00:07:10"
+            },
+            "source_quote": "तो दोस्तों आपको स्वागत है भाई गोवाहाटी में तो फाइनली हम जो है गोवाहाटी पहुंच चुके हैं भाई कल रात को निकले थे अभी फाइनली गोवाहाटी पहुंच चुके हैं यह रहा हमारी ट्रेन"
+          },
+          "verification": {
+            "status": "source_supported",
+            "method": null,
+            "source": null
+          }
+        }
+      }
+    ]
+  },
+  "destinations": [
+    {
+      "destination_id": "dest_barsoi",
+      "name": "Barsoi Junction",
+      "canonical_name": "Barsoi Junction",
+      "source_name": "बारसोई जंक्शन",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "transit_hub",
+      "country": "India",
+      "state": "Bihar",
+      "relationships": [],
+      "aliases": ["बारसोई जंक्शन", "बारसोई"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:01:02",
+            "end": "00:01:10"
+          },
+          "source_quote": "एक बारसोई जंक्शन में उसके बाद जो है हमारा ट्रेन है वहां से गुवाहाटी"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_kishanganj",
+      "name": "Kishanganj",
+      "canonical_name": "Kishanganj",
+      "source_name": "किशनगंज",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "city",
+      "country": "India",
+      "state": "Bihar",
+      "relationships": [],
+      "aliases": ["किशनगंज"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:03:29",
+            "end": "00:03:38"
+          },
+          "source_quote": "किशनगंज से हम पकड़ेंगे ट्रेन जो कि गोवाहाटी का"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_guwahati",
+      "name": "Guwahati",
+      "canonical_name": "Guwahati",
+      "source_name": "गुवाहाटी",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "city",
+      "country": "India",
+      "state": "Assam",
+      "relationships": [],
+      "aliases": ["गुवाहाटी", "गोवाहाटी"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:01:06",
+            "end": "00:01:12"
+          },
+          "source_quote": "गुवाहाटी फिर गुवाहाटी से हमको गुवाहाटी पहले जाना पड़ेगा"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_shillong",
+      "name": "Shillong",
+      "canonical_name": "Shillong",
+      "source_name": "शिलोंग",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "city",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [
+        {
+          "type": "capital_of",
+          "destination_id": "dest_meghalaya",
+          "evidence": {
+            "source": {
+              "data_origin": "explicit",
+              "confidence": "high",
+              "source_timestamp": {
+                "start": "00:07:08",
+                "end": "00:07:15"
+              },
+              "source_quote": "सिलंग के लिए भाई जो कि मेघालय का कैपिटल है शिलोंग"
+            },
+            "verification": {
+              "status": "source_supported",
+              "method": null,
+              "source": null
+            }
+          }
+        }
+      ],
+      "aliases": ["शिलोंग", "सिलंग"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:07:08",
+            "end": "00:07:15"
+          },
+          "source_quote": "सिलंग के लिए भाई जो कि मेघालय का कैपिटल है शिलोंग"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_meghalaya",
+      "name": "Meghalaya",
+      "canonical_name": "Meghalaya",
+      "source_name": "मेघालय",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "region",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [],
+      "aliases": ["मेघालय"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:00:30",
+            "end": "00:00:40"
+          },
+          "source_quote": "हम जा रहे हैं भाई मेघालय तो मेघालय भाई इंडिया का मोस्ट ब्यूटीफुल भाई स्टेट भी कहा जाता है"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "starting_location_id": null,
+      "primary_destination_id": "dest_guwahati",
+      "overnight_location_id": "dest_guwahati",
+      "title": "Train Journey via Kishanganj to Guwahati",
+      "description": "The traveler traveled toward Kishanganj by Demu Express, planned to take the Vivek Express from Kishanganj to Guwahati, and later reported successfully arriving in Guwahati.",
+      "stop_order": [
+        {
+          "sequence": 1,
+          "destination_id": "dest_barsoi"
+        },
+        {
+          "sequence": 2,
+          "destination_id": "dest_kishanganj"
+        },
+        {
+          "sequence": 3,
+          "destination_id": "dest_guwahati"
+        }
+      ],
+      "activities": [
+        "Traveled toward Kishanganj by Demu Express",
+        "Planned to take Vivek Express from Kishanganj to Guwahati",
+        "Later reported arrival in Guwahati"
+      ],
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:03:20",
+            "end": "00:07:10"
+          },
+          "source_quote": "हम जो है सिलीगुड़ी जाने वाली जो डेमो एक्सप्रेस ... उसमें बैठे हैं ... अभी फाइनली गोवाहाटी पहुंच चुके हैं यह रहा हमारी ट्रेन"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    }
+  ],
+  "expenses": [],
+  "practical_information": [
+    {
+      "topic": "train_travel",
+      "details": {
+        "description": "The speaker describes Vivek Express as India's longest train journey and states that it covers approximately 4100 kilometers."
+      },
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:04:04",
+            "end": "00:04:21"
+          },
+          "source_quote": "जिस ट्रेन प हम जाने की सोच रहा है भाई जिस ट्रेन में हम जाएंगे आज वो इंडिया का सबसे लांगेस्ट ट्रेन है भाई विवेक एक्सप्रेस भाई वो 4100 किलोमीटर का जर्नी करते हैं"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_017_01",
+      "statement": "The speaker states that Vivek Express is India's longest train, covering a 4100 km journey.",
+      "claim_type": "source_claim",
+      "verification_status": "source_supported",
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:04:04",
+            "end": "00:04:21"
+          },
+          "source_quote": "जिस ट्रेन प हम जाने की सोच रहा है भाई जिस ट्रेन में हम जाएंगे आज वो इंडिया का सबसे लांगेस्ट ट्रेन है भाई विवेक एक्सप्रेस भाई वो 4100 किलोमीटर का जर्नी करते हैं"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    }
+  ]
+}

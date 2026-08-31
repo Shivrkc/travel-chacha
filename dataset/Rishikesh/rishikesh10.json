@@ -1,0 +1,668 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "rishikesh-travel-guide-01",
+  "metadata": {
+    "source_video_id": "rishikesh_guide_transcript",
+    "title": "ऋषिकेश ट्रिप गाइड",
+    "publisher": "Travel For All",
+    "published_date": null,
+    "processed_at": "2026-08-16T18:28:19Z"
+  },
+  "destinations": [
+    {
+      "name": "Rishikesh",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 42,
+        "source_quote": "देवभूमि उत्तराखंड में स्थित ऋषिकेश अपने धार्मिक और एडवेंचरस एक्टिविटी के लिए जाना जाता है।"
+      }
+    },
+    {
+      "name": "Haridwar",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 136,
+        "source_quote": "हरिद्वार से ऋषिकेश की दूरी 30 कि.मी. है"
+      }
+    },
+    {
+      "name": "Dehradun",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 154,
+        "source_quote": "देहरादून से ऋषिकेश की दूरी 43 कि.मी. है"
+      }
+    },
+    {
+      "name": "Shivpuri",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 268,
+        "source_quote": "राफ्टिंग आप ऋषिकेश के शिवपुरी में करें।"
+      }
+    },
+    {
+      "name": "Triveni Ghat",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 315,
+        "source_quote": "नेक्स्ट आप ऋषिकेश में त्रिवेणी घाट जाएं।"
+      }
+    },
+    {
+      "name": "Ram Jhula",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 363,
+        "source_quote": "नेक्स्ट डे आप राम झूला जा सकते हैं"
+      }
+    },
+    {
+      "name": "Janki Pul",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 381,
+        "source_quote": "नेक्स्ट आप जानकी पुल देखने जा सकते हैं।"
+      }
+    },
+    {
+      "name": "Swarg Ashram",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 388,
+        "source_quote": "एक छोर पर है स्वर्ग आश्रम और दूसरे छोर पर है शिवनंद आश्रम।"
+      }
+    },
+    {
+      "name": "Gita Bhawan",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 412,
+        "source_quote": "स्वर्ग आश्रम में काफी सारे आश्रम जैसे गीता भवन, परमार्थ निकेतन, बीटल आश्रम"
+      }
+    },
+    {
+      "name": "Parmarth Niketan",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 412,
+        "source_quote": "स्वर्ग आश्रम में काफी सारे आश्रम जैसे गीता भवन, परमार्थ निकेतन, बीटल आश्रम"
+      }
+    },
+    {
+      "name": "Beatles Ashram",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 412,
+        "source_quote": "स्वर्ग आश्रम में काफी सारे आश्रम जैसे गीता भवन, परमार्थ निकेतन, बीटल आश्रम"
+      }
+    },
+    {
+      "name": "Lakshman Jhula",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 457,
+        "source_quote": "लक्ष्मण झूला वैसे तो कंस्ट्रक्शन के लिए बंद हो चुका है पर लक्ष्मण झूले के पास में ही"
+      }
+    },
+    {
+      "name": "Neelkanth Mahadev Temple",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 505,
+        "source_quote": "और आप ऋषिकेश में नीलकंठ महादेव जी के मंदिर भी जा सकते हैं"
+      }
+    },
+    {
+      "name": "13-Storied Temple",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 533,
+        "source_quote": "नेक्स्ट आप 13 मंजिल मंदिर देखने जा सकते हैं।"
+      }
+    },
+    {
+      "name": "Vashistha Gufa",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 540,
+        "source_quote": "नंबर वन पर आप वशिष्ठ गुफा जा सकते हैं"
+      }
+    },
+    {
+      "name": "Neer Garh Waterfall",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 547,
+        "source_quote": "नंबर टू पर आप नीरग्रह वॉटरफॉल देखने जा सकते हैं"
+      }
+    },
+    {
+      "name": "Kunjapuri Temple",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 582,
+        "source_quote": "नेक्स्ट आप कुंजापुरी टेंपल जा सकते हैं"
+      }
+    },
+    {
+      "name": "Patna Waterfall",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 606,
+        "source_quote": "नेक्स्ट आप पटना वॉटरफॉल जा सकते हैं"
+      }
+    },
+    {
+      "name": "Goa Beach",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 647,
+        "source_quote": "और ऋषिकेश में आप यह जगह जिसे लोगों के द्वारा गोवा बीच कहा जाता है।"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Day 1: River Rafting and Adventure",
+      "location": "Shivpuri / Rishikesh",
+      "description": "Do river rafting on day one at Shivpuri, along with cliff jumping, zip-lining, and bungee jumping.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 238,
+          "source_quote": "सो डे वन पर आप राफ्टिंग करें।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 268,
+          "source_quote": "राफ्टिंग आप ऋषिकेश के शिवपुरी में करें।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 293,
+          "source_quote": "इसके साथ ही आप क्लिफ जंपिंग, जिप-लाइनिंग और बंजी जंपिंग जैसी एक्टिविटीज भी कर सकते हैं।"
+        }
+      ]
+    },
+    {
+      "day_number": 2,
+      "title": "Rishikesh Sightseeing and Recommended Places",
+      "location": "Rishikesh",
+      "description": "Explore Triveni Ghat, Ram Jhula, Janki Pul, Swarg Ashram, Gita Bhawan, Parmarth Niketan, Beatles Ashram, Lakshman Jhula area, Neelkanth Temple, 13-storied temple, and additional recommended places such as Vashistha Gufa, Neer Garh Waterfall, Kunjapuri Temple, Patna Waterfall, and Goa Beach.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 315,
+          "source_quote": "नेक्स्ट आप ऋषिकेश में त्रिवेणी घाट जाएं।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 363,
+          "source_quote": "नेक्स्ट डे आप राम झूला जा सकते हैं"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 381,
+          "source_quote": "नेक्स्ट आप जानकी पुल देखने जा सकते हैं।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 388,
+          "source_quote": "एक छोर पर है स्वर्ग आश्रम और दूसरे छोर पर है शिवनंद आश्रम।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 412,
+          "source_quote": "स्वर्ग आश्रम में काफी सारे आश्रम जैसे गीता भवन, परमार्थ निकेतन, बीटल आश्रम"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 457,
+          "source_quote": "लक्ष्मण झूला वैसे तो कंस्ट्रक्शन के लिए बंद हो चुका है पर लक्ष्मण झूले के पास में ही"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 505,
+          "source_quote": "और आप ऋषिकेश में नीलकंठ महादेव जी के मंदिर भी जा सकते हैं"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 533,
+          "source_quote": "नेक्स्ट आप 13 मंजिल मंदिर देखने जा सकते हैं।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 540,
+          "source_quote": "नंबर वन पर आप वशिष्ठ गुफा जा सकते हैं"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 547,
+          "source_quote": "नंबर टू पर आप नीरग्रह वॉटरफॉल देखने जा सकते हैं"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 582,
+          "source_quote": "नेक्स्ट आप कुंजापुरी टेंपल जा सकते हैं"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 606,
+          "source_quote": "नेक्स्ट आप पटना वॉटरफॉल जा सकते हैं"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 647,
+          "source_quote": "और ऋषिकेश में आप यह जगह जिसे लोगों के द्वारा गोवा बीच कहा जाता है।"
+        }
+      ]
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Bus fare from Haridwar to Rishikesh",
+      "category": "transportation",
+      "price_range": {
+        "min_amount": 50,
+        "max_amount": 50
+      },
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 154,
+        "source_quote": "जिसका फेयर 50 से ₹ का रहता है।"
+      }
+    },
+    {
+      "item_description": "Parking charges at Lakshman Jhula, Ram Jhula, and Janki Pul",
+      "category": "parking",
+      "amount": 100,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 198,
+        "source_quote": "जिसके चार्जेस ₹100 पर डे के रहेंगे।"
+      }
+    },
+    {
+      "item_description": "Average hotel in Rishikesh",
+      "category": "accommodation",
+      "price_range": {
+        "min_amount": 800,
+        "max_amount": 1200
+      },
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 214,
+        "source_quote": "एवरेज होटल ऋषिकेश में आपको 800 से 1200 की रेंज में मिल जाएगा।"
+      }
+    },
+    {
+      "item_description": "Dharamshala in Rishikesh",
+      "category": "accommodation",
+      "price_range": {
+        "min_amount": 100,
+        "max_amount": 500
+      },
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 214,
+        "source_quote": "धर्मशाला आपको ऋषिकेश में काफी सस्ती 100 से ₹500 के बीच में मिल जाएगी"
+      }
+    },
+    {
+      "item_description": "River side camping including breakfast, evening snacks, and dinner",
+      "category": "accommodation",
+      "price_range": {
+        "min_amount": 1500,
+        "max_amount": 3000
+      },
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 223,
+        "source_quote": "कैंप्स आपको 1500 से 3000 की रेंज में मिल जाएंगे जिसमें ब्रेकफास्ट, इवनिंग स्नैक्स और डिनर इंक्लूड रहता है।"
+      }
+    },
+    {
+      "item_description": "9 km rafting",
+      "category": "activity_fee",
+      "amount": 500,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 260,
+        "source_quote": "जिसमें 9 कि.मी. का ₹500"
+      }
+    },
+    {
+      "item_description": "16 km rafting",
+      "category": "activity_fee",
+      "amount": 800,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 260,
+        "source_quote": "16 कि.मी. का ₹800"
+      }
+    },
+    {
+      "item_description": "32 km rafting",
+      "category": "activity_fee",
+      "amount": 1200,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 260,
+        "source_quote": "और 32 कि.मी. का ₹1200 तक का खर्चा आ सकता है।"
+      }
+    },
+    {
+      "item_description": "Bungee jumping",
+      "category": "activity_fee",
+      "price_range": {
+        "min_amount": 3000,
+        "max_amount": 4000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 301,
+        "source_quote": "ऋषिकेश में बज्जी जप्पी की कॉस्ट आपकी 3000 से ₹4000 पर पर्सन तक की आएगी।"
+      }
+    },
+    {
+      "item_description": "Lunch at Gita Bhawan",
+      "category": "food_beverage",
+      "amount": 50,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 432,
+        "source_quote": "लंच भी आप यहां सिर्फ ₹50 में गीता भवन में कर सकते हैं।"
+      }
+    },
+    {
+      "item_description": "Share taxi from Ram Jhula to Neelkanth Mahadev temple (return included)",
+      "category": "transportation",
+      "price_range": {
+        "min_amount": 200,
+        "max_amount": 250
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 512,
+        "source_quote": "टैक्सी का फेयर 200 से ₹250 पर पर्सन तक का रहता है। जिसमें आना जाना दोनों इंक्लूड रहता है।"
+      }
+    },
+    {
+      "item_description": "Overall 2-day budget per person",
+      "category": "miscellaneous",
+      "amount": 4000,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 707,
+        "source_quote": "₹4000 पर पर् पर्सन में आप दो दिन ऋषिकेश आराम से घूम सकते हैं।"
+      }
+    },
+    {
+      "item_description": "Hotel expense for 2 days per person",
+      "category": "accommodation",
+      "amount": 1500,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 716,
+        "source_quote": "होटल का खर्चा ₹1500 पर पर्सन"
+      }
+    },
+    {
+      "item_description": "Food expense for 2 days per person",
+      "category": "food_beverage",
+      "amount": 1000,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 716,
+        "source_quote": "फूड का ₹1000 पर पर्सन"
+      }
+    },
+    {
+      "item_description": "Rafting expense per person",
+      "category": "activity_fee",
+      "amount": 1000,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 716,
+        "source_quote": "राफ्टिंग का ₹1000 पर पर्सन।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "weather_advice",
+      "details": [
+        {
+          "fact": "Best time to visit",
+          "value": "October to March",
+          "evidence": {
+            "data_origin": "explicit",
+            "source_timestamp_seconds": 80,
+            "source_quote": "अक्टूबर टू मार्च ऋषिकेश में मौसम सुहाना होता है।"
+          }
+        },
+        {
+          "fact": "Adventure best time",
+          "value": "March to May",
+          "evidence": {
+            "data_origin": "explicit",
+            "source_timestamp_seconds": 88,
+            "source_quote": "एडवेंचर लवर्स के लिए मार्च टू मई बेस्ट टाइम रहता है।"
+          }
+        },
+        {
+          "fact": "Avoid season",
+          "value": "July to September (Rainy season, rafting closed)",
+          "evidence": {
+            "data_origin": "explicit",
+            "source_timestamp_seconds": 96,
+            "source_quote": "जुलाई से सितंबर के बीच रेनी सीजन होता है और इस दौरान राफ्टिंग बंद रहती है।"
+          }
+        }
+      ]
+    },
+    {
+      "topic": "transport_distances",
+      "details": [
+        {
+          "fact": "Haridwar to Rishikesh distance",
+          "value": "30 km",
+          "evidence": {
+            "data_origin": "explicit",
+            "source_timestamp_seconds": 136,
+            "source_quote": "हरिद्वार से ऋषिकेश की दूरी 30 कि.मी. है"
+          }
+        },
+        {
+          "fact": "Dehradun to Rishikesh distance",
+          "value": "43 km",
+          "evidence": {
+            "data_origin": "explicit",
+            "source_timestamp_seconds": 154,
+            "source_quote": "देहरादून से ऋषिकेश की दूरी 43 कि.मी. है"
+          }
+        },
+        {
+          "fact": "Airport to Rishikesh distance",
+          "value": "22 km",
+          "evidence": {
+            "data_origin": "explicit",
+            "source_timestamp_seconds": 165,
+            "source_quote": "एयरपोर्ट से ऋषिकेश की दूरी 22 कि.मी. है"
+          }
+        },
+        {
+          "fact": "Delhi to Rishikesh distance",
+          "value": "260 km",
+          "evidence": {
+            "data_origin": "explicit",
+            "source_timestamp_seconds": 172,
+            "source_quote": "दिल्ली से ऋषिकेश की दूरी 260 कि.मी. है"
+          }
+        },
+        {
+          "fact": "Delhi to Rishikesh travel time",
+          "value": "5 to 6 hours",
+          "evidence": {
+            "data_origin": "explicit",
+            "source_timestamp_seconds": 178,
+            "source_quote": "और आने में आपको 5 से 6 घंटे का समय लग जाएगा।"
+          }
+        },
+        {
+          "fact": "Neelkanth Mahadev distance from Rishikesh",
+          "value": "30 km",
+          "evidence": {
+            "data_origin": "explicit",
+            "source_timestamp_seconds": 507,
+            "source_quote": "नीलकंठ महादेव मंदिर यहाँ से लगभग 30 कि.मी. की दूरी पर है।"
+          }
+        }
+      ]
+    },
+    {
+      "topic": "accommodation_rules",
+      "details": {
+        "ashram_stay_rule": "Family must be present; bachelors do not get rooms in ashrams."
+      },
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 420,
+        "source_quote": "इन आश्रम्स में स्टे करने के लिए फैमिली साथ में होना जरूरी है। बैचलर्स को इन आश्रम में रूम नहीं मिलता है।"
+      }
+    },
+    {
+      "topic": "infrastructure_status",
+      "details": {
+        "lakshman_jhula_status": "Closed for construction"
+      },
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 457,
+        "source_quote": "लक्ष्मण झूला वैसे तो कंस्ट्रक्शन के लिए बंद हो चुका है"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim-1",
+      "statement": "Rishikesh is known as the Yoga City of India.",
+      "subject": "Rishikesh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 51,
+        "source_quote": "ऋषिकेश को योग सिटी ऑफ इंडिया भी कहा जाता है।"
+      }
+    },
+    {
+      "claim_id": "claim-2",
+      "statement": "Rishikesh is the gateway to the Garhwal region and the first stop of the Char Dham Yatra.",
+      "subject": "Rishikesh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 48,
+        "source_quote": "ऋषिकेश गढ़वाल रीजन का प्रवेश द्वार है। ... चारधाम की यात्रा का पहला पड़ाव भी ऋषिकेश है।"
+      }
+    },
+    {
+      "claim_id": "claim-3",
+      "statement": "Triveni Ghat evening aarti timing is 6:30 PM to 7:30 PM.",
+      "subject": "Triveni Ghat",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 362,
+        "source_quote": "आरती का टाइम शाम के 6:30 बजे से 7:30 बजे तक का रहता है।"
+      }
+    },
+    {
+      "claim_id": "claim-4",
+      "statement": "Ram Jhula was constructed in 1980.",
+      "subject": "Ram Jhula",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 381,
+        "source_quote": "राम झूले का निर्माण 1980 में करवाया गया था।"
+      }
+    },
+    {
+      "claim_id": "claim-5",
+      "statement": "Kunjapuri Temple is located 28 km away from Rishikesh via Narendra Nagar.",
+      "subject": "Kunjapuri Temple",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 582,
+        "source_quote": "कुंजापुरी टेंपल जा सकते हैं जो कि ऋषिकेश से नारद नगर होते हुए लगभग 28 कि.मी. की दूरी पर स्थित है।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,620 @@
+{
+  "schema_version": "1.1.24",
+  "document_id": "meghalaya_travel_guide_016",
+  "source_type": "video_transcript",
+  "language": "hi",
+  "country": "India",
+  "state": "Meghalaya",
+  "extraction_method": "transcript_extraction",
+  "metadata": {
+    "source_video_id": null,
+    "title": "Meghalaya Travel Guide - Delhi to Shillong Journey",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-26T15:40:00Z"
+  },
+  "arrival": {
+    "arrival_options": [
+      {
+        "name": "Indira Gandhi International Airport",
+        "type": "airport",
+        "evidence": {
+          "source": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp": {
+              "start": "00:00:00",
+              "end": "00:00:08"
+            },
+            "source_quote": "फिलहाल मैं हूं अभी दिल्ली के अंतरराष्ट्रीय हवाई अड्डे में और भाई यहां से मेरी फ्लाइट है 5:45।"
+          },
+          "verification": {
+            "status": "source_supported",
+            "method": null,
+            "source": null
+          }
+        }
+      },
+      {
+        "name": "Guwahati Airport",
+        "type": "airport",
+        "evidence": {
+          "source": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp": {
+              "start": "00:01:56",
+              "end": "00:02:12"
+            },
+            "source_quote": "तो भाई दोस्तों लैंड कर चुका हूं मैं गुवाहाटी एयरपोर्ट..."
+          },
+          "verification": {
+            "status": "source_supported",
+            "method": null,
+            "source": null
+          }
+        }
+      }
+    ]
+  },
+  "destinations": [
+    {
+      "destination_id": "dest_delhi",
+      "name": "Delhi",
+      "canonical_name": "Delhi",
+      "source_name": "दिल्ली",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "city",
+      "country": "India",
+      "state": "Delhi",
+      "relationships": [],
+      "aliases": ["दिल्ली"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:00:00",
+            "end": "00:00:05"
+          },
+          "source_quote": "फिलहाल मैं हूं अभी दिल्ली के अंतरराष्ट्रीय हवाई अड्डे में"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_chandigarh",
+      "name": "Chandigarh",
+      "canonical_name": "Chandigarh",
+      "source_name": "चंडीगढ़",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "city",
+      "country": "India",
+      "state": "Chandigarh",
+      "relationships": [],
+      "aliases": ["चंडीगढ़"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:00:08",
+            "end": "00:00:16"
+          },
+          "source_quote": "मेरी बस भी लेट निकली थी चंडीगढ़ से।"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_kashmere_gate",
+      "name": "Kashmere Gate",
+      "canonical_name": "Kashmere Gate",
+      "source_name": "कश्मीरी गेट",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "transit_hub",
+      "country": "India",
+      "state": "Delhi",
+      "relationships": [
+        {
+          "type": "located_in",
+          "destination_id": "dest_delhi",
+          "evidence": {
+            "source": {
+              "data_origin": "inferred",
+              "confidence": "medium",
+              "source_timestamp": {
+                "start": "00:02:45",
+                "end": "00:03:00"
+              },
+              "source_quote": "कश्मीरी गेट"
+            },
+            "verification": {
+              "status": "source_supported",
+              "method": null,
+              "source": null
+            }
+          }
+        }
+      ],
+      "aliases": ["कश्मीरी गेट"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:02:45",
+            "end": "00:03:00"
+          },
+          "source_quote": "3:30 बजे कश्मीरी गेट"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_guwahati",
+      "name": "Guwahati",
+      "canonical_name": "Guwahati",
+      "source_name": "गुवाहाटी",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "city",
+      "country": "India",
+      "state": "Assam",
+      "relationships": [],
+      "aliases": ["गुवाहाटी"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:01:12",
+            "end": "00:02:05"
+          },
+          "source_quote": "गुवाहाटी जाके सारी इंफॉर्मेशन बताता हूँ"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_palton_bazaar",
+      "name": "Palton Bazaar",
+      "canonical_name": "Palton Bazaar",
+      "source_name": "पलटन बाजार",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "market",
+      "country": "India",
+      "state": "Assam",
+      "relationships": [
+        {
+          "type": "located_in",
+          "destination_id": "dest_guwahati",
+          "evidence": {
+            "source": {
+              "data_origin": "inferred",
+              "confidence": "medium",
+              "source_timestamp": {
+                "start": "00:04:34",
+                "end": "00:04:42"
+              },
+              "source_quote": "पलटन बाजार"
+            },
+            "verification": {
+              "status": "source_supported",
+              "method": null,
+              "source": null
+            }
+          }
+        }
+      ],
+      "aliases": ["पलटन बाजार"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:04:34",
+            "end": "00:04:42"
+          },
+          "source_quote": "यहाँ से मैं कैब करूँगा पलटन बाजार के लिए।"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_shillong",
+      "name": "Shillong",
+      "canonical_name": "Shillong",
+      "source_name": "शिलॉन्ग",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "city",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [],
+      "aliases": ["शिलॉन्ग"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:04:42",
+            "end": "00:04:50"
+          },
+          "source_quote": "वहाँ से फिर मैं शिलॉन्ग के लिए कैब करूँगा।"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_meghalaya",
+      "name": "Meghalaya",
+      "canonical_name": "Meghalaya",
+      "source_name": "मेघालय",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "region",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [],
+      "aliases": ["मेघालय"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:05:00",
+            "end": "00:05:12"
+          },
+          "source_quote": "निकलते हैं दोस्तों मेघालय की तरफ।"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_sohra",
+      "name": "Sohra",
+      "canonical_name": "Sohra",
+      "source_name": "सोरा",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "town",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [],
+      "aliases": ["सोरा", "Cherrapunji"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:10:25",
+            "end": "00:10:30"
+          },
+          "source_quote": "तो यह रहा सोरा का अगर तुम्हें टूर लेना है"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "destination_id": "dest_dawki",
+      "name": "Dawki",
+      "canonical_name": "Dawki",
+      "source_name": "डॉकी",
+      "name_status": "source_supported",
+      "canonicalization_status": "canonicalized",
+      "verification_status": "source_supported",
+      "destination_type": "town",
+      "country": "India",
+      "state": "Meghalaya",
+      "relationships": [],
+      "aliases": ["डॉकी", "डॉगी"],
+      "coordinates": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:10:30",
+            "end": "00:10:35"
+          },
+          "source_quote": "डॉकी का ₹1000"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "starting_location_id": "dest_chandigarh",
+      "primary_destination_id": "dest_shillong",
+      "overnight_location_id": "dest_shillong",
+      "title": "Journey from Chandigarh to Delhi, Flight to Guwahati, and Travel to Shillong",
+      "description": "Traveled from Chandigarh by bus, reached Delhi Kashmere Gate, took an auto to Delhi Airport, flew to Guwahati, took a shared taxi to Palton Bazaar, took a shared cab to Shillong, and checked into a vintage hostel.",
+      "stop_order": [
+        {
+          "sequence": 1,
+          "destination_id": "dest_delhi"
+        },
+        {
+          "sequence": 2,
+          "destination_id": "dest_guwahati"
+        },
+        {
+          "sequence": 3,
+          "destination_id": "dest_palton_bazaar"
+        },
+        {
+          "sequence": 4,
+          "destination_id": "dest_shillong"
+        }
+      ],
+      "activities": [
+        "Boarded flight from Delhi Airport",
+        "Landed at Guwahati Airport",
+        "Traveled to Palton Bazaar via shared cab",
+        "Took a shared taxi from Palton Bazaar to Shillong",
+        "Had a combo meal stop during the taxi ride",
+        "Found and checked into a budget-friendly vintage hostel in Shillong"
+      ],
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:00:00",
+            "end": "00:14:30"
+          },
+          "source_quote": "फिलहाल मैं हूं अभी दिल्ली के अंतरराष्ट्रीय हवाई अड्डे में... पलटन बाजार पहुंच चुका हूं मैं... फाइनली भाई हॉस्टल मिल चुका है।"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "category": "transportation",
+      "item_description": "Auto ride from Kashmere Gate to Delhi Airport",
+      "amount": 600.0,
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "INR",
+      "unit": "per_trip",
+      "price_type": "source_reported",
+      "price_as_of": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:04:01",
+            "end": "00:04:05"
+          },
+          "source_quote": "उसने लिए ₹600 ऑटो वाले ने।"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "category": "transportation",
+      "item_description": "Sumo shared ride from Guwahati Airport",
+      "amount": 300.0,
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "INR",
+      "unit": "per_head",
+      "price_type": "source_reported",
+      "price_as_of": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:06:09",
+            "end": "00:06:16"
+          },
+          "source_quote": "यहाँ से मैं ले रहा हूँ सुमो सुमो पड़ रही है ₹300 की"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "category": "transportation",
+      "item_description": "Shared taxi from Palton Bazaar to Shillong",
+      "amount": 500.0,
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "INR",
+      "unit": "per_head",
+      "price_type": "source_reported",
+      "price_as_of": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:06:10",
+            "end": "00:06:16"
+          },
+          "source_quote": "और भाई से ही टैक्सी पड़ रही है ₹500 की"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "category": "tours",
+      "item_description": "MTDC Bus Tour to Sohra (Cherrapunji)",
+      "amount": 750.0,
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "INR",
+      "unit": "per_head",
+      "price_type": "source_reported",
+      "price_as_of": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:10:25",
+            "end": "00:10:30"
+          },
+          "source_quote": "तो यह रहा सोरा का अगर तुम्हें टूर लेना है तो देखो ₹750 पर बंदा"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    },
+    {
+      "category": "tours",
+      "item_description": "MTDC Bus Tour to Dawki",
+      "amount": 1000.0,
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "INR",
+      "unit": "per_head",
+      "price_type": "source_reported",
+      "price_as_of": null,
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:10:30",
+            "end": "00:10:35"
+          },
+          "source_quote": "डॉकी का ₹1000"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "transportation_tips",
+      "details": {
+        "description": "Shared taxis from Palton Bazaar to Shillong accommodate 4 passengers and take about 3 hours."
+      },
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:06:30",
+            "end": "00:06:36"
+          },
+          "source_quote": "टैक्सी में जाऊंगा भाई। टैक्सी में चार लोग होंगे। 3 घंटे का रास्ता है।"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_016_01",
+      "statement": "The speaker states that the Meghalaya government provides bus tours and charges a per-day fee.",
+      "claim_type": "source_claim",
+      "verification_status": "source_supported",
+      "evidence": {
+        "source": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": "00:09:47",
+            "end": "00:10:00"
+          },
+          "source_quote": "यह मेघालय की गवर्नमेंट के तरफ से ना यहाँ पे क्या है वह टूर करवाती है बस से और वह पर डे का चार्ज लेती है"
+        },
+        "verification": {
+          "status": "source_supported",
+          "method": null,
+          "source": null
+        }
+      }
+    }
+  ]
+}

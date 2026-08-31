@@ -1,0 +1,244 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "south-goa-travel-viking-001",
+  "metadata": {
+    "source_video_id": "goa_south_tour_01",
+    "title": "South Goa Travel Guide",
+    "publisher": "Travel Viking",
+    "published_date": null,
+    "processed_at": "2026-08-15T11:00:54Z"
+  },
+  "destinations": [
+    {
+      "name": "Colva Beach",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 242,
+        "source_quote": "Colva Beach is the oldest in South Goa."
+      }
+    },
+    {
+      "name": "Palolem Beach",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 512,
+        "source_quote": "Palolem [Music] Beach"
+      }
+    },
+    {
+      "name": "Monkey Island",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1036,
+        "source_quote": "Monkey Island is the first site which will show you."
+      }
+    },
+    {
+      "name": "Honeymoon Beach",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1048,
+        "source_quote": "Honeymoon Beach"
+      }
+    },
+    {
+      "name": "Butterfly Beach",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 944,
+        "source_quote": "There is a very famous place on internet which is called Butterfly Beach"
+      }
+    },
+    {
+      "name": "Cabo De Rama",
+      "country": null,
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1227,
+        "source_quote": "A beautiful place named \"Cabo De Rama\""
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": null,
+      "title": "Arrival and Rental at Madgaon",
+      "location": "Madgaon Railway Station",
+      "description": "Crossed the railway station bridge towards platform number 1 to rent a car.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 192,
+        "source_quote": "For car and bike rental, you have to cross the bridge of the railway station and go towards platform number one there."
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Visit to Colva Beach",
+      "location": "Colva Beach",
+      "description": "Visited Colva Beach, described as the oldest beach in South Goa.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 242,
+        "source_quote": "Colva Beach is the oldest in South Goa."
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Check-in at Hostel",
+      "location": "South Goa Hostel",
+      "description": "Drove for almost two hours from Colva Beach to reach the hostel for stay.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 435,
+        "source_quote": "After a long drive of almost two hours, we have reached our hostel."
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Evening at Palolem Beach",
+      "location": "Palolem Beach",
+      "description": "Visited Palolem Beach in the evening and enjoyed the beach atmosphere.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 512,
+        "source_quote": "Now the evening has started setting here and now I am going to a beach in South Goa which I can call the King of All Beaches... Palolem [Music] Beach"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Morning Kayaking",
+      "location": "Palolem Beach",
+      "description": "Went kayaking in the morning when the sea is calmest.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 788,
+        "source_quote": "Morning time is the best time for Kaya King because at this time the sea is calmest."
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Boat Trip to Monkey Island and Turtle Rock",
+      "location": "Monkey Island / Turtle Rock",
+      "description": "Hired a boat to visit Monkey Island and Turtle Rock.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1036,
+        "source_quote": "Monkey Island is the first site which will show you. Next is the turtle rock from the boat."
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Visit to Cabo De Rama",
+      "location": "Cabo De Rama",
+      "description": "Visited Cabo De Rama cliff and beach for sunset view.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1235,
+        "source_quote": "Cabo De Rama Beach and Cliff is a very perfect location for sunset view where you get every opportunity to make photos and videos."
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Boat ride sharing option to Butterfly Beach and surrounding areas",
+      "category": "activity_fee",
+      "amount": null,
+      "price_range": {
+        "min_amount": 700,
+        "max_amount": 1200
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 995,
+        "source_quote": "the charges will be Rs 700 to Rs 1200 per person"
+      }
+    },
+    {
+      "item_description": "Cost option at Cafe Cape Goa",
+      "category": "accommodation",
+      "amount": null,
+      "price_range": {
+        "min_amount": 20000,
+        "max_amount": 30000
+      },
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1420,
+        "source_quote": "for that you will have to spend approximately Rs 20K to 30K."
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "car_rental_timing",
+      "details": {
+        "standard_rental_hours": "7:00 AM to 7:00 PM (counts as one day)"
+      },
+      "notes": "Car rental providers usually count 7 AM to 7 PM as one day, but you can negotiate return times.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 226,
+        "source_quote": "these people give the timing of 7:00 to 7:00 that if you are taking it in the morning then you will have to give it at 7:00 in the evening and they count it as one day."
+      }
+    },
+    {
+      "topic": "kayaking_timing",
+      "details": {
+        "best_time": "Morning"
+      },
+      "notes": "Morning time is best for kayaking because the sea is calmest.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 788,
+        "source_quote": "Morning time is the best time for Kaya King because at this time the sea is calmest."
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim-001",
+      "statement": "Colva Beach is the oldest beach in South Goa.",
+      "subject": "Colva Beach",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 242,
+        "source_quote": "Colva Beach is the oldest in South Goa."
+      }
+    },
+    {
+      "claim_id": "claim-002",
+      "statement": "Palolem Beach is a popular beach where most foreign tourists visit.",
+      "subject": "Palolem Beach",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 618,
+        "source_quote": "this beach is so beautiful and popular, most of the foreign tourists come here"
+      }
+    },
+    {
+      "claim_id": "claim-003",
+      "statement": "Butterfly Beach is named because its shape looks like a butterfly when viewed from above.",
+      "subject": "Butterfly Beach",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1116,
+        "source_quote": "it is of Butterfly Beach, its shape is like this, if you look from above If you look, its shape will look like a butterfly with a middle in the middle"
+      }
+    }
+  ]
+}

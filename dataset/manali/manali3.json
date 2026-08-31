@@ -1,0 +1,500 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_manali_guide_03",
+  "metadata": {
+    "source_video_id": "unknown_manali_video_3",
+    "title": "मनाली ट्रैवल गाइड",
+    "publisher": "Disson रूटीन",
+    "published_date": null,
+    "processed_at": "2026-08-19T19:51:29Z"
+  },
+  "destinations": [
+    {
+      "name": "Manali",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 32.0,
+        "source_quote": "मनाली हिमाचल प्रदेश में है"
+      }
+    },
+    {
+      "name": "Kullu",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 47.0,
+        "source_quote": "नियर बाय एयरपोर्ट कुल्लू का है"
+      }
+    },
+    {
+      "name": "Chandigarh",
+      "country": "India",
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 58.0,
+        "source_quote": "नियरेस्ट रेलवे स्टेशन चंडीगढ़ का है।"
+      }
+    },
+    {
+      "name": "Hadimba Devi Temple",
+      "country": "India",
+      "region": "Manali",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 212.0,
+        "source_quote": "पैदल दूरी पर ही हिडिंबा देवी टेंपल था।"
+      }
+    },
+    {
+      "name": "Vasishtha Temple",
+      "country": "India",
+      "region": "Manali",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 602.0,
+        "source_quote": "मनाली के वशिष्ठ टेंपल की तरफ बढ़ा"
+      }
+    },
+    {
+      "name": "Jogini Waterfall",
+      "country": "India",
+      "region": "Manali",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 646.0,
+        "source_quote": "वशिष्ठ टेंपल से जोगिनी वाटरफॉल की ट्रैक भी होती है।"
+      }
+    },
+    {
+      "name": "Mall Road",
+      "country": "India",
+      "region": "Manali",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 853.0,
+        "source_quote": "पहुंचते हैं मॉल रोड पर।"
+      }
+    },
+    {
+      "name": "Rohtang Pass",
+      "country": "India",
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1030.0,
+        "source_quote": "निकल रहा हूं रोहतांग पास के लिए।"
+      }
+    },
+    {
+      "name": "Atal Tunnel",
+      "country": "India",
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1528.0,
+        "source_quote": "अटल टनल के पास"
+      }
+    },
+    {
+      "name": "Solang Valley",
+      "country": "India",
+      "region": "Manali",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1620.0,
+        "source_quote": "सोलांग वैली पड़ता है"
+      }
+    },
+    {
+      "name": "Kasol",
+      "country": "India",
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1729.0,
+        "source_quote": "कसोल के लिए और कसोल में ही स्टे करने वाले हैं"
+      }
+    },
+    {
+      "name": "Manikaran Gurudwara",
+      "country": "India",
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1920.0,
+        "source_quote": "मणिकरण गुरुद्वारे में"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Local Attractions Exploration",
+      "location": "Manali",
+      "description": "Arrive and explore local places including Hadimba Devi Temple, Vashisht Temple, Jogini Waterfall, monastery, Van Vihar, and Mall Road.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2140.0,
+        "source_quote": "पहले दिन यहां पहुंच के लोकल प्लेसेस जैसे हिडंबा देवी टेंपल, वशिष्ठ टेंपल, जोगिनी वाटरफॉल, मोनेस्ट्री, वन विहार और मॉल रोड कवर कर सकते हैं।"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Rohtang Pass, Atal Tunnel and Solang Valley",
+      "location": "Rohtang Pass, Atal Tunnel, Solang Valley",
+      "description": "Day trip to Rohtang Pass, also covering Atal Tunnel and Solang Valley.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2154.0,
+        "source_quote": "दूसरे दिन आप रोहतांग पास की डे ट्रिप पर जा सकते हैं। जिसमें अटल टनल और सोलांग वैली भी कवर हो जाएगा।"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Manikaran and Kasol",
+      "location": "Kasol and Manikaran",
+      "description": "Day trip for Kasol and Manikaran Gurudwara.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2200.0,
+        "source_quote": "तीसरे दिन आप मणकरण गुरुद्वारे की डे ट्रिप के लिए कसोल को जा सकते हैं।"
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Remaining Places and Departure",
+      "location": "Manali",
+      "description": "Cover remaining places and leave for home by evening.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2211.0,
+        "source_quote": "फोर्थ डे कुछ रिमेनिंग प्लेसेस करके इवनिंग तक आप घर के लिए निकल सकते हैं।"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Delhi to Manali AC Volvo bus one-way",
+      "category": "transportation",
+      "subcategory": "volvo_bus",
+      "amount": 1000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 37.0,
+        "source_quote": "दिल्ली से डायरेक्ट वन वे एसी बसेस ₹1000 से मिलना स्टार्ट हो जाते हैं"
+      }
+    },
+    {
+      "item_description": "Delhi to Kullu flight one-way (selected dates)",
+      "category": "transportation",
+      "subcategory": "flight",
+      "amount": 10000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 49.0,
+        "source_quote": "दिल्ली से कुछ डेट्स पर ₹10,000"
+      }
+    },
+    {
+      "item_description": "Jaipur to Kullu flight one-way (selected dates)",
+      "category": "transportation",
+      "subcategory": "flight",
+      "amount": 3000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 53.0,
+        "source_quote": "तो जयपुर से ₹3000 में भी वनवे की फ्लाइट मिल जाती है।"
+      }
+    },
+    {
+      "item_description": "Taxi from private bus stand to hotel",
+      "category": "transportation",
+      "subcategory": "taxi",
+      "amount": null,
+      "price_range": {
+        "min_amount": 300,
+        "max_amount": 500
+      },
+      "currency": "INR",
+      "unit": "trip",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 143.0,
+        "source_quote": "और यहां से टैक्सी वाले लगभग 300 से ₹500 में होटल तक ड्रॉप कर देते हैं।"
+      }
+    },
+    {
+      "item_description": "Scooty or bike rental per day",
+      "category": "equipment_rental",
+      "subcategory": "scooty_bike",
+      "amount": null,
+      "price_range": {
+        "min_amount": 600,
+        "max_amount": 700
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 400.0,
+        "source_quote": "और लगभग 600 से 700 की रेंज में आपको यह मिल जाती है।"
+      }
+    },
+    {
+      "item_description": "Bullet rental per day",
+      "category": "equipment_rental",
+      "subcategory": "bullet",
+      "amount": 1000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 405.0,
+        "source_quote": "अगर आप बुलेट वगैरह लेना चाहते हो तो 1000 या प्लस आप मान के चलो इतना लगेगा।"
+      }
+    },
+    {
+      "item_description": "Local sightseeing car rental",
+      "category": "transportation",
+      "subcategory": "sightseeing_car",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1000,
+        "max_amount": 1500
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 438.0,
+        "source_quote": "लोकल साइड सीन के लिए डेस्टिनेशंस के हिसाब से 1000 से ₹1500 देने पड़ सकते हैं।"
+      }
+    },
+    {
+      "item_description": "Hotel room near Hadimba Devi Temple per night",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": null,
+      "price_range": {
+        "min_amount": 2000,
+        "max_amount": 3000
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 513.0,
+        "source_quote": "2 से ₹3000 का मिनिमम एवरेज आप रख के चलना बजट"
+      }
+    },
+    {
+      "item_description": "Snow dress rental at Rohtang Pass",
+      "category": "equipment_rental",
+      "subcategory": "snow_dress",
+      "amount": null,
+      "price_range": {
+        "min_amount": 250,
+        "max_amount": 300
+      },
+      "currency": "INR",
+      "unit": "per_item",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1415.0,
+        "source_quote": "शुरुआत में ही स्नो ड्रेसेस 250 से ₹300 में रेंट पर मिल जाते हैं"
+      }
+    },
+    {
+      "item_description": "Snow boot rental at Rohtang Pass",
+      "category": "equipment_rental",
+      "subcategory": "snow_boots",
+      "amount": 100,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_pair",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1419.0,
+        "source_quote": "और स्नो बूट भी ₹100 तक में।"
+      }
+    },
+    {
+      "item_description": "Rohtang Pass car trip including permit",
+      "category": "transportation",
+      "subcategory": "car_trip",
+      "amount": null,
+      "price_range": {
+        "min_amount": 4000,
+        "max_amount": 4500
+      },
+      "currency": "INR",
+      "unit": "trip",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1627.0,
+        "source_quote": "रोहतांग पास की इस पूरी ट्रिप के लिए आपको 4 से ₹4500 एक कार के देने होते हैं जिसमें परमिट इंक्लूड होता है।"
+      }
+    },
+    {
+      "item_description": "Solang Valley paragliding",
+      "category": "activity_fee",
+      "subcategory": "paragliding",
+      "amount": 3500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1707.0,
+        "source_quote": "पैराग्लाइडिंग के लिए आपको ₹3500 तक देने होते हैं।"
+      }
+    },
+    {
+      "item_description": "River rafting group package",
+      "category": "activity_fee",
+      "subcategory": "rafting",
+      "amount": null,
+      "price_range": {
+        "min_amount": 600,
+        "max_amount": 1000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1748.0,
+        "source_quote": "राफ्टिंग ग्रुप में 600 से ₹1000 पर पर्सन के देकर कर सकते हैं।"
+      }
+    },
+    {
+      "item_description": "Kasol river-side cottage/campsite per night",
+      "category": "accommodation",
+      "subcategory": "cottage",
+      "amount": null,
+      "price_range": {
+        "min_amount": 3000,
+        "max_amount": 4000
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1855.0,
+        "source_quote": "मेरा यह स्टे 3 से ₹4000 पर नाइट का था।"
+      }
+    },
+    {
+      "item_description": "Kasol double bed camp per night",
+      "category": "accommodation",
+      "subcategory": "camp",
+      "amount": 2000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1899.0,
+        "source_quote": "लेकिन यहीं पर ₹2000 वाले भी डबल बेड कैंप्स होते हैं।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "transportation",
+      "details": {
+        "nearest_airport": "Kullu Airport",
+        "nearest_railway_station": "Chandigarh Railway Station",
+        "railway_station_distance_km": 264
+      },
+      "notes": "Buses from Delhi drop passengers at the private bus stand about 1.5 km before Mall Road.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 47.0,
+        "source_quote": "नियर बाय एयरपोर्ट कुल्लू का है... नियरेस्ट रेलवे स्टेशन चंडीगढ़ का है। हालांकि यह 264 कि.मी. दूर है।"
+      }
+    },
+    {
+      "topic": "vehicle_rental_requirements",
+      "details": {
+        "mandatory_documents": "Driving License (DL) and Aadhaar card",
+        "security_deposit": "1000 to 1500 INR (refundable)"
+      },
+      "notes": "Keep your DL and Aadhaar card handy when renting a bike or scooty.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 407.0,
+        "source_quote": "डीएल अपने साथ में रखें। इसके साथ ही साथ आधार कार्ड भी लेकर जाएं। यह दोनों चीज़ लेके जाए आपको मिल जाएगी और सिक्योरिटी डिपॉजिट कुछ जगहों पे ले सकते हैं। 1000 1500 जो कि रिफंडेबल होता है"
+      }
+    },
+    {
+      "topic": "rohtang_pass_permit",
+      "details": {
+        "permit_website_required": true,
+        "barrier_location": "Gulaba barrier (21 km from Manali)",
+        "fee": 500
+      },
+      "notes": "Rohtang Pass requires a permit, checked at Gulaba barrier.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1088.0,
+        "source_quote": "रोहतांग पास आप बिना परमिट के नहीं जा सकते। हालांकि आप जिस ट्रैवल एजेंसी से कार बुक करते हैं, वहीं इसका अरेंजमेंट भी कर देते हैं। अपनी प्राइवेट कार से जा रहे हैं, तो आप इस वेबसाइट से परमिट ले सकते हैं। लेकिन यह लिमिटेड ही होते हैं और फीस ₹500 तक होती है। और यह परमिट मनाली से 21 कि.मी. दूर गुलाबा बैरियर पर चेक होती है।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_01",
+      "statement": "The source states that Hadimba Devi Temple was built in 1553 AD by Raja Bahadur Singh and is dedicated to Bhima's wife Hadimba Devi.",
+      "subject": "Hadimba Devi Temple origin",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 219.0,
+        "source_quote": "यह मंदिर 1553 ईस्वी में राजा बहादुर सिंह ने बनवाया था और यह मंदिर भीम की पत्नी हिडिंबा देवी को समर्पित है"
+      }
+    },
+    {
+      "claim_id": "claim_02",
+      "statement": "The source notes that Maharshi Vashisht is believed to have meditated here for 88,000 years.",
+      "subject": "Maharshi Vashisht penance",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 633.0,
+        "source_quote": "कहते हैं महर्षि वशिष्ठ जी ने यहां पर 88,000 वर्ष तक तप किया हुआ था।"
+      }
+    },
+    {
+      "claim_id": "claim_03",
+      "statement": "The source explains that Atal Tunnel is approximately 10 km long, mentions an altitude of 1040 feet, and was completed in 2020.",
+      "subject": "Atal Tunnel details",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1535.0,
+        "source_quote": "यह पूरी टनल लगभग 10 कि.मी. की है और 2020 में बनकर तैयार हुई。... 1040 फुट की ऊंचाई पर यह टनल बनी हुई है"
+      }
+    },
+    {
+      "claim_id": "claim_04",
+      "statement": "The source mentions that Manikaran Gurudwara has a natural hot spring kund and a Shiv temple behind it where devotees cook rice in cloth pouches.",
+      "subject": "Manikaran Gurudwara features",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1953.0,
+        "source_quote": "और गुरुद्वारे में नेचुरल गर्म पानी का कुंड भी है। गुरुद्वारे के पीछे शिव मंदिर में भक्त पोटली में चावल भी पकाते हैं।"
+      }
+    }
+  ]
+}

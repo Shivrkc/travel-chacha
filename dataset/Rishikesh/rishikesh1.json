@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "ultimate-3-day-rishikesh-itinerary",
+  "metadata": {
+    "source_video_id": "rishikesh_3_day_itinerary",
+    "title": "Chapter 1: The Ultimate 3-Day Rishikesh Itinerary! (Don't Miss This!)",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-16T00:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "ऋषिकेश (Rishikesh)",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3,
+        "source_quote": "ऋषिकेश वैसे तो बैक पैकर्स का एक हब है"
+      }
+    },
+    {
+      "name": "हरिद्वार (Haridwar)",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 43,
+        "source_quote": "सबसे नियरेस्ट रेलवे स्टेशन है हरिद्वार जो कि ऋषिकेश से सिर्फ 25 कि.मी. दूर है।"
+      }
+    },
+    {
+      "name": "जॉली ग्रांट एयरपोर्ट, देहरादून (Jolly Grant Airport, Dehradun)",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 58,
+        "source_quote": "सबसे नियरेस्ट एयरपोर्ट है जॉली ग्रैंड एयरपोर्ट जो कि देहरादून का है। ऋषिकेश से 20 कि.मी. दूर है।"
+      }
+    },
+    {
+      "name": "लक्ष्मण झूला (Lakshman Jhula)",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 125,
+        "source_quote": "हम पहले जाएंगे लक्ष्मण झूला के पास जर्मन बेकरी में।"
+      }
+    },
+    {
+      "name": "जर्मन बेकरी (German Bakery)",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 125,
+        "source_quote": "हम पहले जाएंगे लक्ष्मण झूला के पास जर्मन बेकरी में।"
+      }
+    },
+    {
+      "name": "लिटिल बुद्धा कैफे (Little Buddha Cafe)",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 411,
+        "source_quote": "आप लिटिल बुद्धा कैफे या फिर रामनास ऑर्गेनिक कैफे जा सकते हो।"
+      }
+    },
+    {
+      "name": "रामनास ऑर्गेनिक कैफे (Ramana's Organic Cafe)",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 411,
+        "source_quote": "आप लिटिल बुद्धा कैफे या फिर रामनास ऑर्गेनिक कैफे जा सकते हो।"
+      }
+    },
+    {
+      "name": "गंगा (Ganga)",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 317,
+        "source_quote": "बीटल्स आश्रम के थोड़ा सा आगे जाके आपको गंगा का यह टट मिलेगा"
+      }
+    },
+    {
+      "name": "भूतनाथ टेंपल (Bhootnath Temple)",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 218,
+        "source_quote": "तो सबसे पहले हम जाएंगे भूतनाथ टेंपल।"
+      }
+    },
+    {
+      "name": "बीटल्स आश्रम (Beatles Ashram)",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 251,
+        "source_quote": "फिर इसके बाद आप जा सकते हो बीटल्स आश्रम।"
+      }
+    },
+    {
+      "name": "परमार्थ निकेतन (Parmarth Niketan)",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 345,
+        "source_quote": "तो हम निकलेंगे परमार्थ निकेतन की गंगा आरती को देखने के लिए।"
+      }
+    },
+    {
+      "name": "शिवपुरी (Shivpuri)",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 512,
+        "source_quote": "अगर आपको कैंपिंग करनी है और एडवेंचर चाहिए तो शिवपुरी में आप जाओ।"
+      }
+    },
+    {
+      "name": "नीरगढ़ वॉटरफॉल (Neergarh Waterfall)",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 625,
+        "source_quote": "अब अर्ली मॉर्निंग राफ्टिंग के बाद हम निकलेंगे नीरगढ़ वॉटरफॉल के ट्रैक के लिए।"
+      }
+    },
+    {
+      "name": "कारिया घाट व्यू पॉइंट (Karia Ghat View Point)",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 690,
+        "source_quote": "कारिया घाट व्यू पॉइंट... सनसेट के लिए बहुत अमेजिंग जगह है।"
+      }
+    },
+    {
+      "name": "फ्रीडम कैफे (Freedom Cafe)",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 725,
+        "source_quote": "और डिनर के लिए आप जा सकते हो फ्रीडम कैफे।"
+      }
+    },
+    {
+      "name": "कुंजापुरी टेंपल (Kunjapuri Temple)",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 800,
+        "source_quote": "कुंजापुरी टेंपल। यह एक शॉर्ट ट्रैक है।"
+      }
+    },
+    {
+      "name": "नीलकंठ महादेव मंदिर (Neelkanth Mahadev Temple)",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 809,
+        "source_quote": "और उसके बाद हम निकलेंगे नीलकंठ महादेव मंदिर के लिए।"
+      }
+    },
+    {
+      "name": "झिलमिल गुफा (Jhilmil Gufa)",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 840,
+        "source_quote": "हम जाएंगे झिलमिल गुफा।"
+      }
+    },
+    {
+      "name": "गणेश गुफा (Ganesh Gufa)",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 944,
+        "source_quote": "इसी के आगे थोड़ा सा आप चल के जाएंगे, ट्रैक करके जाएंगे तो आपको मिलेगी गणेश गुफा।"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Day 1: Relax, Unwind & Soak in the Vibes",
+      "location": "Rishikesh",
+      "description": "Arrive in Rishikesh, check in to hotel/hostel, visit German Bakery near Lakshman Jhula for breakfast, rent a scooter or bike, visit Bhootnath Temple, optionally visit Beatles Ashram, spend time by the Ganges, attend Ganga Aarti at Parmarth Niketan, and have dinner at a riverside café like Little Buddha Cafe or Ramana's Organic Cafe.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 120,
+        "source_quote": "तो चलिए लेट्स गेट राइट इंटू इट। अब डे वन पे आप निकल जाओ ऋषिकेश के लिए।... तो ऋषिकेश पहुंच के सबसे पहले अपने होटल में चेक इन करो और निकल जाओ ब्रेकफास्ट करने।"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Day 2: Adventure Mode ON!",
+      "location": "Rishikesh",
+      "description": "Do white water river rafting, trek to Neergarh Waterfall for a dip and lunch, visit Karia Ghat view point for sunset, and have dinner at Freedom Cafe in Lakshman Jhula.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 612,
+        "source_quote": "Chapter 5: DAY 2: Adventure Mode ON! (Rafting, Cliff Jumping & More)"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Day 3: The Spiritual Side of Rishikesh (Temples, Aarti & Inner Peace)",
+      "location": "Rishikesh, Kunjapuri, Neelkanth Mahadev, Jhilmil Gufa",
+      "description": "Early morning visit to Kunjapuri Temple for sunrise, ride to Neelkanth Mahadev Temple, trek/visit Jhilmil Gufa and Ganesh Gufa, and return in the evening to explore cafes around Ram Jhula and Lakshman Jhula.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 795,
+        "source_quote": "Chapter 6: DAY 3: The Spiritual Side of Rishikesh (Temples, Aarti & Inner Peace)"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Volvo bus from Delhi to Rishikesh",
+      "category": "transportation",
+      "price_range": {
+        "min_amount": 600,
+        "max_amount": 1200
+      },
+      "currency": "INR",
+      "unit": "per_trip",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 49,
+        "source_quote": "एक अच्छी वॉल्व बस आपको 600 से 1200 की रेंज में मिल जाएगी।"
+      }
+    },
+    {
+      "item_description": "Rental car or personal car travel expenses (toll and fuel)",
+      "category": "fuel",
+      "price_range": {
+        "min_amount": 1500,
+        "max_amount": 2500
+      },
+      "currency": "INR",
+      "unit": "per_trip",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 105,
+        "source_quote": "टोल एंड फ्यूल मिला के आपका 1500 से 2500 के अराउंड आपका वॉच आएगा।"
+      }
+    },
+    {
+      "item_description": "Scooter or bike rental charges",
+      "category": "equipment_rental",
+      "price_range": {
+        "min_amount": 400,
+        "max_amount": 800
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 203,
+        "source_quote": "स्कूटर रेंट कर लो या फिर बाइक रेंट कर लो। उसके चार्जेस वही है। 400 से लेकर 800 तक आपको रेंज करेंगे उनके पर डे के कॉस्ट।"
+      }
+    },
+    {
+      "item_description": "Beatles Ashram entry fee for Indians (approximate)",
+      "category": "attraction_fee",
+      "amount": 300,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 302,
+        "source_quote": "आई थिंक ₹300 पर पर्सन है फॉर इंडियन।"
+      }
+    },
+    {
+      "item_description": "Hostel bed cost (e.g., An hostel Tapovan)",
+      "category": "accommodation",
+      "price_range": {
+        "min_amount": 300,
+        "max_amount": 800
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 523,
+        "source_quote": "चलो अब 300 से 800 की रेंज में आपको मैं होटल बताता हूं। वैसे तो हॉस्टल होता है। पर बेड कॉस्ट बता रहा हूँ मैं आपको।"
+      }
+    },
+    {
+      "item_description": "White water river rafting experience",
+      "category": "activity_fee",
+      "price_range": {
+        "min_amount": 600,
+        "max_amount": 1000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 620,
+        "source_quote": "₹600 से ₹1000 के बीच में आपको एक इनसेन एक्सपीरियंस मिलेगा।"
+      }
+    },
+    {
+      "item_description": "Neergarh Waterfall entry ticket",
+      "category": "attraction_fee",
+      "amount": 50,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 634,
+        "source_quote": "एंड एंट्री टिकट फॉर दिस वॉटरफॉल इज ₹50।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "transportation_routes",
+      "details": {
+        "nearest_railway_station": "Haridwar (25 km from Rishikesh)",
+        "nearest_airport": "Jolly Grant Airport, Dehradun (20 km from Rishikesh)",
+        "bus_duration_from_delhi": "6 to 7 hours"
+      },
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 43,
+        "source_quote": "सबसे नियरेस्ट रेलवे स्टेशन है हरिद्वार जो कि ऋषिकेश से सिर्फ 25 कि.मी. दूर है।... सबसे नियरेस्ट एयरपोर्ट है जॉली ग्रैंड एयरपोर्ट जो कि देहरादून का है। ऋषिकेश से 20 कि.मी. दूर है।"
+      }
+    },
+    {
+      "topic": "safety_warning",
+      "details": {
+        "warning": "Do not sit outside at German Bakery with food because monkeys will snatch it."
+      },
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 136,
+        "source_quote": "पर प्रो टिप टू नॉट सेट आउटसाइड। आउटडोर सिटी में मत बैठना। नहीं तो आप अपना खाना बंदर के साथ शेयर कर रहे होंगे। Actually शेयर भी नहीं छीन के ले जाएगा वो आपसे।"
+      }
+    },
+    {
+      "topic": "accommodation_areas",
+      "details": {
+        "lakshman_jhula_tapovan": "Best for backpackers and cafes, highest concentration of foreigners.",
+        "swarg_ashram_ram_jhula": "Best for spiritual seekers and those who prefer peace.",
+        "triveni_ghat": "Good budget hotel options for families.",
+        "shivpuri": "Best for camping, river side hotels, and adventure."
+      },
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 447,
+        "source_quote": "लक्ष्मण झूला एंड तपोवन बेस्ट फॉर बैक पैकर्स एंड कैफेस।... स्वर्ग आश्रम एंड राम झूला। बेस्ट फॉर स्पिरिचुअल सीकर्स एंड पीस... शिवपुरी में आप जाओ। वहां पर आपको कैंप्स ढेर सारे मिल जाएंगे।"
+      }
+    },
+    {
+      "topic": "infrastructure_status",
+      "details": {
+        "lakshman_jhula": "Currently under construction (requiring detours for vehicles)."
+      },
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 743,
+        "source_quote": "लक्ष्मण झूला अभी भी अंडर कंस्ट्रक्शन है। तो आपको अगर आप अपने स्कूटर पे हो, अपने व्हीकल से हो तो आपको पूरा एक राउंड घूम के वापस लक्ष्मण झूला जाना पड़ेगा"
+      }
+    },
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "preferred_months": "Autumn and Spring are recommended; April and late January are specifically mentioned as good times."
+      },
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1024,
+        "source_quote": "ऋषिकेश तो देखो पूरे साल में आप कभी भी जा सकते हो।... बट टू हैव पीस देयर ऑटम एंड स्प्रिंग के महीने बेस्ट रहेंगे। मतलब कि यह महीना एंड नेक्स्ट मंथ अप्रैल आर द बेस्ट मंथ्स फॉर यू टू विजिट।... मैं पर्सनली जनवरी के एंड में गया था। तो वो भी टाइम बढ़िया है"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_1",
+      "statement": "The Beatles Ashram is famous because the world's most famous band, The Beatles, came there to learn meditation in 1968.",
+      "subject": "Beatles Ashram history",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 253,
+        "source_quote": "यह आश्रम फेमस है बिकॉज़ 1968 में दुनिया का सबसे मशहूर बैंड द बीटल्स। यहां मेडिटेशन सीखने आए थे।"
+      }
+    }
+  ]
+}

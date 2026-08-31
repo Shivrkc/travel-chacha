@@ -1,0 +1,604 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_haridwar_rishikesh_01",
+  "metadata": {
+    "source_video_id": "rise_of_journey_haridwar_rishikesh",
+    "title": "Haridwar and Rishikesh Complete Travel Guide",
+    "publisher": "Rise of Journey",
+    "published_date": null,
+    "processed_at": "2026-08-16T17:44:26Z"
+  },
+  "destinations": [
+    {
+      "name": "Haridwar",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 21,
+        "source_quote": "हरिद्वार और ऋषिकेश घूमने की संपूर्ण जानकारी देंगे"
+      }
+    },
+    {
+      "name": "Rishikesh",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 21,
+        "source_quote": "हरिद्वार और ऋषिकेश घूमने की संपूर्ण जानकारी देंगे"
+      }
+    },
+    {
+      "name": "Dehradun",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 122,
+        "source_quote": "देहरादून के जॉली ग्रांट एयरपोर्ट तक आना होगा"
+      }
+    },
+    {
+      "name": "Har Ki Pauri",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 210,
+        "source_quote": "हर की पौड़ी पर स्नान"
+      }
+    },
+    {
+      "name": "Mansa Devi Temple",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 310,
+        "source_quote": "मनसा देवी मंदिर"
+      }
+    },
+    {
+      "name": "Chandi Devi Temple",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 492,
+        "source_quote": "मां चंडी देवी"
+      }
+    },
+    {
+      "name": "Anjani Devi Temple",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 550,
+        "source_quote": "अंजनी देवी मंदिर"
+      }
+    },
+    {
+      "name": "Swami Vivekananda Park",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 580,
+        "source_quote": "स्वामी विवेकानंद पार्क"
+      }
+    },
+    {
+      "name": "Daksheswar Mahadev Temple",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 610,
+        "source_quote": "दक्षेश्वर महादेव मंदिर"
+      }
+    },
+    {
+      "name": "Om Bridge",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 650,
+        "source_quote": "ओम ब्रिज"
+      }
+    },
+    {
+      "name": "Bharat Mata Mandir",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 720,
+        "source_quote": "भारत माता मंदिर"
+      }
+    },
+    {
+      "name": "Sapt Rishi Ashram",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 810,
+        "source_quote": "सप्त ऋषि आश्रम"
+      }
+    },
+    {
+      "name": "Shantikunj",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 880,
+        "source_quote": "शांति कुंज"
+      }
+    },
+    {
+      "name": "Maya Devi Temple",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 950,
+        "source_quote": "माया देवी मंदिर"
+      }
+    },
+    {
+      "name": "Ram Jhula",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1050,
+        "source_quote": "राम झूला"
+      }
+    },
+    {
+      "name": "Swarg Ashram",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1100,
+        "source_quote": "स्वर्ग आश्रम"
+      }
+    },
+    {
+      "name": "Trimbakeshwar Temple",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1180,
+        "source_quote": "त्र्यंबकेश्वर मंदिर"
+      }
+    },
+    {
+      "name": "Laxman Jhula",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1230,
+        "source_quote": "लक्ष्मण झूला"
+      }
+    },
+    {
+      "name": "Bhootnath Temple",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1280,
+        "source_quote": "भूतनाथ मंदिर"
+      }
+    },
+    {
+      "name": "Janki Setu",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1319,
+        "source_quote": "जानकी सेतु"
+      }
+    },
+    {
+      "name": "Triveni Ghat",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1380,
+        "source_quote": "त्रिवेणी घाट"
+      }
+    },
+    {
+      "name": "Rishikund",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1420,
+        "source_quote": "ऋषिकुंड"
+      }
+    },
+    {
+      "name": "Hemkund Sahib Gurudwara",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1460,
+        "source_quote": "हेमकुंड साहिब गुरुद्वारा"
+      }
+    },
+    {
+      "name": "Bharat Mandir",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1500,
+        "source_quote": "भारत मंदिर"
+      }
+    },
+    {
+      "name": "Vashistha Gufa",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1550,
+        "source_quote": "वशिष्ठ गुफा"
+      }
+    },
+    {
+      "name": "Parmarth Niketan",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1650,
+        "source_quote": "परमार्थ निकेतन"
+      }
+    },
+    {
+      "name": "Sai Ghat",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1700,
+        "source_quote": "साई घाट"
+      }
+    },
+    {
+      "name": "Goa Beach",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1750,
+        "source_quote": "गोवा बीच"
+      }
+    },
+    {
+      "name": "84 Kutiya / Beatles Ashram",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1955,
+        "source_quote": "84 कुटिया / बीटल्स आश्रम"
+      }
+    }
+  ],
+  "food_places": [
+    {
+      "name": "Chotiwala Restaurant",
+      "description": "Popular restaurant mentioned in Rishikesh.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1600,
+        "source_quote": "चोटीवाला रेस्टोरेंट"
+      }
+    },
+    {
+      "name": "Pappu Lassi",
+      "description": "Famous lassi spot mentioned in the guide.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1620,
+        "source_quote": "पप्पू लस्सी"
+      }
+    },
+    {
+      "name": "Puri Sabzi Breakfast Spot",
+      "description": "Local food spot mentioned for having a traditional Puri Sabzi breakfast.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 250,
+        "source_quote": "पूरी सब्जी का नाश्ता"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Explore Haridwar",
+      "location": "Haridwar",
+      "description": "Dedicate 1 day to explore Haridwar. Start with a holy dip at Har Ki Pauri. Visit Mansa Devi Temple via ropeway, Chandi Devi Temple, and Anjani Devi Temple. Enjoy a Puri Sabzi breakfast. Explore Swami Vivekananda Park, Daksheswar Mahadev Temple in Kankhal, Om Bridge, and the 7-story Bharat Mata Mandir. Continue to Sapt Rishi Ashram, Shantikunj, Maya Devi Temple, and wrap up the evening attending the Ganga Aarti at Har Ki Pauri.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": [210, 310, 492, 1012],
+        "source_quote": "हरिद्वार को एक्सप्लोर करने में आपको मात्र 1 दिन का ही समय लगेगा"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Rishikesh Sightseeing",
+      "location": "Rishikesh",
+      "description": "Travel from Haridwar to Rishikesh by bus. Begin Rishikesh sightseeing exploring Ram Jhula, Swarg Ashram, the 13-story Trimbakeshwar Temple, and Lakshman Jhula. Visit the 11-story Bhootnath Temple, cross Janki Setu, and head to Triveni Ghat for evening Ganga Aarti. Also check out Rishikund, Hemkund Sahib Gurudwara, and Bharat Mandir.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": [1050, 1100, 1180, 1230, 1319, 1380, 1616],
+        "source_quote": "अपने दूसरे दिन की शुरुआत हम करते हैं ऋषिकेश पहुंचकर"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Rishikesh Adventure and Spiritual Retreat",
+      "location": "Rishikesh / Shivpuri",
+      "description": "Spend the second day in Rishikesh (Day 3 overall) for adventure activities in Shivpuri, including river rafting, bungee jumping, zip lining, camping, and trekking. Visit Vashistha Gufa for meditation and explore Parmarth Niketan, Sai Ghat, Goa Beach, and 84 Kutiya (Beatles Ashram).",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": [1550, 1650, 1750, 1955],
+        "source_quote": "दूसरे दिन में रिवर राफ्टिंग और एडवेंचर एक्टिविटीज कर सकते हैं। तो टोटल आप हरिद्वार और ऋषिकेश की यात्रा में आते हैं तो आपको 3 दिन का समय लगेगा"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "category": "accommodation",
+      "currency": "INR",
+      "item_description": "Hotel/Dharamshala room near Haridwar Railway Station",
+      "amount": 700,
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 148,
+        "source_quote": "हमने यह रूम हरिद्वार में लिया है जो कि हमें पड़ा है ₹700 का"
+      }
+    },
+    {
+      "category": "attraction_fee",
+      "currency": "INR",
+      "item_description": "Ropeway ticket for Mansa Devi Temple",
+      "amount": 200,
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 350,
+        "source_quote": "जिसका कॉस्ट आपको ₹200 पड़ेगा"
+      }
+    },
+    {
+      "category": "attraction_fee",
+      "currency": "INR",
+      "item_description": "Combined ropeway ticket for Mansa Devi and Chandi Devi Temples (includes bus transit)",
+      "amount": 500,
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 353,
+        "source_quote": "हम ₹500 का टिकट ले रहे हैं। जिसमें हमें मनसा देवी और चंडी देवी दोनों का कंबाइंड रोपवे टिकट मिलेगा"
+      }
+    },
+    {
+      "category": "attraction_fee",
+      "currency": "INR",
+      "item_description": "Digital darshan ticket at Bharat Mata Mandir (4th floor)",
+      "amount": 20,
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 747,
+        "source_quote": "चौथी मंजिल पर, जहां पर ₹20 का टिकट लगता है डिजिटल दर्शन करने के लिए"
+      }
+    },
+    {
+      "category": "accommodation",
+      "currency": "INR",
+      "item_description": "Stay in Swarg Ashram, Rishikesh",
+      "price_range": {
+        "min_amount": 700,
+        "max_amount": 1000
+      },
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1110,
+        "source_quote": "मात्र ₹700 से लेकर के ₹1000 में स्टे कर सकते हैं"
+      }
+    },
+    {
+      "category": "transportation",
+      "currency": "INR",
+      "item_description": "Scooty rental with a rider in Rishikesh",
+      "amount": 700,
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1140,
+        "source_quote": "हमने ₹700 में पूरे दिन के लिए स्कूटी ली है राइडर के साथ रेंट पर"
+      }
+    },
+    {
+      "category": "transportation",
+      "currency": "INR",
+      "item_description": "Self-drive scooty rental in Rishikesh",
+      "amount": 500,
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1147,
+        "source_quote": "आपको ₹500 में ऋषिकेश में हर जगह स्कूटी रेंट में मिल जाएगी"
+      }
+    },
+    {
+      "category": "transportation",
+      "currency": "INR",
+      "item_description": "Total round-trip train cost per person",
+      "amount": 1000,
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2005,
+        "source_quote": "ट्रेन का आपका जो खर्चा है वह ₹1000 प्रति व्यक्ति है आने जाने का"
+      }
+    },
+    {
+      "category": "food_beverage",
+      "currency": "INR",
+      "item_description": "Estimated daily food expenses",
+      "amount": 500,
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2019,
+        "source_quote": "प्रतिदिन के हिसाब से आपका खाने-पीने का खर्चा ₹500 है"
+      }
+    },
+    {
+      "category": "miscellaneous",
+      "currency": "INR",
+      "item_description": "Total trip expenses for a solo traveler (3 days)",
+      "price_range": {
+        "min_amount": 6000,
+        "max_amount": 7000
+      },
+      "unit": "flat_fee",
+      "notes": "The speaker first mentions a minimum total of ₹7,000–₹8,000, then states a final solo estimate of ₹6,000–₹7,000.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2041,
+        "source_quote": "टोटल आपका 6 से ₹7000 का सिंगल व्यक्ति का खर्चा आएगा"
+      }
+    },
+    {
+      "category": "miscellaneous",
+      "currency": "INR",
+      "item_description": "Total trip expenses per person for a group or couple (3 days)",
+      "price_range": {
+        "min_amount": 3000,
+        "max_amount": 4000
+      },
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2050,
+        "source_quote": "ग्रुप में आते हैं तो आपका मात्र 3 से ₹4000 का प्रति व्यक्ति के हिसाब से खर्चा होगा"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "transportation",
+      "details": {
+        "airport_to_haridwar_distance_km": 50,
+        "airport_to_haridwar_duration_hours": 1,
+        "mode_of_transport": "bus or sharing taxi"
+      },
+      "notes": "Jolly Grant Airport in Dehradun is the nearest airport to Haridwar.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 122,
+        "source_quote": "देहरादून से हरिद्वार की दूरी 50 कि.मी. है। जहां पर आप बस या शेयरिंग टैक्सी के माध्यम से मात्र 1 घंटे में हरिद्वार पहुंच सकते हैं"
+      }
+    },
+    {
+      "topic": "transportation",
+      "details": {
+        "haridwar_to_rishikesh_duration_hours": 1,
+        "first_bus_time": "06:00"
+      },
+      "notes": "Direct buses to Rishikesh are available from Haridwar bus stand.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1019,
+        "source_quote": "आप हरिद्वार बस अड्डे से सुबह के 6:00 बजे बस पकड़ लें और आराम से 1 घंटे में ऋषिकेश पहुंच जाएंगे"
+      }
+    },
+    {
+      "topic": "accommodation",
+      "details": {
+        "registration_requirement": "[Aadhaar Redacted] or valid ID"
+      },
+      "notes": "If staying at Shantikunj Ashram for meditation/spiritual purposes, an ID card must be presented for registration.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 884,
+        "source_quote": "यहां पर आप अपना [Aadhaar Redacted] दिखा के रजिस्ट्रेशन करवा सकते हैं"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_chandi_devi_history",
+      "statement": "The idol at Chandi Devi Temple was established by Adi Shankaracharya in the 8th century, and the present temple was built by King Suchat Singh of Kashmir in 1929.",
+      "subject": "Chandi Devi Temple",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 492,
+        "source_quote": "स्थापित मां चंडी देवी की प्रतिमा की स्थापना आठवीं शताब्दी में आदि गुरु शंकराचार्य जी ने की थी। वर्तमान मंदिर का निर्माण कश्मीर के राजा सुचत सिंह ने 1929 में करवाया था"
+      }
+    },
+    {
+      "claim_id": "claim_ram_jhula_specs",
+      "statement": "Ram Jhula was built in 1986 and is a 450 feet long suspension bridge.",
+      "subject": "Ram Jhula",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1055,
+        "source_quote": "इस ब्रिज का निर्माण 1986 में किया गया... यह ब्रिज 450 फीट लंबा है"
+      }
+    },
+    {
+      "claim_id": "claim_lakshman_jhula_history",
+      "statement": "The current Lakshman Jhula iron cable bridge was built in 1939.",
+      "subject": "Lakshman Jhula",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1234,
+        "source_quote": "अभी फिलहाल जो आप ब्रिज देख रहे हैं, इसका निर्माण जो है सन 1939 में किया गया था"
+      }
+    },
+    {
+      "claim_id": "claim_janki_setu_history",
+      "statement": "Janki Setu in Rishikesh is Uttarakhand's first three-layer suspension bridge and was opened to the public in 2020.",
+      "subject": "Janki Setu",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1319,
+        "source_quote": "उत्तराखंड का पहला तीन लेयर में बना सस्पेंशन ब्रिज है... जिसे 2020 में लोगों के लिए खोला गया था"
+      }
+    },
+    {
+      "claim_id": "claim_beatles_ashram_history",
+      "statement": "The 84 Kutiya Ashram was built in 1961 by Maharishi Mahesh Yogi, and it became famous as the Beatles Ashram after the band visited in 1968.",
+      "subject": "84 Kutiya / Beatles Ashram",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1955,
+        "source_quote": "इस आश्रम का निर्माण 1961 में ऋषि महेश योगी ने कराया था... सन 1968 में ब्रिटेन के पॉपुलर बैंड बीटल्स यहां पर आए थे"
+      }
+    }
+  ]
+}

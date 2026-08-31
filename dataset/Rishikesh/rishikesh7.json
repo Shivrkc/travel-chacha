@@ -1,0 +1,501 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "rishikesh_budget_trip_shivakan_safarnama",
+  "metadata": {
+    "source_video_id": "rishikesh_budget_trip_2026",
+    "title": "ऋषिकेश 4-5 हजार में | 3 Nights 4 Days Budget Trip",
+    "publisher": "शिव का सफरनामा",
+    "published_date": null,
+    "processed_at": "2026-08-16T17:32:30Z"
+  },
+  "destinations": [
+    {
+      "name": "Rishikesh",
+      "country": "India",
+      "region": "Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 23,
+        "source_quote": "मैं अभी रिसेंटली ऋषिकेश गई थी।"
+      }
+    },
+    {
+      "name": "Delhi",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 137,
+        "source_quote": "मैं गुड़गांव से हूं तो मैं दिल्ली से आपको बताने वाली हूं।"
+      }
+    },
+    {
+      "name": "Dehradun",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 149,
+        "source_quote": "ऋषिकेश से सबसे नियरेस्ट एयरपोर्ट है देहरादून का।"
+      }
+    },
+    {
+      "name": "Haridwar",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 211,
+        "source_quote": "स्टेशन है नियरेस्ट वो है हरिद्वार।"
+      }
+    },
+    {
+      "name": "Triveni Ghat",
+      "country": "India",
+      "region": "Rishikesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1128,
+        "source_quote": "त्रिवेणी घाट इज़ a मस्ट।"
+      }
+    },
+    {
+      "name": "Parmarth Niketan",
+      "country": "India",
+      "region": "Rishikesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1150,
+        "source_quote": "परमार्थ निकेतन।"
+      }
+    },
+    {
+      "name": "Shatrughan Ghat",
+      "country": "India",
+      "region": "Rishikesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1195,
+        "source_quote": "शत्रुघ्न घाट।"
+      }
+    },
+    {
+      "name": "Ram Jhula",
+      "country": "India",
+      "region": "Rishikesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1213,
+        "source_quote": "राम झूला, लक्ष्मण झूला एंड जानकी सेतु।"
+      }
+    },
+    {
+      "name": "Laxman Jhula",
+      "country": "India",
+      "region": "Rishikesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1213,
+        "source_quote": "राम झूला, लक्ष्मण झूला एंड जानकी सेतु।"
+      }
+    },
+    {
+      "name": "Janaki Setu",
+      "country": "India",
+      "region": "Rishikesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1213,
+        "source_quote": "राम झूला, लक्ष्मण झूला एंड जानकी सेतु।"
+      }
+    },
+    {
+      "name": "Secret Waterfall",
+      "country": "India",
+      "region": "Rishikesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1247,
+        "source_quote": "सीक्रेट वॉटरफॉल"
+      }
+    },
+    {
+      "name": "Neelgarh Waterfall",
+      "country": "India",
+      "region": "Rishikesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1247,
+        "source_quote": "नीलगढ़ वॉटरफॉल्स।"
+      }
+    },
+    {
+      "name": "Neelkanth Temple",
+      "country": "India",
+      "region": "Rishikesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1311,
+        "source_quote": "नीलकंठ मंदिर ऋषिकेश से कुछ किलोमीटर दूर है"
+      }
+    },
+    {
+      "name": "Beatles Ashram",
+      "country": "India",
+      "region": "Rishikesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1395,
+        "source_quote": "बीटल्स आश्रम।"
+      }
+    },
+    {
+      "name": "Bhootnath Temple",
+      "country": "India",
+      "region": "Rishikesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1424,
+        "source_quote": "भूतनाथ मंदिर।"
+      }
+    },
+    {
+      "name": "Gurdwara Shri Hemkund Sahib",
+      "country": "India",
+      "region": "Rishikesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1432,
+        "source_quote": "गुरुद्वारा श्री हेमकुंड साहिब।"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": null,
+      "title": "Travel from Delhi/Gurgaon to Rishikesh by Bus",
+      "location": "Delhi to Rishikesh",
+      "description": "Bus travel from Delhi to Rishikesh; buses may drop passengers at Nepali Farm flyover, from where local transport such as sharing tuk-tuks can be used to reach Ram Jhula, Laxman Jhula or Tapovan.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 235,
+        "source_quote": "मैंने दिल्ली से बस करी थी। आई हैव बीन टू ऋषिकेश वाया फ्लिक्स बस आल्सो एंड जिंक बस आल्सो। दिल्ली में आप वैसे कश्मीरी गेट से भी बस बोट कर सकते हो। एंड आनंद विहार आईएसबीटी से भी।"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Exploring Cafes and Local Spots in Rishikesh",
+      "location": "Rishikesh",
+      "description": "Explored local cafes like Little Buddha, Shivani's Cafe, Freedom Cafe, Ganga View Cafe, Nirvana Cafe, and tried street food like parathas, khatai cookies, and Darjeeling momos.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 692,
+        "source_quote": "सबसे पहला है लिटिल बुद्धा अमेजिंग फूड... सेकंड इज़ शिवानीस कैफे... थर्ड कैफे इज़ फ्रीडम कैफे... फोर्थ कैफे इज़ गंगा व्यू कैफे... नेक्स्ट कैफे इज़ निर्वाना कैफे..."
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Recommended Ghats and Temples",
+      "location": "Rishikesh",
+      "description": "Recommended Triveni Ghat, Parmarth Niketan, Shatrughan Ghat, Neelkanth Temple, Bhootnath Temple, and Beatles Ashram.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1128,
+        "source_quote": "त्रिवेणी घाट इज़ a मस्ट... परमार्थ निकेतन... शत्रुघ्न घाट... नीलकंठ मंदिर... बीटल्स आश्रम..."
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Waterfalls and Outdoor Sightseeing",
+      "location": "Rishikesh",
+      "description": "Recommended/explored options include Secret Waterfall and Neelgarh Waterfall, driving an Activa to Neelkanth Temple, and visiting bridges like Ram Jhula, Laxman Jhula, and Janaki Setu.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1247,
+        "source_quote": "सीक्रेट वॉटरफॉल, नीलगढ़ वॉटरफॉल्स... नीलकंठ मंदिर... राम झूला, लक्ष्मण झूला एंड जानकी सेतु।"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Engaging in Adventure and Wellness Activities",
+      "location": "Rishikesh",
+      "description": "Recommended activities include yoga and meditation classes, river rafting, bungee jumping, spa sessions, and walking around the Ram Jhula and Laxman Jhula area.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1442,
+        "source_quote": "यहाँ पे आप योगा डेफिनेटली ट्राई कर सकते हो... राफ्टिंग... बंजी जंपिंग... स्पा... टेकिंग a वॉक अराउंड राम झूला।"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Bus travel from Delhi to Rishikesh",
+      "category": "transportation",
+      "subcategory": "bus",
+      "amount": 250,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 291,
+        "source_quote": "मैंने इस टाइम ₹250 में ट्रैवल किया था फ्रॉम दिल्ली टू ऋषिकेश।"
+      }
+    },
+    {
+      "item_description": "FlixBus budget ticket option",
+      "category": "transportation",
+      "subcategory": "bus",
+      "amount": null,
+      "price_range": {
+        "min_amount": 350,
+        "max_amount": 450
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 307,
+        "source_quote": "इवन फ्लिक्स बस भी काफी अफोर्डेबल प्राइसेस में आपको 350 450 तक मिल जाएगी मैक्सिमम।"
+      }
+    },
+    {
+      "item_description": "Sharing tuk-tuk / auto from Nepali Farm flyover to main area",
+      "category": "transportation",
+      "subcategory": "local_transport",
+      "amount": 100,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 345,
+        "source_quote": "शेयरिंग टुकटुक लेनी होती है आपको। ₹100 पर पर्सन वो लेते हैं।"
+      }
+    },
+    {
+      "item_description": "Personal rickshaw hire due to low crowd",
+      "category": "transportation",
+      "subcategory": "local_transport",
+      "amount": 450,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 395,
+        "source_quote": "इसीलिए हमें पर्सनल रिक्शा करना पड़ा ₹450 का।"
+      }
+    },
+    {
+      "item_description": "Activa rental per day",
+      "category": "transportation",
+      "subcategory": "vehicle_rental",
+      "amount": null,
+      "price_range": {
+        "min_amount": 350,
+        "max_amount": 400
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 435,
+        "source_quote": "एक्टिवा अगर आपको चाहिए मैं जिन भैया से हायर करती हूं प्रवीण भैया है उनका नाम... आपको मैक्सिमम वहाँ पे ₹400 में एक्टिवा मिल जाएगी... तो 350 पर डे आप एक्टिवा ले सकते हो"
+      }
+    },
+    {
+      "item_description": "Hostel private room at GoStops",
+      "category": "accommodation",
+      "subcategory": "private_room",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1200,
+        "max_amount": 1600
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 602,
+        "source_quote": "हम लोगों ने प्राइवेट रूम ले लिया था फॉर 1200 समथिंग मतलब 1200 या 1300 तक हमें गोस्टॉप्स में रूम मिल गया था। हो सकता है कि थोड़ा अभी फुटफॉल कम था तो इस वजह से तब भी आपको 1500 1600 तक मैक्सिमम पर नाइट का रूम मिल जाएगा।"
+      }
+    },
+    {
+      "item_description": "Garhwali Thali at Garh Bhoj Restaurant",
+      "category": "food_beverage",
+      "subcategory": "restaurant",
+      "amount": 350,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_thali",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 910,
+        "source_quote": "एंड 350 की वो थाली थी डिलीशियस।"
+      }
+    },
+    {
+      "item_description": "Street side paratha",
+      "category": "food_beverage",
+      "subcategory": "street_food",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_item",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1002,
+        "source_quote": "₹50 तक आपको परांठा मिल जाएगा।"
+      }
+    },
+    {
+      "item_description": "Street side coffee",
+      "category": "food_beverage",
+      "subcategory": "street_food",
+      "amount": 20,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_cup",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1002,
+        "source_quote": "₹20 की कॉफी मिल जाएगी।"
+      }
+    },
+    {
+      "item_description": "Spa session in Rishikesh",
+      "category": "activity_fee",
+      "subcategory": "spa",
+      "amount": null,
+      "price_range": {
+        "min_amount": 700,
+        "max_amount": 2000
+      },
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1536,
+        "source_quote": "700, 1500, 2000 डिपेंडिंग आप कौन सा स्पा ले रहे हो और कहां से करवा रहे हो।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "transport_recommendation",
+      "details": {
+        "advice": "Avoid electric buses as they can occasionally break down mid-way, causing delays."
+      },
+      "notes": "Bus drop-off from Delhi is at Nepali Farm flyover, not a proper terminal.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 314,
+        "source_quote": "इलेक्ट्रिक बस को थोड़ा अवॉयड करना। बिकॉज़ पर्सनली मैंने जो लोगों के एक्सपीरियंस सुने हैं वह यह है कि इलेक्ट्रिक बस ना बीच में कभी-कभी रुक जाती है।"
+      }
+    },
+    {
+      "topic": "accommodation_options",
+      "details": {
+        "hostel_recommendations": "Madpackers Laxman Jhula (dormitories available with mixed and female dorm options), GoStops Laxman Jhula (private rooms and dorms available)."
+      },
+      "notes": "Hostels are recommended for budget travelers and solo travelers to meet new people.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 506,
+        "source_quote": "आई स्टेड एट मैट पैकर्स लक्ष्मण झूला... दिस टाइम व्हेन आई वेंट विद My Mom... गोस्टॉप्स में रूम मिल गया था।"
+      }
+    },
+    {
+      "topic": "attractions_and_activities",
+      "details": {
+        "activities": "Yoga, meditation classes, river rafting, bungee jumping, spa, walking around Ram Jhula and Laxman Jhula area.",
+        "temples_and_ghats": "Triveni Ghat, Parmarth Niketan, Shatrughan Ghat, Neelkanth Temple, Bhootnath Temple, Gurdwara Shri Hemkund Sahib, Beatles Ashram."
+      },
+      "notes": "Laxman Jhula has recently reopened for walking pedestrian traffic after years of construction.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1232,
+        "source_quote": "पास्ट थ्री फोर इयर्स से लक्ष्मण झूला अंडर कंस्ट्रक्शन था। फाइनली उसे खोल दिया गया है।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_1",
+      "statement": "A budget trip of 3 nights and 4 days to Rishikesh can be covered within 4000 to 5000 INR.",
+      "subject": "Trip budget",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 104,
+        "source_quote": "आप यह लगा लो थ्री नाइट्स फोर डेज़ हम लोगों ने मैक्सिमम 5000 में कवर कर लिया था। तो अगर आपका भी कुछ इस तरह का बजट है कि आप 4-5000 खर्च के तीन-चार दिन अच्छे से घूमना चाहते हो ऋषिकेश में"
+      }
+    },
+    {
+      "claim_id": "claim_2",
+      "statement": "Activa rentals can be arranged through Praveen Bhaiya for around 350 to 400 INR per day.",
+      "subject": "Vehicle rental",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 435,
+        "source_quote": "एक्टिवा अगर आपको चाहिए मैं जिन भैया से हायर करती हूं प्रवीण भैया है उनका नाम... आपको मैक्सिमम वहाँ पे ₹400 में एक्टिवा मिल जाएगी... तो 350 पर डे आप एक्टिवा ले सकते हो"
+      }
+    },
+    {
+      "claim_id": "claim_3",
+      "statement": "The nearest airport to Rishikesh is Dehradun.",
+      "subject": "Transportation",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 149,
+        "source_quote": "ऋषिकेश से सबसे नियरेस्ट एयरपोर्ट है देहरादून का।"
+      }
+    },
+    {
+      "claim_id": "claim_4",
+      "statement": "The nearest railway station to Rishikesh is Haridwar.",
+      "subject": "Transportation",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 211,
+        "source_quote": "स्टेशन है नियरेस्ट वो है हरिद्वार।"
+      }
+    },
+    {
+      "claim_id": "claim_5",
+      "statement": "Road travel by car from Delhi to Rishikesh takes a maximum of 5 to 6 hours.",
+      "subject": "Transportation",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 223,
+        "source_quote": "बाय रोड अगर आप जा रहे हो तो दिल्ली से आपको फाइव टू सिक्स आवर्स लगेंगे मैक्सिमम ऋषिकेश पहुंचने में।"
+      }
+    },
+    {
+      "claim_id": "claim_6",
+      "statement": "Sharing tuk-tuks from Nepali Farm flyover cost 100 INR per person.",
+      "subject": "Local transportation",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 345,
+        "source_quote": "शेयरिंग टुकटुक लेनी होती है आपको। ₹100 पर पर्सन वो लेते हैं।"
+      }
+    }
+  ]
+}

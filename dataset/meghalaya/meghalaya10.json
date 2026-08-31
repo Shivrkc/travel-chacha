@@ -1,0 +1,661 @@
+{
+  "schema_version": "1.1.9",
+  "document_id": "meghalaya_travel_guide_010",
+  "metadata": {
+    "source_video_id": null,
+    "title": "9 Days Meghalaya & Kaziranga Road Trip Complete Guide",
+    "publisher": "सफर पार्थ का",
+    "published_date": null,
+    "processed_at": "2026-08-26T15:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Guwahati",
+      "destination_type": "city",
+      "country": "India",
+      "region": "Assam",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 238.0,
+        "source_quote": "गुवाहाटी आपका मेन एंट्री पॉइंट होता है"
+      }
+    },
+    {
+      "name": "Shillong",
+      "destination_type": "city",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 230.0,
+        "source_quote": "सबसे पहले आपको पहुंचना होता है शिलंग"
+      }
+    },
+    {
+      "name": "Umiam Lake",
+      "destination_type": "lake",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 431.0,
+        "source_quote": "उमियम लेक जिसे बारा पानी भी कहते हैं"
+      }
+    },
+    {
+      "name": "Ward's Lake",
+      "destination_type": "lake",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 536.0,
+        "source_quote": "शुरुआत हमने की वर्ल्ड लेक से"
+      }
+    },
+    {
+      "name": "Elephant Falls",
+      "destination_type": "waterfall",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 602.0,
+        "source_quote": "एलीफेंट फॉल"
+      }
+    },
+    {
+      "name": "Mawphlang Sacred Forest",
+      "destination_type": "forest",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 652.0,
+        "source_quote": "मैफलोंग सेक्रेट फॉरेस्ट"
+      }
+    },
+    {
+      "name": "David Scott Trail",
+      "destination_type": "trekking_trail",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 726.0,
+        "source_quote": "डेविड स्कॉट ट्रैक"
+      }
+    },
+    {
+      "name": "Laitlum Grand Canyon",
+      "destination_type": "viewpoint",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 941.0,
+        "source_quote": "लैटिनम कैनन"
+      }
+    },
+    {
+      "name": "Cherrapunji",
+      "destination_type": "town",
+      "country": "India",
+      "region": "Meghalaya",
+      "related_destination": "Sohra",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1052.0,
+        "source_quote": "चेरापूंजी सोहरा की तरफ"
+      }
+    },
+    {
+      "name": "Garden of Caves",
+      "destination_type": "nature_park",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1099.0,
+        "source_quote": "गार्डन ऑफ केव्स"
+      }
+    },
+    {
+      "name": "Lynksiar Falls",
+      "destination_type": "waterfall",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1133.0,
+        "source_quote": "लिंस्कर फॉल में"
+      }
+    },
+    {
+      "name": "Prut Falls",
+      "destination_type": "waterfall",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1140.0,
+        "source_quote": "प्रूट फॉल"
+      }
+    },
+    {
+      "name": "Double Decker Living Root Bridge",
+      "destination_type": "bridge",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1207.0,
+        "source_quote": "डबल डेकर लिविंग रूट ब्रिज"
+      }
+    },
+    {
+      "name": "Mawlynnong",
+      "destination_type": "village",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1339.0,
+        "source_quote": "मोलिनोंग विलेज"
+      }
+    },
+    {
+      "name": "Dawki",
+      "destination_type": "town",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1404.0,
+        "source_quote": "इसके बाद हम निकले डॉकी की तरफ"
+      }
+    },
+    {
+      "name": "Shnongpdeng",
+      "destination_type": "village",
+      "country": "India",
+      "region": "Meghalaya",
+      "related_destination": "Dawki",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1410.0,
+        "source_quote": "सॉन्ग पडन"
+      }
+    },
+    {
+      "name": "Nongstoin",
+      "destination_type": "region",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1443.0,
+        "source_quote": "नॉनस्टर्न रीजन"
+      }
+    },
+    {
+      "name": "Mawphanlur",
+      "destination_type": "village",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1443.0,
+        "source_quote": "मैफलर"
+      }
+    },
+    {
+      "name": "Nongkhnum River Island",
+      "destination_type": "island",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1542.0,
+        "source_quote": "नोंखनम रिवर आइलैंड"
+      }
+    },
+    {
+      "name": "Weinia Falls",
+      "destination_type": "waterfall",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1620.0,
+        "source_quote": "वेनिया फॉल्स"
+      }
+    },
+    {
+      "name": "Kaziranga National Park",
+      "destination_type": "national_park",
+      "country": "India",
+      "region": "Assam",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1636.0,
+        "source_quote": "काजीरंगा नेशनल पार्क"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Guwahati to Shillong",
+      "location": "Shillong",
+      "description": "Travel from Guwahati to Shillong, stop at Umiam Lake for boating, and check in near Police Bazar.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 424.0,
+          "source_quote": "डे वन हमारा शुरू हुआ गुवाहाटी से शिलंग की तरफ।"
+        }
+      ]
+    },
+    {
+      "day_number": 2,
+      "title": "Exploring Shillong",
+      "location": "Shillong",
+      "description": "Visit Ward's Lake, Elephant Falls, Mawphlang Sacred Forest, and a portion of the David Scott Trail.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 530.0,
+          "source_quote": "शिलांग को हमने दिए दो दिन।"
+        }
+      ]
+    },
+    {
+      "day_number": 3,
+      "title": "Shillong to Cherrapunji (Sohra)",
+      "location": "Cherrapunji",
+      "locations": [
+        "Laitlum Grand Canyon",
+        "Garden of Caves",
+        "Lynksiar Falls",
+        "Prut Falls",
+        "Cherrapunji"
+      ],
+      "description": "Early morning sunrise at Laitlum Canyon, followed by stops at Garden of Caves, Lynksiar Falls, and Prut Falls en route to Cherrapunji.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 933.0,
+          "source_quote": "डे थ्री की शुरुआत हुई बहुत ही जल्दी। हम सुबह 3:30 बजे उठ गए क्योंकि हमें पहुंचना था लैटिनम कैनन सनराइज़ के लिए।"
+        }
+      ]
+    },
+    {
+      "day_number": 4,
+      "title": "Cherrapunji (Nongriat Trek Day)",
+      "location": "Cherrapunji",
+      "locations": [
+        "Cherrapunji",
+        "Double Decker Living Root Bridge"
+      ],
+      "description": "Trek down to the Double Decker Living Root Bridge.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 1203.0,
+          "source_quote": "डे फोर की शुरुआत हुई हमारे ट्रिप के सबसे मुश्किल लेकिन सबसे एक्साइटिंग हिस्से से डबल डेकर लिविंग रूट ब्रिज"
+        }
+      ]
+    },
+    {
+      "day_number": 5,
+      "title": "Cherrapunji to Mawlynnong to Dawki (Shnongpdeng)",
+      "location": "Shnongpdeng",
+      "locations": [
+        "Mawlynnong",
+        "Dawki",
+        "Shnongpdeng"
+      ],
+      "primary_location": "Shnongpdeng",
+      "description": "Visit Mawlynnong village, continue to Dawki for boating on the Umngot River, and stay in Shnongpdeng.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 1337.0,
+          "source_quote": "डे फाइव की शुरुआत हुई मोलिनोंग विलेज की तरफ निकलते हुए... इसके बाद हम निकले डॉकी की तरफ... हमने स्टे किया डॉकी से आगे सॉन्ग पडन में।"
+        }
+      ]
+    },
+    {
+      "day_number": 6,
+      "title": "Shnongpdeng to Mawphanlur",
+      "location": "Mawphanlur",
+      "locations": [
+        "Shnongpdeng",
+        "Mawphanlur",
+        "Nongstoin"
+      ],
+      "description": "Travel toward Mawphanlur through the Nongstoin region, handling traffic delays, and check in at the guest house.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 1435.0,
+          "source_quote": "डे सिक्स हमारे लिए काफी थकाने वाला पर सीख देने वाला दिन था... मैफलर जो मेघालय के नॉनस्टर्न रीजन में आता है।"
+        }
+      ]
+    },
+    {
+      "day_number": 7,
+      "title": "Nongstoin to Nongkhnum River Island",
+      "location": "Nongkhnum River Island",
+      "locations": [
+        "Nongstoin",
+        "Nongkhnum River Island"
+      ],
+      "description": "Travel toward and explore Nongkhnum River Island.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 1541.0,
+          "source_quote": "डे सेवन पर हम निकले नोंखनम रिवर आइलैंड की तरफ।"
+        }
+      ]
+    },
+    {
+      "day_number": 8,
+      "title": "Nongstoin to Weinia Falls to Kaziranga National Park",
+      "location": "Kaziranga National Park",
+      "locations": [
+        "Nongstoin",
+        "Weinia Falls",
+        "Kaziranga National Park"
+      ],
+      "description": "Visit Weinia Falls before crossing into Assam toward Kaziranga.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 1614.0,
+          "source_quote": "डे एट को हमने मेघालय को बाय-ब बोला और निकल गए आसाम की तरफ। पर निकलने से पहले हमने विजिट किया वेनिया फॉल्स।"
+        }
+      ]
+    },
+    {
+      "day_number": 9,
+      "title": "Kaziranga Safari to Guwahati Airport to Delhi",
+      "location": "Kaziranga National Park",
+      "locations": [
+        "Kaziranga National Park",
+        "Guwahati"
+      ],
+      "description": "Morning jeep safari at Kaziranga National Park, followed by the drive to Guwahati Airport for the return flight.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 1702.0,
+          "source_quote": "डे नाइन जो कि है इस नाइन डेज की रोड ट्रिप का आखिरी दिन... सफारी खत्म करके हम तुरंत निकल गए गुवाहाटी एयरपोर्ट के लिए।"
+        }
+      ]
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Car rental per day (including FASTag)",
+      "category": "transportation",
+      "subcategory": "car_rental",
+      "amount": 2800.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 343.0,
+        "source_quote": "इसका पर डे चार्ज हमें पड़ा ₹2800 जिसमें टैग इंक्लूडेड था।"
+      }
+    },
+    {
+      "item_description": "Total trip car and petrol budget for 9 days",
+      "category": "transportation",
+      "subcategory": "source_reported_total",
+      "amount": 33700.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_trip",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 397.0,
+        "source_quote": "9 डेज की यह ट्रिप में पेट्रोल का खर्चा मिलाकर टोटल बजट कुछ 33,700 के आसपास रहा।"
+      }
+    },
+    {
+      "item_description": "Elephant Falls entry charges",
+      "category": "activity_fee",
+      "subcategory": "entry_ticket",
+      "amount": 100.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 609.0,
+        "source_quote": "और यहां के जो चार्जेस है वो ₹100 हैं।"
+      }
+    },
+    {
+      "item_description": "Laitlum View Point entry fee",
+      "category": "activity_fee",
+      "subcategory": "entry_ticket",
+      "amount": 20.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1007.0,
+        "source_quote": "इसकी एंट्री फीस ₹20 ईच पर्सन थी।"
+      }
+    },
+    {
+      "item_description": "Garden of Caves entry fee",
+      "category": "activity_fee",
+      "subcategory": "entry_ticket",
+      "amount": 100.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1103.0,
+        "source_quote": "100 फॉर ईच पर्सन"
+      }
+    },
+    {
+      "item_description": "Garden of Caves camera charge",
+      "category": "activity_fee",
+      "subcategory": "camera_fee",
+      "amount": 100.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_camera",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1105.0,
+        "source_quote": "एंड 100 फॉर कैमरा ऑल्सो।"
+      }
+    },
+    {
+      "item_description": "Garden of Caves parking fee",
+      "category": "transportation",
+      "subcategory": "parking",
+      "amount": 20.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_car",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1106.0,
+        "source_quote": "₹20 फॉर पार्किंग।"
+      }
+    },
+    {
+      "item_description": "Trekking stick rental",
+      "category": "equipment",
+      "subcategory": "rental",
+      "amount": 50.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_item",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1312.0,
+        "source_quote": "यह आपको ट्रैक के स्टार्टिंग पॉइंट पर सिर्फ ₹50 में मिल जाएगी।"
+      }
+    },
+    {
+      "item_description": "Kaziranga Jeep Safari fee",
+      "category": "activity_fee",
+      "subcategory": "safari",
+      "amount": 3000.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_tour",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1724.0,
+        "source_quote": "हमने 3000 दिए जीप सफारी के।"
+      }
+    },
+    {
+      "item_description": "Kaziranga professional camera fee",
+      "category": "activity_fee",
+      "subcategory": "camera_fee",
+      "amount": 1000.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_camera",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1729.0,
+        "source_quote": "अगर आप प्रोफेशनल कैमरा कैरी कर रहे हैं तो उसका चार्ज 1000 अलग से होता है।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "accommodation",
+      "details": {
+        "recommended_shillong_base": "Police Bazar area"
+      },
+      "notes": "Staying near Police Bazar in Shillong is recommended for walkable access to cafes, shopping, and transport.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 504.0,
+        "source_quote": "मेरा सजेशन यही रहेगा कि शिलंग में स्टे आप पुलिस बाजार के आसपास ही लें"
+      }
+    },
+    {
+      "topic": "accommodation_specific_mentions",
+      "details": {
+        "mentioned_stays": [
+          {
+            "name": "Viva Shillong",
+            "context": "Checked in near Police Bazaar",
+            "source_timestamp_seconds": 498.0
+          },
+          {
+            "name": "Silwano Sunrise Homestay",
+            "context": "Not recommended by creator",
+            "source_timestamp_seconds": 918.0
+          },
+          {
+            "name": "Samica Resort",
+            "context": "Cherrapunji stay with relaxing vibe",
+            "source_timestamp_seconds": 1194.0
+          },
+          {
+            "name": "Garu Adventure",
+            "context": "Shnongpdeng riverside camping",
+            "source_timestamp_seconds": 1429.0
+          },
+          {
+            "name": "Mawphanlur Natural Lake Guest House",
+            "context": "Mawphanlur stay",
+            "source_timestamp_seconds": 1524.0
+          },
+          {
+            "name": "Edna Homestay",
+            "context": "Nongstoin stay with kitchen setup",
+            "source_timestamp_seconds": 1602.0
+          },
+          {
+            "name": "Nature Hunt Eco Camp",
+            "context": "Kaziranga/Kohora stay",
+            "source_timestamp_seconds": 1634.0
+          }
+        ]
+      },
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 498.0,
+        "source_quote": "इसके बाद हमने चेक इन किया विवा शिलॉन्ग में... सिलवानो सनराइज होम स्टे... सैमिका रिसोर्ट... गवू एडवेंचर... मैफल और नेचुरल लेक गेस्ट हाउस... एडना होम स्टे... नेचर हंट इको कैंप कोरा।"
+      }
+    },
+    {
+      "topic": "transportation",
+      "details": {
+        "options": [
+          "Shared cab",
+          "Private taxi",
+          "Bus",
+          "Self-drive car"
+        ]
+      },
+      "notes": "Self-drive car offers flexibility for stopping and exploring at will.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 314.0,
+        "source_quote": "यहां घूमने के लिए आपके पास चार ऑप्शंस हैं। शेयरर्ड कैब, प्राइवेट टैक्सी, बसेस या मेरी तरह सेल्फ ड्राइव कार।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "Meghalaya is referred to as the house of clouds and is considered the wettest place in the world.",
+      "subject": "geography",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 121.0,
+        "source_quote": "मेघालय जिसे बादलों का घर कहा जाता है। मेघालय को दुनिया का सबसे वेटेस्ट प्लेस माना जाता है।"
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "Mawlynnong is known as Asia's cleanest village.",
+      "subject": "tourism",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1339.0,
+        "source_quote": "मोलिनोंग विलेज की तरफ निकलते हुए जिसे एशियास क्लीनेस्ट विलेज कहा जाता है।"
+      }
+    }
+  ]
+}

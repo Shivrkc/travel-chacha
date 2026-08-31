@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.1.9",
+  "document_id": "meghalaya_travel_guide_011",
+  "metadata": {
+    "source_video_id": null,
+    "title": "Meghalaya & Living Root Bridge Travel Guide",
+    "publisher": "सफर पार्थ का",
+    "published_date": null,
+    "processed_at": "2026-08-26T14:44:17Z"
+  },
+  "destinations": [
+    {
+      "name": "Guwahati",
+      "destination_type": "city",
+      "country": "India",
+      "region": "Assam",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 65.0,
+        "source_quote": "मैं हूं गुवाहाटी के अंदर"
+      }
+    },
+    {
+      "name": "Nongstong",
+      "destination_type": "village",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 10.0,
+        "source_quote": "यह है नोंग स्टोंग। मेघालय का एक ऐसा रिमोट विलेज"
+      }
+    },
+    {
+      "name": "Laitlum",
+      "destination_type": "viewpoint",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 333.0,
+        "source_quote": "यह जो आप देख रहे हैं यह है लाइटम।"
+      }
+    },
+    {
+      "name": "Cherrapunji",
+      "destination_type": "town",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1023.0,
+        "source_quote": "चेरापूंजी का सेवन सिस्टर्स वॉटरफॉल"
+      }
+    },
+    {
+      "name": "Seven Sisters Waterfall",
+      "destination_type": "waterfall",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1023.0,
+        "source_quote": "चेरापूंजी का सेवन सिस्टर्स वॉटरफॉल"
+      }
+    },
+    {
+      "name": "Double Decker Living Root Bridge",
+      "destination_type": "bridge",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1316.0,
+        "source_quote": "मैं जा रहा हूं लिविंग रूट ब्रिज पर"
+      }
+    },
+    {
+      "name": "Mawlynnong",
+      "destination_type": "village",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1495.0,
+        "source_quote": "यह है एशियास क्लीनेस्ट विलेज... जिसका नाम है मेवलोंग"
+      }
+    }
+  ],
+  "itinerary": [],
+  "expenses": [],
+  "practical_information": [
+    {
+      "topic": "culture",
+      "details": {
+        "society_type": "Matrilineal society",
+        "head_of_household": "Woman"
+      },
+      "notes": "The source describes Meghalaya as having a matrilineal society in which women can be heads of households.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 512.0,
+        "source_quote": "यहां पर मैट्रलिनियल सोसाइटी जो है वो यहां पर वर्क करती है। यानी कि जो हेड ऑफ हाउस होगी वो एक वूमन होगी"
+      }
+    },
+    {
+      "topic": "food_and_dining",
+      "details": {
+        "vegetarian_food": "The source states that vegetarian food mainly consists of rice.",
+        "non_vegetarian_food": "The source states that many non-vegetarian food options are available."
+      },
+      "notes": "The source describes rice as the main vegetarian food mentioned and says that many options are available for non-vegetarians.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 747.0,
+        "source_quote": "वेजिटेरियन फूड के अंदर आपको यहां पर सिर्फ चावल देखने को मिलते हैं... अगर आप एक नॉन वेजिटेरियन फैन हैं तो यहां पर आपको बहुत कुछ मिलने वाला है।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "The source states that Meghalaya means the house of clouds and that Cherrapunji is referred to as the wettest place on earth.",
+      "subject": "geography",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 36.0,
+        "source_quote": "मेघालय जिसका मतलब होता है बादलों का घर... चेरापूंजी को वेटेस्ट प्लेस ऑन अर्थ भी कहा गया है।"
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "The source describes Mawlynnong as Asia's cleanest village.",
+      "subject": "tourism",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1495.0,
+        "source_quote": "यह है एशियास क्लीनेस्ट विलेज... जिसका नाम है मेवलोंग"
+      }
+    }
+  ]
+}

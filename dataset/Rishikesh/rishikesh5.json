@@ -1,0 +1,607 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "jaipur-to-rishikesh-travel-vlog",
+  "metadata": {
+    "source_video_id": "jaipur_to_rishikesh_vlog",
+    "title": "ऋषिकेश जहां आत्मा को शांति मिलती है",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-16T01:52:35Z"
+  },
+  "destinations": [
+    {
+      "name": "Haridwar",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 137,
+        "source_quote": "ऋषिकेश पहुंचने के लिए सबसे पहले हम हरिद्वार आए थे।"
+      }
+    },
+    {
+      "name": "Rishikesh",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 11,
+        "source_quote": "पवित्र गंगा के तट पर बसा ऋषिकेश प्रकृति और आध्यात्म का एक ऐसा अनूठा संगम है"
+      }
+    },
+    {
+      "name": "Tapovan",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 214,
+        "source_quote": "ऋषिकेश में आपको सबसे पहले तपोवन आ जाना है।"
+      }
+    },
+    {
+      "name": "Shivpuri",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 231,
+        "source_quote": "अब तपोवन से हम सीधे आ गए हैं शिवपुरी जहां पर हमारी कैंप साइट है"
+      }
+    },
+    {
+      "name": "Shivpuri Beach",
+      "aliases": [
+        "Goa Beach"
+      ],
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 444,
+        "source_quote": "लेकिन इस प्लेस का रियल नेम शिवपुरी बीच है। गोवा बीच की तरह यहां की वाइफ भी है। इसीलिए लोग इसे गोवा बीच बोलते हैं।"
+      }
+    },
+    {
+      "name": "Janki Setu",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 530,
+        "source_quote": "सबसे पहले आपको यह जानकी सेतु देखने को मिलेगा।"
+      }
+    },
+    {
+      "name": "Ram Jhula",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 532,
+        "source_quote": "यहां से राम झूला 900 मीटर की दूरी पर है"
+      }
+    },
+    {
+      "name": "Laxman Jhula",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 538,
+        "source_quote": "और लक्ष्मण झूला 3 कि.मी. की दूरी पर है।"
+      }
+    },
+    {
+      "name": "Parmarth Niketan Ashram",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 555,
+        "source_quote": "बीच में आपको यह परमार्थ निकेतन आश्रम और इसके सामने होने वाली भव्य गंगा आरती का घाट देखने को मिलेगा।"
+      }
+    },
+    {
+      "name": "Gita Bhavan",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 625,
+        "source_quote": "और यहीं पर पास में यह गीता भवन आश्रम बना हुआ है।"
+      }
+    },
+    {
+      "name": "Neer Waterfall",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 718,
+        "source_quote": "अब हम जाने वाले हैं तपोवन से 4 कि.मी. दूर नीर वॉटरफॉल देखने के लिए।"
+      }
+    },
+    {
+      "name": "Beatles Ashram (84 Kutia)",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 801,
+        "source_quote": "नीर वॉटरफॉल देखने के बाद अब हम आ गए हैं बीटल आश्रम को देखने के लिए जिसे 84 कुटिया आश्रम भी कहा जाता है।"
+      }
+    },
+    {
+      "name": "Hemkund Sahib Gurudwara",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 853,
+        "source_quote": "ऋषिकेश में हेमकुंड साहिब गुरुद्वारा भी बना हुआ है"
+      }
+    },
+    {
+      "name": "Trimbakeshwar Temple (13 Manjila Temple)",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 934,
+        "source_quote": "लक्ष्मण झूला के पास में ही यह त्रंबकेश्वर मंदिर बना हुआ है। यह मंदिर 13 मंजिला होने के कारण इस मंदिर को 13 मंजिला मंदिर भी कहा जाता है"
+      }
+    },
+    {
+      "name": "Neelkanth Mahadev Temple",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 950,
+        "source_quote": "त्रंबकेश्वर मंदिर से अब हम जाएंगे नीलकंठ महादेव टेंपल में जो मणिकूट पर्वत पर स्थित है।"
+      }
+    },
+    {
+      "name": "Bhootnath Temple",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1042,
+        "source_quote": "ऋषिकेश का सबसे ऊंचा मंदिर बना हुआ है जिसका नाम है भूतनाथ टेंपल।"
+      }
+    },
+    {
+      "name": "Triveni Ghat",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1101,
+        "source_quote": "शाम होते ही ऋषिकेश में आए सारे लोग त्रिवेणी घाट की ओर खींचे चले आते हैं।"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": null,
+      "title": "Arrival via Haridwar to Rishikesh",
+      "location": "Haridwar to Rishikesh",
+      "description": "Reached Haridwar first, then took a bus or sharing temo to Rishikesh.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 137,
+        "source_quote": "ऋषिकेश पहुंचने के लिए सबसे पहले हम हरिद्वार आए थे। एंड हरिद्वार घूमने के बाद यहीं से आपको ऋषिकेश जाने के लिए बस या शेयरिंग टेमो मिल जाएंगे। जिनमें आप ₹50 देकर ऋषिकेश पहुंच सकते हैं।"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Reaching Tapovan and Renting a Scooty",
+      "location": "Tapovan",
+      "description": "Came to Tapovan and rented a scooty.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 214,
+        "source_quote": "ऋषिकेश में आपको सबसे पहले तपोवन आ जाना है। यहां से आपको ले लेनी है स्कूटी रेंट पर जो आपको मिल जाएगी अराउंड ₹500 से ₹700 के बीच में पर डे के लिए और आपको टू डेज के लिए ले लेनी है।"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Travel to Shivpuri and Campsite Stay",
+      "location": "Shivpuri",
+      "description": "Moved from Tapovan to Shivpuri to stay at a Riverside campsite.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 231,
+        "source_quote": "अब तपोवन से हम सीधे आ गए हैं शिवपुरी जहां पर हमारी कैंप साइट है और यहीं पर शिवपुरी में राफ्टिंग बंजी जंपिंग होती है।"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "River Rafting and Shivpuri Beach Visit",
+      "location": "Shivpuri / Shivpuri Beach",
+      "aliases": [
+        "Goa Beach"
+      ],
+      "description": "Did river rafting from Shivpuri and visited Shivpuri Beach (also known as Goa Beach).",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 337,
+        "source_quote": "कैंप में आकर लंच करके थोड़ी देर रेस्ट करने के बाद हम निकल पड़े राफ्टिंग करने के लिए।"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Exploring Rishikesh Bridges, Ashrams, and Markets",
+      "location": "Rishikesh",
+      "description": "Checked out after breakfast, explored Janki Setu, Ram Jhula, Parmarth Niketan, Gita Bhavan, and local shopping market.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 516,
+        "source_quote": "और मॉर्निंग में ब्रेकफास्ट करने के बाद यहां से चेक आउट करके हम वापस आ गए ऋषिकेश घूमने के लिए।"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Neer Waterfall Visit",
+      "location": "Neer Waterfall",
+      "description": "Visited Neer Waterfall located 4 km from Tapovan.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 718,
+        "source_quote": "अब हम जाने वाले हैं तपोवन से 4 कि.मी. दूर नीर वॉटरफॉल देखने के लिए।"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Beatles Ashram (84 Kutia) Visit",
+      "location": "Beatles Ashram",
+      "description": "Visited Beatles Ashram located in Rajaji National Park.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 801,
+        "source_quote": "नीर वॉटरफॉल देखने के बाद अब हम आ गए हैं बीटल आश्रम को देखने के लिए जिसे 84 कुटिया आश्रम भी कहा जाता है।"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Bus or sharing temo from Haridwar to Rishikesh",
+      "category": "transportation",
+      "amount": 50,
+      "currency": "INR",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 144,
+        "source_quote": "जिनमें आप ₹50 देकर ऋषिकेश पहुंच सकते हैं।"
+      }
+    },
+    {
+      "item_description": "Hotel room charges in Rishikesh (range start to max)",
+      "category": "accommodation",
+      "price_range": {
+        "min_amount": 1000,
+        "max_amount": 2500
+      },
+      "currency": "INR",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 200,
+        "source_quote": "जिनमें बेस्ट होटल रूम के चार्जेस ₹1000 से स्टार्ट होकर 2500 तक है।"
+      }
+    },
+    {
+      "item_description": "Scooty rental per day",
+      "category": "equipment_rental",
+      "price_range": {
+        "min_amount": 500,
+        "max_amount": 700
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 223,
+        "source_quote": "जो आपको मिल जाएगी अराउंड ₹500 से ₹700 के बीच में पर डे के लिए"
+      }
+    },
+    {
+      "item_description": "Swiss cottage camp with attach bathroom (TourismTrip.com)",
+      "category": "accommodation",
+      "amount": 1500,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 298,
+        "source_quote": "यह है हमारा स्विस कॉटेज कैंप वि अटैच बाथरूम जिसको हमने बुक किया था टूरिज्म trip.com से और इसके चार्जेस हमको लगे थे पर पर्सन ₹1500"
+      }
+    },
+    {
+      "item_description": "Family camp / deluxe luxury camp per night charges",
+      "category": "accommodation",
+      "price_range": {
+        "min_amount": 2000,
+        "max_amount": 3000
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 306,
+        "source_quote": "फैमिली कैंप, डीलक्स लग्जरी कैंप बने हुए हैं। जिनके चार्जेस पर नाइट के लिए ₹2000 से ₹3000 तक रहते हैं।"
+      }
+    },
+    {
+      "item_description": "16 km river rafting",
+      "category": "activity_fee",
+      "amount": 800,
+      "currency": "INR",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 392,
+        "source_quote": "लाइक 16 कि.मी. राफ्टिंग के चार्जेस ₹800"
+      }
+    },
+    {
+      "item_description": "22 km river rafting",
+      "category": "activity_fee",
+      "amount": 1200,
+      "currency": "INR",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 392,
+        "source_quote": "22 कि.मी. की राफ्टिंग के ₹1200 रहते हैं।"
+      }
+    },
+    {
+      "item_description": "Drone shoot and GoPro shoot for rafting",
+      "category": "activity_fee",
+      "price_range": {
+        "min_amount": 800,
+        "max_amount": 1500
+      },
+      "currency": "INR",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 402,
+        "source_quote": "और इनमें ड्रोन शूट, गोप्रो शूट के अलग से चार्जेस ₹800 से ₹1500 तक लगते हैं।"
+      }
+    },
+    {
+      "item_description": "Bungee jumping starting charges",
+      "category": "activity_fee",
+      "amount": 4000,
+      "currency": "INR",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 492,
+        "source_quote": "और यहां पर बंजी जंपिंग करने के लिए ₹4000 से स्टार्टिंग चार्जेस है।"
+      }
+    },
+    {
+      "item_description": "Boat ride to cross the Ganges at Ram Jhula",
+      "category": "transportation",
+      "amount": 40,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 694,
+        "source_quote": "जिसका टिकट वन साइड ओनली ₹40 पर पर्सन है।"
+      }
+    },
+    {
+      "item_description": "Forest Department entry ticket for Neer Waterfall",
+      "category": "entry_fee",
+      "amount": 30,
+      "currency": "INR",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 724,
+        "source_quote": "नीर वॉटरफॉल तक जाने के लिए आपको सबसे पहले फॉरेस्ट डिपार्टमेंट से ₹30 की एंट्री टिकट लेनी होती है"
+      }
+    },
+    {
+      "item_description": "Forest Department entry ticket for Beatles Ashram (84 Kutia)",
+      "category": "entry_fee",
+      "amount": 200,
+      "currency": "INR",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 810,
+        "source_quote": "और यहां पर फॉरेस्ट डिपार्टमेंट से ₹200 की एंट्री टिकट लेनी होती है।"
+      }
+    },
+    {
+      "item_description": "Sharing taxi from Trimbakeshwar temple to Neelkanth Mahadev Temple (return)",
+      "category": "transportation",
+      "amount": 200,
+      "currency": "INR",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1012,
+        "source_quote": "वहां से ₹200 का किराया देकर आप आ सकते हैं जिसमें आना और जाना शामिल रहता है"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "transportation",
+      "details": {
+        "distance_haridwar_to_rishikesh_km": 26,
+        "transport_options": "Bus or sharing temo from Haridwar"
+      },
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 144,
+        "source_quote": "हरिद्वार से ऋषिकेश 26 कि.मी. के डिस्टेंस पर है और आप ट्रेन से भी डायरेक्ट ऋषिकेश पहुंच सकते हैं।"
+      }
+    },
+    {
+      "topic": "ride_hailing",
+      "details": {
+        "ride_hailing_statement": "Speaker states that Ola/Uber and Rapido are not available."
+      },
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 417,
+        "source_quote": "ओला ओवर यहां पे चलती है ना ही रैपिडो चलती है।"
+      }
+    },
+    {
+      "topic": "accommodation",
+      "details": {
+        "gita_bhavan_rule": "Rooms available only for families, single persons are not given rooms."
+      },
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 629,
+        "source_quote": "लेकिन अगर आपको यहां पर कमरा लेना है तो आपके साथ में फैमिली होनी चाहिए। तभी आपको रूम मिलेगा। सिंगल पर्सन को यहां पर रूम नहीं दिया जाता है"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_1",
+      "statement": "Haridwar is 26 km away from Rishikesh.",
+      "subject": "Distance from Haridwar to Rishikesh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 148,
+        "source_quote": "हरिद्वार से ऋषिकेश 26 कि.मी. के डिस्टेंस पर है"
+      }
+    },
+    {
+      "claim_id": "claim_2",
+      "statement": "Goa Beach in Shivpuri gets its name because it has white sand on the river bank like Goa.",
+      "subject": "Goa Beach Shivpuri naming",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 428,
+        "source_quote": "एक्चुअल में यहां पर गोवा की तरह रिवर के किनारे पर वाइट सैंड है। एंड यह पूरा सीन एक गोवा बीच की तरह लगता है। ... इसीलिए लोग इसे गोवा बीच बोलते हैं।"
+      }
+    },
+    {
+      "claim_id": "claim_3",
+      "statement": "Bungee jumping platform in Rishikesh is India's highest bungee jumping platform.",
+      "subject": "Bungee jumping platform height",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 496,
+        "source_quote": "यहां पर इंडिया का सबसे ऊंचा बंजी जंपिंग प्लेटफार्म है।"
+      }
+    },
+    {
+      "claim_id": "claim_4",
+      "statement": "Janki Setu is 274 meters long and is important for walking and two-wheelers.",
+      "subject": "Janki Setu dimensions and usage",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 536,
+        "source_quote": "274 मीटर लंबा यह सेतु पैदल चलने और टू व्हीलर के लिए इंपॉर्टेंट रास्ता है जो अपनी रंग बिरंगी नाइट लाइट के लिए फेमस है।"
+      }
+    },
+    {
+      "claim_id": "claim_5",
+      "statement": "Ram Jhula was built in 1983.",
+      "subject": "Ram Jhula history",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 699,
+        "source_quote": "राम झूला को 1983 में बनवाया गया था।"
+      }
+    },
+    {
+      "claim_id": "claim_6",
+      "statement": "The Beatles band group visited in 1968 and stayed at the ashram (84 Kutia) to meditate and make music.",
+      "subject": "Beatles band history at the ashram",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 810,
+        "source_quote": "1968 में ब्रिटेन से इस जगह पर बीटल्स बैंड ग्रुप आया था और वो ग्रुप इसी जगह पर रहता था और यहीं पर वो लोग मेडिटेशन करते थे एंड यहीं पर रहते हुए उन्होंने वह सारे म्यूजिक बनाए थे जो कि वर्ल्ड फेमस हो गए थे।"
+      }
+    },
+    {
+      "claim_id": "claim_7",
+      "statement": "Trimbakeshwar Temple is 13 stories high and houses multiple deity shrines inside.",
+      "subject": "Trimbakeshwar Temple description",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 934,
+        "source_quote": "लक्ष्मण झूला के पास में ही यह त्रंबकेश्वर मंदिर बना हुआ है। यह मंदिर 13 मंजिला होने के कारण इस मंदिर को 13 मंजिला मंदिर भी कहा जाता है और इस मंदिर के अंदर ही अनेक देवी देवताओं के मंदिर भी बने हुए हैं।"
+      }
+    },
+    {
+      "claim_id": "claim_8",
+      "statement": "At Neelkanth Mahadev Temple, there is no Shivling inside; instead, Lord Shiva's throat (kanth) is worshipped because he drank poison here during Samudra Manthan.",
+      "subject": "Neelkanth Mahadev Temple worship detail",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1022,
+        "source_quote": "यहां पर मंदिर के अंदर शिवलिंग नहीं है। यहां पर शिव जी के कंठ की पूजा की जाती है। माना जाता है कि जब समुद्र मंथन हुआ था तब शिवजी ने जो विष पिया था उसकी वजह से शिवजी के गले में जलन हो रही थी तो उसे शांत करने के लिए शिवजी ने इसी जगह पर तपस्या की थी।"
+      }
+    },
+    {
+      "claim_id": "claim_9",
+      "statement": "Bhootnath Temple is an 11-story temple located 1 km from Ram Jhula, surrounded by Rajaji National Park.",
+      "subject": "Bhootnath Temple description",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1038,
+        "source_quote": "राम झूला से ओन्ली 1 कि.मी. के डिस्टेंस पर ऋषिकेश का सबसे ऊंचा मंदिर बना हुआ है जिसका नाम है भूतनाथ टेंपल। इस 11 मंजिला मंदिर से आपको लगभग पूरे ऋषिकेश का मेस्मराइजिंग व्यू देखने को मिलता है और यह मंदिर भगवान शिव जी को समर्पित है जो राजाजी नेशनल पार्क से घिरा हुआ है।"
+      }
+    },
+    {
+      "claim_id": "claim_10",
+      "statement": "Rishikesh to Neelkanth Mahadev Temple distance is 20 km, requiring 1 km of walking after arrival.",
+      "subject": "Neelkanth Mahadev Temple distance and walking",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 955,
+        "source_quote": "ऋषिकेश से नीलकंठ महादेव मंदिर 20 कि.मी. की दूरी पर है। यहां पर पहुंचने के बाद हमें 1 कि.मी. पैदल चलकर मंदिर तक जाना होता है"
+      }
+    },
+    {
+      "claim_id": "claim_11",
+      "statement": "Queue for darshan at Neelkanth Mahadev Temple takes 1 to 1.5 hours.",
+      "subject": "Neelkanth Mahadev Temple queue duration",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1017,
+        "source_quote": "और इस मंदिर में दर्शन करने के लिए हमें एक से डेढ़ घंटे तक लाइन में लगना पड़ता है।"
+      }
+    },
+    {
+      "claim_id": "claim_12",
+      "statement": "Ram Jhula is 900 meters away from Janki Setu, and Laxman Jhula is 3 km away from Janki Setu.",
+      "subject": "Distances between Janki Setu, Ram Jhula, and Laxman Jhula",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 532,
+        "source_quote": "यहां से राम झूला 900 मीटर की दूरी पर है जहां पर हम जाने वाले हैं और लक्ष्मण झूला 3 कि.मी. की दूरी पर है।"
+      }
+    },
+    {
+      "claim_id": "claim_13",
+      "statement": "Reaching the main area of Neer Waterfall involves 1.5 km of trekking after taking a ₹30 entry ticket.",
+      "subject": "Neer Waterfall trekking and entry",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 722,
+        "source_quote": "नीर वॉटरफॉल तक जाने के लिए आपको सबसे पहले फॉरेस्ट डिपार्टमेंट से ₹30 की एंट्री टिकट लेनी होती है और वॉटरफॉल के मेन एरिया तक जाने के लिए आपको 1.5 कि.मी. की ट्रैकिंग भी करनी होती है।"
+      }
+    },
+    {
+      "claim_id": "claim_14",
+      "statement": "Beatles Ashram is located in Rajaji National Park and has an entry ticket of ₹200.",
+      "subject": "Beatles Ashram location and entry fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 805,
+        "source_quote": "यह आश्रम राजाजी नेशनल पार्क में बना हुआ है। और यहां पर फॉरेस्ट डिपार्टमेंट से ₹200 की एंट्री टिकट लेनी होती है।"
+      }
+    }
+  ]
+}

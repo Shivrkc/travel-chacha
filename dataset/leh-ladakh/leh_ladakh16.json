@@ -1,0 +1,242 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_ladakh_bike_trip_guide_016",
+  "metadata": {
+    "source_video_id": "transcript_16",
+    "title": "Ladakh Bike Trip Planning Guide",
+    "publisher": "Mahi & Pawan",
+    "published_date": null,
+    "processed_at": "2026-08-29T08:21:37Z"
+  },
+  "destinations": [
+    {
+      "name": "Leh",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2.47,
+        "source_quote": "लद्दाख में अगर लेह की बात करें तो लद्दाख की जो कैपिटल सिटी है जो उस लद्दाख के एरिया में जो सबसे मेन सिटी है वो है लेह।"
+      }
+    },
+    {
+      "name": "Ladakh",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2.34,
+        "source_quote": "लद्दाख को पूरा एक अलग यूनियन टेरिटरी बना दिया।"
+      }
+    },
+    {
+      "name": "Srinagar",
+      "country": "India",
+      "region": "Jammu and Kashmir",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 10.44,
+        "source_quote": "हमारा जो टारगेट रहेगा वो यह रहेगा कि हमें पहुंचना है जम्मू से श्रीनगर।"
+      }
+    },
+    {
+      "name": "Kargil",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 16.06,
+        "source_quote": "हमारा टारगेट रहेगा हमें कारगिल पहुंचना है।"
+      }
+    },
+    {
+      "name": "Nubra Valley",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 21.23,
+        "source_quote": "हमारा टारगेट रहेगा। हमें पहुंचना है नब्रा वैली।"
+      }
+    },
+    {
+      "name": "Pangong Lake",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 23.14,
+        "source_quote": "हम डे सेवन में पेंगोंग लेक के लिए निकलेंगे।"
+      }
+    },
+    {
+      "name": "Manali",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 27.59,
+        "source_quote": "हमारा टारगेट रहेगा मनाली। हमें मनाली पहुंचना है"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Delhi to Jammu",
+      "location": "Jammu",
+      "description": "Start from Delhi and travel to Jammu.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 9.5,
+        "source_quote": "डे वन हमारा शुरू होगा दिल्ली से। हमें डे वन में दिल्ली से हमें पहुंचना है जम्मू।"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Jammu to Srinagar",
+      "location": "Srinagar",
+      "description": "Travel from Jammu to Srinagar.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 10.42,
+        "source_quote": "डे टू में हमें पहुंचना है। हमारा जो टारगेट रहेगा वो यह रहेगा कि हमें पहुंचना है जम्मू से श्रीनगर।"
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Srinagar to Kargil",
+      "location": "Kargil",
+      "description": "Travel from Srinagar to Kargil.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 16.05,
+        "source_quote": "डे फोर्थ में हमें सुबह जल्दी निकलना है और हमारा टारगेट रहेगा हमें कारगिल पहुंचना है।"
+      }
+    },
+    {
+      "day_number": 5,
+      "title": "Kargil to Leh",
+      "location": "Leh",
+      "description": "Travel from Kargil to Leh.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 17.59,
+        "source_quote": "डे फाइव में हमारा टारगेट रहेगा हमें कारगिल से पहुंचना है लेह"
+      }
+    },
+    {
+      "day_number": 6,
+      "title": "Leh Rest Day",
+      "location": "Leh",
+      "description": "Take a rest day in Leh after reaching Leh.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 19.42,
+        "source_quote": "डे सिक्स में मैं यह कहूंगा कि यह रेस्ट डे होना चाहिए क्योंकि आपकी बॉडी आप ले पहुंचे हैं।"
+      }
+    },
+    {
+      "day_number": 7,
+      "title": "Leh to Nubra Valley",
+      "location": "Nubra Valley",
+      "description": "Travel from Leh crossing Khardung La pass to reach Nubra Valley.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 21.32,
+        "source_quote": "लेह से निकलेंगे और खारदंगला पास आएगा बीच में खारदंगला पास क्रॉस करके हम पहुंच जाएंगे नब्रा वैली।"
+      }
+    },
+    {
+      "day_number": 8,
+      "title": "Pangong to Leh",
+      "location": "Leh",
+      "description": "Travel from Pangong to Leh.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 25.37,
+        "source_quote": "डे एट में हमें क्या करना है? हमें निकलना है पेंगोंग से और हमें पहुंचना है लेह।"
+      }
+    },
+    {
+      "day_number": 9,
+      "title": "Leh to Sarchu",
+      "location": "Sarchu",
+      "description": "Travel from Leh to Sarchu.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 26.43,
+        "source_quote": "डे नाइन में हमें ले से निकलना है और ले से हमें पहुंचना है सरचू।"
+      }
+    },
+    {
+      "day_number": 10,
+      "title": "Sarchu to Manali",
+      "location": "Manali",
+      "description": "Travel from Sarchu to Manali.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 27.57,
+        "source_quote": "डे 10 की हम बात करें तो डे 10 में हमें सर्चू से निकलना है और हमारा टारगेट रहेगा मनाली।"
+      }
+    }
+  ],
+  "expenses": [],
+  "practical_information": [
+    {
+      "topic": "acclimatization_and_ams",
+      "details": {
+        "condition_name": "AMS (Acute Mountain Sickness)",
+        "symptoms": "जी घबराना, बहुत सीवियर हेडेक, चक्कर आना, बेहोश तक हो जाना"
+      },
+      "notes": "The source identifies symptoms of Acute Mountain Sickness including nausea, severe headache, dizziness, and fainting.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 8.23,
+        "source_quote": "जैसे कई बार जी घबराना हो गया, बहुत सीवियर हेडेक हो गया, चक्कर आना हो गया, कई बार तो हम बेहोश तक हो जाते हैं।"
+      }
+    },
+    {
+      "topic": "route_comparison",
+      "details": {
+        "srinagar_route": "Gradual altitude gain allowing body to acclimatize",
+        "manali_route": "Sudden altitude gain leading to higher chances of AMS"
+      },
+      "notes": "The speaker recommends going via Srinagar and returning via Manali, stating that this completes a circuit and reduces the chances of AMS.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 7.52,
+        "source_quote": "मेरा सजेशन यही है कि आप श्रीनगर की साइड से जाइए और आते टाइम वापस मनाली वाली साइड से आइए। तो आपका एक सर्किट भी पूरा कंप्लीट हो जाएगा और आपको एएमएस हिट करने के चांसेस भी बहुत कम हो जाएंगे।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "Umling La is described by the speaker as the highest pass.",
+      "subject": "Umling La Pass",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 21.52,
+        "source_quote": "अब जो हाईएस्ट पास है वो उमलिंगला है जो आपको हांडले में पड़ेगा।"
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "The distance from Delhi to Jammu is around 600 km.",
+      "subject": "Delhi to Jammu distance",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 10.12,
+        "source_quote": "दिल्ली से अगर जम्मू की हम बात करें तो अराउंड 600 कि.मी. के आसपास 600 कि.मी. के आसपास की यह जर्नी रहने वाली है जम्मू तक की।"
+      }
+    }
+  ]
+}

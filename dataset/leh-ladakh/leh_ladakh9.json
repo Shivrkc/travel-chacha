@@ -1,0 +1,361 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_video_ladakh_guide_009",
+  "metadata": {
+    "source_video_id": "unknown",
+    "title": "लद्दाख से जुड़ी हर एक छोटी बड़ी जानकारी (Ladakh Travel Guide)",
+    "publisher": "Girma's Good Life in association with Maharaja Travel",
+    "published_date": null,
+    "processed_at": "2026-08-28T19:55:46Z"
+  },
+  "destinations": [
+    {
+      "name": "Ladakh",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 0,
+        "source_quote": "वेलकम टू लद्दाख।"
+      }
+    },
+    {
+      "name": "Leh",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 52,
+        "source_quote": "अभी-अभी लेह में लैंड हुई हूं।"
+      }
+    },
+    {
+      "name": "Hall of Fame and War Memorial",
+      "country": "India",
+      "region": "Leh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 304,
+        "source_quote": "हॉल ऑफ़ फेम एंड वॉर मेमोरियल"
+      }
+    },
+    {
+      "name": "Sangam",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 344,
+        "source_quote": "टु अ प्लेस कॉल्ड संगम जहां पे दो रिवर्स का संगम होता है। इंडस एंड संस्कार।"
+      }
+    },
+    {
+      "name": "Magnetic Hill",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 416,
+        "source_quote": "व्हिच इज द मैग्नेटिक हिल।"
+      }
+    },
+    {
+      "name": "Gurudwara Pathar Sahib",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 432,
+        "source_quote": "गुरुद्वारा पत्थर साहिब"
+      }
+    },
+    {
+      "name": "Shanti Stupa",
+      "country": "India",
+      "region": "Leh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 497,
+        "source_quote": "लेह की सबसे ब्यूटीफुल जगह विच इज़ द शांति स्तूपा।"
+      }
+    },
+    {
+      "name": "Nubra Valley",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 535,
+        "source_quote": "नब्रा वैली जाने के लिए।"
+      }
+    },
+    {
+      "name": "Khardung La Pass",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 607,
+        "source_quote": "खारदंगला पास"
+      }
+    },
+    {
+      "name": "Diskit Monastery",
+      "country": "India",
+      "region": "Nubra Valley",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 725,
+        "source_quote": "मैंने विजिट किया बिस्किट।"
+      }
+    },
+    {
+      "name": "Hunder Desert Area",
+      "country": "India",
+      "region": "Nubra Valley",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 898,
+        "source_quote": "नब्रा वैली के हुंडर के डेजर्ट एरिया में"
+      }
+    },
+    {
+      "name": "Turtuk",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1013,
+        "source_quote": "तुरतुक की तरफ"
+      }
+    },
+    {
+      "name": "Thang",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1035,
+        "source_quote": "द लास्ट विलेज ऑफ इंडिया व्हिच इज़ थांग।"
+      }
+    },
+    {
+      "name": "Pangong Lake",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1307,
+        "source_quote": "हम निकल रहे हैं पगोंग के लिए।"
+      }
+    },
+    {
+      "name": "Chang La Pass",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1541,
+        "source_quote": "रस्ते में आएगा चांगला पास।"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Arrival in Leh & Acclimatization",
+      "location": "Leh",
+      "description": "Land at Leh airport, check into the hotel, rest for the whole day for acclimatization, and visit the popular Leh market in the evening.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 130,
+        "source_quote": "लेह में मैं अपने होटल पहुंच गई हूं... आज का सारा दिन मुझे रूम के अंदर ही रहना होगा। बिकॉज़ फर्स्ट डे इज फॉर एक्लमेटाइजेशन। शाम को बगल में मार्केट है।"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Leh Local Sightseeing",
+      "location": "Leh",
+      "description": "Visit Hall of Fame and War Memorial, Sangam (confluence of Indus and Zanskar rivers), Magnetic Hill, Gurudwara Pathar Sahib, and Shanti Stupa.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 304,
+        "source_quote": "लेह में द First Top इज़ हॉल ऑफ़ फेम एंड वॉर मेमोरियल... संगम... मैग्नेटिक हिल... गुरुद्वारा पत्थर साहिब... शांति स्तूपा।"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Leh to Nubra Valley via Khardung La",
+      "location": "Nubra Valley",
+      "description": "Travel from Leh to Nubra Valley via Khardung La Pass, visit Diskit Monastery and future Buddha statue, and experience double-humped camel ride at Hunder sand dunes.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 535,
+        "source_quote": "लेह से निकल पड़ी हूं नब्रा वैली जाने के लिए... खारदंगला पास... बिस्किट... नब्रा वैली के हुंडर के डेजर्ट एरिया में... डबल ह वाले कैमल्स"
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Excursion to Turtuk and Thang",
+      "location": "Turtuk",
+      "description": "Travel from Nubra Valley to Turtuk and Thang (the last village of India near the Indo-Pak border), explore Turtuk village, brass craft, and Yabgo Palace.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1013,
+        "source_quote": "नब्रा से जा रही हूँ तुरतुक की तरफ... द लास्ट विलेज ऑफ इंडिया व्हिच इज़ थांग... तुरतुक विलेज... याबगो पैलेस"
+      }
+    },
+    {
+      "day_number": 5,
+      "title": "Nubra Valley to Pangong Lake",
+      "location": "Pangong Lake",
+      "description": "Enjoy ATV ride on Nubra sand dunes, travel from Nubra Valley to Pangong Lake, visit the 3 Idiots shooting spot, and stay in a cottage.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1313,
+        "source_quote": "मेरी एटीवी राइड है जो मैंने एंजॉय की यहां के सैंड्यूस पे... नब्रा वैली से पगोंग के लिए निकल गई... थ्री इडियट्स जहां पे शूट हुई थी... कॉटेज में रहने वाली हूं।"
+      }
+    },
+    {
+      "day_number": 6,
+      "title": "Pangong Lake to Leh via Chang La",
+      "location": "Leh",
+      "description": "Travel back from Pangong Lake to Leh via Chang La Pass, and rest in Leh by evening.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1530,
+        "source_quote": "पगोंग टू लेह अराउंड 6:30 घंटे की ड्राइव है जिसमें रस्ते में आएगा चांगला पास... शाम तक आप लेह पहुंच जाओगे जहां पे यू कैन रेस्ट इट आउट।"
+      }
+    },
+    {
+      "day_number": 7,
+      "title": "Departure from Leh",
+      "location": "Leh",
+      "description": "Final day in Ladakh, concluding the trip arranged by Maharaja Travel before departure.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1599,
+        "source_quote": "यह मेरा सेवंथ एंड द लास्ट डे इन लद्दाख।"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Maharaja Travel package for 2 people with breakfast and dinner using a Zylo vehicle",
+      "category": "tour_package",
+      "subcategory": "transport_and_accommodation",
+      "amount": 62000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "for_two_people",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1845,
+        "source_quote": "महाराजा ट्रैवल कैन गिव यू अ पैकेज कॉस्ट ऑफ अराउंड 62,000 विथ ब्रेकफास्ट एंड डिनर फॉर टू पीपल एंड व्हीकल विल बी जायलो"
+      }
+    },
+    {
+      "item_description": "Maharaja Travel package for 2 people with breakfast and dinner using an Innova Crysta vehicle",
+      "category": "tour_package",
+      "subcategory": "transport_and_accommodation",
+      "amount": 69000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "for_two_people",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1852,
+        "source_quote": "और अगर इनोवा क्रिस्टा चाहिए तो इट विल बी अराउंड 69,000।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "season": "Summer",
+        "months": "May to August"
+      },
+      "notes": "The source states that the best time to come to Ladakh is May to August.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1609,
+        "source_quote": "लद्दाख आने के लिए बेस्ट टाइम है मई टू अगस्त।"
+      }
+    },
+    {
+      "topic": "clothing_packing",
+      "details": {
+        "items": "All types of clothing due to unpredictable weather, sunglasses, sunscreen, lip balm, moisturizer"
+      },
+      "notes": "Weather is unpredictable with sun, cold, or rain, and the sun is harsh at high altitudes.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1624,
+        "source_quote": "वेदर बहुत अनप्रिडिक्टेबल है... हर तरीके के कपड़े... सनग्लासेस रखना बिल्कुल मत भूलना... सनस्क्रीन... लिप बाम... मॉइस्चराइजर।"
+      }
+    },
+    {
+      "topic": "mobile_connectivity",
+      "details": {
+        "network_providers": "BSNL postpaid and Airtel postpaid"
+      },
+      "notes": "Prepaid cards lose network upon arrival; BSNL and Airtel postpaid connections work.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1716,
+        "source_quote": "कनेक्टिविटी यहां पे BSNL का पोस्टपेड कनेक्शन हर जगह पे चलता है और Airtel का भी पोस्टपेड कनेक्शन चलेगा। बाकी यहां पे अगर आप प्रीपेड कार्ड लेकर आओगे ना आते ही नेटवर्क उड़ जाएगा।"
+      }
+    },
+    {
+      "topic": "health_safety",
+      "details": {
+        "condition": "Altitude sickness / Acclimatization",
+        "prevention_advice": "Consult physician for Diamox tablets, rest on the first day, drink 3 to 4 liters of water, take deep breaths, and ensure 8 hours of sleep."
+      },
+      "notes": "Vehicle must have an oxygen cylinder.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1748,
+        "source_quote": "डाइमॉक्स करके एक टैबलेट होती है... पहला दिन जब आप लेह में आते हो, यू हैव टू रेस्ट इट आउट... कम से कम थ्री टू फोर लीटर्स पानी... एटलीस्ट एट आवर्स ऑफ़ स्लीप... गाड़ी में ऑक्सीजन सिलेंडर होना कंपलसरी है।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "clm_001",
+      "statement": "The source states that Khardung La Pass is at an altitude of 17,982 feet.",
+      "subject": "Khardung La Pass",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 612,
+        "source_quote": "इट इज़ एट एन ऑल्टीट्यूड ऑफ़ 17982 फीट।"
+      }
+    },
+    {
+      "claim_id": "clm_002",
+      "statement": "The source states that Thang is the last village of India where Pakistan is only 2 kilometers away.",
+      "subject": "Thang",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1035,
+        "source_quote": "द लास्ट विलेज ऑफ इंडिया व्हिच इज़ थांग। और यहां से पाकिस्तान जो है ना वो सिर्फ 2 कि.मी. दूर है।"
+      }
+    }
+  ]
+}

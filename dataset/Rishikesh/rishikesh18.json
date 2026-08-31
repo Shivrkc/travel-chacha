@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "rishikesh-3-4-day-budget-guide-2026-v14",
+  "metadata": {
+    "source_video_id": "rishikesh_budget_tour_new",
+    "title": "Rishikesh, Dehradun and Mussoorie Travel Guide",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-16T23:15:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Rishikesh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 26,
+        "source_quote": "पर्टिकुलर हम ऋषिकेश के बारे में बात करेंगे"
+      }
+    },
+    {
+      "name": "Dehradun",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 24,
+        "source_quote": "देहरादून चलिए मिलते हैं आगे"
+      }
+    },
+    {
+      "name": "Mussoorie",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1578,
+        "source_quote": "मसूरी जाने के लिए देहरादून से 18 कि.मी. है गाइस"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": null,
+      "title": "Exploring Rishikesh (Ram Jhula and Laxman Jhula)",
+      "location": "Rishikesh",
+      "description": "Planned to see Ram Jhula and Laxman Jhula in Rishikesh.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 15,
+        "source_quote": "चलो आज राम झूला लक्ष्मण झूला देखेंगे और ऋषिकेश विजिट करेंगे"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "River Rafting in Rishikesh",
+      "location": "Rishikesh",
+      "description": "River rafting was available/taking place in Rishikesh.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 47,
+        "source_quote": "और राफ्टिंग भी हो रही है गाइस यहां पे।"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Visiting Janki Bridge in Rishikesh",
+      "location": "Rishikesh",
+      "description": "Janki Bridge was shown/discussed, with two-wheelers allowed on the bridge.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 427,
+        "source_quote": "और ये जंगकी ब्रिज है जिसमें से टू टू व्हीलर भी अलाउ है।"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Travel from Rishikesh to Dehradun",
+      "location": "Rishikesh → Dehradun",
+      "description": "Traveled from Rishikesh towards Dehradun.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 24,
+        "source_quote": "और उसके बाद निकलेंगे गाइस देहरादून"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Mussoorie weekend hotel room cost",
+      "category": "accommodation",
+      "amount": 3200,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3738,
+        "source_quote": "वीकेंड चल रहा है मसूरी में इसलिए हमें ₹3200 का पड़ा है गाइस यह रूम"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "traffic_and_travel",
+      "details": {
+        "advice": "Start early in the morning to avoid heavy traffic and jams near Ram Jhula and Laxman Jhula."
+      },
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 68,
+        "source_quote": "आप से तो मैं एक रिकमेंड करूंगा कि सुबह-सुबह थोड़ा जल्दी आ जाए तो क्या है जाम नहीं लगेगा गाइस।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_1",
+      "statement": "The room in Mussoorie cost ₹3200 due to the weekend.",
+      "subject": "Accommodation",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3738,
+        "source_quote": "वीकेंड चल रहा है मसूरी में इसलिए हमें ₹3200 का पड़ा है गाइस यह रूम"
+      }
+    },
+    {
+      "claim_id": "claim_2",
+      "statement": "Mussoorie is stated to be 18 km from Dehradun.",
+      "subject": "Route",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1578,
+        "source_quote": "मसूरी जाने के लिए देहरादून से 18 कि.मी. है गाइस"
+      }
+    }
+  ]
+}

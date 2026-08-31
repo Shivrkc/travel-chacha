@@ -1,0 +1,279 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "goa_travel_guide_ismile_2026",
+  "metadata": {
+    "source_video_id": "goa_guide_ismile",
+    "title": "Goa Travel Guide",
+    "publisher": "Ismile",
+    "published_date": null,
+    "processed_at": "2026-08-15T14:20:53Z"
+  },
+  "destinations": [
+    {
+      "name": "Baga Beach",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 159,
+        "source_quote": "शाम को आप निकल जाना कैलंगुट बीच और बाघा बीच पे नाइट लाइफ एंजॉय करने के लिए।"
+      }
+    },
+    {
+      "name": "Calangute Beach",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 159,
+        "source_quote": "शाम को आप निकल जाना कैलंगुट बीच और बाघा बीच पे नाइट लाइफ एंजॉय करने के लिए।"
+      }
+    },
+    {
+      "name": "Candolim Beach",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 237,
+        "source_quote": "North गोवा में आप जा सकते हैं कैंडोलिम बीच के लिए, अंजना बीच के लिए, वैगेटर बीच के लिए, अरंबल बीच के लिए।"
+      }
+    },
+    {
+      "name": "Anjuna Beach",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 237,
+        "source_quote": "North गोवा में आप जा सकते हैं कैंडोलिम बीच के लिए, अंजना बीच के लिए, वैगेटर बीच के लिए, अरंबल बीच के लिए।"
+      }
+    },
+    {
+      "name": "Vagator Beach",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 237,
+        "source_quote": "North गोवा में आप जा सकते हैं कैंडोलिम बीच के लिए, अंजना बीच के लिए, वैगेटर बीच के लिए, अरंबल बीच के लिए।"
+      }
+    },
+    {
+      "name": "Arambol Beach",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 237,
+        "source_quote": "North गोवा में आप जा सकते हैं कैंडोलिम बीच के लिए, अंजना बीच के लिए, वैगेटर बीच के लिए, अरंबल बीच के लिए।"
+      }
+    },
+    {
+      "name": "Aguada Fort",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 257,
+        "source_quote": "5:00 से 6:00 बजे तक सारे बीचेस को घूमने के बाद अपना निकल जाना फिर फोर्ट अगवाड़ा के लिए।"
+      }
+    },
+    {
+      "name": "Panjim City",
+      "country": "India",
+      "region": "Central Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 539,
+        "source_quote": "पंजिम सिटी पहुंचने के बाद आपको क्रूज में बिठाया जाता है।"
+      }
+    },
+    {
+      "name": "Old Goa",
+      "country": "India",
+      "region": "Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1422,
+        "source_quote": "Goa's current capital may be Panjim but between 1510 to 1843 Old Goa means Vela Goa used to be its capital."
+      }
+    },
+    {
+      "name": "Morjim Beach",
+      "country": "India",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1633,
+        "source_quote": "From Old Goa, we went to see the sunset at Morjim beach."
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "North Goa Arrival & Nightlife - Baga & Calangute",
+      "location": "Baga - Calangute",
+      "description": "Arrival in Goa and hiring a car, followed by evening exploration of Calangute and Baga beach nightlife.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 56,
+        "source_quote": "So the first thing we have done today is to hire a car... शाम को आप निकल जाना कैलंगुट बीच और बाघा बीच पे नाइट लाइफ एंजॉय करने के लिए।"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Panjim Exploration, Old Goa & Morjim Sunset",
+      "location": "Panjim - Old Goa - Morjim",
+      "description": "Starting day 2 from Panjim and later heading to Old Goa, followed by sunset at Morjim beach.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1031,
+        "source_quote": "Good morning guys. We started our day 2 from Panjim... From Old Goa, we went to see the sunset at Morjim beach."
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Arambol Sunset",
+      "location": "Arambol",
+      "description": "Day 3 in North Goa ending with sunset at Arambol beach.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1727,
+        "source_quote": "Good morning guys. This is day 3 in Goa and this is our last day in North Goa... to see the sunset we have come to Arambol beach."
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Car rental per day (Baleno automatic)",
+      "category": "transportation",
+      "subcategory": "car_rental",
+      "amount": 1500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 59,
+        "source_quote": "We have bought this car for 1500 per day in Baleno."
+      }
+    },
+    {
+      "item_description": "Car rental security deposit",
+      "category": "transportation",
+      "subcategory": "deposit",
+      "amount": 3000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 71,
+        "source_quote": "And we have also paid a deposit of 3000 which we will get when we return the car."
+      }
+    },
+    {
+      "item_description": "Hotel room near Calangute Beach per night",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1000,
+        "max_amount": 1200
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 136,
+        "source_quote": "आपको 1000 से ₹1200 में इज़ली कैलंगुड बीच पे रूम मिल जाएगा"
+      }
+    },
+    {
+      "item_description": "Museum of Goa entry fee for adults",
+      "category": "attraction_fee",
+      "subcategory": "museum",
+      "amount": 300,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 529,
+        "source_quote": "Its entry fee is 300 rupees per person for adults."
+      }
+    },
+    {
+      "item_description": "Museum of Goa entry fee for students",
+      "category": "attraction_fee",
+      "subcategory": "museum",
+      "amount": 150,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 533,
+        "source_quote": "And 150 rupees for students."
+      }
+    },
+    {
+      "item_description": "Aguada Fort entry fee",
+      "category": "attraction_fee",
+      "subcategory": "fort",
+      "amount": 25,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 955,
+        "source_quote": "Agwada Fort was near by. So we thought of going there. Its entry fee is 25 rupees."
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "museum_timings",
+      "details": {
+        "museum": "Museum of Goa",
+        "opening_time": "10 am",
+        "closing_time": "10 pm",
+        "closed_days": "Mondays"
+      },
+      "notes": "Museum of Goa closes on Mondays.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 535,
+        "source_quote": "And its timing is 10 am to 10 pm. It closes on Mondays."
+      }
+    },
+    {
+      "topic": "fort_timings",
+      "details": {
+        "attraction": "Aguada Fort",
+        "closing_time": "5 pm"
+      },
+      "notes": "Aguada Fort opens till 5 pm.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 958,
+        "source_quote": "And it opens till 5 pm."
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "Aguada Fort was built in the early 1600s to protect against Dutch and Maratha armies, and its lighthouse is considered one of the oldest in Asia.",
+      "subject": "Aguada Fort history",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 959,
+        "source_quote": "It was built in the early 1600s to protect against Dutch and Maratha armies. The lighthouse here is considered one of the oldest in Asia."
+      }
+    }
+  ]
+}

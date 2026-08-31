@@ -1,0 +1,210 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_ladakh_trip_guide_019",
+  "metadata": {
+    "source_video_id": "transcript_19",
+    "title": "Ladakh Trip Planning Guide",
+    "publisher": "Sunny",
+    "published_date": null,
+    "processed_at": "2026-08-29T08:48:53Z"
+  },
+  "destinations": [
+    {
+      "name": "Ladakh",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 65.0,
+        "source_quote": "लद्दाख दोस्तों इंडिया की लार्जेस्ट यूनियन टेरिटरी है"
+      }
+    },
+    {
+      "name": "Leh",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 113.0,
+        "source_quote": "और लेह जो है वह कैपिटल है लद्दाख की और यहीं पर ही इनका एयरपोर्ट है।"
+      }
+    },
+    {
+      "name": "Nubra Valley",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1101.0,
+        "source_quote": "नब्रा वैली दोस्तों लेह से अराउंड 160 कि.मी. के डिस्टेंस में पड़ता है।"
+      }
+    },
+    {
+      "name": "Pangong Lake",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1735.0,
+        "source_quote": "और जब आप 7 से 8 घंटे की जर्नी करने के बाद थके हारे जब आप पगोंग लेक पे पहुंचोगे"
+      }
+    },
+    {
+      "name": "Hanle",
+      "country": "India",
+      "region": "Ladakh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2020.0,
+        "source_quote": "तो दोस्तों, रोड ट्रिप करने के बाद जब आप हाले पहुंचेंगे, तो मैं आपको बता दूं कि हाले बहुत छोटा सा गांव है"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Leh Arrival & Acclimatization",
+      "description": "Complete rest day for acclimatization due to high altitude, followed by an evening visit to Leh Main Market.",
+      "activities": [
+        "Complete rest day for acclimatization",
+        "Visit Leh Main Market in the evening"
+      ],
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 642.0,
+        "source_quote": "जब आप फर्स्ट डे आओगे, तो यह होगा आपका कंप्लीट रेस्ट डे। आपको आके रेस्ट करना है। और इसके बाद अगर आपको थोड़ा ठीक लगता है, बेटर लगता है तो शाम को आप लोग जो है लेह मार्केट है लेह में ही। आप लोग वहां जा सकते हैं।"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Leh Local Sightseeing",
+      "description": "Explore local attractions in Leh.",
+      "activities": [
+        "Explore Leh local attractions"
+      ],
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 723.0,
+        "source_quote": "तो डे टू में आपको लेह की लोकल साइड करनी है। लेह में काफी सारी जगह है और काफी ब्यूटीफुल है लेह। तो सबसे पहले आपको निकल जाना है शांति स्तूपा के लिए।"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Leh to Nubra Valley",
+      "description": "Travel from Leh to Nubra Valley.",
+      "activities": [
+        "Travel from Leh to Nubra Valley"
+      ],
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1057.0,
+        "source_quote": "तो डे थ्री में आपको निकल जाना है नब्रा वैली के लिए।"
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Optional Excursion to Turtuk Village",
+      "description": "Optional visit to Turtuk Village, located around 90 to 100 km from Nubra Valley.",
+      "activities": [
+        "Visit Turtuk Village"
+      ],
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1521.0,
+        "source_quote": "तो दोस्तों अब बात कर लेते हैं डे फोर की। तो डे फोर ऑप्शनल है। आप जा सकते हो टूटुक विलेज। टूटुक विलेज जो है वो नब्रा वैली से अराउंड 90 से 100 कि.मी. के आसपास पड़ता है।"
+      }
+    },
+    {
+      "day_number": 5,
+      "title": "Nubra Valley to Pangong Lake",
+      "description": "Travel from Nubra Valley to Pangong Lake.",
+      "activities": [
+        "Travel from Nubra Valley to Pangong Lake"
+      ],
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1638.0,
+        "source_quote": "तो दोस्तों अब बात कर लेते हैं डे फाइव की। तो डे फाइव में आपको नब्रा वैली से निकल जाना है पगोंग लेक के लिए।"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "category": "Accommodation",
+      "amount": 2000.0,
+      "currency": "INR",
+      "description": "Hotel stays in Leh are stated to start from approximately ₹1,000 to ₹2,000 per night, with higher prices depending on the accommodation chosen.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 515.0,
+        "source_quote": "₹1000 ₹2000 से यहां पर होटल स्टे चालू हो जाते हैं जो कि 5000 ₹1,000 जो भी आपकी जेब अलाउ करे आप उस अकॉर्डिंग यहां पे स्टे ले सकते हो।"
+      }
+    },
+    {
+      "category": "Tour Package / Trip Cost",
+      "amount": 40000.0,
+      "currency": "INR",
+      "description": "The speaker reports a total trip cost of approximately ₹35,000–₹40,000 per person for the stated trip, excluding flights.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2441.0,
+        "source_quote": "तो हमारा जो खर्चा है वो अराउंड लमसम 35 से 40000 के बीच में आया था। बाकी जैसे मैं आपको बता दूं कि हमारी फ्लाइट इंक्लूड नहीं थी।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "months": "April to November"
+      },
+      "notes": "Best time to visit Ladakh is from April to November as winters experience extreme temperatures down to -20°C to -30°C.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 118.0,
+        "source_quote": "लद्दाख जाने का बेस्ट टाइम अप्रैल से नवंबर तक रहता है क्योंकि विंटर्स में टेंपरेचर -20 से -30° तक चला जाता है"
+      }
+    },
+    {
+      "topic": "permits",
+      "details": {
+        "requirement": "Mandatory for exploring restricted areas"
+      },
+      "notes": "Permits can be obtained online via the official government website by uploading ID details and paying a nominal fee.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2216.0,
+        "source_quote": "आप लद्दाख आने से पहले आप ट्राई करना। आप लोग परमिट ले लेना। यह नीचे गवर्नमेंट की ऑफिशियल वेबसाइट है। यहां पे जाके आप लोग जो है परमिट के लिए अप्लाई कर सकते हो।"
+      }
+    },
+    {
+      "topic": "mobile_network",
+      "details": {
+        "network_type": "Postpaid only"
+      },
+      "notes": "Only postpaid connections work in Ladakh; prepaid sims do not function.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2340.0,
+        "source_quote": "लद्दाख में सिर्फ और सिर्फ पोस्टपेड चलता है। यहां पे प्रीपेड नहीं चलता।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "The speaker states that Pangong Lake is 134 km long, 5 km wide, and shared between India and China.",
+      "subject": "Pangong Lake dimensions and geography",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1794.0,
+        "source_quote": "और अगर मैं आपको इस लेक के बारे में बताऊं तो यह 134 कि.मी. लंबी लेक है और 5 कि.मी. ये चौड़ी लेक है और यह इंडिया और चाइना दोनों में आती है।"
+      }
+    }
+  ]
+}

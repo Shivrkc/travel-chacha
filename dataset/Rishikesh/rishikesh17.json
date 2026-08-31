@@ -1,0 +1,231 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "rishikesh-3-4-day-budget-guide-2026-v5",
+  "metadata": {
+    "source_video_id": "rishikesh_budget_tour_new",
+    "title": "Rishikesh 3-4 Days Budget Travel Guide",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-16T20:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Rishikesh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 26,
+        "source_quote": "पर्टिकुलर हम ऋषिकेश के बारे में बात करेंगे"
+      }
+    },
+    {
+      "name": "Haridwar",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 310,
+        "source_quote": "ऋषिकेश व हरिद्वार से 1520 किलोमीटर दूर ऐसा होता है तो वहां से"
+      }
+    },
+    {
+      "name": "Ram Jhula",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 626,
+        "source_quote": "आप आराम से राम झूला लक्ष्मण झूला वाला जो रोड है वहां पर यह सब घूमते रहते"
+      }
+    },
+    {
+      "name": "Laxman Jhula",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 626,
+        "source_quote": "आप आराम से राम झूला लक्ष्मण झूला वाला जो रोड है वहां पर यह सब घूमते रहते"
+      }
+    },
+    {
+      "name": "Parmarth Niketan",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 712,
+        "source_quote": "परमार्थ निकेतन जो कि आश्रम है राम झूला के पास"
+      }
+    },
+    {
+      "name": "Little Buddha",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 846,
+        "source_quote": "Little Buddha जहां पर एक व्यक्ति बहुत प्यारा है"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": null,
+      "title": "Rishikesh Exploration and Activities",
+      "location": "Rishikesh",
+      "description": "Explored local markets, temples, Ram Jhula, Laxman Jhula, attended Ganga Aarti at Parmarth Niketan, engaged in river rafting, and visited local cafés like Little Buddha.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 626,
+          "source_quote": "आप आराम से राम झूला लक्ष्मण झूला वाला जो रोड है वहां पर यह सब घूमते रहते"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 625,
+          "source_quote": "आर्थी, तेरी मार्केट... मार्केट से कैसे-कैसे..."
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 675,
+          "source_quote": "आप थोड़े से मेरे टाइप के धार्मिक को और आप अच्छा लगता है हिंदी में जाकर थोड़ा टाइम स्पेंड करना मेरा अ लॉट ऑफ टेंपल साफ"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 630,
+          "source_quote": "ऋषिकेश में एक्सप्लोर करने के लिए जो है आपको जितने भी जगह है वो बहुत ही पास है आप आराम से राम झूला लक्ष्मण झूला वाला जो रोड है वहां पर यह सब घूमते रहते और तीन चार दिन के लिए और आप ऋषिकेश में हो तब तो मैं आपको रेकमेंड करूंगी एक टैन आप आराम से जो भी टेंपल्स है"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 705,
+          "source_quote": "शाम को आप गंगा आरती अटेंड कर सकते अलग-अलग घाट में आरती होती है"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 800,
+          "source_quote": "वहां पर रिवर राफ्टिंग होता है वो कर सकते हो"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 846,
+          "source_quote": "अनादर फेवरेट कैफे इन ऋषिकेश घर पर ऑनेस्ट ठाट लिटिल बुद्धा"
+        }
+      ]
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Hostel nightly average cost",
+      "category": "accommodation",
+      "amount": 500,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 433,
+        "source_quote": "मुझे लगता है डिफरेंट बीच का मार्क्स ₹500 पर नाइट आपको हफ्ते में से मिल जाता है"
+      }
+    },
+    {
+      "item_description": "Shared cab from Haridwar/station to Rishikesh",
+      "category": "transportation",
+      "price_range": {
+        "min_amount": 150,
+        "max_amount": 200
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 293,
+        "source_quote": "आपॉलिटिकल कर रहे हो तो शेयरिंग क्या ऐप इज़ द बैक आपको पॉलिश अराउंड 150 से 200 के बीच में ले जाते हैं वो ऋषिकेश"
+      }
+    },
+    {
+      "item_description": "Train ticket",
+      "category": "transportation",
+      "amount": 600,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 447,
+        "source_quote": "ट्रेन की टिकट ₹600 की बस टिकट होती है"
+      }
+    },
+    {
+      "item_description": "Bus fare",
+      "category": "transportation",
+      "amount": 500,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 490,
+        "source_quote": "बस तभी से ₹500 हो जाता है"
+      }
+    },
+    {
+      "item_description": "River rafting options under ₹500",
+      "category": "activity_fee",
+      "amount": null,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 814,
+        "source_quote": "वो तीन-चार तो ₹500 के अंदर आप ऑप्शन लेते हैं"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "accommodation_booking",
+      "details": {
+        "advance_booking_recommended": true
+      },
+      "notes": "Book your hostel in advance before reaching to avoid last-minute hassle.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 339,
+        "source_quote": "पहुंचने से पहले ही आप जो है वहां का पेड़ बुक रॉड से वार करने के लिए उन्हें रिक्रूटमेंट बिल्कुल जिस पॉइंट नहीं है आप hospital.com पर जाओ"
+      }
+    },
+    {
+      "topic": "transportation_options",
+      "details": {
+        "transport_modes": "Train or bus, shared cabs, and buses near the railway station."
+      },
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 205,
+          "source_quote": "ऋषिकेश अगर आप विड्रॉल कर रहे हो तो डेफिनेटली आपको चूज करना चाहिए ट्रेल या फिर बात आप ट्रेन और बस से जा सकते हो"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 293,
+          "source_quote": "आपॉलिटिकल कर रहे हो तो शेयरिंग क्या ऐप इज़ द बैक आपको पॉलिश अराउंड 150 से 200 के बीच में ले जाते हैं वो ऋषिकेश"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 305,
+          "source_quote": "और अगर आपको इससे भी काम में ट्रांसपोर्ट कर लें तो यह कहना ऑफ फॉर बस जो कि रेलवे स्टेशन के पास जब बाहर से टाइम चलते रहती है और आप उससे फ्रंट कर सकते हो"
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_1",
+      "statement": "You can explore Rishikesh for 3 to 4 days within a budget of around ₹5,000.",
+      "subject": "Budget",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 41,
+        "source_quote": "बजट जस्ट विभिन्न ₹5000 आ तीन राउंड चार दिन मोहब्बत पे कर सकते हो घूम सकते एक्सप्लोर कर सकते हो"
+      }
+    },
+    {
+      "claim_id": "claim_2",
+      "statement": "Parmarth Niketan Ganga Aarti features bhajans, mantra chanting by students, and a very grand atmosphere.",
+      "subject": "Ganga Aarti",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 725,
+        "source_quote": "बहुत ही ग्रैंड तरीके से आप होती है इन शॉर्ट अगर वृद्धों और मुझे शाम के टाइम होता है ना संस्कृत के साथ वहां पर आरती की प्रिपरेशन होती रहती है ध्यान भजन होता है और जो बच्चे वहां पर स्टडी कर रहा है उस आश्रम में वह सारी एक साथ मंत्र चैट उच्चारण करते हैं"
+      }
+    }
+  ]
+}

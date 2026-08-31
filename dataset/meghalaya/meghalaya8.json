@@ -1,0 +1,236 @@
+{
+  "schema_version": "1.1.4",
+  "document_id": "meghalaya_travel_guide_008",
+  "metadata": {
+    "source_video_id": null,
+    "title": "मेघालय ट्रैवल गाइड - शिलॉन्ग, चेरापूंजी और अन्य स्थान",
+    "publisher": "सफर पार्थ का",
+    "published_date": null,
+    "processed_at": "2026-08-26T14:22:22Z"
+  },
+  "destinations": [
+    {
+      "name": "Meghalaya",
+      "country": "India",
+      "region": "Northeast India",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 4.0,
+        "source_quote": "मेघालय इंडिया का हिडन जेम है।"
+      }
+    },
+    {
+      "name": "Guwahati",
+      "country": "India",
+      "region": "Assam",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 60.0,
+        "source_quote": "अगर आप बाय ट्रेन मेघालय आ रहे हैं तो आपके लिए सबसे नियरेस्ट रेलवे स्टेशन होगा गुवाहाटी रेलवे स्टेशन।"
+      }
+    },
+    {
+      "name": "Shillong",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 73.0,
+        "source_quote": "और अगले दिन आप और पहुंच जाइए मेघालय की राजधानी शिलंग।"
+      }
+    },
+    {
+      "name": "Cherrapunji",
+      "country": "India",
+      "region": "Meghalaya",
+      "related_destination": "Sohra",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 153.0,
+        "source_quote": "मेन साइड सीन है चेरापूंजी के।"
+      }
+    },
+    {
+      "name": "Dawki",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 955.0,
+        "source_quote": "तो जैसे ही आप ये वॉटरफॉल देख लेते हैं, आपको निकलना है डॉकी विलेज के लिए"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Arrival and Exploration of Cherrapunji",
+      "location": "Cherrapunji",
+      "description": "Travel directly to Cherrapunji and visit Mawsmai Cave, Seven Sister Waterfall, and Kinrem Waterfall.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 186.0,
+        "source_quote": "तो आप यहाँ से डायरेक्ट चेरापुंजी चले जाइए"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Nohkalikai Falls and Double Decker Living Root Bridge",
+      "location": "Cherrapunji",
+      "description": "Visit Nohkalikai Waterfall and trek down to the Double Decker Living Root Bridge.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 634.0,
+        "source_quote": "आज है हमारा दूसरा दिन और दूसरे दिन के पहली जो चीज हम देखने जा रहे हैं वो है नोकली काई वॉटरफॉल।"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Langsiang Falls and Dawki Village",
+      "location": "Dawki",
+      "description": "Visit Langshiang Waterfall and head towards Dawki village for camping.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 918.0,
+        "source_quote": "तो डे थ्री पे हम जाएंगे लिंगसियार वॉटरफॉल... आपको निकलना है डॉकी विलेज के लिए"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Khanapara to Shillong jeep fare",
+      "category": "transportation",
+      "subcategory": "shared_jeep",
+      "amount": 300.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 130.0,
+        "source_quote": "तो आप खानपार आएंगे वहाँ से आपको इस टाइप की जीप मिल जाएगी जो आपसे ₹300 लेंगे शिलॉन्ग जाने के"
+      }
+    },
+    {
+      "item_description": "Khanapara to Shillong taxi fare",
+      "category": "transportation",
+      "subcategory": "shared_taxi",
+      "amount": 500.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 135.0,
+        "source_quote": "और टैक्सी मिलेगी यहाँ पे जो ₹500 पर पर्सन लेती है शिलंग जाने की"
+      }
+    },
+    {
+      "item_description": "Shillong normal hotel room",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": 1500.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 128.0,
+        "source_quote": "जहाँ पे आपको रूम अगर नॉर्मल रूम चाहिए तो ₹1500 के आसपास मिलेंगे।"
+      }
+    },
+    {
+      "item_description": "Shillong luxury hotel room",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": null,
+      "price_range": {
+        "min_amount": 2000.0,
+        "max_amount": 2500.0
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 133.0,
+        "source_quote": "पर अगर थोड़े से लग्जरी चाहिए तो 2 से ₹2500 में आपको वहाँ पे रूम मिलेंगे।"
+      }
+    },
+    {
+      "item_description": "Mawsmai Cave entry fee",
+      "category": "activity_fee",
+      "subcategory": "entry_ticket",
+      "amount": 30.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 194.0,
+        "source_quote": "और इसका इंटरेस्ट चार्ज ₹30 है।"
+      }
+    },
+    {
+      "item_description": "Dawki tent stay",
+      "category": "accommodation",
+      "subcategory": "tent",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1200.0,
+        "max_amount": 1500.0
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 958.0,
+        "source_quote": "लेना है टेंट जो कि ऑलमोस्ट आपको 1200 से ₹1500 में मिलते हैं।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "transportation_routes",
+      "details": {
+        "nearest_railway_station": "Guwahati Railway Station"
+      },
+      "notes": "Distance from Shillong to Guwahati Railway Station is 105 km.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 60.0,
+        "source_quote": "अगर आप बाय ट्रेन मेघालय आ रहे हैं तो आपके लिए सबसे नियरेस्ट रेलवे स्टेशन होगा गुवाहाटी रेलवे स्टेशन।"
+      }
+    },
+    {
+      "topic": "language_communication",
+      "details": {
+        "primary_languages": [
+          "English",
+          "Hindi"
+        ]
+      },
+      "notes": "English and Hindi are commonly understood and spoken.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1300.0,
+        "source_quote": "जनरली लोग इंग्लिश और हिंदी भी बोलते हैं।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "According to the source, Meghalaya is a hidden gem of India.",
+      "subject": "tourism",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 4.0,
+        "source_quote": "मेघालय इंडिया का हिडन जेम है।"
+      }
+    }
+  ]
+}

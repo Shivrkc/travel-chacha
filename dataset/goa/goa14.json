@@ -1,0 +1,525 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "goa_travel_guide_ismile_2026",
+  "metadata": {
+    "source_video_id": "goa_guide_ismile",
+    "title": "Goa Travel Guide",
+    "publisher": "Dr. Anuj Bansal",
+    "published_date": null,
+    "processed_at": "2026-08-15T14:20:53Z"
+  },
+  "destinations": [
+    {
+      "name": "Panjim",
+      "region": "Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 71,
+        "source_quote": "पंजिम में अपने होटल में चेक इन करने के बाद आपके पास अभी आधा दिन बचा होगा जिसमें आप घूमने जा सकते हैं गोवा का लैटिन क्वार्टर्स जिसे फाउंटेनस लेन भी बोलते हैं और गोवा का वाइट चर्च।"
+      }
+    },
+    {
+      "name": "Fontainhas / Latin Quarters",
+      "region": "Panjim",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 118,
+        "source_quote": "घूमने जा सकते हैं गोवा का लैटिन क्वार्टर्स जिसे फाउंटेनस लेन भी बोलते हैं"
+      }
+    },
+    {
+      "name": "Mandovi River",
+      "region": "Panjim",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 147,
+        "source_quote": "गोवा के मंडोवी रिवर्स पे चलने वाले डिनर क्रूजेस या कसीनो क्रूजेस का मजा ले सकते हैं।"
+      }
+    },
+    {
+      "name": "Immaculate Conception Church",
+      "region": "Panjim",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 130,
+        "source_quote": "17वीं सदी में बनवाया गया था इस चर्च का नाम है इमैकुलेट कंसेप्शन चर्च।"
+      }
+    },
+    {
+      "name": "Aguada Fort",
+      "region": "Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 254,
+        "source_quote": "सुबह अपने होटल से ब्रेकफास्ट करते ही निकल पड़ेंगे गोवा का सबसे अमेजिंग फोर्ट अगवाड़ा फोर्ट देखने के लिए।"
+      }
+    },
+    {
+      "name": "Calangute Beach",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 330,
+        "source_quote": "उसके बाद आप आगे बढ़ेंगे और पहुंच जाएंगे कालकुट और बागा बीच जो कि गोवा के सबसे हैपनिंग और सबसे सुंदर बीचेस में से एक है।"
+      }
+    },
+    {
+      "name": "Baga Beach",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 330,
+        "source_quote": "उसके बाद आप आगे बढ़ेंगे और पहुंच जाएंगे कालकुट और बागा बीच जो कि गोवा के सबसे हैपनिंग और सबसे सुंदर बीचेस में से एक है।"
+      }
+    },
+    {
+      "name": "Tito's Lane",
+      "region": "North Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 408,
+        "source_quote": "उसी शाम को आप कालंगोट और बाघा बीच में पड़ने वाली टीटोस लेन में घूम सकते हैं जो कि गोवा की सबसे हैपनिंग स्ट्रीट मानी जाती है।"
+      }
+    },
+    {
+      "name": "Basilica of Bom Jesus",
+      "region": "Old Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 491,
+        "source_quote": "सुबह उठते ही आप निकल पड़ेंगे गोवा का सबसे पुराना चर्च बेसलिका ऑफ बॉम्ब जीजस देखने के लिए जिसे ओल्ड गोवा चर्च भी बोला जाता है।"
+      }
+    },
+    {
+      "name": "Se Cathedral",
+      "region": "Old Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 506,
+        "source_quote": "इसी के सामने आपको गोवा का सेक एथील भी देखने को मिलेगा जो कि फिर से एक बहुत ही सुंदर चर्च और गोवा की सबसे फेमस बिल्डिंग में से एक बिल्डिंग है।"
+      }
+    },
+    {
+      "name": "Mangeshi Temple",
+      "region": "Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 516,
+        "source_quote": "ओल्ड गोवा चर्च के बगल में ही आप वहां का श्री मंगेश टेंपल विजिट करना बिल्कुल ना भूलें।"
+      }
+    },
+    {
+      "name": "Dona Paula",
+      "region": "Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 537,
+        "source_quote": "ओल्ड गोवा चर्च देखने के बाद आप शाम को जा सकते हैं गोवा का फेमस डोना पावला देखने के लिए।"
+      }
+    },
+    {
+      "name": "Dudhsagar Waterfall",
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 602,
+        "source_quote": "गोवा के साउथ ईस्टर्न पार्ट में कोलम में पड़ता है दूध सागर वॉटरफॉल"
+      }
+    },
+    {
+      "name": "Mahadev Temple Tambdi Surla",
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 650,
+        "source_quote": "दूध सागर वॉटरफॉल के बगल में ही स्थित श्री महादेव टेंपल तमदी सुरला भी जरूर देखिएगा"
+      }
+    },
+    {
+      "name": "Colva Beach",
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 704,
+        "source_quote": "ड्राइव करके पहुंच जाएंगे साउथ गोवा का सबसे बिजी बीच कोलवा बीच।"
+      }
+    },
+    {
+      "name": "Cabo de Rama Fort",
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 720,
+        "source_quote": "साउथ गोवा का सबसे इंपॉर्टेंट फोर्ट काबोदा रामा फोर्ट घूमने जा सकते हैं।"
+      }
+    },
+    {
+      "name": "Palolem Beach",
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 753,
+        "source_quote": "साउथ गोवा के सबसे सुंदर बीच पे जो कि है पैलुलम बीच।"
+      }
+    },
+    {
+      "name": "Butterfly Island/Beach",
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 816,
+        "source_quote": "पैरलम बीच के बगल में ही आपको बटरफ्लाई आइलैंड और बीच भी देखने को मिलेगा।"
+      }
+    },
+    {
+      "name": "Leopard Valley",
+      "region": "South Goa",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 826,
+        "source_quote": "सबसे अमेजिंग पार्टी प्लेस में आता है यहां का लेपर्ड वैली"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Day 1: Arrival, Panjim Exploration & Casino Cruises",
+      "location": "Panjim",
+      "description": "पंजिम में अपने होटल में चेक इन करने के बाद आपके पास अभी आधा दिन बचा होगा जिसमें आप घूमने जा सकते हैं गोवा का लैटिन क्वार्टर्स जिसे फाउंटेनस लेन भी बोलते हैं और गोवा का वाइट चर्च। शाम को आप गोवा के मंडोवी रिवर्स पे चलने वाले डिनर क्रूजेस या कसीनो क्रूजेस का मजा ले सकते हैं।",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 104,
+        "source_quote": "तो इस तरीके से बीतेगा आपका गोवा का डे वन जिसमें आपने घुमा गोवा के कैपिटल पंजिम का वाइट चर्च और एंजॉय करें वहां के क्रूसेस और उसकी पार्टी।"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Day 2: Aguada Fort, Dolphin Watching, Baga/Calangute Beach & Tito's Lane",
+      "location": "Aguada Fort - Baga Beach - Calangute Beach - Tito's Lane",
+      "description": "सुबह अपने होटल से ब्रेकफास्ट करते ही निकल पड़ेंगे गोवा का सबसे अमेजिंग फोर्ट अगवाड़ा फोर्ट देखने के लिए। अगवाड़ा फोर्ट से वापस आते समय आप डॉल्फिन वॉचिंग के लिए भी जा सकते हैं। उसके बाद आप आगे बढ़ेंगे और पहुंच जाएंगे कालकुट और बागा बीच... और उसी शाम को आप कालंगोट और बाघा बीच में पड़ने वाली टीटोस लेन में घूम सकते हैं।",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 440,
+        "source_quote": "ऐसा रहा आपका डे टू जिसमें आपने घुमा गोवा का अगवाड़ा फोर्ट, कालमकोट और बागा बीच और टीटोस नेम।"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Day 3: Old Goa Churches, Mangeshi Temple & Dona Paula",
+      "location": "Old Goa - Mangeshi Temple - Dona Paula",
+      "description": "सुबह उठते ही आप निकल पड़ेंगे गोवा का सबसे पुराना चर्च बेसलिका ऑफ बॉम्ब जीजस देखने के लिए... ओल्ड गोवा चर्च के बगल में ही आप वहां का श्री मंगेश टेंपल विजिट करना बिल्कुल ना भूलें... ओल्ड गोवा चर्च देखने के बाद आप शाम को जा सकते हैं गोवा का फेमस डोना पावला देखने के लिए।",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 551,
+        "source_quote": "तो ऐसे भी था आपका गोवा का डे थ्री जिसमें आपने घुमा बैसलिका ऑफ़ बॉम्ब जीजस चर्च, मंगेशी टेंपल और डॉन पावला।"
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Day 4: Dudhsagar Waterfall & Mahadev Temple Tambdi Surla",
+      "location": "Collem - Dudhsagar Waterfall - Tambdi Surla",
+      "description": "आप घूमने जाएंगे गोवा का सबसे फेमस वॉटरफॉल। यहां का दूध सागर वॉटरफॉल... कोलम से आप जीप सफारी करते हुए दूध सागर वॉटरफॉल की एंट्री तक पहुंचेंगे... और दूध सागर वॉटरफॉल के बगल में ही स्थित श्री महादेव टेंपल तमदी सुरला भी जरूर देखिएगा।",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 599,
+        "source_quote": "अब गोवा का डे फोर आपका कुछ इस तरीके से दिखेगा जिसमें आप घूमने जाएंगे गोवा का सबसे फेमस वॉटरफॉल। यहां का दूध सागर वॉटरफॉल।"
+      }
+    },
+    {
+      "day_number": 5,
+      "title": "Day 5: South Goa: Colva Beach, Cabo de Rama Fort, Hot Air Balloon & Palolem Beach",
+      "location": "Colva Beach - Cabo de Rama Fort - Palolem Beach",
+      "description": "ड्राइव करके पहुंच जाएंगे साउथ गोवा का सबसे बिजी बीच कोलवा बीच... काबोदा रामा फोर्ट घूमने जा सकते हैं... साउथ गोवा की हॉट एयर बैलून राइड कराई जाती है... अपनी डे फाइव की इवनिंग आप बिता सकते हैं साउथ गोवा के सबसे सुंदर बीच पे जो कि है पैलुलम बीच... पैरलम बीच के बगल में ही आपको बटरफ्लाई आइलैंड और बीच भी देखने को मिलेगा... सबसे अमेजिंग पार्टी प्लेस में आता है यहां का लेपर्ड वैली।",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 835,
+        "source_quote": "तो इस तरीके से बीता आपका गोवा का डे फाइव जिसमें आपने घुमा साउथ गोवा का कोलवा बीच, काबोदरामा फोर्ट और पैलोडम बीच।"
+      }
+    },
+    {
+      "day_number": 6,
+      "title": "Day 6: Breakfast and Departure",
+      "location": "Goa",
+      "description": "अब डे सिक्स में आप अपने होटल में सुबह ब्रेकफास्ट करेंगे और निकल पड़ेंगे वापस घर के लिए।",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 842,
+        "source_quote": "अब डे सिक्स में आप अपने होटल में सुबह ब्रेकफास्ट करेंगे और निकल पड़ेंगे वापस घर के लिए।"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Casino Pride basic package",
+      "category": "nightlife",
+      "subcategory": "casino",
+      "amount": 1500,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 218,
+        "source_quote": "जिसका बेसिक पैकेज शुरू होता है ₹1500 से जिसमें आपको फूड ड्रिंक्स और एंटरटेनमेंट इंक्लूडेड होता है।"
+      }
+    },
+    {
+      "item_description": "KS Casino price",
+      "category": "nightlife",
+      "subcategory": "casino",
+      "amount": 2500,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 225,
+        "source_quote": "KS कसीनo का प्राइस है ₹2500"
+      }
+    },
+    {
+      "item_description": "Majestic Pride price",
+      "category": "nightlife",
+      "subcategory": "casino",
+      "amount": 1500,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 227,
+        "source_quote": "मैजेस्टिक प्राइड का प्राइस है ₹1500"
+      }
+    },
+    {
+      "item_description": "Deltin Jack price",
+      "category": "nightlife",
+      "subcategory": "casino",
+      "amount": 2500,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 229,
+        "source_quote": "डेल्टन जैक का है 2500"
+      }
+    },
+    {
+      "item_description": "Big Daddy price",
+      "category": "nightlife",
+      "subcategory": "casino",
+      "amount": 3500,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 230,
+        "source_quote": "बिग डैडी का ₹3500"
+      }
+    },
+    {
+      "item_description": "Deltin Royal price",
+      "category": "nightlife",
+      "subcategory": "casino",
+      "amount": 3500,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 231,
+        "source_quote": "और डेल्टन रॉयल का ₹3500।"
+      }
+    },
+    {
+      "item_description": "Dolphin watching boat ride",
+      "category": "activity_fee",
+      "subcategory": "boating",
+      "amount": null,
+      "price_range": {
+        "min_amount": 200,
+        "max_amount": 300
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 321,
+        "source_quote": "जिसमें 200 से ₹300 पर पर्सन की टिकट देकर आप तकरीबन 45 मिनट की बोट राइड लेंगे।"
+      }
+    },
+    {
+      "item_description": "Club Tito's entry stag",
+      "category": "nightlife",
+      "subcategory": "club",
+      "amount": 3000,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 419,
+        "source_quote": "क्लब टीटोस की एंट्री पड़ती है ₹3000 स्टैक की"
+      }
+    },
+    {
+      "item_description": "Club Tito's entry couple",
+      "category": "nightlife",
+      "subcategory": "club",
+      "amount": 2400,
+      "currency": "INR",
+      "unit": "per_couple",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 421,
+        "source_quote": "और ₹2400 कपल की जिसमें आपके ₹600 कट जाते हैं और बाकी आप एज अ कवर चार्ज अपनी ड्रिंक्स और खाने में यूज़ कर सकते हैं।"
+      }
+    },
+    {
+      "item_description": "Dudhsagar Waterfall jeep entry fee",
+      "category": "attraction_fee",
+      "subcategory": "safari",
+      "amount": 500,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 639,
+        "source_quote": "जिसमें ₹500 जीप,"
+      }
+    },
+    {
+      "item_description": "Dudhsagar Waterfall forest charge",
+      "category": "permit",
+      "subcategory": "forest_charge",
+      "amount": 100,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 640,
+        "source_quote": "₹100 फॉरेस्ट चार्ज"
+      }
+    },
+    {
+      "item_description": "Dudhsagar Waterfall life jacket fee",
+      "category": "equipment_rental",
+      "subcategory": "life_jacket",
+      "amount": 40,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 641,
+        "source_quote": "और ₹40 लाइफ जैकेट के आपको देने पड़ेंगे।"
+      }
+    },
+    {
+      "item_description": "Hot air balloon ride",
+      "category": "activity_fee",
+      "subcategory": "hot_air_balloon",
+      "amount": 11000,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 737,
+        "source_quote": "जिसमें आप ₹11,000 में तकरीबन एक से 1ढ़ घंटे तक यह राइड ले सकते हैं।"
+      }
+    },
+    {
+      "item_description": "Palolem beach cottages",
+      "category": "accommodation",
+      "subcategory": "cottage",
+      "amount": 3000,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 802,
+        "source_quote": "यहां के बीच कॉटेजेस आपको तकरीबन ₹3000 के पड़ेंगे"
+      }
+    },
+    {
+      "item_description": "Palolem beach dormitories and rooms",
+      "category": "accommodation",
+      "subcategory": "dormitory",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1500,
+        "max_amount": null
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 804,
+        "source_quote": "और ज्योमेट्रीज और रूम्स 1500 से शुरू हो जाते हैं।"
+      }
+    },
+    {
+      "item_description": "Palolem beach sea kayaking",
+      "category": "activity_fee",
+      "subcategory": "kayaking",
+      "amount": null,
+      "price_range": {
+        "min_amount": 200,
+        "max_amount": 300
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 809,
+        "source_quote": "जिसमें 200 से ₹300 आपके 30 मिनट की कयाकिंग के लगेंगे।"
+      }
+    },
+    {
+      "item_description": "Leopard Valley party entry fee",
+      "category": "nightlife",
+      "subcategory": "club",
+      "amount": 2000,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 831,
+        "source_quote": "आपकी एंट्री फीस होगी ₹2000 की"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "best_months": "October to March"
+      },
+      "notes": "Climate becomes soothing during winter.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 34,
+        "source_quote": "गोवा विजिट करने का बेस्ट टाइम अक्टूबर टू मार्च रहता है। तब यहां का क्लाइमेट काफी सूदिंग हो जाता है।"
+      }
+    },
+    {
+      "topic": "market_timing",
+      "details": {
+        "anjuna_flea_market": "Wednesday",
+        "saturday_night_market": "Saturday"
+      },
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 431,
+        "source_quote": "जिसमें पहली है अंजना फ्री मार्केट जो कि लगती है वेडनेसडे को और दूसरी है सैटरडे नाइट मार्केट जो कि लगती है सैटरडे को।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "Goa's ancient name was Gomantak, which means a fertile land, and Portuguese changed it to Goa in 1510.",
+      "subject": "History of Goa name",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 41,
+        "source_quote": "गोवा का प्राचीन नाम गोमंतक था जिसका मतलब है एक फर्टाइल लैंड। और जब पोर्चुगीज़ 1510 में यहां आए तो उन्होंने समय के साथ गोमंतक शब्द को छोटा करके इसे गोवा कर दिया।"
+      }
+    }
+  ]
+}

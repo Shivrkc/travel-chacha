@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.1.9",
+  "document_id": "meghalaya_travel_guide_012",
+  "metadata": {
+    "source_video_id": null,
+    "title": "Mawsynram Travel Guide - World's Wettest Place",
+    "publisher": "सफर पार्थ का",
+    "published_date": null,
+    "processed_at": "2026-08-26T14:52:36Z"
+  },
+  "destinations": [
+    {
+      "name": "Meghalaya",
+      "destination_type": "region",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 6.0,
+        "source_quote": "This beautiful place in North-East of India is Meghalaya \"Meghalaya\" means home of clouds."
+      }
+    },
+    {
+      "name": "Mawsynram",
+      "destination_type": "place",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 32.0,
+        "source_quote": "This is the world's wettest place, Mawsynram"
+      }
+    },
+    {
+      "name": "Khasi Hills",
+      "destination_type": "mountain_range",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 304.0,
+        "source_quote": "Khasi community who have got their name from these mountains which are called Khasi Hills."
+      }
+    },
+    {
+      "name": "Bangladesh",
+      "destination_type": "country",
+      "country": "Bangladesh",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 986.0,
+        "source_quote": "From where you can see this plain area which is Bangladesh"
+      }
+    }
+  ],
+  "itinerary": [],
+  "expenses": [],
+  "practical_information": [
+    {
+      "topic": "culture",
+      "details": {
+        "community": "Khasi community"
+      },
+      "notes": "The source identifies the local community as Khasi and connects the community's name with the Khasi Hills.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 294.0,
+        "source_quote": "most of the people are from Khasi community who have got their name from these mountains which are called Khasi Hills."
+      }
+    },
+    {
+      "topic": "clothing_and_attire",
+      "details": {
+        "traditional_dress": "Jainsem"
+      },
+      "notes": "The source identifies the attire shown as Jainsem.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1305.0,
+        "source_quote": "This is Jain Sam? This is for gents? Jainsem."
+      }
+    },
+    {
+      "topic": "local_gear",
+      "details": {
+        "umbrella": "Kunoop"
+      },
+      "notes": "The source identifies the umbrella as Kunoop and describes it as allowing the user to do other activities while using it.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 700.0,
+        "source_quote": "This umbrella is called Kunoop You can do anything with this umbrella"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "The source states that Mawsynram is the world's wettest place with an annual rainfall of 11,400 mm according to the Guinness Book of World Records.",
+      "subject": "geography",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 32.0,
+          "source_quote": "This is the world's wettest place, Mawsynram"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 50.0,
+          "source_quote": "According to the Guinness Book of World Records it rains 11,400 mm in a year"
+        }
+      ]
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "The source states that Mawsynram set a 24-hour rainfall record in 2022 of more than 3 feet of rain in a single day.",
+      "subject": "geography",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 69.0,
+        "source_quote": "And in 2022, Mawsynram broke its own record and set the highest rainfall record in 24 hours which is more than 3 feet of rain in just one day"
+      }
+    }
+  ]
+}

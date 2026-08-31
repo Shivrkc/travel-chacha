@@ -1,0 +1,575 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_manali_guide_17",
+  "metadata": {
+    "source_video_id": "manali_travel_guide_01",
+    "title": "Manali Travel Guide",
+    "publisher": "Travel For All",
+    "published_date": null,
+    "processed_at": "2026-08-20T20:42:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Manali",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3,
+        "source_quote": "हिमाचल प्रदेश का सबसे फेमस हिल स्टेशन मनाली"
+      }
+    },
+    {
+      "name": "Rohtang Pass",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 21,
+        "source_quote": "रोहतांग पास, अटल टनल"
+      }
+    },
+    {
+      "name": "Atal Tunnel",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 21,
+        "source_quote": "अटल टनल"
+      }
+    },
+    {
+      "name": "Kullu Manali Airport",
+      "country": "India",
+      "region": "Bhuntar",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 113,
+        "source_quote": "कुल्लू मनाली एयरपोर्ट पड़ता है... कुल्लू एयरपोर्ट भुंतर में स्थित है।"
+      }
+    },
+    {
+      "name": "Chandigarh Railway Station",
+      "country": "India",
+      "region": "Chandigarh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 128,
+        "source_quote": "चंडीगढ़ रेलवे स्टेशन, जहां तक आप ट्रेन से आ सकते हैं।"
+      }
+    },
+    {
+      "name": "Hadimba Devi Temple",
+      "country": "India",
+      "region": "Manali",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 549,
+        "source_quote": "हरिबा देवी मंदिर जा सकते हैं जो कि माल रोड से 2 कि.मी. की दूरी पर स्थित है।"
+      }
+    },
+    {
+      "name": "Shri Vasishtha Temple",
+      "country": "India",
+      "region": "Manali",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 648,
+        "source_quote": "वशिष्ठ टेंपल जो कि फेमस है अपने हॉट स्प्रिंग के लिए"
+      }
+    },
+    {
+      "name": "Old Manali",
+      "country": "India",
+      "region": "Manali",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 695,
+        "source_quote": "ओल्ड मनाली और मनु टेंपल जा सकते हैं।"
+      }
+    },
+    {
+      "name": "Manu Temple",
+      "country": "India",
+      "region": "Old Manali",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 726,
+        "source_quote": "ओल्ड मनाली में मनु टेंपल स्थित है"
+      }
+    },
+    {
+      "name": "Club House Manali",
+      "country": "India",
+      "region": "Old Manali",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 746,
+        "source_quote": "क्लब हाउस जा सकते हैं जो कि ओल्ड मनाली में ही स्थित है।"
+      }
+    },
+    {
+      "name": "Van Vihar",
+      "country": "India",
+      "region": "Manali",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 913,
+        "source_quote": "सिक्स्थ आप वन विहार जा सकते हैं।"
+      }
+    },
+    {
+      "name": "Tibetan Market",
+      "country": "India",
+      "region": "Manali",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 999,
+        "source_quote": "तिब्बतन मार्केट एक्सप्लोर कर सकते हैं"
+      }
+    },
+    {
+      "name": "Buddhist Monastery",
+      "country": "India",
+      "region": "Manali",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1028,
+        "source_quote": "बुद्धिस मोनेस्ट्री।"
+      }
+    },
+    {
+      "name": "Solang Valley",
+      "country": "India",
+      "region": "Manali",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1122,
+        "source_quote": "एट्थ आप जा सकते हैं सोलांग वैली।"
+      }
+    },
+    {
+      "name": "Sissu",
+      "country": "India",
+      "region": "Lahaul and Spiti",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1519,
+        "source_quote": "अटल टनल से आप सीसू भी जा सकते हैं।"
+      }
+    },
+    {
+      "name": "Manikaran Sahib Gurudwara",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1622,
+        "source_quote": "मणिकरण साहिब गुरुद्वारा, कसोल, बुंतर, बिरबलिंग"
+      }
+    },
+    {
+      "name": "Kasol",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1624,
+        "source_quote": "कसोल"
+      }
+    },
+    {
+      "name": "Bir Billing",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1626,
+        "source_quote": "बिरबलिंग"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Local Exploration",
+      "location": "Manali",
+      "description": "Explore Mall Road, Club House, Hadimba Temple, Vashisht Temple, and Manu Temple.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1708,
+        "source_quote": "डे वन पर आप माल रोड, क्लब हाउस, खडि टेंपल, वशिष्ठ टेंपल, मनु टेंपल एक्सप्लोर करें।"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Solang Valley Visit",
+      "location": "Solang Valley",
+      "description": "Visit Solang Valley to explore snow and adventure activities.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1720,
+        "source_quote": "डे टू पर आप सोलांग वैली जा सकते हैं। जहां पर आप स्नो और एडवेंचर एक्टिविटीज एक्सप्लोर कर सकते हैं।"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Atal Tunnel and Sissu",
+      "location": "Atal Tunnel and Sissu",
+      "description": "Visit Atal Tunnel and Sissu.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1730,
+        "source_quote": "डे थ्री आप रखिए अटर टनल और सीसू घूमने के लिए।"
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Rohtang Pass Visit",
+      "location": "Rohtang Pass",
+      "description": "Visit Rohtang Pass.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1735,
+        "source_quote": "डे फोर पर आप रोहतांग पास जा सकते हैं।"
+      }
+    },
+    {
+      "day_number": 5,
+      "title": "Manikaran and Kasol Exploration",
+      "location": "Manikaran and Kasol",
+      "description": "Explore Manikaran and Kasol.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1737,
+        "source_quote": "डे फाइव पर आप मणिकरण और कसोल एक्सप्लोर करें।"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Green tax for bike",
+      "category": "permit",
+      "subcategory": "green_tax",
+      "amount": 100,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 316,
+        "source_quote": "अगर आप बाइक से आ रहे हैं तो ₹100"
+      }
+    },
+    {
+      "item_description": "Green tax for 5-seater car",
+      "category": "permit",
+      "subcategory": "green_tax",
+      "amount": 200,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 317,
+        "source_quote": "फाइव सीटर कार से आ रहे हैं तो ₹200"
+      }
+    },
+    {
+      "item_description": "Green tax for 6-seater car",
+      "category": "permit",
+      "subcategory": "green_tax",
+      "amount": 300,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 320,
+        "source_quote": "सिक्स सीटर कार से आ रहे हैं तो ₹300 तक ग्रीन टैक्स रहता है।"
+      }
+    },
+    {
+      "item_description": "Average hotel room per night",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1000,
+        "max_amount": 2000
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 409,
+        "source_quote": "एवरेज होटल मनाली में आपको 1000 से 2000 की रेंज में मिल जाएगा।"
+      }
+    },
+    {
+      "item_description": "Hotel room 1-2 km away from Mall Road",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": null,
+      "price_range": {
+        "min_amount": 700,
+        "max_amount": 1500
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 418,
+        "source_quote": "आप माल रोड से एक से 2 कि.मी. की दूरी पर होटल लें। जहां पर आपको होटल ₹700 से ₹1500 की रेंज में मिल जाएगा।"
+      }
+    },
+    {
+      "item_description": "Bike rental",
+      "category": "equipment_rental",
+      "subcategory": "bike_rental",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1000,
+        "max_amount": 2000
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 444,
+        "source_quote": "बाइक रेंट 1000 से स्टार्ट होकर 2000 तक का रहता है।"
+      }
+    },
+    {
+      "item_description": "Auto ride to Hadimba Temple",
+      "category": "transportation",
+      "subcategory": "auto_rickshaw",
+      "amount": 150,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 608,
+        "source_quote": "हडिंबा देवी मंदिर आप ऑटो से ₹150 में जा सकते हैं"
+      }
+    },
+    {
+      "item_description": "Club House entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 810,
+        "source_quote": "क्लब हाउस की टिकट ₹50 पर पर्सन की रहती है।"
+      }
+    },
+    {
+      "item_description": "Van Vihar entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 915,
+        "source_quote": "यहाँ की टिकट ₹50 पर पर्सन की रहती है।"
+      }
+    },
+    {
+      "item_description": "ATV ride in Solang Valley",
+      "category": "activity_fee",
+      "subcategory": "atv_ride",
+      "amount": 1500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1192,
+        "source_quote": "एटीवी राइड का यहाँ पर टूर कराया जाता है... जिसके चार्जेस ₹1500 रहते हैं।"
+      }
+    },
+    {
+      "item_description": "Bus from Old Manali to Solang Valley",
+      "category": "transportation",
+      "subcategory": "bus",
+      "amount": 30,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1206,
+        "source_quote": "जो आपको ₹30 में सोलांग वैली पहुंचा देगी।"
+      }
+    },
+    {
+      "item_description": "Taxi to Solang Valley",
+      "category": "transportation",
+      "subcategory": "taxi",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1000,
+        "max_amount": 1500
+      },
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1210,
+        "source_quote": "वहीं टैक्सी 1000 से ₹1500"
+      }
+    },
+    {
+      "item_description": "Auto to Solang Valley",
+      "category": "transportation",
+      "subcategory": "auto_rickshaw",
+      "amount": null,
+      "price_range": {
+        "min_amount": 500,
+        "max_amount": 700
+      },
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1212,
+        "source_quote": "ऑटो ₹500 से ₹700 लेगा।"
+      }
+    },
+    {
+      "item_description": "Rohtang Pass permit fee for four-wheeler",
+      "category": "permit",
+      "subcategory": "permit_fee",
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1344,
+        "source_quote": "रोहतांग पास जाने के लिए आपको परमिट लेना पड़ता है जिसके चार्जेस ₹500 फोर व्हीलर के रहते हैं।"
+      }
+    },
+    {
+      "item_description": "Food meal cost",
+      "category": "food_beverage",
+      "subcategory": "meal",
+      "amount": null,
+      "price_range": {
+        "min_amount": 150,
+        "max_amount": 300
+      },
+      "currency": "INR",
+      "unit": "per_meal",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1699,
+        "source_quote": "150 से ₹300 आपकी एक मील की कॉस्ट आएगी।"
+      }
+    },
+    {
+      "item_description": "5-day Manali trip budget with ordinary bus from Delhi",
+      "category": "miscellaneous",
+      "subcategory": "total_trip_budget",
+      "amount": 8000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1746,
+        "source_quote": "अगर आप दिल्ली से ऑर्डिनरी बस से आ रहे हैं तो आपका खर्चा ऑलमोस्ट ₹8,000 पर पर्सन तक आएगा।"
+      }
+    },
+    {
+      "item_description": "5-day Manali trip budget with Volvo bus from Delhi",
+      "category": "miscellaneous",
+      "subcategory": "total_trip_budget",
+      "amount": 12000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1752,
+        "source_quote": "अगर आप Volvo बस से आ रहे हैं तो ₹12,000 पर पर्सन तक खर्चा रहेगा।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "rohtang_snow_season": "Mid September to Mid May"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 346,
+        "source_quote": "रोहतांग पास, जहाँ पर स्नोफॉल मिड सितंबर से शुरू होकर मई तक रहती है।"
+      }
+    },
+    {
+      "topic": "transportation_options",
+      "details": {
+        "delhi_manali_volvo_charges": 1600,
+        "delhi_manali_ordinary_bus_charges": 900
+      },
+      "notes": "Prices are approximate for HRTC buses.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 186,
+        "source_quote": "दिल्ली टू मनाली Volvo के चार्जेस ₹1600 के अप्रोक्स रहते हैं। और ऑर्डिनरी बस के चार्जेस ₹900 के अप्रोक्स।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "Manali is one of the top five hill stations in India and the most famous hill station in Himachal Pradesh.",
+      "subject": "Manali",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 0,
+        "source_quote": "मनाली जब भी इंडिया के टॉप हिल स्टेशन का नाम आएगा तो मनाली उसमें टॉप फाइव में जरूर आएगा। हिमाचल प्रदेश का सबसे फेमस हिल स्टेशन मनाली"
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "More than 50 lakh tourists visit Manali every year.",
+      "subject": "Manali tourism",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 58,
+        "source_quote": "मनाली हर साल 50 लाख से ज्यादा टूरिस्ट घूमने के लिए आते हैं।"
+      }
+    }
+  ]
+}

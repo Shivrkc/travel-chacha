@@ -1,0 +1,702 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_ladakh_travel_guide_05",
+  "metadata": {
+    "source_video_id": "unknown",
+    "title": "Ladakh Travel Guide",
+    "publisher": "Unknown",
+    "published_date": null,
+    "source_language": "English",
+    "dataset_status": "review_required"
+  },
+  "destinations": [
+    {
+      "name": "Pangong Lake",
+      "transcribed_name": "Pangong Lake",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 121,
+        "source_quote": "Pangong Lake, being larger, usually freezes by February."
+      }
+    },
+    {
+      "name": "Tso Moriri",
+      "transcribed_name": "Tso Moriri",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 118,
+        "source_quote": "Tso Moriri freezes in January"
+      }
+    },
+    {
+      "name": "Khardung La Pass",
+      "transcribed_name": "Khardung La",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 796,
+        "source_quote": "you’ll cross the famous Khardung La"
+      }
+    },
+    {
+      "name": "Nubra Valley",
+      "transcribed_name": "Nubra Valley",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 794,
+        "source_quote": "you can head to Nubra Valley"
+      }
+    },
+    {
+      "name": "Diskit Monastery",
+      "transcribed_name": "Diskit Gompa",
+      "country": "India",
+      "region": "Nubra Valley, Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 810,
+        "source_quote": "visit Diskit Gompa."
+      }
+    },
+    {
+      "name": "Hunder Village",
+      "transcribed_name": "Hunder Village",
+      "country": "India",
+      "region": "Nubra Valley, Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 819,
+        "source_quote": "Next will come Hunder village"
+      }
+    },
+    {
+      "name": "Turtuk Village",
+      "transcribed_name": "Turtuk Village",
+      "country": "India",
+      "region": "Nubra Valley, Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 829,
+        "source_quote": "you can go to Turtuk Village"
+      }
+    },
+    {
+      "name": "Thang Village",
+      "transcribed_name": "Thang Village",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 836,
+        "source_quote": "Thang Village is considered the last village in India."
+      }
+    },
+    {
+      "name": "Spangmik Village",
+      "transcribed_name": "Spangmik Village",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 942,
+        "source_quote": "I’d suggest staying in Spangmik village"
+      }
+    },
+    {
+      "name": "Merak Village",
+      "transcribed_name": "Merak Village",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 948,
+        "source_quote": "Otherwise, Merak village if you plan to visit Hanle or Tso Moriri the next day."
+      }
+    },
+    {
+      "name": "Hanle",
+      "transcribed_name": "Hanle",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1017,
+        "source_quote": "If you’re thinking of going to Hanle next day"
+      }
+    },
+    {
+      "name": "Umling La Pass",
+      "transcribed_name": "Umling La",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1019,
+        "source_quote": "you’ll get to see Umling La, the world’s highest mountain pass."
+      }
+    },
+    {
+      "name": "Karzok Village",
+      "transcribed_name": "Karzok Village",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1041,
+        "source_quote": "where you can stay in Karzok village."
+      }
+    },
+    {
+      "name": "Puga",
+      "transcribed_name": "Puga",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1046,
+        "source_quote": "there’s a 7-km detour to Puga, famous for its hot water springs."
+      }
+    },
+    {
+      "name": "Lamayuru",
+      "transcribed_name": "Lamayuru",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1109,
+        "source_quote": "you could also visit Lamayuru, known for its monastery"
+      }
+    },
+    {
+      "name": "Shanti Stupa",
+      "transcribed_name": "Shanti Stupa",
+      "country": "India",
+      "region": "Leh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 740,
+        "source_quote": "For sunset, I’d recommend Shanti Stupa."
+      }
+    }
+  ],
+  "events": [
+    {
+      "name": "Hemis Tsechu Festival",
+      "transcribed_name": "Hemis Tsechu Festival",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 147,
+        "source_quote": "the Hemis Tsechu Festival and Spituk Gustor are also quite popular."
+      }
+    },
+    {
+      "name": "Spituk Gustor",
+      "transcribed_name": "Spituk Gustor",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 147,
+        "source_quote": "the Hemis Tsechu Festival and Spituk Gustor are also quite popular."
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Arrival in Leh",
+      "location": "Leh",
+      "description": "Arrive in Leh and begin acclimatization, exploring places within a 1-30 km radius of Leh market.",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 721,
+        "source_quote": "So, first 2 days you have to acclimatize in Leh. In two days, you can explore all these places within a 1-30 km radius of Leh market."
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Local Sightseeing in Leh",
+      "location": "Leh",
+      "description": "Continue exploring around Leh with Shanti Stupa recommended as a sunset spot.",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 721,
+        "source_quote": "So, first 2 days you have to acclimatize in Leh. In two days, you can explore all these places within a 1-30 km radius of Leh market... For sunset, I’d recommend Shanti Stupa."
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Nubra Valley via Khardung La",
+      "location": "Nubra Valley",
+      "description": "Head to Nubra Valley, crossing the famous Khardung La.",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 793,
+        "source_quote": "On the third day, you can head to Nubra Valley, On the way, you’ll cross the famous Khardung La..."
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Trip to Turtuk Village",
+      "location": "Turtuk Village",
+      "description": "Visit Turtuk Village, which the source describes as the last village in India.",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 829,
+        "source_quote": "On day 4, you can go to Turtuk Village which is considered as the last village in India."
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Alternative Route to Pangong Lake",
+      "location": "Pangong Lake",
+      "description": "Alternatively, head to Pangong Lake.",
+      "route_type": "alternative",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 906,
+        "source_quote": "Alternatively, on Day 4, you could head to Pangong Lake..."
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Optional Extension to Hanle and Umling La",
+      "location": "Hanle",
+      "description": "If extending the trip toward Hanle, you can visit Umling La.",
+      "route_type": "extension",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1015,
+        "source_quote": "If you’re thinking of going to Hanle next day, you’ll get to see Umling La, the world’s highest mountain pass."
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Optional Extension to Tso Moriri",
+      "location": "Tso Moriri",
+      "description": "Plan a visit to Tso Moriri lake and stay in Karzok village.",
+      "route_type": "extension",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1036,
+        "source_quote": "If you’re planning to visit Tso Moriri, it’s a beautiful lake where you can stay in Karzok village."
+      }
+    },
+    {
+      "day_number": 8,
+      "title": "Return Journey",
+      "location": "Leh",
+      "description": "Return to Leh on Day 8, or begin the return journey on Day 7.",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1054,
+        "source_quote": "on the 8th day, you can return to Leh or even start your journey back to Leh on Day 7 itself"
+      }
+    },
+    {
+      "day_number": 9,
+      "title": "Day Trip to Lamayuru",
+      "location": "Lamayuru",
+      "description": "Do a day trip to Lamayuru, known for its monastery.",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1106,
+        "source_quote": "If you still have energy, you could also visit Lamayuru, known for its monastery..."
+      }
+    },
+    {
+      "day_number": 10,
+      "title": "Departure from Leh",
+      "location": "Leh",
+      "description": "Catch a flight back from Leh on the 10th day.",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1125,
+        "source_quote": "Finally, on the 10th day, you can catch a flight back from Leh."
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Delhi to Leh flight fare observed by the speaker in August",
+      "category": "transportation",
+      "subcategory": "flight",
+      "amount": 2200,
+      "currency": "INR",
+      "unit": "per_ticket",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 336,
+        "source_quote": "When I was in Ladakh this August, I checked the flights Delhi to Leh, they were around ₹2200."
+      }
+    },
+    {
+      "item_description": "Return flight ticket from Leh",
+      "category": "transportation",
+      "subcategory": "flight",
+      "amount": null,
+      "min_amount": 5000,
+      "max_amount": 6000,
+      "currency": "INR",
+      "unit": "per_ticket",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 406,
+        "source_quote": "the return ticket usually costs more around ₹5000-6000."
+      }
+    },
+    {
+      "item_description": "Inner Line Permit (ILP)",
+      "category": "permit",
+      "subcategory": "permit",
+      "amount": null,
+      "min_amount": 500,
+      "max_amount": 600,
+      "currency": "INR",
+      "unit": "unspecified",
+      "notes": "Cost varies depending on trip duration.",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 441,
+        "source_quote": "The permit will cost you around ₹500-600 depending on the duration of your trip."
+      }
+    },
+    {
+      "item_description": "Prepaid SIM card at Srinagar airport",
+      "category": "communication",
+      "subcategory": "sim_card",
+      "amount": 500,
+      "currency": "INR",
+      "unit": "per_trip",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 511,
+        "source_quote": "I got a SIM at Srinagar airport for around ₹500."
+      }
+    },
+    {
+      "item_description": "Scooty rental in Leh",
+      "category": "equipment_rental",
+      "subcategory": "scooty rental",
+      "amount": 800,
+      "currency": "INR",
+      "unit": "unspecified",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 741,
+        "source_quote": "You can visit all these places by renting a scooty for about ₹800"
+      }
+    },
+    {
+      "item_description": "Homestay accommodation near Pangong Lake",
+      "category": "accommodation",
+      "subcategory": "homestay",
+      "amount": null,
+      "min_amount": 800,
+      "max_amount": 1000,
+      "currency": "INR",
+      "unit": "per_night",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 955,
+        "source_quote": "You’ll find homestays in the range of ₹800-₹1000, including food costs."
+      }
+    },
+    {
+      "item_description": "General homestay accommodation across Ladakh",
+      "category": "accommodation",
+      "subcategory": "homestay",
+      "amount": null,
+      "min_amount": 800,
+      "max_amount": 1000,
+      "currency": "INR",
+      "unit": "per_night",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1131,
+        "source_quote": "you’ll find homestays in most places for around ₹800-₹1000 per night."
+      }
+    },
+    {
+      "item_description": "Hostel accommodation in Leh (starting price)",
+      "category": "accommodation",
+      "subcategory": "hostel",
+      "amount": 400,
+      "currency": "INR",
+      "unit": "per_night",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1135,
+        "source_quote": "Hostels are available only in Leh, and you can get one there for as low as ₹400."
+      }
+    },
+    {
+      "item_description": "Standard hotel accommodation with better facilities",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": null,
+      "min_amount": 2500,
+      "max_amount": 3000,
+      "currency": "INR",
+      "unit": "per_night",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1138,
+        "source_quote": "If you prefer hotels with better facilities, they start from ₹2500-₹3000."
+      }
+    },
+    {
+      "item_description": "Daily food budget",
+      "category": "food_beverage",
+      "subcategory": "meal",
+      "amount": 500,
+      "currency": "INR",
+      "unit": "per_day",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1148,
+        "source_quote": "mostly you will find Tibetan food and a daily budget of around ₹500 should be enough."
+      }
+    },
+    {
+      "item_description": "Shared taxi package for 2 days 1 night (Nubra & Pangong return)",
+      "category": "transportation",
+      "subcategory": "shared taxi",
+      "amount": 16000,
+      "group_size": 4,
+      "per_person_amount": 4000,
+      "currency": "INR",
+      "unit": "per_trip",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1243,
+        "source_quote": "so they told me the cheapest option is ₹16000. So, ₹4000 per head. So the plan would be 2 days 1 night. 1 night in Nubra, next day leave for Pangong and same day return to Leh that would be ₹16,000."
+      }
+    },
+    {
+      "item_description": "Shared taxi package for 3 days 2 nights (including Pangong stay)",
+      "category": "transportation",
+      "subcategory": "shared taxi",
+      "amount": 20000,
+      "group_size": 4,
+      "per_person_amount": 5000,
+      "currency": "INR",
+      "unit": "per_trip",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1298,
+        "source_quote": "In case you want to stay in Pangong, which makes it a 3-day, 2-night trip, the cost would be ₹20,000, or ₹5000 per person for a group of four."
+      }
+    },
+    {
+      "item_description": "Himalayan bike rental fee during on-season",
+      "category": "equipment_rental",
+      "subcategory": "bike rental",
+      "amount": 1500,
+      "currency": "INR",
+      "unit": "per_day",
+      "notes": "On-season rate; fuel costs are additional.",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1491,
+        "source_quote": "you can rent a Himalayan bike for ₹1500 per day (on-season rate) plus fuel costs."
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "season": "May to October",
+        "reason": "The source considers this period best for bike travel because roads are accessible.",
+        "frozen_pangong": "Pangong Lake usually freezes by February according to the source."
+      },
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 36,
+          "source_quote": "If you’re a bike enthusiast, then May to October is considered the best time, as the roads are accessible during this period."
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 121,
+          "source_quote": "Pangong Lake, being larger, usually freezes by February."
+        }
+      ]
+    },
+    {
+      "topic": "permits",
+      "details": {
+        "requirement": "Inner Line Permit (ILP) required for restricted areas.",
+        "website": "www.lahdclehpermit.in"
+      },
+      "notes": "Can be obtained online through the official Leh district website under the Domestic section.",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 418,
+        "source_quote": "In Ladakh, you need an Inner Line Permit (ILP), which you can easily get from www.lahdclehpermit.in"
+      }
+    },
+    {
+      "topic": "connectivity",
+      "details": {
+        "recommendation": "Prepaid SIM cards do not work in J&K and Ladakh; convert to postpaid or get a local prepaid connection."
+      },
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 487,
+        "source_quote": "In both Jammu & Kashmir and Ladakh, prepaid SIM cards don’t work. So, you’ll either need to convert your SIM to postpaid... or get a new number there"
+      }
+    },
+    {
+      "topic": "health_and_safety",
+      "details": {
+        "recommendations": "Give yourself 48 hours to adjust to the environment."
+      },
+      "notes": "Acclimatization requirement explicitly mentioned.",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1693,
+        "source_quote": "So, you must give yourself 48 hours to get adjusted to the environment."
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_01",
+      "statement": "The source states that one-third of Pangong Lake is in India, while the rest is in China.",
+      "subject": "Pangong Lake territory distribution",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 126,
+        "source_quote": "Fun fact: one-third of Pangong Lake is in India, while the rest is in China."
+      }
+    },
+    {
+      "claim_id": "claim_02",
+      "statement": "The source states that Turtuk became part of Pakistan after independence and was reclaimed by India after the 1971 India-Pakistan war.",
+      "subject": "Turtuk history",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 892,
+        "source_quote": "after independence, Turtuk became a part of Pakistan but India reclaimed it after the 1971 India-Pakistan war."
+      }
+    },
+    {
+      "claim_id": "claim_03",
+      "statement": "The source refers to Umling La as the world’s highest mountain pass.",
+      "subject": "Umling La altitude rank",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1019,
+        "source_quote": "you’ll get to see Umling La, the world’s highest mountain pass."
+      }
+    }
+  ]
+}

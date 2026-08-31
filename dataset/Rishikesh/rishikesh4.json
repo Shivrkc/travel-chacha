@@ -1,0 +1,266 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "jaipur-to-rishikesh-travel-vlog",
+  "metadata": {
+    "source_video_id": "jaipur_to_rishikesh_vlog",
+    "title": "जयपुर से ऋषिकेश बस सफर और होटल गाइड",
+    "publisher": "Travel Creator",
+    "published_date": null,
+    "processed_at": "2026-08-16T01:42:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Jaipur",
+      "country": "India",
+      "region": "Rajasthan",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 20,
+        "source_quote": "अभी मैं जयपुर के सिंधी कैंप बस स्टैंड पे खड़ा हूं"
+      }
+    },
+    {
+      "name": "Rishikesh",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 26,
+        "source_quote": "यहां से मैं जा रहा हूं ऋषिकेश।"
+      }
+    },
+    {
+      "name": "Nepali Farm",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 121,
+        "source_quote": "यह नेपाली फार्म के नाम से कोई जगह है। यहां पे हमारे को उतारा है।"
+      }
+    },
+    {
+      "name": "Tapovan",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 144,
+        "source_quote": "तो अभी हम यहां पे तपोवन जाएंगे"
+      }
+    },
+    {
+      "name": "Janki Jhula",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 186,
+        "source_quote": "अभी हम यहां पे जानकी झूला के पास में उतर गए हैं"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Journey from Jaipur to Rishikesh",
+      "location": "Jaipur (Sindhi Camp Bus Stand) to Rishikesh",
+      "description": "Started from Sindhi Camp Bus Stand in Jaipur by bus to Rishikesh.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 20,
+        "source_quote": "अभी मैं जयपुर के सिंधी कैंप बस स्टैंड पे खड़ा हूं और यह हमारी बस है। यहां से मैं जा रहा हूं ऋषिकेश।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "Arrival at Nepali Farm",
+      "location": "Nepali Farm",
+      "description": "Got dropped off at Nepali Farm by bus.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 121,
+        "source_quote": "अभी हम ऋषिकेश पहुंच चुके हैं। यह नेपाली फार्म के नाम से कोई जगह है। यहां पे हमारे को उतारा है।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "Travel to Tapovan",
+      "location": "Tapovan",
+      "description": "Traveled from Nepali Farm towards Tapovan.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 144,
+        "source_quote": "तो अभी हम यहां पे तपोवन जाएंगे और वहां पे कोई होटल वगैरह देखेंगे।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "Bike rental near Janki Jhula",
+      "location": "Janki Jhula",
+      "description": "Rented a bike near Janki Jhula.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 214,
+        "source_quote": "गाइज, हमने काफी घूमने के बाद में यह हमारे को एक बाइक हमने रेंट पे ले ली है। यह हंटर है। यह हमारे को ₹900 पड़ी है।"
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "Hotel stay in Tapovan",
+      "location": "Tapovan",
+      "description": "After an issue with the earlier online hotel booking, took a room in Tapovan for ₹1000.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 315,
+        "source_quote": "सालों ने बुकिंग तो ले ली और अब बोल रहे हैं कि होटल नहीं है हमारे पास में... दोस्तों, अभी हम दूसरे होटल के अंदर आ गए हैं और यह मैंने रूम ले लिया है। यह रूम है जो मेरे को ₹1000 में मिला है। यह हम तपोवन के अंदर है अभी"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Bus ticket from Jaipur to Rishikesh",
+      "category": "transportation",
+      "amount": 150,
+      "currency": "INR",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 26,
+        "source_quote": "इसमें जो मेरे टिकट हुआ है वह ₹150 का हुआ है।"
+      }
+    },
+    {
+      "item_description": "Auto ride from Nepali Farm to Rishikesh",
+      "category": "transportation",
+      "unit": "per_person",
+      "amount": 100,
+      "currency": "INR",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 130,
+        "source_quote": "यह यहां से ₹100 ले रहा है ऋषिकेश के पर पर्सन के।"
+      }
+    },
+    {
+      "item_description": "Bike rental (Hunter)",
+      "category": "equipment_rental",
+      "amount": 900,
+      "currency": "INR",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 214,
+        "source_quote": "यह हंटर है। यह हमारे को ₹900 पड़ी है। हमसे यह ₹1200 मांगे थे।"
+      }
+    },
+    {
+      "item_description": "Hotel room in Tapovan",
+      "category": "accommodation",
+      "amount": 1000,
+      "currency": "INR",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 329,
+        "source_quote": "यह रूम है जो मेरे को ₹1000 में मिला है। यह हम तपोवन के अंदर है अभी"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "transportation",
+      "details": {
+        "bus_departure_location": "Sindhi Camp Bus Stand, Jaipur",
+        "drop_off_location": "Nepali Farm",
+        "distance_from_nepali_farm_to_rishikesh_km": 14,
+        "local_transport": "Blue autos available at Nepali Farm to go to Triveni Ghat, Sangam, Tapovan, Laxman Jhula, Ram Jhula"
+      },
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 142,
+        "source_quote": "यह जो नेपाली फार्म नाम से यह जगह है यहां पे आपको काफी सारे यह जो नीले कलर के ऑटो है यह मिल जाते हैं। यह आपको ऋषिकेश में कोई सी भी जगह जाना हो तो यह आपको छोड़ देते हैं। जैसे कि त्रिवेणी घाट हो गया और ये संगम हो गया और उसके आसपास में जैसे तपोवन हो गया तो वहां जाना है तो ये छोड़ देते हैं। जैसे लक्ष्मण झूला हो गया, राम झूला हो गया।"
+      }
+    },
+    {
+      "topic": "accommodation",
+      "details": {
+        "tapovan_hotel_price_range_start_inr": 800,
+        "season_pricing_note": "Starts around 700-800 INR in off-season, around 1000 INR in season for good hotels"
+      },
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 392,
+        "source_quote": "तपोवन के अंदर जो होटल का प्राइस है वह ₹800 से स्टार्ट हो जाता है। ₹700 ₹800 से अगर ऑफ सीजन में आते हैं। सीजन में आते हैं तो आपको ₹1000 में अच्छे होटल्स मिल जाते हैं यहां पर।"
+      }
+    },
+    {
+      "topic": "equipment_rental",
+      "details": {
+        "scooty_rental_start_price_inr": 400,
+        "bike_rental_start_price_inr": 1000
+      },
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 228,
+        "source_quote": "स्कूटी का जो प्राइस है वह ₹400 से स्टार्ट हो जाता है और बाइक का जो प्राइस है वह ₹1000 से स्टार्ट हो जाता है।"
+      }
+    },
+    {
+      "topic": "bike_rental",
+      "details": {
+        "vehicle": "Hunter",
+        "rental_cost_inr": 900,
+        "security_deposit_inr": 2000,
+        "id_documents_required": [
+          "Aadhaar Card",
+          "Driving License"
+        ]
+      },
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 214,
+        "source_quote": "यह हंटर है। यह हमारे को ₹900 पड़ी है। हमसे यह ₹1200 मांगे थे तो हमने बाइक रेंट पे कर ली है और इसका ₹2000 हमने सिक्योरिटी अमाउंट दिया है और एक आधार कार्ड और एक ड्राइविंग लाइसेंस इनको दिया है।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_1",
+      "statement": "The traveler says the bus is scheduled to depart around 10:00 and reach Rishikesh around 5-6.",
+      "subject": "Bus schedule from Jaipur to Rishikesh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 30,
+        "source_quote": "यह बस है जो मैंने ऑनलाइन बुकिंग की थी और इसमें जो मेरे टिकट हुआ है वह ₹150 का हुआ है। अभी जो टाइम है वो 9:30 हुए हैं और यह हमारी बस है यहां से 10:00 बजे रवाना होगी और हमारे को ऋषिकेश ये 5-6 बजे के आसपास में पहुंचा देगी।"
+      }
+    },
+    {
+      "claim_id": "claim_2",
+      "statement": "Buses from Jaipur or Delhi drop passengers at Nepali Farm, which is 14 km away from Rishikesh.",
+      "subject": "Bus drop-off location",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 121,
+        "source_quote": "यह नेपाली फार्म के नाम से कोई जगह है। यहां पे हमारे को उतारा है। ... तो, यहां से जो ऋषिकेश है, वह 14 कि.मी. है।"
+      }
+    },
+    {
+      "claim_id": "claim_3",
+      "statement": "Blue color autos are available at Nepali Farm to take travelers to various places in Rishikesh such as Triveni Ghat, Sangam, Tapovan, Laxman Jhula, and Ram Jhula.",
+      "subject": "Local transport autos from Nepali Farm",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 142,
+        "source_quote": "यह जो नेपाली फार्म नाम से यह जगह है यहां पे आपको काफी सारे यह जो नीले कलर के ऑटो है यह मिल जाते हैं। यह आपको ऋषिकेश में कोई सी भी जगह जाना हो तो यह आपको छोड़ देते हैं। जैसे कि त्रिवेणी घाट हो गया और ये संगम हो गया और उसके आसपास में जैसे तपोवन हो गया तो वहां जाना है तो ये छोड़ देते हैं। जैसे लक्ष्मण झूला हो गया, राम झूला हो गया।"
+      }
+    },
+    {
+      "claim_id": "claim_4",
+      "statement": "Ola and Rapido do not operate in Rishikesh.",
+      "subject": "Ride-hailing availability",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 417,
+        "source_quote": "ओला ओवर यहां पे चलती है ना ही रैपिडो चलती है।"
+      }
+    }
+  ]
+}

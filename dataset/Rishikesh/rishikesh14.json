@@ -1,0 +1,752 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "exp_uttarakhand_travel_guide_002",
+  "metadata": {
+    "source_video_id": "uttarakhand_travel_guide_002",
+    "title": null,
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-16T18:57:11Z"
+  },
+  "destinations": [
+    {
+      "name": "Uttarakhand",
+      "country": "India",
+      "region": "Northern India",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 137,
+        "source_quote": "Utakand is a beautiful Himalayan state in northern India."
+      }
+    },
+    {
+      "name": "Rishikesh",
+      "country": "India",
+      "region": "Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 143,
+        "source_quote": "On one side you have adventure hotspots like Rishies"
+      }
+    },
+    {
+      "name": "Munsiyari",
+      "country": "India",
+      "region": "Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 143,
+        "source_quote": "and snow zones like Munsari."
+      }
+    },
+    {
+      "name": "Nainital",
+      "country": "India",
+      "region": "Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 151,
+        "source_quote": "On the other peaceful lake towns like Ninal"
+      }
+    },
+    {
+      "name": "Haridwar",
+      "country": "India",
+      "region": "Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 151,
+        "source_quote": "and spiritual hubs like Haredoir."
+      }
+    },
+    {
+      "name": "Auli",
+      "country": "India",
+      "region": "Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 230,
+        "source_quote": "snow destinations like Munsari, Ollie, or even Masur."
+      }
+    },
+    {
+      "name": "Mussoorie",
+      "country": "India",
+      "region": "Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 230,
+        "source_quote": "snow destinations like Munsari, Ollie, or even Masur."
+      }
+    },
+    {
+      "name": "Dehradun",
+      "country": "India",
+      "region": "Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 298,
+        "source_quote": "For Rishiesh, Haradwar, Dharadun and Masur."
+      }
+    },
+    {
+      "name": "Ram Jhula",
+      "country": "India",
+      "region": "Rishikesh, Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 511,
+        "source_quote": "explore Ramjula and Lakshman Jula."
+      }
+    },
+    {
+      "name": "Laxman Jhula",
+      "country": "India",
+      "region": "Rishikesh, Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 511,
+        "source_quote": "explore Ramjula and Lakshman Jula."
+      }
+    },
+    {
+      "name": "Tapovan",
+      "country": "India",
+      "region": "Rishikesh, Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 498,
+        "source_quote": "Stay near Lakshwanjula or Tapoan for the best wives."
+      }
+    },
+    {
+      "name": "Triveni Ghat",
+      "country": "India",
+      "region": "Rishikesh, Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 522,
+        "source_quote": "iconic Ganga Arti at Traveni Gard."
+      }
+    },
+    {
+      "name": "Kunjapuri",
+      "country": "India",
+      "region": "Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 600,
+        "source_quote": "sunrise at Kungjapuri."
+      }
+    },
+    {
+      "name": "Patna Waterfalls",
+      "country": "India",
+      "region": "Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 610,
+        "source_quote": "Then explore Patna waterfalls and lesserk known secret waterfalls."
+      }
+    },
+    {
+      "name": "Vashishta Gufa",
+      "country": "India",
+      "region": "Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 618,
+        "source_quote": "visit Washishta Goofa for some peaceful meditation"
+      }
+    },
+    {
+      "name": "Bhadraj Mandir",
+      "country": "India",
+      "region": "Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 618,
+        "source_quote": "truck up to Bhnat Mandr for great views."
+      }
+    },
+    {
+      "name": "Mansa Devi Temple",
+      "country": "India",
+      "region": "Haridwar, Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 650,
+        "source_quote": "Visit Mansa Davi Temple."
+      }
+    },
+    {
+      "name": "Har Ki Pauri",
+      "country": "India",
+      "region": "Haridwar, Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 694,
+        "source_quote": "evening arti hatarpuri."
+      }
+    },
+    {
+      "name": "Robbers Cave",
+      "country": "India",
+      "region": "Dehradun, Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 717,
+        "source_quote": "Explore places like Robert's cave,"
+      }
+    },
+    {
+      "name": "Sahastradhara",
+      "country": "India",
+      "region": "Dehradun, Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 717,
+        "source_quote": "Shastra Dharam,"
+      }
+    },
+    {
+      "name": "Tapkeshwar Mahadev Temple",
+      "country": "India",
+      "region": "Dehradun, Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 717,
+        "source_quote": "Tapakkeshwar Mahadev Temple"
+      }
+    },
+    {
+      "name": "Mindrolling Monastery",
+      "country": "India",
+      "region": "Dehradun, Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 717,
+        "source_quote": "and the Grand Mindrolling Monastery."
+      }
+    },
+    {
+      "name": "Gun Hill",
+      "country": "India",
+      "region": "Mussoorie, Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 804,
+        "source_quote": "Take the roadway to Gunhill for panoromic views."
+      }
+    },
+    {
+      "name": "Kempty Falls",
+      "country": "India",
+      "region": "Mussoorie, Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 823,
+        "source_quote": "visit the popular Kempty Falls in the morning"
+      }
+    },
+    {
+      "name": "George Everest House",
+      "country": "India",
+      "region": "Mussoorie, Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 823,
+        "source_quote": "later drive up to George Everest House for a stunning sunset."
+      }
+    },
+    {
+      "name": "Naini Lake",
+      "country": "India",
+      "region": "Nainital, Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 894,
+        "source_quote": "start with a peaceful boat ride on Nini Lake"
+      }
+    },
+    {
+      "name": "Naina Devi Temple",
+      "country": "India",
+      "region": "Nainital, Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 894,
+        "source_quote": "and visit the Nini Dvi temple."
+      }
+    },
+    {
+      "name": "Bimtal",
+      "country": "India",
+      "region": "Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 926,
+        "source_quote": "Then head to Bimtal."
+      }
+    },
+    {
+      "name": "Khi Dam",
+      "country": "India",
+      "region": "Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 936,
+        "source_quote": "You can also visit Khi Dam which is just an hour away."
+      }
+    },
+    {
+      "name": "Naukuchiatal",
+      "country": "India",
+      "region": "Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 946,
+        "source_quote": "relax at Nuchital."
+      }
+    },
+    {
+      "name": "Sattal",
+      "country": "India",
+      "region": "Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 954,
+        "source_quote": "Later drive to Satal for a boat ride"
+      }
+    },
+    {
+      "name": "Garurtal",
+      "country": "India",
+      "region": "Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1000,
+        "source_quote": "stop at Garutal, a peaceful hidden lake."
+      }
+    },
+    {
+      "name": "Kasar Devi",
+      "country": "India",
+      "region": "Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1017,
+        "source_quote": "drive up to Kasar Dvi, a small village"
+      }
+    },
+    {
+      "name": "Almora",
+      "country": "India",
+      "region": "Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1047,
+        "source_quote": "Explore Almar's heritage bazars."
+      }
+    },
+    {
+      "name": "Jim Corbett National Park",
+      "country": "India",
+      "region": "Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1098,
+        "source_quote": "add Jim Corbett National Park for wildlife flowers with jeep safaris starting from Ramnagar."
+      }
+    },
+    {
+      "name": "Ramnagar",
+      "country": "India",
+      "region": "Uttarakhand",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1098,
+        "source_quote": "add Jim Corbett National Park for wildlife flowers with jeep safaris starting from Ramnagar."
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Rishikesh Arrival & Exploration",
+      "location": "Rishikesh (Ram Jhula, Laxman Jhula, Triveni Ghat)",
+      "description": "Arrive, freshen up, and head out to explore Ram Jhula and Laxman Jhula. In the evening, attend the Ganga Aarti at Triveni Ghat.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 511,
+        "source_quote": "Day one, arrive, freshen up and head out to explore Ramjula and Lakshman Jula. In the evening, don't miss the iconic Ganga Arti at Traveni Gard."
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Adventure & Cafes in Rishikesh",
+      "location": "Rishikesh (Riverside cafes, Beatles Ashram, Kayaki)",
+      "description": "Experience river rafting, banana jumping, relax at riverside cafes like Little Buddha or Beatles Cafe, visit Beatles Ashram, and catch the sunset at Kayaki.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 535,
+        "source_quote": "Day two, get your andine pumping with river rafting. Try banana jumping or just relax at the riverside cafes like Little Buddha or Beatles Cafe. And visit the famous Beatles ashram for some history and art. In the evening, catch sunset at Kayaki."
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Sunrise & Waterfalls in Rishikesh",
+      "location": "Rishikesh (Kunjapuri, Patna waterfalls, Vashishta Gufa, Bhadraj Mandir)",
+      "description": "Start morning with sunrise at Kunjapuri, explore Patna waterfalls, visit Vashishta Gufa for meditation or trek to Bhadraj Mandir, and engage in wellness/yoga sessions.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 600,
+        "source_quote": "Day three. Start your morning early with the sunrise at Kungjapuri... Then explore Patna waterfalls... visit Washishta Goofa... truck up to Bhnat Mandr... Rishiesh has some great yoga, sound healing and meditation sessions."
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Haridwar Exploration",
+      "location": "Haridwar",
+      "description": "Visit Mansa Devi Temple, stroll around the ghats, and attend the evening Aarti at Har Ki Pauri.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 643,
+        "source_quote": "Day four, visit Haradir. Just an hour away from Rishies. Visit Mansa Davi Temple. Stroll around the guts and make sure you don't miss the soulful evening arti hatarpuri."
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Dehradun Exploration",
+      "location": "Dehradun",
+      "description": "Explore Robbers Cave, Sahastradhara, Tapkeshwar Mahadev Temple, and Mindrolling Monastery.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 708,
+        "source_quote": "Next head to Dhadun which is 1 hour away from Rishies. Explore places like Robert's cave, Shastra Dharam, Tapakkeshwar Mahadev Temple and the Grand Mindrolling Monastery."
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Mussoorie Stay - Day 1",
+      "location": "Mussoorie (Mall Road, Gun Hill, Camel's Back Road)",
+      "description": "Explore Mall Road, take ropeway to Gun Hill, walk along Camel's Back Road, and try momos.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 804,
+        "source_quote": "Day one, explore mall road. Take the roadway to Gunhill for panoromic views. Walk along camel's back road and definitely try momos at the local stalls."
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Mussoorie Stay - Next Day",
+      "location": "Mussoorie (Kempty Falls, George Everest House)",
+      "description": "Visit Kempty Falls in the morning and drive up to George Everest House for sunset.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 823,
+        "source_quote": "Next day visit the popular Kempty Falls in the morning and later drive up to George Everest House for a stunning sunset."
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Nainital Exploration - Day 1",
+      "location": "Nainital (Naini Lake, Naina Devi Temple, Snow Viewpoint, Mall Road, Tibetan Market)",
+      "description": "Start with a boat ride on Naini Lake, visit Naina Devi temple, take roadway to snow viewpoint, stroll around Mall Road, and explore Tibetan market.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 894,
+        "source_quote": "Once you arrive, start with a peaceful boat ride on Nini Lake and visit the Nini Dvi temple. and take a roadway to snow viewpoint. In the evening, stroll around mall road and explore Tibetian market."
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Nainital Exploration - Next Day",
+      "location": "Nainital & Bhimtal (Echo Park, Lover's Point, Kilbury Bird Sanctuary, Bhimtal)",
+      "description": "Visit Echo Park, Lover's Point, and Kilbury Bird Sanctuary. Then head to Bhimtal to explore Bhimtal Lake, Island Aquarium, Bhimhwa Temple, and Khi Dam.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 920,
+        "source_quote": "Next day, visit Echo Park, Lavvice Point and Kilburi Bird Sanctuary. Then head to Bimtal. Explore Bimtal Lake, Island Aquarium and Bimhwa Temple. You can also visit Khi Dam which is just an hour away."
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Naukuchiatal & Sattal - Day 3",
+      "location": "Naukuchiatal, Sattal, Garutal",
+      "description": "Relax at Naukuchiatal, try kayaking and paragliding, drive to Sattal for a boat ride and lakeside cafes, and stop at Garutal on the way back.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 946,
+        "source_quote": "Day three, relax at Nuchital. Try kayaking and paragliding. Later drive to Satal for a boat ride and chill at Lakeside Cafes. On your way back, stop at Garutal, a peaceful hidden lake."
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Kasar Devi & Almora Extension",
+      "location": "Kasar Devi, Almora",
+      "description": "Drive up to Kasar Devi village and temple, and explore Almora's heritage bazars.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1017,
+        "source_quote": "If you have more days, then drive up to Kasar Dvi, a small village with big Himalayan views and powerful spiritual energy... Explore Almar's heritage bazars."
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Optional Extensions: Jim Corbett & Munsiyari",
+      "location": "Jim Corbett National Park, Ramnagar, Munsiyari",
+      "description": "Add Jim Corbett National Park for wildlife tours with jeep safaris starting from Ramnagar, or add Munsiyari for snow-capped mountain views and offbeat vibes.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1098,
+        "source_quote": "You can also add Jim Corbett National Park for wildlife flowers with jeep safaris starting from Ramnagar. And you can also add Muniari for snow cave mountain views and offbeat wibes."
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Hostel dorm bed",
+      "category": "accommodation",
+      "subcategory": "hostel",
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 395,
+        "source_quote": "dom starts at just 500"
+      }
+    },
+    {
+      "item_description": "Hostel private room",
+      "category": "accommodation",
+      "subcategory": "hostel",
+      "amount": 2000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 400,
+        "source_quote": "private rooms are around 2,000."
+      }
+    },
+    {
+      "item_description": "Homestays or mid-range hotels",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": null,
+      "price_range": {
+        "min_amount": 2000,
+        "max_amount": 3000
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 406,
+        "source_quote": "opt for home stays or mid-range hotels with beautiful views. That's usually between 2,000 to 3,000 per night."
+      }
+    },
+    {
+      "item_description": "Food expenses",
+      "category": "food_beverage",
+      "subcategory": "meals",
+      "amount": null,
+      "price_range": {
+        "min_amount": 500,
+        "max_amount": 1000
+      },
+      "currency": "INR",
+      "unit": "per_person_per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1214,
+        "source_quote": "Food around 500 to,000 per person for per day."
+      }
+    },
+    {
+      "item_description": "Taxis for full day sightseeing",
+      "category": "transportation",
+      "subcategory": "taxi",
+      "amount": 3000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1218,
+        "source_quote": "taxes cost around 3,000 per day for full day sightseeing."
+      }
+    },
+    {
+      "item_description": "Bike rentals",
+      "category": "equipment_rental",
+      "subcategory": "bike_rental",
+      "amount": null,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "notes": "Transcript explicitly mentions 500 as the starting amount, but the upper amount is unclear in the transcript.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1225,
+        "source_quote": "Bike rentals range from 500 to,000 per day."
+      }
+    },
+    {
+      "item_description": "Car rentals (Zoomcar / Revv)",
+      "category": "transportation",
+      "subcategory": "car_rental",
+      "amount": null,
+      "price_range": {
+        "min_amount": 2000,
+        "max_amount": 2500
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1229,
+        "source_quote": "Sal car rentals starts from 2,000 to 2,500 per day depending on the car type."
+      }
+    },
+    {
+      "item_description": "Activities like kayaking, rafting, bungee jumping",
+      "category": "activity_fee",
+      "subcategory": "adventure_sports",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1000,
+        "max_amount": 1500
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1236,
+        "source_quote": "Activities like kayaking, rafting, bungee jumping, expect 1,000 to 1,500 per person depending on what you choose."
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "spring_summer_months": "March to June",
+        "post_monsoon_months": "September to November",
+        "winter_months": "December to February",
+        "avoid_season": "July to mid-September due to landslides and roadblocks"
+      },
+      "notes": "March to June is pleasant, flowers blooming, great for treks/sightseeing. Sept to Nov has clear skies. Winters are good for snow destinations like Munsiyari, Auli, Mussoorie.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 210,
+        "source_quote": "The best months to explore Uttarakand are March to June... September to November is a great post monsoon window... December to February, are magical... avoid the heavy monsoon season between July and midepptember."
+      }
+    },
+    {
+      "topic": "transport_options",
+      "details": {
+        "entry_point": "Delhi",
+        "airports": "Dehradun's Jolly Grant Airport",
+        "railway_stations": "Haridwar, Dehradun, Kathgodam"
+      },
+      "notes": "Public buses and shared jeeps are budget friendly but time consuming.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 288,
+        "source_quote": "The easiest entry point into Uttakan is through Delhi... fly into Dharadun's Jolly Grant Airport or take a train to Haradwar or Dhadun"
+      }
+    },
+    {
+      "topic": "local_transport",
+      "details": {
+        "car_rentals": "Zoomcar or Revv rentals from Delhi or Dehradun",
+        "bike_rentals": "Available in Rishikesh or Nainital",
+        "public_transit": "Public buses and shared jeeps"
+      },
+      "notes": "Best option is to rent a car or hire a taxi if short on days.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1126,
+        "source_quote": "For local transport, the best option is to rent a car or hire a taxi... Public buses and shared jeeps are budget friendly but time consuming."
+      }
+    },
+    {
+      "topic": "travel_tips",
+      "details": {
+        "clothing": "Carry light jackets even in summer as evenings get cold",
+        "connectivity": "Internet can be patchy in remote spots, keep cash handy",
+        "booking": "Book stays in advance during weekends and holidays",
+        "etiquette": "Respect local traditions especially around temples and ghats"
+      },
+      "notes": "Try local cuisine.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1303,
+        "source_quote": "Carry light jackets even in summer. The evenings get cold. Internet can be patchy in remote spots. So keep cash handy. Book stays in advance during weekends and holidays. Respect local traditions especially around temples and guards."
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "Rishikesh is known as the yoga capital of the world.",
+      "subject": "Rishikesh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 498,
+        "source_quote": "Start your journey in Rishies, the yoga capital of the world."
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "Kasar Devi temple sits on the magnetic belt and attracts seekers from all over the world, and Swami Vivekananda meditated here.",
+      "subject": "Kasar Devi",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1033,
+        "source_quote": "The Kasadvi temple sits on the magnetic belt and attracts seekers from all over the world. Even Swami Veaandanda meditated here."
+      }
+    }
+  ]
+}

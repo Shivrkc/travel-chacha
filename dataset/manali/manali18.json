@@ -1,0 +1,212 @@
+{
+"schema_version": "1.0.0",
+"document_id": "doc_manali_guide_18",
+"metadata": {
+"source_video_id": "manali_travel_guide_18",
+"title": "Manali Travel Guide",
+"publisher": "Travel For All",
+"published_date": null,
+"processed_at": "2026-08-20T20:52:53Z"
+},
+"destinations": [
+{
+"name": "Manali",
+"country": "India",
+"region": "Himachal Pradesh",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 3,
+"source_quote": "हिमाचल प्रदेश का सबसे फेमस हिल स्टेशन मनाली"
+}
+},
+{
+"name": "Hadimba Devi Temple",
+"country": "India",
+"region": "Manali",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 434,
+"source_quote": "हिडंबा देवी टेंपल लगभग 500 साल पुराना है जो आज भी वैसा का वैसा ही खड़ा है।"
+}
+},
+{
+"name": "Jogini Waterfall",
+"country": "India",
+"region": "Manali",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 697,
+"source_quote": "जुगनी वॉटरफॉल के लिए व्हिच इज़ अ वेरी ह्यूज वॉटरफॉल हियर इन मनाली"
+}
+},
+{
+"name": "Nehru Kund",
+"country": "India",
+"region": "Manali",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1298,
+"source_quote": "इसका नाम है नेहरू कुंड।"
+}
+},
+{
+"name": "Atal Tunnel",
+"country": "India",
+"region": "Himachal Pradesh",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1519,
+"source_quote": "इनमें से एक है ये अटल टनल जो दुनिया का सबसे बड़ा हाईवे का टनल है"
+}
+},
+{
+"name": "Sissu",
+"country": "India",
+"region": "Lahaul and Spiti",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1806,
+"source_quote": "और एंटर हो गए लाहौल में और यहाँ के इस फेमस गांव सिसू में"
+}
+},
+{
+"name": "Koksar",
+"country": "India",
+"region": "Lahaul and Spiti",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 2031,
+"source_quote": "6 कि.मी. पे आ जाती है ओक्सर नाम की जगह।"
+}
+},
+{
+"name": "Solang Valley",
+"country": "India",
+"region": "Manali",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 2248,
+"source_quote": "अब इन वादियों में एडवेंचर के मजे लेने के लिए मैं आ गई हूँ सोलांग वैली में।"
+}
+},
+{
+"name": "Anjani Mahadev Temple",
+"country": "India",
+"region": "Solang Valley",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 2533,
+"source_quote": "तो कहा जाता है कि यहां पर माता अंजनी ने भोलेनाथ जी की तपस्या की थी और यहीं उन्हें महादेव के दर्शन भी मिले तो इसलिए यहां सोलांग वैली में अंजनी महादेव जी के नाम से यह मंदिर प्रसिद्ध हुआ"
+}
+},
+{
+"name": "Mall Road",
+"country": "India",
+"region": "Manali",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 2652,
+"source_quote": "वेलकम टू मॉल रोड।"
+}
+}
+],
+"itinerary": [],
+"expenses": [
+{
+"item_description": "Rabbit photo/video",
+"category": "activity_fee",
+"subcategory": "photography",
+"amount": 50,
+"price_range": null,
+"currency": "INR",
+"unit": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 541,
+"source_quote": "साथ ही आप इन सुपर सॉफ्ट खरगोश के साथ फोटो वीडियो खींच सकते हैं। सिर्फ ₹50 में।"
+}
+},
+{
+"item_description": "Himachal getup photography",
+"category": "activity_fee",
+"subcategory": "photography",
+"amount": 100,
+"price_range": null,
+"currency": "INR",
+"unit": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 604,
+"source_quote": "ओनली ₹100 में आपको पूरा गेटअप देते हैं।"
+}
+},
+{
+"item_description": "Momos",
+"category": "food_beverage",
+"subcategory": "snack",
+"amount": 100,
+"price_range": null,
+"currency": "INR",
+"unit": "per_plate",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 948,
+"source_quote": "यहाँ पर मिल रहे हैं गरम-गरम मोमो... ₹100 की प्लेट है"
+}
+},
+{
+"item_description": "ATV ride",
+"category": "activity_fee",
+"subcategory": "atv_ride",
+"amount": 1500,
+"price_range": null,
+"currency": "INR",
+"unit": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 2300,
+"source_quote": "1500 का टिकट है एटीवी राइड।"
+}
+},
+{
+"item_description": "Handbag",
+"category": "shopping",
+"subcategory": "bag",
+"amount": null,
+"price_range": {
+"min_amount": 800,
+"max_amount": 900
+},
+"currency": "INR",
+"unit": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 2838,
+"source_quote": "और यह पड़ा मुझे अराउंड 800-900 के बीच में"
+}
+}
+],
+"practical_information": [],
+"claims": [
+{
+"claim_id": "claim_001",
+"statement": "The creator describes Atal Tunnel as the world's biggest highway tunnel, built at 10,000 feet and completed over approximately 10 years from 2010 to 2020.",
+"subject": "Atal Tunnel",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1519,
+"source_quote": "इनमें से एक है ये अटल टनल जो दुनिया का सबसे बड़ा हाईवे का टनल है 10,000 फीट पे बना हुआ इसको बनाने में लगभग 10 साल लग गए 2020 से इसका काम शुरू 2010 से इसका काम शुरू हुआ 2010 से 2020 तक 10 साल में टनल कंप्लीट हुआ"
+}
+}
+]
+}

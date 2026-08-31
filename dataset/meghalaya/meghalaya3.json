@@ -1,0 +1,611 @@
+{
+  "schema_version": "1.1.3",
+  "document_id": "meghalaya_6_day_tour_003",
+  "metadata": {
+    "source_id": "meghalaya_6_day_tour_003",
+    "source_video_id": "meghalaya_6_day_tour_003",
+    "title": "Meghalaya 5 Nights 6 Days Tour Guide",
+    "processed_at": "2026-08-26T14:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Guwahati",
+      "country": "India",
+      "region": "Assam",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "01:46",
+        "normalized_claim": "Travelers arrive at Guwahati railway station or airport.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 106,
+        "source_quote": "सबसे पहले बात करते हैं कि इस मेघालय यात्रा को करने के लिए आपको पहुंचाना कैसे है और आपको कौन से स्टेशन पर आना पड़ेगा कौन से एयरपोर्ट पर आना पड़ेगा"
+      }
+    },
+    {
+      "name": "Shillong",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "03:27",
+        "normalized_claim": "Private cabs from Guwahati to Shillong cost around 2500 to 3000 rupees.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 207,
+        "source_quote": "गुवाहाटी से शिलांग की जो प्राइवेट टैक्सी की चार्ज है वो आपके 2500 से 3000 रुपए होंगे"
+      }
+    },
+    {
+      "name": "Umiam Lake",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "03:41",
+        "normalized_claim": "Umiam Lake is located about 15 km before Shillong on the way from Guwahati.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 221,
+        "source_quote": "शिलांग से 15 किमी पहले एक और स्थान बढ़ेगा जो कि है यहां का उमियाम लेक"
+      }
+    },
+    {
+      "name": "Police Bazar",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "04:37",
+        "normalized_claim": "Police Bazar is Shillong's main shopping hub where hotels are available.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 277,
+        "source_quote": "पुलिस बाजार की इस मेघालय का सबसे बड़ा में बाजार है... आपको यहां पे पुलिस बाजार के पास होटल देखने को मिलेंगे"
+      }
+    },
+    {
+      "name": "Cherrapunji",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "05:51",
+        "normalized_claim": "Cherrapunji is also known as Sohra, where multiple sightseeing points are located.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 351,
+        "source_quote": "चेरापूंजी के अंदर बहुत सारे हमारे साइड से दिखाई हैं जो की आज हम कर करने वाले हैं... एक्चुअली उसका सिटी का नाम सोहरा"
+      }
+    },
+    {
+      "name": "Duwan Sing Syiem View Point",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "06:41",
+        "normalized_claim": "Duwan Sing Syiem View Point is the first point encountered when going from Shillong to Cherrapunji.",
+        "confidence": 0.90,
+        "extraction_type": "transcript_normalized",
+        "uncertainty": "transcription_variant",
+        "source_timestamp_seconds": 401,
+        "source_quote": "जब हम शिलांग से चेहरा पूंजी के लिए जाएंगे तो फिर आपको यहां पे सबसे पहले पॉइंट पड़ता है दुवान सिंह सिंह व्यू पॉइंट"
+      }
+    },
+    {
+      "name": "Wah-Kaba Falls",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "07:11",
+        "normalized_claim": "Wah-Kaba Falls is located about 8 km before Cherrapunji.",
+        "confidence": 0.85,
+        "extraction_type": "transcript_normalized",
+        "uncertainty": "transcription_variant",
+        "source_timestamp_seconds": 431,
+        "source_quote": "वाका व वॉटरफॉल है ये वकावा वॉटरफॉल दोस्तों आपका चेहरा पूंजी से लगभग 8 किमी पहले पड़ता है"
+      }
+    },
+    {
+      "name": "Seven Sister Waterfall",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "08:08",
+        "normalized_claim": "Seven Sister Waterfall is also called Nohsngithiang Waterfall and features water falling in seven streams.",
+        "confidence": 0.85,
+        "extraction_type": "transcript_normalized",
+        "uncertainty": "transcription_variant",
+        "source_timestamp_seconds": 488,
+        "source_quote": "अगला स्पॉट आता है हमारा चेहरा पूंजी का जो की है 7 वॉटरफॉल इस वॉटरफॉल को नरसिंह वॉटरफॉल भी बोला जाता है"
+      }
+    },
+    {
+      "name": "Mawsmai Cave",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "09:22",
+        "normalized_claim": "Mawsmai Cave has narrow passages and an entry ticket of 30 rupees.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 562,
+        "source_quote": "अगला साइड से नहीं आता है हमारे इस चेरापूंजी का जो की है यहां का मौसमी के... ₹30 की एंट्री टिकट लगती है आपकी बफा में"
+      }
+    },
+    {
+      "name": "Nohkalikai Waterfall",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "10:53",
+        "normalized_claim": "Nohkalikai Waterfall is located about 7 km from Cherrapunji city.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 653,
+        "source_quote": "नोखा वाली का ही वॉटरफॉल जो कि हमारे सिटी से या फिर ये केमिस्ट्री की चेरापूंजी से हमारा लगभग ये साथ किलोमीटर की दूरी पे स्थित है"
+      }
+    },
+    {
+      "name": "Double Decker Living Root Bridges",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "12:35",
+        "normalized_claim": "The trek to the double-decker root bridges starts after an 18 km drive from Cherrapunji to Tyrna village.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 755,
+        "source_quote": "चेरापूंजी से जो डबल देकर जान का रास्ता है जहां तक गाड़ी आ जाति है वो हमारा लगभग 18 किमी का पड़ता है"
+      }
+    },
+    {
+      "name": "Dawki River",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "15:13",
+        "normalized_claim": "Dawki is about 80 km away from Cherrapunji.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 913,
+        "source_quote": "चेरापूंजी से डॉगी की जो डिस्टेंस पड़ती है वो अपरोक्ष 80 किमी की पड़ती है"
+      }
+    },
+    {
+      "name": "Elephant Falls",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "18:52",
+        "normalized_claim": "Elephant Falls entry ticket is 100 rupees inclusive of parking.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 1132,
+        "source_quote": "एलीफेंट फल आने के लिए दोस्तों सबसे पहले आपको ₹100 की एंट्री टिकट देनी होती है में गेट पे और उसमें आपका पार्किंग चार्ज भी एड होता है"
+      }
+    },
+    {
+      "name": "Shillong Peak",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "19:27",
+        "normalized_claim": "Shillong Peak View Point offers panoramic views of Shillong city from a height.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 1167,
+        "source_quote": "शिलांग पिक व्यू पॉइंट यहां से दोस्तों शिलांग ठीक है एक हाइट में आप जाएंगे तो वहां पे आपको पूरे शिलांग सिटी का आपको व्यू देखने को मिलेगा"
+      }
+    },
+    {
+      "name": "Laitlum Canyons",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "19:44",
+        "normalized_claim": "Laitlum Canyons is located about 22 to 25 km away from Shillong.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 1184,
+        "source_quote": "लाइट लूम कैनन... शिलांग से लगभग 22 से 25 किमी की दूरी पे स्थित है"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Arrival in Guwahati and Travel to Shillong",
+      "location": "Guwahati to Shillong",
+      "description": "Arrive at Guwahati, travel to Shillong via bus, shared taxi, or private cab, passing Umiam Lake.",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "03:09",
+        "normalized_claim": "Take a bus for 100 rupees, shared taxi for 400-500 rupees, or private cab for 2500-3000 rupees from Guwahati to Shillong.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 189,
+        "source_quote": "बस के माध्यम से अगर जाते हैं तो ₹100 में... शेयरिंग टैक्सी वाला... 400 से ₹500... प्राइवेट टैक्सी की चार्ज है वो आपके 2500 से 3000 रुपए होंगे"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Cherrapunji Sightseeing",
+      "location": "Shillong to Cherrapunji",
+      "description": "Explore Duwan Sing Syiem View Point, Wah-Kaba Falls, Seven Sister Waterfall, Mawsmai Cave, and Nohkalikai Waterfall.",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "05:43",
+        "normalized_claim": "On day two, travel from Shillong to Cherrapunji and explore multiple sightseeing spots along the way.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 343,
+        "source_quote": "डे नंबर टू का जो प्रोग्राम रहेगा वो हमारा रहेगा हम निकलेंगे शिलांग से सोरा... चेरापूंजी के अंदर बहुत सारे हमारे साइड से दिखाई हैं जो की आज हम कर करने वाले हैं"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Double Decker Living Root Bridges Trek",
+      "location": "Cherrapunji to Tyrna Village",
+      "description": "Trek down and up approximately 3,500 stairs to visit the Double Decker Living Root Bridges.",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "12:20",
+        "normalized_claim": "On day three, trek to the double-decker root bridges starting from Tyrna village.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 740,
+        "source_quote": "आज हम चलेंगे हम लोग डबल देकर रूट ब्रिज... चेरापूंजी से जो डबल देकर जान का रास्ता है जहां तक गाड़ी आ जाति है वो हमारा लगभग 18 किमी का पड़ता है"
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Dawki River Boating and Camping",
+      "location": "Cherrapunji to Dawki",
+      "description": "Travel to Dawki for boating, riverside camping, and visiting the India-Bangladesh border.",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "15:07",
+        "normalized_claim": "On day four, travel to Dawki, enjoy boating and camping, and visit the India-Bangladesh border.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 907,
+        "source_quote": "चेरापूंजी से डॉगी की जो डिस्टेंस पड़ती है वो अपरोक्ष 80 किमी की पड़ती है... डॉकी रिवर पर जो यहां पे बोटिंग होती है... कैंपिंग... इंडिया और बांग्लादेश का फ्रेंडशिप गेट"
+      }
+    },
+    {
+      "day_number": 5,
+      "title": "Shillong Sightseeing",
+      "location": "Dawki to Shillong",
+      "description": "Return to Shillong and explore Elephant Falls, Shillong Peak, and Laitlum Canyons.",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "18:13",
+        "normalized_claim": "On day five, return from Dawki to Shillong and visit local sightseeing spots like Elephant Falls, Shillong Peak, and Laitlum Canyons.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 1093,
+        "source_quote": "अगली सुबह यानी की दे नंबर फाइव में मैं डॉकी से वापस शिलांग की तरफ जाता हूं... एलीफेंट जल... शिलांग पिक व्यू पॉइंट... लाइट लूम कैनन"
+      }
+    },
+    {
+      "day_number": 6,
+      "title": "Return Journey to Guwahati",
+      "location": "Shillong to Guwahati",
+      "description": "Depart from Shillong back to Guwahati for your return flight or train.",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "18:36",
+        "normalized_claim": "On day six, leave for Guwahati to board your return flight or train.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 1116,
+        "source_quote": "दे नंबर सिक्स में अपनी हम प्रस्थान बना लेंगे यानी की हम गुवाहाटी के लिए डिपार्चर हो जाएंगे"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Bus Fare from Guwahati to Shillong",
+      "category": "transportation",
+      "subcategory": "bus",
+      "amount": 100,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "03:10",
+        "normalized_claim": "Bus fare from Guwahati to Shillong is 100 rupees in source 003.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 190,
+        "source_quote": "बस के माध्यम से अगर जाते हैं तो ₹100 में आपको पहुंच देगा वो शिलांग"
+      }
+    },
+    {
+      "item_description": "Shared Taxi Fare from Guwahati to Shillong",
+      "category": "transportation",
+      "subcategory": "shared_taxi",
+      "amount": null,
+      "price_range": {
+        "min_amount": 400,
+        "max_amount": 500
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "03:18",
+        "normalized_claim": "Shared taxi fare from Guwahati to Shillong is 400 to 500 rupees per person.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 198,
+        "source_quote": "शेयरिंग टैक्सी वाला दोस्तों आपका ये 100 किमी की यात्रा ते करने के लिए आपका लगभग 400 से ₹500 लेगा"
+      }
+    },
+    {
+      "item_description": "Private Taxi Fare from Guwahati to Shillong",
+      "category": "transportation",
+      "subcategory": "private_cab",
+      "amount": null,
+      "price_range": {
+        "min_amount": 2500,
+        "max_amount": 3000
+      },
+      "currency": "INR",
+      "unit": "vehicle",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "03:26",
+        "normalized_claim": "Private taxi charge from Guwahati to Shillong is 2500 to 3000 rupees.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 206,
+        "source_quote": "प्राइवेट टैक्सी की चार्ज है वो आपके 2500 से 3000 रुपए होंगे"
+      }
+    },
+    {
+      "item_description": "Shillong Hotel Room Rate Options",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": null,
+      "price_options": [
+        {
+          "type": "budget_hotel",
+          "min_amount": 1200,
+          "max_amount": 1500
+        },
+        {
+          "type": "3_star_hotel",
+          "min_amount": 2500,
+          "max_amount": 3000,
+          "breakfast_included": true
+        }
+      ],
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "05:19",
+        "normalized_claim": "Budget hotels cost 1200 to 1500 rupees, and 3-star hotels cost 2500 to 3000 rupees per night with breakfast included.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 319,
+        "source_quote": "बजट होटल लेना चाहते हैं तो मिनिमम आपको शिलांग में 12141500 से स्टार्ट... थ्री स्टार लेते हैं तो मां के चलिए आपको दोस्तों 25 से 3000 रुपए एक मिनट का देना पड़ेगा जिसमें आपका ब्रेकफास्ट इंक्लूड होगा"
+      }
+    },
+    {
+      "item_description": "Mawsmai Cave Entry Fee",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 30,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "10:36",
+        "normalized_claim": "Mawsmai Cave entry ticket is 30 rupees.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 636,
+        "source_quote": "₹30 की एंट्री टिकट लगती है आपकी बफा में"
+      }
+    },
+    {
+      "item_description": "Dawki River Boating Fee",
+      "category": "activity_fee",
+      "subcategory": "boating",
+      "amount": null,
+      "price_range": {
+        "min_amount": 500,
+        "max_amount": 1500
+      },
+      "currency": "INR",
+      "unit": "per_activity",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "16:38",
+        "normalized_claim": "Dawki river boating costs from 500 up to 1000-1500 rupees depending on duration.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 998,
+        "source_quote": "बोटिंग की तो यहां पे बोटिंग वाले लगभग आपका ₹500 से लेक आपका 1000 1.5 हजार तक लेते हैं"
+      }
+    },
+    {
+      "item_description": "Dawki Riverside Camping Fee",
+      "category": "accommodation",
+      "subcategory": "camping",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1200,
+        "max_amount": 1500
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "16:58",
+        "normalized_claim": "Camping in Dawki costs 1200 to 1500 rupees per person including breakfast.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 1018,
+        "source_quote": "कैंपिंग वाले यहां पे 1200 2015 पर परसों का कॉस्ट लेते हैं और आप यहां पर वन नाइट अपना स्टेप बना सकते हैं जिसमें से वो अपना ब्रेकफास्ट भी इंक्लूड करके देते हैं"
+      }
+    },
+    {
+      "item_description": "Elephant Falls Entry and Parking Fee",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 100,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "18:52",
+        "normalized_claim": "Elephant Falls entry ticket is 100 rupees including parking.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 1132,
+        "source_quote": "₹100 की एंट्री टिकट लगती है होती है में गेट पे और उसमें आपका पार्किंग चार्ज भी एड होता है"
+      }
+    },
+    {
+      "item_description": "Total Cost for 5 Nights 6 Days Package Tour",
+      "category": "miscellaneous",
+      "subcategory": "total_cost",
+      "amount": null,
+      "price_range": {
+        "min_amount": 12000,
+        "max_amount": 15000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "scope": "source_estimate_for_package_tour",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "21:28",
+        "normalized_claim": "A 5-night 6-day package tour costs about 12,000 to 15,000 rupees per person according to source estimate.",
+        "confidence": 0.95,
+        "extraction_type": "explicit",
+        "uncertainty": "approximate",
+        "source_timestamp_seconds": 1288,
+        "source_quote": "आप ये मां के चलिए आप मेघालय को फाइनल सिक्स डेज में पैकेज के थ्रू घूमने चाहते हैं तब आपका 12 से 15000 और परसों के अकॉर्डिंग लगेगा"
+      }
+    },
+    {
+      "item_description": "Total Cost for Self-Explored Tour",
+      "category": "miscellaneous",
+      "subcategory": "total_cost",
+      "amount": 10000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "scope": "source_estimate_for_self_explored_tour",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "21:36",
+        "normalized_claim": "Self-exploring using scooter or car rental can reduce costs down to approximately 10,000 rupees according to source estimate.",
+        "confidence": 0.95,
+        "extraction_type": "explicit",
+        "uncertainty": "approximate",
+        "source_timestamp_seconds": 1296,
+        "source_quote": "अगर आप सेल्फ घूमते हैं स्कूटी रेंट पे लेक घूमते हैं या कर पे घूमते हैं खुद की रेंट लेकर तो फिर आपका कॉस्ट डेफिनेटली थोड़ा सा डिक्रीज हो जाएगा एप्रोक्सीमेट ₹10000 में भी आपका कम हो सकता है"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "trekking_details",
+      "details": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "location": "Double Decker Living Root Bridges",
+        "starting_point": "Tyrna village",
+        "stairs_count": 3500,
+        "direction": "down_and_up"
+      },
+      "notes": "Descending 3,500 stairs and ascending back up 3,500 stairs is required for the root bridge trek.",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "23:22",
+        "normalized_claim": "The trek requires going down 3500 steps and climbing back up 3500 steps.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 1402,
+        "source_quote": "3500 स्टेप्स नीचे उतारने पढ़ते हैं और 3500 ही स्टेप्स आपको ऊपर चढ़ के जान पढ़ते हैं"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "Meghalaya literally means 'house of clouds' and is known as the 'abode of clouds'.",
+      "subject": "Name meaning",
+      "evidence": {
+        "source_id": "meghalaya_6_day_tour_003",
+        "timestamp": "00:06",
+        "normalized_claim": "Meghalaya literal meaning is house of clouds and is known as the abode of clouds.",
+        "confidence": 0.98,
+        "extraction_type": "explicit",
+        "uncertainty": "exact",
+        "source_timestamp_seconds": 6,
+        "source_quote": "मेघालय का लिटरल मीनिंग होता है बादलों का घर और इसी वजह से इसे अ बोर्ड ऑफ क्लाउड्स के नाम से भी जाना जाता है।"
+      }
+    }
+  ]
+}

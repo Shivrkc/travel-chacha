@@ -1,0 +1,532 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_manali_guide_07",
+  "metadata": {
+    "source_video_id": null,
+    "title": "Why Most Manali Trips Go Wrong",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-20T00:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Manali",
+      "country": "India",
+      "region": "Himachal Pradesh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 0.0,
+        "source_quote": "मनाली जाने का तो सब सोचते हैं पर प्रॉपर्ली प्लान काफी कम लोग करते हैं।"
+      }
+    },
+    {
+      "name": "Delhi",
+      "country": "India",
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 31.0,
+        "source_quote": "इंडिया के किसी भी कोने से आपका प्रेफरेबल स्पॉट रहेगा दिल्ली या तो चंडीगढ़।"
+      }
+    },
+    {
+      "name": "Chandigarh",
+      "country": "India",
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 33.0,
+        "source_quote": "इंडिया के किसी भी कोने से आपका प्रेफरेबल स्पॉट रहेगा दिल्ली या तो चंडीगढ़।"
+      }
+    },
+    {
+      "name": "Old Manali",
+      "country": "India",
+      "region": "Manali",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 142.0,
+        "source_quote": "नहीं तो ओल्ड मनाली में अगर आपने होटल रखा है या हॉस्टल में रह रहे हो तो वहां से भी आपका वॉकिंग डिस्टेंस है।"
+      }
+    },
+    {
+      "name": "Hadimba Devi Temple",
+      "country": "India",
+      "region": "Manali",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 95.0,
+        "source_quote": "फर्स्ट थिंग फर्स्ट इज द हडिंबा देवी टेंपल।"
+      }
+    },
+    {
+      "name": "Van Vihar",
+      "country": "India",
+      "region": "Manali",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 114.0,
+        "source_quote": "तो आप जाओगे वन विहार।"
+      }
+    },
+    {
+      "name": "Mall Road",
+      "country": "India",
+      "region": "Manali",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 126.0,
+        "source_quote": "तो मॉल रोड पे आप जाए और वहां पर आप खाने की चीजें खा सकते हैं। शॉपिंग कर सकते हैं अगर आपको करनी है तो।"
+      }
+    },
+    {
+      "name": "Tibetan Monastery",
+      "country": "India",
+      "region": "Manali",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 131.0,
+        "source_quote": "उसके बाद आप जा सकते हैं तिब्बतन मोिस्ट्री जो कि आपका मॉल रोड पे ही पड़ता है।"
+      }
+    },
+    {
+      "name": "Vashisht Temple",
+      "country": "India",
+      "region": "Manali",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 263.0,
+        "source_quote": "अब वशिष्ठ टेंपल जाना जाता है आपका हॉट स्प्रिंग्स के लिए। मनाली का 4000 साल पुराना मंदिर है जो ऋषि वशिष्ठ को डेडिकेटेड है।"
+      }
+    },
+    {
+      "name": "Jogini Waterfall",
+      "country": "India",
+      "region": "Manali",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 290.0,
+        "source_quote": "वशिष्ठ टेंपल से आगे निकलता है जोगिनी वॉटरफॉल का ट्रैक।"
+      }
+    },
+    {
+      "name": "Solang Valley",
+      "country": "India",
+      "region": "Manali",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 345.0,
+        "source_quote": "आज हम जाएंगे सोलांग वैली, अटल टनल, रोहतांग पास।"
+      }
+    },
+    {
+      "name": "Atal Tunnel",
+      "country": "India",
+      "region": "Manali",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 347.0,
+        "source_quote": "आज हम जाएंगे सोलांग वैली, अटल टनल, रोहतांग पास।"
+      }
+    },
+    {
+      "name": "Rohtang Pass",
+      "country": "India",
+      "region": "Manali",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 349.0,
+        "source_quote": "आज हम जाएंगे सोलांग वैली, अटल टनल, रोहतांग पास।"
+      }
+    },
+    {
+      "name": "Sissu",
+      "country": "India",
+      "region": "Manali",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 351.0,
+        "source_quote": "ये सारी जगह शिसू भी इंक्लूडेड है।"
+      }
+    },
+    {
+      "name": "Sissu Waterfall",
+      "country": "India",
+      "region": "Sissu",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 399.0,
+        "source_quote": "वन इज़ शिसु वॉटरफॉल एंड द अदर वन इज़ शिसू लेक।"
+      }
+    },
+    {
+      "name": "Sissu Lake",
+      "country": "India",
+      "region": "Sissu",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 399.0,
+        "source_quote": "वन इज़ शिसु वॉटरफॉल एंड द अदर वन इज़ शिसू लेक।"
+      }
+    },
+    {
+      "name": "Lama Dog Track",
+      "country": "India",
+      "region": "Manali",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 414.0,
+        "source_quote": "वन ऑफ़ देम इज द लामा डॉग ट्रैक।"
+      }
+    },
+    {
+      "name": "Kharma Valley",
+      "country": "India",
+      "region": "Manali",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 438.0,
+        "source_quote": "ओल्ड मनाली से हम जाएंगे खरमा वैली। इट इज़ अ पीसफुल लोकेशन।"
+      }
+    },
+    {
+      "name": "Dylan Coffee Shop",
+      "country": "India",
+      "region": "Old Manali",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 462.0,
+        "source_quote": "डलिन कॉफी शॉप। वो तो शायद हाइप्ड है।"
+      }
+    },
+    {
+      "name": "Rocky's Cafe",
+      "country": "India",
+      "region": "Old Manali",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 465.0,
+        "source_quote": "द अदर वन इज़ रॉकीस कैफे।"
+      }
+    },
+    {
+      "name": "Hidden Meadow",
+      "country": "India",
+      "region": "Old Manali",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 492.0,
+        "source_quote": "रॉकीज़ कैफे से थोड़ा सा ऊपर जाएंगे तो आपको एक बड़ा हिडन ट्रैक मिलेगा।"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Easy Exploration Day",
+      "location": "Manali",
+      "description": "Explore nearby places on foot, including Hadimba Devi Temple, Van Vihar, Mall Road, Tibetan Monastery, and a roadside village walk near a river.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 82.0,
+        "source_quote": "डे वन डे वन हम इजी रखेंगे। इजी एक्सप्लोरेशन डे।"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Old Manali and Vashisht Exploration",
+      "location": "Old Manali / Vashisht",
+      "description": "Explore Manu Temple in Old Manali, visit Vashisht Temple, and take the Jogini Waterfall track.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 236.0,
+        "source_quote": "सेकंड डे थोड़ा सा स्ट्रक्चरर्ड रखो। ओल्ड मनाली साइड एंड वशिष्ठ हम घूमेंगे।"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Solang Valley, Atal Tunnel and Sissu",
+      "location": "Solang Valley / Atal Tunnel / Sissu / Rohtang Pass",
+      "description": "Visit Solang Valley for activities, cross Atal Tunnel, and visit Sissu including Sissu Waterfall and Sissu Lake; Rohtang Pass availability depends on the season.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 345.0,
+        "source_quote": "आज हम जाएंगे सोलांग वैली, अटल टनल, रोहतांग पास। ये सारी जगह शिसू भी इंक्लूडेड है।"
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Lama Dog Track and Old Manali Cafes",
+      "location": "Lama Dog Track / Old Manali / Kharma Valley",
+      "description": "Attempt the Lama Dog Track, return to Old Manali, visit Kharma Valley, and explore cafes including Dylan Coffee Shop and Rocky's Cafe.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 414.0,
+        "source_quote": "वन ऑफ़ देम इज द लामा डॉग ट्रैक।"
+      }
+    },
+    {
+      "day_number": 5,
+      "title": "Rohtang Pass or Hidden Meadow Track",
+      "location": "Rohtang Pass / Rocky's Cafe area",
+      "description": "Visit Rohtang Pass if it is accessible in the season, or alternatively take the unnamed hidden track above Rocky's Cafe to a scenic meadow.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 483.0,
+        "source_quote": "डे फाइव आपका होएगा रोहतांग। उस सीजन में गए हो जब रोहतांग है तो आप एक्सप्लोर कर सकते हो। अगर नहीं गए हो तो मेरे पास एक और जगह है एक्सप्लोर करने के लिए।"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Hostel bed",
+      "category": "accommodation",
+      "subcategory": "hostel",
+      "amount": null,
+      "price_range": {
+        "min_amount": 600,
+        "max_amount": 700
+      },
+      "currency": "INR",
+      "unit": "per_bed",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 208.0,
+        "source_quote": "₹600 ₹700 पर बेड उससे भी कम प्रोबेब्ली वहां से लेकर पता नहीं कहां तक जा सकते हैं प्राइसेस"
+      }
+    },
+    {
+      "item_description": "Scooty or bike rental",
+      "category": "equipment_rental",
+      "subcategory": "scooty_bike",
+      "amount": null,
+      "price_range": {
+        "min_amount": 400,
+        "max_amount": 800
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 265.0,
+        "source_quote": "स्कूटी का रेंट वही सेम स्टैंडर्ड है जो हर जगह का 400 से 800 के बीच में आपको स्कूटी या बाइक कुछ भी पड़ जाएगा।"
+      }
+    },
+    {
+      "item_description": "Minimum total budget for a 5-day solo trip",
+      "category": "miscellaneous",
+      "subcategory": "total_budget",
+      "amount": 15000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "5_days",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 533.0,
+        "source_quote": "मिनिमम बजट आपका लगना है 15,000 के अराउंड फॉर फाइव डेज। अगर आप सोलो हो तो एंड बिल्कुल मिनिमम खर्चा कर रहे हो तो।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "recommended_period_1": "mid-January to end of May",
+        "recommended_period_2": "October to November"
+      },
+      "notes": "The creator says peak summer and peak winter can be beautiful but planning becomes complicated because of crowds and traffic jams.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 14.0,
+        "source_quote": "मेरा पर्सनल सजेशन होगा मिड जनवरी से लेकर मई एंड तक। और फिर अक्टूबर और नवंबर।"
+      }
+    },
+    {
+      "topic": "transportation",
+      "details": {
+        "preferred_spots": "Delhi or Chandigarh",
+        "bus_types": "semi-sleeper, sleeper, Volvo",
+        "travel_time_from_delhi_hours": "12 to 14",
+        "distance_from_delhi_km": 540
+      },
+      "notes": "The creator recommends overnight buses as a convenient way to save travel days.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 31.0,
+        "source_quote": "इंडिया के किसी भी कोने से आपका प्रेफरेबल स्पॉट रहेगा दिल्ली या तो चंडीगढ़।"
+      }
+    },
+    {
+      "topic": "travel_from_south_or_east_india",
+      "details": {
+        "pattern": "Travel by flight or train to Delhi or Chandigarh, then take an overnight bus to Manali."
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 52.0,
+        "source_quote": "साउथ या ईस्ट इंडिया से आ रहे हैं तो आपका मोस्ट कॉमन ट्रेवल पैटर्न होता है दिल्ली तक या फिर आप चंडीगढ़ तक या तो फ्लाइट्स हैं या ट्रेन से आए उसके बाद एक ओवरनाइट बस लेके आप मनाली जाते हैं।"
+      }
+    },
+    {
+      "topic": "duration_required",
+      "details": {
+        "days": 5,
+        "includes_travel_days": true
+      },
+      "notes": "The creator describes five days as the time needed to properly explore Manali including hidden gems and small tracks, while overnight travel is treated as zero exploration days.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 66.0,
+        "source_quote": "इंक्लूडिंग द हिडन जिम्स एंड द स्मॉल ट्रैक्स अप्रोक्सिमेटली पांच दिन तो चाहिए ही चाहिए।"
+      }
+    },
+    {
+      "topic": "accommodation",
+      "details": {
+        "solo_traveler": "Hostel recommended",
+        "family": "Hotels around Mall Road or Hadimba Devi Temple",
+        "old_manali": "Recommended for a more village-like mountain experience",
+        "hotel_availability": "Hotels are described as widely available around Manali."
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 142.0,
+        "source_quote": "नहीं तो ओल्ड मनाली में अगर आपने होटल रखा है या हॉस्टल में रह रहे हो तो वहां से भी आपका वॉकिंग डिस्टेंस है।"
+      }
+    },
+    {
+      "topic": "vehicle_rental_requirements",
+      "details": {
+        "license_mandatory": true,
+        "rental_locations": [
+          "Mall Road",
+          "Old Manali"
+        ]
+      },
+      "notes": "Scooty and bike rentals are described as available from shops in these areas.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 268.0,
+        "source_quote": "उसके लिए लाइसेंस होना मैंडेटरी है। मॉल रोड पे आपको कहीं पर भी स्कूटी मिल जाएगी। ओल्ड मनाली में भी काफी शॉप्स हैं यहां पर स्कूटी रेंटल्स हैं।"
+      }
+    },
+    {
+      "topic": "jogini_waterfall_track",
+      "details": {
+        "starting_point": "Vashisht Temple",
+        "approximate_time_hours": "1 to 1.5",
+        "route_note": "The creator recommends the stairs route as comparatively easier than the route involving a water crossing."
+      },
+      "notes": "The creator says the track passes through forest and rocks and reaches the waterfall.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 309.0,
+        "source_quote": "दिस इज़ कंपैरेटिवली ईज़ियर। सो, इफ यू रियली वांट टु डू द ट्रैक, तो मैं रेकमेंड करूंगा कि आप सीढ़े वाला रास्ता लें।"
+      }
+    },
+    {
+      "topic": "seasonal_accessibility",
+      "details": {
+        "solang_valley": "mostly year round",
+        "atal_tunnel": "year round",
+        "sissu": "year round but subject to snow",
+        "rohtang_pass": "closed for considerable periods because of snow"
+      },
+      "notes": "The creator says availability of these places depends on the season.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 353.0,
+        "source_quote": "पॉइंट टू बी नोटेड जैसा मैंने आपको पहले भी बताया कि सीजन के ऊपर डिपेंड करता है कि ये सारी जगह खुली होंगी या नहीं खुली होंगी।"
+      }
+    },
+    {
+      "topic": "sissu_activities",
+      "details": {
+        "places": [
+          "Sissu Waterfall",
+          "Sissu Lake"
+        ]
+      },
+      "notes": "The creator describes both places as beautiful and says the area can become completely white when there is extensive snow.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 399.0,
+        "source_quote": "वन इज़ शिसु वॉटरफॉल एंड द अदर वन इज़ शिसू लेक। ये दोनों ही जगह बहुत ब्यूटीफुल है, बहुत प्रीिटी है।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_01",
+      "statement": "The creator recommends mid-January to the end of May, and October to November, as preferred periods to visit Manali.",
+      "subject": "Best time to visit",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 14.0,
+        "source_quote": "मेरा पर्सनल सजेशन होगा मिड जनवरी से लेकर मई एंड तक। और फिर अक्टूबर और नवंबर।"
+      }
+    },
+    {
+      "claim_id": "claim_02",
+      "statement": "Bus travel from Delhi to Manali takes approximately 12 to 14 hours over a distance of around 540 km.",
+      "subject": "Delhi to Manali bus travel",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 40.0,
+        "source_quote": "दिल्ली से एप्रोक्सिममेटली आपको 12 से 14 घंटे में पहुंचा देगी आपको मनाली। द डिस्टेंस इज़ अराउंड 540 कि.मी."
+      }
+    },
+    {
+      "claim_id": "claim_03",
+      "statement": "Approximately five days are needed to properly cover Manali including hidden gems and small tracks.",
+      "subject": "Duration required",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 69.0,
+        "source_quote": "इंक्लूडिंग द हिडन जिम्स एंड द स्मॉल ट्रैक्स अप्रोक्सिमेटली पांच दिन तो चाहिए ही चाहिए।"
+      }
+    },
+    {
+      "claim_id": "claim_04",
+      "statement": "Vashisht Temple is described by the creator as a 4000-year-old temple dedicated to Rishi Vashisht and known for hot springs.",
+      "subject": "Vashisht Temple",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 284.0,
+        "source_quote": "अब वशिष्ठ टेंपल जाना जाता है आपका हॉट स्प्रिंग्स के लिए। मनाली का 4000 साल पुराना मंदिर है जो ऋषि वशिष्ठ को डेडिकेटेड है।"
+      }
+    },
+    {
+      "claim_id": "claim_05",
+      "statement": "The creator describes the Lama Dog Track as a long track taking about six hours to complete up and down and says it starts on the route near Hadimba Devi Temple.",
+      "subject": "Lama Dog Track",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 426.0,
+        "source_quote": "लंबा ट्रैक है। 6 घंटे लग जाते हैं इसको अप एंड डाउन करने में। आपका ये ट्रैक शुरू होता है हडिंबा देवी टेंपल के रास्ते में जाते हुए।"
+      }
+    },
+    {
+      "claim_id": "claim_06",
+      "statement": "The creator describes the unnamed hidden meadow track above Rocky's Cafe as taking less than one hour and requiring little effort.",
+      "subject": "Hidden meadow track",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 514.0,
+        "source_quote": "मतलब एक घंटे से कम की ही ट्रैक है। इतना ज्यादा कुछ आपको एफर्ट्स भी नहीं लगेंगे।"
+      }
+    },
+    {
+      "claim_id": "claim_07",
+      "statement": "The creator says the minimum budget is around ₹15,000 for five days for a solo traveler keeping expenses to an absolute minimum.",
+      "subject": "Minimum trip budget",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 533.0,
+        "source_quote": "मिनिमम बजट आपका लगना है 15,000 के अराउंड फॉर फाइव डेज। अगर आप सोलो हो तो एंड बिल्कुल मिनिमम खर्चा कर रहे हो तो।"
+      }
+    }
+  ]
+}

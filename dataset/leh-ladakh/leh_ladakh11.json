@@ -1,0 +1,649 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "leh_ladakh_travel_guide_11th",
+  "metadata": {
+    "source_video_id": "11th_transcript",
+    "title": "Leh Ladakh Complete Travel Guide",
+    "publisher": "Travel with Tejaswi",
+    "published_date": null,
+    "processed_at": "2026-06-06T00:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Leh",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1.15,
+        "source_quote": "ले लद्दाख इंडिया का एक ऐसा डेस्टिनेशन"
+      }
+    },
+    {
+      "name": "Shanti Stupa",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 716.0,
+        "source_quote": "That is शांति स्तूपा।"
+      }
+    },
+    {
+      "name": "Leh Palace",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 741.0,
+        "source_quote": "That is लेयर पैलेस।"
+      }
+    },
+    {
+      "name": "Sangam Point",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 818.0,
+        "source_quote": "संगम पॉइंट पर"
+      }
+    },
+    {
+      "name": "Magnetic Hill",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 901.0,
+        "source_quote": "Magnetic हिट।"
+      }
+    },
+    {
+      "name": "Gurudwara Pathar Sahib",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 923.0,
+        "source_quote": "गुरुद्वारा पठार साहिब।"
+      }
+    },
+    {
+      "name": "Spituk Monastery",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 946.0,
+        "source_quote": "स्पिटुक मोनेस्ट्री।"
+      }
+    },
+    {
+      "name": "Hall of Fame",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1000.0,
+        "source_quote": "हॉल ऑफ फेम"
+      }
+    },
+    {
+      "name": "Nubra Valley",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1308.0,
+        "source_quote": "नोबरा वैली।"
+      }
+    },
+    {
+      "name": "Khardung La Pass",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1802.0,
+        "source_quote": "खारदंगला पास"
+      }
+    },
+    {
+      "name": "Khalsar",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1946.0,
+        "source_quote": "खालसर"
+      }
+    },
+    {
+      "name": "Hunder Village",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1946.0,
+        "source_quote": "हुंडर गांव"
+      }
+    },
+    {
+      "name": "Turtuk Village",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2049.0,
+        "source_quote": "तुरतुक विलेज"
+      }
+    },
+    {
+      "name": "Thang Village",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2051.0,
+        "source_quote": "थांग विलेज"
+      }
+    },
+    {
+      "name": "Pangong Lake",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2222.0,
+        "source_quote": "पगोंग लेक।"
+      }
+    },
+    {
+      "name": "Chang La Pass",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2402.0,
+        "source_quote": "चांगला पास"
+      }
+    },
+    {
+      "name": "Hanle",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2419.0,
+        "source_quote": "हले"
+      }
+    },
+    {
+      "name": "Umling La Pass",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2447.0,
+        "source_quote": "उमिंगला पास"
+      }
+    },
+    {
+      "name": "Tso Moriri Lake",
+      "country": "India",
+      "region": "Ladakh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2496.0,
+        "source_quote": "सोमोररी लेक"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Acclimatization Day",
+      "location": "Leh",
+      "description": "Rest, drink plenty of water (at least 2 liters per day), eat light food, and avoid physical exertion to cope with altitude sickness.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 603.0,
+        "source_quote": "बस रेस्ट करो और बहुत सारा पानी पियो। एकदम हाइड्रेटेड रहना। एटलीस्ट 2 लीटर पानी पर डे को आप पीना और अगर आप खाना भी खाते हो तो वह एकदम लाइट खाना।"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Local Sightseeing in Leh",
+      "location": "Leh",
+      "description": "Local sightseeing in Leh covering Shanti Stupa, Leh Palace, Sangam Point, Magnetic Hill, Gurudwara Pathar Sahib, Spituk Monastery, and Hall of Fame.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 707.0,
+        "source_quote": "डे टू में मैं लेयर की साइड सींग करने वाली हूं। तो यह लोकल साइड सीइंग होने वाली है"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Leh to Nubra Valley",
+      "location": "Nubra Valley",
+      "description": "Start the ride for Nubra Valley.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1308.0,
+        "source_quote": "आज हमारी राइड जो है वो स्टार्ट हो चुकी है फॉर नोबरा वैली।"
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Pangong Lake",
+      "location": "Pangong Lake",
+      "description": "Travel from Hunder to Pangong Lake, taking about 5 to 6 hours.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2135.0,
+        "source_quote": "मैं Hyunda से पगोंग जाने वाली हूं। तो वह कुछ फाइव टू सिक्स आवर्स की राइड है"
+      }
+    },
+    {
+      "day_number": 5,
+      "title": "Return to Leh from Pangong",
+      "location": "Leh",
+      "description": "Return journey from Pangong to Leh via Chang La Pass.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2360.0,
+        "source_quote": "पंगोंग से ही मेरी रिटर्न जर्नी स्टार्ट की फॉर लेयर जिसमें मुझे चांगला पास लगा"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Shanti Stupa entry ticket",
+      "category": "attraction_fee",
+      "amount": 50,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 726.0,
+        "source_quote": "एंटर करने के लिए आपको ₹50 पर हेड चार्जेस पे करना होगा।"
+      }
+    },
+    {
+      "item_description": "Leh Palace entry ticket",
+      "category": "attraction_fee",
+      "amount": 25,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 749.0,
+        "source_quote": "एंट्री टिकट इज ₹25 पर पर्सन"
+      }
+    },
+    {
+      "item_description": "Hall of Fame entry ticket",
+      "category": "attraction_fee",
+      "amount": 125,
+      "currency": "INR",
+      "unit": "per_car",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1005.0,
+        "source_quote": "वि इज ₹125 पर अर् बाय कार"
+      }
+    },
+    {
+      "item_description": "Hall of Fame Light and Sound Show ticket",
+      "category": "attraction_fee",
+      "amount": 125,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1051.0,
+        "source_quote": "उसका भी आपको टिकट लेना होगा। जिसका कॉस्ट इज ₹125 पर पर्सन।"
+      }
+    },
+    {
+      "item_description": "Inner Line Permit",
+      "category": "permit",
+      "price_range": {
+        "min_amount": 400,
+        "max_amount": 600
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1345.0,
+        "source_quote": "परमिट जो है वो एक से दो दिन पहले निकालना होता है जिसका कॉस्ट कुछ ₹400 टू ₹600 के बीच होता है।"
+      }
+    },
+    {
+      "item_description": "Backup vehicle for private bike tour",
+      "category": "transportation",
+      "price_range": {
+        "min_amount": 4000,
+        "max_amount": 5000
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1528.0,
+        "source_quote": "प्राइवेट बाइक टूर में आपको अलग से बैकअप व्हीकल अरेंज करवानी होगी जो कि एक दिन का कुछ 4000 टू ₹5,000 चार्जेस लेती है।"
+      }
+    },
+    {
+      "item_description": "Jacket rental for private tour",
+      "category": "equipment_rental",
+      "price_range": {
+        "min_amount": 200,
+        "max_amount": 300
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1547.0,
+        "source_quote": "प्राइवेट टूर में आपको वो रेंट करना होता है जिसका कुछ 200 टू ₹300 चार्जेस रहता है।"
+      }
+    },
+    {
+      "item_description": "Royal Enfield Himalayan bike rental",
+      "category": "equipment_rental",
+      "amount": 1500,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1599.0,
+        "source_quote": "रॉयल एनfield की हिमालयन बाइक है जिसका मुझे पर डे का रेंट कुछ ₹1500 पड़ा।"
+      }
+    },
+    {
+      "item_description": "On-route breakdown emergency backup vehicle charge",
+      "category": "transportation",
+      "price_range": {
+        "min_amount": 2000,
+        "max_amount": 4000
+      },
+      "currency": "INR",
+      "unit": "per_service",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1644.0,
+        "source_quote": "दे विल चार्ज यू मोर अराउंड ₹2000 टू ₹4000 वो आपसे चार्ज करेंगे।"
+      }
+    },
+    {
+      "item_description": "Private bike tour package (for 2 people)",
+      "category": "miscellaneous",
+      "amount": 40000,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2734.0,
+        "source_quote": "यह एक प्राइवेट बाइक टूर है जो कि मैंने कस्टमाइज करवा के ली थी जिसका मुझे कुछ ₹40,000 पड़ा था फॉर टू पीपल"
+      }
+    },
+    {
+      "item_description": "Group bike tour package starting cost",
+      "category": "miscellaneous",
+      "amount": 1500,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2757.0,
+        "source_quote": "इनके ग्रुप बाय टूर का पैकेज स्टार्ट होता है फ्रॉम ₹1500 पर पर्सन।"
+      }
+    },
+    {
+      "item_description": "Budget accommodation (homestays)",
+      "category": "accommodation",
+      "price_range": {
+        "min_amount": 10,
+        "max_amount": 1500
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2831.0,
+        "source_quote": "आपको स्टे कुछ ₹10 से ₹1500 स्टार्टिंग में मिल जाएगा। लाइक होम स्टेज वगैरह for टू पीपल पर नाइट।"
+      }
+    },
+    {
+      "item_description": "Local city sightseeing cab",
+      "category": "transportation",
+      "price_range": {
+        "min_amount": 3000,
+        "max_amount": 3500
+      },
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2921.0,
+        "source_quote": "वह सिटी में घुमाने का कुछ ₹3000 टू ₹3500 के आसपास लेते हैं।"
+      }
+    },
+    {
+      "item_description": "Circuit tour cab cost (3 days / 2 nights)",
+      "category": "transportation",
+      "amount": 22000,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2926.0,
+        "source_quote": "वहीं सर्किट टूर का कॉस्ट स्टार्ट होता है फ्रॉम ₹22000 से जिसमें थ्री डेज सो नाइट के टूर वो कराते हैं।"
+      }
+    },
+    {
+      "item_description": "Traveler vehicle tour for short loop",
+      "category": "transportation",
+      "amount": 28000,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2940.0,
+        "source_quote": "यहाँ ट्रेवलर्स से घूमने का कॉस्ट स्टार्ट होता है फ्रॉम ₹28,000 जिसमें 12 लोगों का ट्रैवलर रहता है।"
+      }
+    },
+    {
+      "item_description": "Traveler vehicle tour for long circuit loop",
+      "category": "transportation",
+      "amount": 52000,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2948.0,
+        "source_quote": "अगर आप लॉन्ग सर्किट लूप करते हो तो उसका कुछ 52,000 तक कॉस्ट जाएगा।"
+      }
+    },
+    {
+      "item_description": "Seat in the car backup vehicle tour package (circuit tour with stay and food)",
+      "category": "miscellaneous",
+      "amount": 1900,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3012.0,
+        "source_quote": "जिसका कॉस्ट स्टार्ट होता है कुछ ₹1900 पर पर्सन से जिसमें स्टे एंड फोर सब कुछ इंक्लूडेड रहता है।"
+      }
+    },
+    {
+      "item_description": "Tempo traveller solo tour with food and stay",
+      "category": "miscellaneous",
+      "amount": 18000,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3034.0,
+        "source_quote": "टेमो ट्रेवलर से टूर करना चाहते हैं तो उसका कॉस्ट ₹18,000 से स्टार्ट होता है। जिसमें भी फूड वगैरह सब कुछ इंक्लूडेड रहता है।"
+      }
+    },
+    {
+      "item_description": "Food expense per day per person",
+      "category": "food_beverage",
+      "price_range": {
+        "min_amount": 700,
+        "max_amount": 800
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3091.0,
+        "source_quote": "पर डे पर पर्सन का कुछ ₹700 टू ₹800 लग सकता है"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "transportation",
+      "details": {
+        "fastest_option": "By air to Leh Airport"
+      },
+      "notes": "Direct flights available from majority of places.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 115.0,
+        "source_quote": "फर्स्ट सबसे फास्टेस्ट ऑप्शन टू रीच लद्दाख इज बाय एयर। आपको ले एयरपोर्ट तक मेजॉरिटी ऑफ़ दी जगह से डायरेक्ट फ्लाइट्स मिल जाएगी।"
+      }
+    },
+    {
+      "topic": "transportation",
+      "details": {
+        "nearest_railway_station": "Jammu Tawi",
+        "travel_time_to_leh": "2 days"
+      },
+      "notes": "No direct trains to Leh Ladakh. Nearest is Jammu Tawi or Srinagar, taking 2 days.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 136.0,
+        "source_quote": "निरेस्ट रेलवे स्टेशन इज़ जम्मूतावी जहां से आप कैब या फिर बस करके श्रीनगर होके आ सकते हो व्हिच टेक्स टू डज़।"
+      }
+    },
+    {
+      "topic": "transportation",
+      "details": {
+        "bus_operator": "HRTC",
+        "route": "Delhi to Leh",
+        "duration_hours": 40
+      },
+      "notes": "Operated by HRTC and takes 40 hours.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 197.0,
+        "source_quote": "दैट इज फ्रॉम दिल्ली टू लेयर। एक बस चलती है व्हिच इज़ ऑपरेटेड बाय एचआरटीसी। और इट टेक्स 40 आवर्स।"
+      }
+    },
+    {
+      "topic": "seasonal_restrictions",
+      "details": {
+        "srinagar_to_leh_open_months": "May to September",
+        "manali_to_leh_open_months": "Late May/Early June to September/October"
+      },
+      "notes": "Both routes are seasonal.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 303.0,
+        "source_quote": "श्रीनगर टू लेयर वाला रूट मई टू सेप्टेंबर तक ओपन रहता है। वहीं मनाली टू लेयर वाला रूट जो है वो मई एंड एंड जून स्टार्ट से लेकर सितंबर अक्टूबर तक ओपन रहता है।"
+      }
+    },
+    {
+      "topic": "bike_rental_rules",
+      "details": {
+        "rule": "Must rent Ladakh-registered bikes for sightseeing within Leh Ladakh if renting from outside (Srinagar, Manali, Delhi). Own vehicles are allowed."
+      },
+      "notes": "Bikes rented in other cities cannot be used for local sightseeing in Leh Ladakh.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 401.0,
+        "source_quote": "अगर आप श्रीनगर, मनाली या फिर दिल्ली में बाइक रेंट करते हो और उस बाइक से आप लह लद्दाख आते हो तो आप वह सेम बाइक से लह लद्दाख की साइड सिं नहीं कर सकते।"
+      }
+    },
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "peak_season": "May to September"
+      },
+      "notes": "Best time to visit is between May and September when major routes open.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 444.0,
+        "source_quote": "यहाँ आने का बेस्ट टाइम होता है मई से सितंबर के बीच जब सारे मेजर रूट्स ओपन हो जाते हैं।"
+      }
+    },
+    {
+      "topic": "health_advice",
+      "details": {
+        "altitude_feet": 11500,
+        "acclimatization_hours": "24 to 48 hours"
+      },
+      "notes": "Leh is at 11,500 feet altitude. Mandatory to acclimatize yourself for 24 to 48 hours.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 548.0,
+        "source_quote": "ले 11500 फीट की एटीट्यूड पर है। तो यहां पर आके एटीट्यूड सिकनेस का प्रॉब्लम हो सकता है। तो Its मैंडेटरी टू एकग्नेटाइज योरसेल्फ एटलीस्ट 24 टू 48 आवर्स।"
+      }
+    },
+    {
+      "topic": "mobile_network",
+      "details": {
+        "network_type": "Postpaid only",
+        "preferred_operator": "Airtel"
+      },
+      "notes": "The source specifically mentions/recommends Airtel as working really well, and cards must be postpaid.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1191.0,
+        "source_quote": "अपने सिम कार्ड को प्रीपेड से पोस्टपेड करा के आना। एज यहां पर पोस्टपेड सिम कार्ड्स ही चलते हैं। Also Airtel वर्क्स रियली वेल"
+      }
+    },
+    {
+      "topic": "permit",
+      "details": {
+        "requirement": "Inner Line Permit mandatory for Nubra Valley, Pangong Lake, Hanle, or Siachen."
+      },
+      "notes": "Permit is necessary for these locations.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1321.0,
+        "source_quote": "अब आप चाहे नोब्रा वैली जाओ या पगोंग लेक, या फिर हान ले या सियाचेन आपके पास परमिट होना जरूरी है।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_1",
+      "statement": "Leh Ladakh is a destination on almost every traveler's bucket list, offering endless mountains, high altitude passes, blue lakes, and sand dunes.",
+      "subject": "Leh Ladakh overview",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1.15,
+        "source_quote": "ले लद्दाख इंडिया का एक ऐसा डेस्टिनेशन जो ऑलमोस्ट हर ट्रैवलर की बकेट लिस्ट में होता है। यह ना सिर्फ एक डेस्टिनेशन है इट्स एन रॉ एक्सपीरियंस जहां आपको देखने मिलते हैं एंडलेस माउंटेंस जो कभी कबभार स्नो से कवर्ड होते हैं। हाई एल्टीट्यूड पाससेस, ब्लू लेकक्स, सैंड ड्यूस एंड सो ऑन।"
+      }
+    },
+    {
+      "claim_id": "claim_2",
+      "statement": "Khardung La Pass is the world's third-highest motorable road at around 18,000 feet altitude.",
+      "subject": "Khardung La Pass height",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1814.0,
+        "source_quote": "वर्ल्ड्स थर्ड हाईएस्ट मोटरेबल रोड दैट इज खारदंगला पास। यह पहले फर्स्ट हुआ करता था एट अराउंड 18,000 कुछ फीट के एटीट्यूड पर।"
+      }
+    }
+  ]
+}

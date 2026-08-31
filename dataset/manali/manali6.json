@@ -1,0 +1,358 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_manali_guide_06",
+  "metadata": {
+    "source_video_id": "kunal_vlogs_manali_001",
+    "title": "Manali and Surrounding Sightseeing Tour Experience",
+    "publisher": "कुणाल के वॉग्स (Kunal's Vlogs)",
+    "published_date": null,
+    "processed_at": "2026-08-20T19:10:37Z"
+  },
+  "destinations": [
+    {
+      "name": "मनाली",
+      "country": "भारत",
+      "region": "हिमाचल प्रदेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 0.0,
+        "source_quote": "मनाली हमारे हिमाचल प्रदेश का एक बहुत ही ब्यूटीफुल सा हिल स्टेशन"
+      }
+    },
+    {
+      "name": "शिशु",
+      "country": "भारत",
+      "region": "हिमाचल प्रदेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 604.0,
+        "source_quote": "मनाली की मोस्ट ब्यूटीफुल प्लेस शिशु के लिए।"
+      }
+    },
+    {
+      "name": "कुल्लू",
+      "country": "भारत",
+      "region": "हिमाचल प्रदेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1917.0,
+        "source_quote": "कुल्लू मनीकरण के लिए जहां मनाली से कुल्लू 40 कि.मी."
+      }
+    },
+    {
+      "name": "मणिकरण",
+      "country": "भारत",
+      "region": "हिमाचल प्रदेश",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1917.0,
+        "source_quote": "और मनीकरण 80 कि.मी. है।"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Day Trip to Sissu",
+      "location": "शिशु",
+      "description": "Travel from Manali to Sissu.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 604.0,
+        "source_quote": "तो दोस्तों डे वन में ही आपको निकल जाना है मनाली की मोस्ट ब्यूटीफुल प्लेस शिशु के लिए।"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Manali Local Sightseeing",
+      "location": "मनाली",
+      "description": "Visit the Buddhist Monastery.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1031.0,
+        "source_quote": "तो दोस्तों डे टू में सुबह जल्दी उठकर आपको इस बुद्धिस्ट मोनेस्ट्री पर आ जाना है"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Day Trip to Manikaran and Kullu",
+      "location": "कुल्लू / मणिकरण",
+      "description": "Travel to Kullu and Manikaran.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1917.0,
+        "source_quote": "तो दोस्तों डे थ्री में आपको निकल जाना है कुल्लू मनीकरण के लिए"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Volvo bus ticket from Delhi to Manali",
+      "category": "transportation",
+      "subcategory": "bus",
+      "amount": 1200,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 194.0,
+        "source_quote": "और इस बस का किराया मात्र ₹1200 पर पर्सन होता है"
+      }
+    },
+    {
+      "item_description": "Hotel room charge (Himalayan Queen)",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": 2000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day_for_2_people",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 385.0,
+        "source_quote": "पर डे आपको यह रूम पड़ने वाला है ₹2000। दो लोग आप इसमें रह सकते हो। इसमें आपका ब्रेकफास्ट और डिनर दोनों चीजें इंक्लूड रहेगी।"
+      }
+    },
+    {
+      "item_description": "Taxi charge for local sightseeing",
+      "category": "transportation",
+      "subcategory": "taxi",
+      "amount": 2000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 523.0,
+        "source_quote": "टैक्सी का किराया पर डे आपका लगने वाला है ₹2000"
+      }
+    },
+    {
+      "item_description": "Extra taxi charge for visiting Sissu",
+      "category": "transportation",
+      "subcategory": "taxi",
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 523.0,
+        "source_quote": "और शिशु अगर जाते हो तो ₹500 एक्स्ट्रा आपके लगने वाले हैं।"
+      }
+    },
+    {
+      "item_description": "Zip-line activity at Sissu",
+      "category": "activity_fee",
+      "subcategory": "zip_line",
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 722.0,
+        "source_quote": "और यहां शीशू में आप मात्र ₹500 में जिप लाइन का मजा भी ले सकते हो"
+      }
+    },
+    {
+      "item_description": "Snow bike activity at Sissu",
+      "category": "activity_fee",
+      "subcategory": "snow_bike",
+      "amount": null,
+      "price_range": {
+        "min_amount": 500,
+        "max_amount": 600
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 739.0,
+        "source_quote": "आप यहां पर जो है स्नो बाइक वाली एक्टिविटी भी कर सकते हो इस तरह से और इसके लिए आपको देना होंगे पर पर्सन ₹500 से ₹600"
+      }
+    },
+    {
+      "item_description": "Extra taxi charge for Rohtang Pass",
+      "category": "transportation",
+      "subcategory": "taxi",
+      "amount": 2000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 913.0,
+        "source_quote": "पर रोहतांग पास जाने के लिए आपको ₹2000 टैक्सी के एक्स्ट्रा देने होंगे।"
+      }
+    },
+    {
+      "item_description": "Paragliding at Solang Valley (low height)",
+      "category": "activity_fee",
+      "subcategory": "paragliding",
+      "amount": 1000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1006.0,
+        "source_quote": "कम ऊंचाई पर उड़ने के लिए मात्र ₹1000"
+      }
+    },
+    {
+      "item_description": "Paragliding at Solang Valley (high height)",
+      "category": "activity_fee",
+      "subcategory": "paragliding",
+      "amount": 3000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1006.0,
+        "source_quote": "और ज्यादा ऊंचाई पर उड़ने के लिए ₹3000 पर पर्सन देना होंगे।"
+      }
+    },
+    {
+      "item_description": "Yak ride outside Hidimba Temple",
+      "category": "activity_fee",
+      "subcategory": "yak_ride",
+      "amount": 100,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1486.0,
+        "source_quote": "और मंदिर के बाहर ही आप ₹100 पर पर्सन में याक राइड भी कर सकते हो"
+      }
+    },
+    {
+      "item_description": "Zip-line activity at Old Manali",
+      "category": "activity_fee",
+      "subcategory": "zip_line",
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1586.0,
+        "source_quote": "और ₹500 इसका चार्जेस है।"
+      }
+    },
+    {
+      "item_description": "Hot air balloon activity on the way to Kullu",
+      "category": "activity_fee",
+      "subcategory": "hot_air_balloon",
+      "amount": 1000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1945.0,
+        "source_quote": "और इसका जो पर पर्सन का चार्जेस है वो है ₹1000 पर पर्सन।"
+      }
+    },
+    {
+      "item_description": "Lunch expense for two people in Kullu",
+      "category": "food_beverage",
+      "subcategory": "lunch",
+      "amount": null,
+      "price_range": {
+        "min_amount": 500,
+        "max_amount": 600
+      },
+      "currency": "INR",
+      "unit": "two_people",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2240.0,
+        "source_quote": "वैसे यहां लंच का खर्चा दो लोगों के बीच 500 से ₹600 होगा।"
+      }
+    },
+    {
+      "item_description": "River rafting in Kullu",
+      "category": "activity_fee",
+      "subcategory": "rafting",
+      "amount": 1000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2295.0,
+        "source_quote": "और इसका जो चार्जेस है पर पर्सन ₹1000 होता है"
+      }
+    },
+    {
+      "item_description": "Pluto Holidays package for couple (Manali trip)",
+      "category": "miscellaneous",
+      "subcategory": "package",
+      "amount": 16500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "couple_package",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2536.0,
+        "source_quote": "तो यह पूरा पैकेज मुझे पड़ा था दो लोगों का ₹16,500 में।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "best_time_to_visit_sissu",
+      "details": {
+        "months": "December, January, February, March, April, and May"
+      },
+      "notes": "Best months to visit Sissu.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 814.0,
+        "source_quote": "तो दोस्तों शिशु आने का जो सबसे बेस्ट टाइम है यहां पर आने का वो है दिसंबर, जनवरी, फरवरी, मार्च, अप्रैल और मई।"
+      }
+    },
+    {
+      "topic": "hotel_location_advice",
+      "details": {
+        "recommended_radius": "1 to 2 kilometers from Mall Road"
+      },
+      "notes": "Hotels should be booked near Mall Road as tourist places are easily accessible.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 431.0,
+        "source_quote": "होटल जो है आपको मॉल रोड के आसपास लेना है। यहां की जो सबसे मेन लोकेशन होती है मॉल रोड है। एक से 2 कि.मी. के अंडर में आपको लेना पड़ेगा मॉल रोड के"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "Atal Tunnel is the highest altitude and longest tunnel built in the world, opened in 2020 and approximately 9 km long.",
+      "subject": "Atal Tunnel",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 938.0,
+        "source_quote": "पर रास्ते में ही आती है यह अटल टनल जिसकी ओपनिंग सन 2020 में हुई थी। और यह टनल दुनिया की सबसे ऊंचाई पर बनी सबसे लंबी टनल है। टनल लगभग 9 कि.मी. लंबी है।"
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "Vashistha Temple is approximately 4000 years old and dedicated to Rishi Vashistha.",
+      "subject": "Vashistha Temple",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1305.0,
+        "source_quote": "और गाइस यह जो मंदिर है लगभग 4000 साल पुराना है और यह पौराणिक मंदिर ऋषि वशिष्ठ को समर्पित है"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1186 @@
+{
+  "schema_version": "1.1.15",
+  "document_id": "meghalaya_travel_guide_014",
+  "source_type": "video_transcript",
+  "language": "hi",
+  "country": "India",
+  "extraction_method": "transcript_extraction",
+  "metadata": {
+    "source_video_id": null,
+    "title": "मेघालय ट्रैवल गाइड - Real Meghalaya Travel Guide",
+    "publisher": "सफर पार्थ का",
+    "published_date": null,
+    "processed_at": "2026-08-26T15:20:00Z"
+  },
+  "arrival": {
+    "arrival_options": [
+      {
+        "name": "Guwahati",
+        "type": "arrival_city",
+        "evidence": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": 106.0,
+            "end": 115.0
+          },
+          "source_quote": "अगर आप दिल्ली, पुणे, बेंगलुरु या भारत के किसी भी बड़े शहर से आ रहे हैं, तो सबसे आसान तरीका है गुवाहाटी पहुंचना।"
+        }
+      },
+      {
+        "name": "Shillong Airport",
+        "type": "airport",
+        "distance_to": {
+          "destination": "Shillong",
+          "distance_km": 30,
+          "approximate": true
+        },
+        "evidence": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": 125.0,
+            "end": 129.0
+          },
+          "source_quote": "शिलंग एयरपोर्ट से शिलॉन्ग की दूरी ऑलमोस्ट 30 कि.मी. है"
+        }
+      }
+    ]
+  },
+  "destinations": [
+    {
+      "name": "Meghalaya",
+      "canonical_name": "Meghalaya",
+      "source_name": "मेघालय",
+      "name_status": "verified",
+      "destination_type": "region",
+      "country": "India",
+      "state": "Meghalaya",
+      "located_in": null,
+      "near": null,
+      "aliases": ["मेघालय"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 3.0,
+          "end": 13.0
+        },
+        "source_quote": "मेघालय कैसे जाएं, कहां रुके, कितना खर्च आएगा, कौन-कौन सी जगह देखनी चाहिए"
+      }
+    },
+    {
+      "name": "Shillong",
+      "canonical_name": "Shillong",
+      "source_name": "शिलांग",
+      "name_status": "verified",
+      "destination_type": "city",
+      "country": "India",
+      "state": "Meghalaya",
+      "located_in": null,
+      "near": null,
+      "aliases": ["शिलांग", "Shilong"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 52.0,
+          "end": 59.0
+        },
+        "source_quote": "मेघालय की राजधानी शिलांग को अक्सर स्कॉटलैंड ऑफ द ईस्ट भी कहा जाता है"
+      }
+    },
+    {
+      "name": "Shillong Airport",
+      "canonical_name": "Shillong Airport",
+      "source_name": "शिलंग एयरपोर्ट",
+      "name_status": "transcription_variant",
+      "destination_type": "airport",
+      "country": "India",
+      "state": "Meghalaya",
+      "located_in": null,
+      "near": "Shillong",
+      "aliases": ["शिलंग एयरपोर्ट"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 125.0,
+          "end": 129.0
+        },
+        "source_quote": "शिलंग एयरपोर्ट से शिलॉन्ग की दूरी ऑलमोस्ट 30 कि.मी. है"
+      }
+    },
+    {
+      "name": "Cherrapunji",
+      "canonical_name": "Cherrapunji",
+      "source_name": "चेरापूंजी",
+      "name_status": "verified",
+      "destination_type": "town",
+      "country": "India",
+      "state": "Meghalaya",
+      "located_in": null,
+      "near": null,
+      "aliases": ["चेरापूंजी", "Sohra"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 950.0,
+          "end": 955.0
+        },
+        "source_quote": "आज है हमारा डी फोर और आज हम जा रहे हैं शोरा यानी चेरापूंजी"
+      }
+    },
+    {
+      "name": "Guwahati",
+      "canonical_name": "Guwahati",
+      "source_name": "गुवाहाटी",
+      "name_status": "verified",
+      "destination_type": "city",
+      "country": "India",
+      "state": "Assam",
+      "located_in": null,
+      "near": null,
+      "aliases": ["गुवाहाटी"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 112.0,
+          "end": 118.0
+        },
+        "source_quote": "सबसे आसान तरीका है गुवाहाटी पहुंचना। और गुवाहाटी से शेयरिंग टैक्सी या बसेस आपको आसानी से मिल जाएगी।"
+      }
+    },
+    {
+      "name": "Umiam Lake",
+      "canonical_name": "Umiam Lake",
+      "source_name": "उमियम लेक",
+      "name_status": "transcription_variant",
+      "destination_type": "lake",
+      "country": "India",
+      "state": "Meghalaya",
+      "located_in": null,
+      "near": "Shillong",
+      "aliases": ["उमियम लेक", "ओमियम लेक"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 232.0,
+          "end": 236.0
+        },
+        "source_quote": "शिलंग एयरपोर्ट से जब आप शिलंग की तरफ जाते हैं तो रास्ते में ही आपको शिलंग की सबसे खूबसूरत लेक मिलती है। उमियम लेक।"
+      }
+    },
+    {
+      "name": "Police Bazar",
+      "canonical_name": "Police Bazar",
+      "source_name": "पुलिस बाजार",
+      "name_status": "verified",
+      "destination_type": "market",
+      "country": "India",
+      "state": "Meghalaya",
+      "located_in": "Shillong",
+      "near": null,
+      "aliases": ["पुलिस बाजार"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 293.0,
+          "end": 297.0
+        },
+        "source_quote": "अगर आप शिलंग के में होटल देख रहे हो तो आपको पुलिस बाजार के पास ही देखने चाहिए क्योंकि पुलिस बाजार मेघालय का सबसे बड़ा बाजार है।"
+      }
+    },
+    {
+      "name": "Lady Hydari Park",
+      "canonical_name": "Lady Hydari Park",
+      "source_name": "लेडी हाइड्रा पार्क",
+      "name_status": "transcription_variant",
+      "destination_type": "park",
+      "country": "India",
+      "state": "Meghalaya",
+      "located_in": "Shillong",
+      "near": null,
+      "aliases": ["लेडी हाइड्रा पार्क"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 501.0,
+          "end": 505.0
+        },
+        "source_quote": "तो आज हमने सबसे पहले शुरुआत की लेडी हाइड्रा पार्क से। यह पुलिस बाजार से लगभग 2 से 3 कि.मी. की दूरी पर है।"
+      }
+    },
+    {
+      "name": "Wards Lake",
+      "canonical_name": "Wards Lake",
+      "source_name": "वार्स लेक",
+      "name_status": "transcription_variant",
+      "destination_type": "lake",
+      "country": "India",
+      "state": "Meghalaya",
+      "located_in": "Shillong",
+      "near": null,
+      "aliases": ["वार्स लेक"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 518.0,
+          "end": 524.0
+        },
+        "source_quote": "फिर हम गए अपनी नेक्स्ट डेस्टिनेशन वार्स लेक। झीलों के बीचों-बीच स्थित यह खूबसूरत झील"
+      }
+    },
+    {
+      "name": "Don Bosco Museum",
+      "canonical_name": "Don Bosco Museum",
+      "source_name": "डोन बॉस को म्यूजियम",
+      "name_status": "transcription_variant",
+      "destination_type": "museum",
+      "country": "India",
+      "state": "Meghalaya",
+      "located_in": "Shillong",
+      "near": null,
+      "aliases": ["डोन बॉस को म्यूजियम"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 548.0,
+          "end": 552.0
+        },
+        "source_quote": "अगर आपके पास टाइम हो तो आप यहीं पर मौजूद डोन बॉस को म्यूजियम भी एक्सप्लोर कर सकते हो"
+      }
+    },
+    {
+      "name": "Mawlynnong",
+      "canonical_name": "Mawlynnong",
+      "source_name": "मॉलिंगोंग",
+      "name_status": "transcription_variant",
+      "destination_type": "village",
+      "country": "India",
+      "state": "Meghalaya",
+      "located_in": null,
+      "near": null,
+      "aliases": ["मॉलिंगोंग", "मॉलिंग विलेज"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 601.0,
+          "end": 605.0
+        },
+        "source_quote": "आज हम जा रहे हैं मॉलिंगोंग जहां हम अलग-अलग लोकेशन विजिट करेंगे।"
+      }
+    },
+    {
+      "name": "Riwai Village",
+      "canonical_name": "Riwai Village",
+      "source_name": "रवारी विलेज",
+      "name_status": "transcription_variant",
+      "destination_type": "village",
+      "country": "India",
+      "state": "Meghalaya",
+      "located_in": null,
+      "near": null,
+      "aliases": ["रवारी विलेज"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 629.0,
+          "end": 631.0
+        },
+        "source_quote": "रवारी विलेज में।"
+      }
+    },
+    {
+      "name": "Living Root Bridge",
+      "canonical_name": "Living Root Bridge",
+      "source_name": "लिविंग रूट ब्रिज",
+      "name_status": "verified",
+      "destination_type": "bridge",
+      "country": "India",
+      "state": "Meghalaya",
+      "located_in": "Riwai Village",
+      "near": "Mawlynnong",
+      "aliases": ["लिविंग रूट ब्रिज"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 629.0,
+          "end": 635.0
+        },
+        "source_quote": "रवारी विलेज में। यहां पर हमने कुदरत का करिश्मा देखा। लिविंग रूट ब्रिज मेघालय की प्राकृतिक इंजीनियरिंग का अद्भुत नमूना है।"
+      }
+    },
+    {
+      "name": "Balancing Rock",
+      "canonical_name": "Balancing Rock",
+      "source_name": "बैलेंसिंग रॉक",
+      "name_status": "verified",
+      "destination_type": "landmark",
+      "country": "India",
+      "state": "Meghalaya",
+      "located_in": null,
+      "near": "Mawlynnong",
+      "aliases": ["बैलेंसिंग रॉक"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 718.0,
+          "end": 722.0
+        },
+        "source_quote": "मॉलिंग विलेज से सिर्फ 5 मिनट की दूरी पर है बैलेंसिंग रॉक। हमारी नेक्स्ट डेस्टिनेशन।"
+      }
+    },
+    {
+      "name": "Borhill Waterfall",
+      "canonical_name": "Borhill Waterfall",
+      "source_name": "बोरहिल वॉटरफॉल",
+      "name_status": "verified",
+      "destination_type": "waterfall",
+      "country": "India",
+      "state": "Meghalaya",
+      "located_in": null,
+      "near": null,
+      "aliases": ["बोरहिल वॉटरफॉल"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 745.0,
+          "end": 749.0
+        },
+        "source_quote": "आपको मिलेगा बोरहिल वॉटरफॉल। हरेभरे जंगलों के बीच स्थित यह वाटरफॉल"
+      }
+    },
+    {
+      "name": "Bangladesh Border View Point",
+      "canonical_name": "Bangladesh Border View Point",
+      "source_name": "बांग्लादेश बॉर्डर व्यू पॉइंट",
+      "name_status": "verified",
+      "destination_type": "viewpoint",
+      "country": "India",
+      "state": "Meghalaya",
+      "located_in": null,
+      "near": null,
+      "aliases": ["बांग्लादेश बॉर्डर व्यू पॉइंट"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 804.0,
+          "end": 807.0
+        },
+        "source_quote": "आता है हमारा अगला पॉइंट बांग्लादेश बॉर्डर व्यू पॉइंट।"
+      }
+    },
+    {
+      "name": "Shnongpdeng",
+      "canonical_name": "Shnongpdeng",
+      "source_name": "शंग पडंग",
+      "name_status": "transcription_variant",
+      "destination_type": "village",
+      "country": "India",
+      "state": "Meghalaya",
+      "located_in": null,
+      "near": null,
+      "aliases": ["शंग पडंग", "शंगपडंग"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 825.0,
+          "end": 829.0
+        },
+        "source_quote": "15 से 20 मिनट की ड्राइव करके हम पहुंचे शंग पडंग जहां हम नाइट स्टे करेंगे।"
+      }
+    },
+    {
+      "name": "Dawki",
+      "canonical_name": "Dawki",
+      "source_name": "डऊ की",
+      "name_status": "transcription_variant",
+      "destination_type": "town",
+      "country": "India",
+      "state": "Meghalaya",
+      "located_in": null,
+      "near": null,
+      "aliases": ["डऊ की"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 918.0,
+          "end": 920.0
+        },
+        "source_quote": "डऊ की क्रिस्टल क्लियर रिवर।"
+      }
+    },
+    {
+      "name": "Umngot River",
+      "canonical_name": "Umngot River",
+      "source_name": "उमंगोट रिवर",
+      "name_status": "verified",
+      "destination_type": "river",
+      "country": "India",
+      "state": "Meghalaya",
+      "located_in": null,
+      "near": "Dawki",
+      "aliases": ["Dawki River", "उमंगोट रिवर"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 920.0,
+          "end": 925.0
+        },
+        "source_quote": "उमंगोट रिवर जिसका शीशे की तरह साफ पानी मेघालय की पहचान बन चुका है।"
+      }
+    },
+    {
+      "name": "Nohkalikai Falls",
+      "canonical_name": "Nohkalikai Falls",
+      "source_name": "नौकालीकाई फॉल्स",
+      "name_status": "verified",
+      "destination_type": "waterfall",
+      "country": "India",
+      "state": "Meghalaya",
+      "located_in": "Cherrapunji",
+      "near": null,
+      "aliases": ["नौकालीकाई फॉल्स"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 1005.0,
+          "end": 1008.0
+        },
+        "source_quote": "और इसी के साथ हम पहुंच गए हैं अपनी पहली डेस्टिनेशन नौकालीकाई फॉल्स।"
+      }
+    },
+    {
+      "name": "Arwah Cave",
+      "canonical_name": "Arwah Cave",
+      "source_name": "आरवा केव",
+      "name_status": "verified",
+      "destination_type": "cave",
+      "country": "India",
+      "state": "Meghalaya",
+      "located_in": "Cherrapunji",
+      "near": null,
+      "aliases": ["आरवा केव"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 1030.0,
+          "end": 1033.0
+        },
+        "source_quote": "15 मिनट की ड्राई के बाद हम पहुंच गए आरवा केव।"
+      }
+    },
+    {
+      "name": "Eco Park",
+      "canonical_name": "Eco Park",
+      "source_name": "इको पार्क",
+      "name_status": "verified",
+      "destination_type": "park",
+      "country": "India",
+      "state": "Meghalaya",
+      "located_in": "Cherrapunji",
+      "near": null,
+      "aliases": ["इको पार्क"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 1054.0,
+          "end": 1057.0
+        },
+        "source_quote": "इको पार्क। इको पार्क मेघालय का एक खूबसूरत व्यू पॉइंट पार्क है।"
+      }
+    },
+    {
+      "name": "Seven Sisters Falls",
+      "canonical_name": "Seven Sisters Falls",
+      "source_name": "सेवन सिस्टर फॉल्स",
+      "name_status": "verified",
+      "destination_type": "waterfall",
+      "country": "India",
+      "state": "Meghalaya",
+      "located_in": "Cherrapunji",
+      "near": null,
+      "aliases": ["सेवन सिस्टर फॉल्स"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "medium",
+        "source_timestamp": null,
+        "timestamp_status": "needs_verification",
+        "source_quote": "इको पार्क से 500 मीटर के डिस्टेंस पर है सेवन सिस्टर फॉल्स।"
+      }
+    },
+    {
+      "name": "Mawsmai Cave",
+      "canonical_name": "Mawsmai Cave",
+      "source_name": "माउस माय केव",
+      "name_status": "transcription_variant",
+      "destination_type": "cave",
+      "country": "India",
+      "state": "Meghalaya",
+      "located_in": "Cherrapunji",
+      "near": null,
+      "aliases": ["माउस माय केव", "Mausmai Cave"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 1131.0,
+          "end": 1136.0
+        },
+        "source_quote": "10 मिनट की ड्राइव के बाद ही हम पहुंच गए अपनी नेक्स्ट लोकेशन। माउस माय केव मेघालय की सबसे लोकप्रिय"
+      }
+    },
+    {
+      "name": "Elephant Falls",
+      "canonical_name": "Elephant Falls",
+      "source_name": "एलीिफेंट फॉल्स",
+      "name_status": "transcription_variant",
+      "destination_type": "waterfall",
+      "country": "India",
+      "state": "Meghalaya",
+      "located_in": "Shillong",
+      "near": null,
+      "aliases": ["एलीिफेंट फॉल्स"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 1204.0,
+          "end": 1207.0
+        },
+        "source_quote": "हमारे स्टे से 15 मिनट की दूरी पर है एलीिफेंट फॉल्स।"
+      }
+    },
+    {
+      "name": "Air Force Museum",
+      "canonical_name": "Air Force Museum",
+      "source_name": "एयरफोर्स म्यूजियम",
+      "name_status": "verified",
+      "destination_type": "museum",
+      "country": "India",
+      "state": "Meghalaya",
+      "located_in": "Shillong",
+      "near": null,
+      "aliases": ["एयरफोर्स म्यूजियम"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 1222.0,
+          "end": 1225.0
+        },
+        "source_quote": "एलीफेंट फॉल्स से पहले पड़ता है एयरफोर्स म्यूजियम।"
+      }
+    },
+    {
+      "name": "King of Stones",
+      "canonical_name": "King of Stones",
+      "source_name": "किंग ऑफ स्टोन्स",
+      "name_status": "source_derived",
+      "destination_type": "viewpoint",
+      "country": "India",
+      "state": "Meghalaya",
+      "located_in": null,
+      "near": null,
+      "aliases": ["किंग ऑफ स्टोन्स"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 1350.0,
+          "end": 1365.0
+        },
+        "source_quote": "ट्रैक... किंग ऑफ स्टोन्स व्यू पॉइंट"
+      }
+    },
+    {
+      "name": "Shillong Peak",
+      "canonical_name": "Shillong Peak",
+      "source_name": "शिलॉन्ग पीक",
+      "name_status": "verified",
+      "destination_type": "viewpoint",
+      "country": "India",
+      "state": "Meghalaya",
+      "located_in": "Shillong",
+      "near": null,
+      "aliases": ["शिलॉन्ग पीक"],
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 1394.0,
+          "end": 1398.0
+        },
+        "source_quote": "पहुंच गए शिलॉन्ग पीक जहां से पूरे शिलॉन्ग शहर का ब्रीड टेकिंग पैनोरमिक व्यू देखने को मिलता है।"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "starting_location": "Shillong",
+      "overnight_location": "Shillong",
+      "title": "Shillong Local Sightseeing",
+      "description": "Explore local Shillong attractions including Lady Hydari Park and Wards Lake, with Police Bazar noted as a nearby hotel/market area.",
+      "stop_order": [
+        {
+          "sequence": 1,
+          "destination": "Lady Hydari Park"
+        },
+        {
+          "sequence": 2,
+          "destination": "Wards Lake"
+        }
+      ],
+      "activities": [
+        "Explore Police Bazar (recommended base area)"
+      ],
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": 490.0,
+            "end": 524.0
+          },
+          "source_quote": "आज का डे हमने लोकल घूमने के लिए रखा है... आज हमने सबसे पहले शुरुआत की लेडी हाइड्रा पार्क से... फिर हम गए अपनी नेक्स्ट डेस्टिनेशन वार्स लेक"
+        }
+      ]
+    },
+    {
+      "day_number": 2,
+      "starting_location": "Shillong",
+      "overnight_location": "Shnongpdeng",
+      "title": "Mawlynnong, Living Root Bridge, and Shnongpdeng",
+      "description": "Travel from Shillong to Mawlynnong to explore multiple sites and proceed to Shnongpdeng for overnight stay.",
+      "stop_order": [
+        {
+          "sequence": 1,
+          "destination": "Mawlynnong"
+        },
+        {
+          "sequence": 2,
+          "destination": "Living Root Bridge"
+        },
+        {
+          "sequence": 3,
+          "destination": "Balancing Rock"
+        },
+        {
+          "sequence": 4,
+          "destination": "Borhill Waterfall"
+        },
+        {
+          "sequence": 5,
+          "destination": "Bangladesh Border View Point"
+        },
+        {
+          "sequence": 6,
+          "destination": "Shnongpdeng"
+        }
+      ],
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": 601.0,
+            "end": 829.0
+          },
+          "source_quote": "आज हम जा रहे हैं मॉलिंगोंग... रवारी विलेज में लिविंग रूट ब्रिज... एशियास क्लीनेस्ट विलेज... बैलेंसिंग रॉक... बोरहिल वॉटरफॉल... बांग्लादेश बॉर्डर व्यू पॉइंट... शंग पडंग जहां हम नाइट स्टे करेंगे।"
+        }
+      ]
+    },
+    {
+      "day_number": 3,
+      "starting_location": "Shnongpdeng",
+      "overnight_location": "Shillong",
+      "title": "Dawki River & Return to Shillong",
+      "description": "Morning exploration of Shnongpdeng and Umngot River near Dawki, followed by return to Shillong.",
+      "activities": [
+        "Explore the suspension bridge",
+        "Visit Umngot River near Dawki",
+        "Explore Shnongpdeng"
+      ],
+      "stop_order": [
+        {
+          "sequence": 1,
+          "destination": "Shnongpdeng"
+        },
+        {
+          "sequence": 2,
+          "destination": "Umngot River",
+          "near": "Dawki"
+        }
+      ],
+      "return_to": "Shillong",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": 843.0,
+            "end": 945.0
+          },
+          "source_quote": "मॉर्निंग में हमने इस प्लेस को अच्छे से एक्सप्लोर किया... सस्पेंशन ब्रिज... डऊ की क्रिस्टल क्लियर रिवर... यह सब देखकर हम वापस शिलांग निकल गए।"
+        }
+      ]
+    },
+    {
+      "day_number": 4,
+      "starting_location": "Shillong",
+      "destination_base": "Cherrapunji",
+      "overnight_location": "Shillong",
+      "title": "Cherrapunji Day Trip",
+      "description": "Day trip from Shillong to Cherrapunji (Sohra) covering waterfalls, caves, and viewpoints, returning to Shillong.",
+      "stop_order": [
+        {
+          "sequence": 1,
+          "destination": "Nohkalikai Falls"
+        },
+        {
+          "sequence": 2,
+          "destination": "Arwah Cave"
+        },
+        {
+          "sequence": 3,
+          "destination": "Eco Park"
+        },
+        {
+          "sequence": 4,
+          "destination": "Seven Sisters Falls",
+          "verification_status": "needs_verification",
+          "confidence": "medium"
+        },
+        {
+          "sequence": 5,
+          "destination": "Mawsmai Cave"
+        }
+      ],
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": 950.0,
+            "end": 1155.0
+          },
+          "source_quote": "आज है हमारा डी फोर और आज हम जा रहे हैं शोरा यानी चेरापूंजी... नौकालीकाई फॉल्स... आरवा केव... इको पार्क... सेवन सिस्टर फॉल्स... माउस माय केव"
+        }
+      ]
+    },
+    {
+      "day_number": 5,
+      "starting_location": "Shillong",
+      "overnight_location": "Shillong",
+      "title": "Air Force Museum & Elephant Falls",
+      "description": "Visit the Air Force Museum and Elephant Falls in Shillong.",
+      "stop_order": [
+        {
+          "sequence": 1,
+          "destination": "Air Force Museum"
+        },
+        {
+          "sequence": 2,
+          "destination": "Elephant Falls"
+        }
+      ],
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": 1204.0,
+            "end": 1250.0
+          },
+          "source_quote": "हमारे स्टे से 15 मिनट की दूरी पर है एलीिफेंट फॉल्स... एलीफेंट फॉल्स से पहले पड़ता है एयरफोर्स म्यूजियम।"
+        }
+      ]
+    },
+    {
+      "day_number": 6,
+      "starting_location": "Shillong",
+      "overnight_location": "Shillong",
+      "title": "Bamboo Trek / Morin Khan Trek",
+      "name_status": "source_transcription_needs_verification",
+      "description": "Full-day trek on the bamboo trek / Morin Khan trek leading to the King of Stones viewpoint.",
+      "activity": "Trek",
+      "destination": "King of Stones",
+      "recommended_duration": "full_day",
+      "stop_order": [
+        {
+          "sequence": 1,
+          "destination": "King of Stones"
+        }
+      ],
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": 1302.0,
+            "end": 1380.0
+          },
+          "source_quote": "आज की हमारी डेस्टिनेशन है बमबू ट्रैक जो शिलंग से सिर्फ 25 कि.मी. दूर है... मॉरिन खान ट्रैक"
+        }
+      ]
+    },
+    {
+      "day_number": 7,
+      "starting_location": "Shillong",
+      "overnight_location": "Shillong",
+      "title": "Shillong Peak & Umiam Lake",
+      "description": "Visit Shillong Peak and Umiam Lake to conclude the trip.",
+      "stop_order": [
+        {
+          "sequence": 1,
+          "destination": "Shillong Peak"
+        },
+        {
+          "sequence": 2,
+          "destination": "Umiam Lake"
+        }
+      ],
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": 1394.0,
+            "end": 1445.0
+          },
+          "source_quote": "पहुंच गए शिलॉन्ग पीक... ओमियम लेक मेघालय की सबसे खूबसूरत झीलों में से एक है।"
+        }
+      ]
+    }
+  ],
+  "expenses": [
+    {
+      "category": "transportation",
+      "item_description": "Shared taxi from Shillong airport to Shillong",
+      "amount": 700.0,
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "price_type": "source_reported",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 138.0,
+          "end": 141.0
+        },
+        "source_quote": "शेयर टैक्सी का किराया लगभग ₹700 पर पर्सन होता है।"
+      }
+    },
+    {
+      "category": "transportation",
+      "item_description": "Private cab from Shillong airport to Shillong",
+      "amount": null,
+      "amount_min": null,
+      "amount_max": 1500.0,
+      "currency": "INR",
+      "unit": "single_trip",
+      "price_type": "source_reported",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 141.0,
+          "end": 146.0
+        },
+        "source_quote": "अगर आप प्राइवेट कैब करते हो तो भी 1500 तक की कॉस्ट पड़ती है।"
+      }
+    },
+    {
+      "category": "transportation",
+      "item_description": "Scooty rental hire cost",
+      "amount": 1000.0,
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "price_type": "source_reported",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 427.0,
+          "end": 432.0
+        },
+        "source_quote": "जहां आपको स्कूटी ₹1000 पर डे के हिसाब से इजीली अवेलेबल हो जाएगी।"
+      }
+    },
+    {
+      "category": "accommodation",
+      "item_description": "Hotel near Police Bazar (2-3 km away range)",
+      "amount": null,
+      "amount_min": 1200.0,
+      "amount_max": 1500.0,
+      "currency": "INR",
+      "unit": "per_night",
+      "price_type": "source_reported",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 306.0,
+          "end": 313.0
+        },
+        "source_quote": "पुलिस बाजार से लगभग 2 से 3 कि.मी. की दूरी पर आपको 1200 से 1500 की रेंज में अच्छे होटल मिल जाएंगे।"
+      }
+    },
+    {
+      "category": "accommodation",
+      "item_description": "Army guest house room",
+      "amount": 500.0,
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "INR",
+      "unit": "per_night",
+      "eligibility": "eligible personnel only",
+      "price_type": "source_reported",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 345.0,
+          "end": 349.0
+        },
+        "source_quote": "यहाँ पर मात्र ₹500 पर डे के हिसाब से आपको रूम मिल जाएंगे"
+      }
+    },
+    {
+      "category": "accommodation",
+      "item_description": "Shnongpdeng room stay",
+      "amount": 1000.0,
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "INR",
+      "unit": "per_night",
+      "price_type": "source_reported",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 836.0,
+          "end": 842.0
+        },
+        "source_quote": "यहाँ पर आपको ₹1000 में रूम और रिवर साइड टेंट ₹800 में ईजीली मिल जाएंगे।"
+      }
+    },
+    {
+      "category": "accommodation",
+      "item_description": "Shnongpdeng riverside tent",
+      "amount": 800.0,
+      "amount_min": null,
+      "amount_max": null,
+      "currency": "INR",
+      "unit": "per_night",
+      "price_type": "source_reported",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 839.0,
+          "end": 842.0
+        },
+        "source_quote": "रिवर साइड टेंट ₹800 में ईजीली मिल जाएंगे।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "october_to_april": "October to April is best for first-time visitors.",
+        "november_to_february": "November to February is best to see the crystal clear waters of Dawki.",
+        "june_to_september": "June to September is monsoon season when waterfalls are at their fullest."
+      },
+      "seasonal_breakdown": [
+        {
+          "period": "October-April",
+          "recommended_for": [
+            "first-time visitors"
+          ],
+          "source_claim": true
+        },
+        {
+          "period": "November-February",
+          "recommended_for": [
+            "crystal clear waters of Dawki / Umngot River"
+          ],
+          "source_claim": true
+        },
+        {
+          "period": "June-September",
+          "recommended_for": [
+            "waterfalls",
+            "monsoon scenery"
+          ],
+          "reason": "Waterfalls are at their fullest during monsoon.",
+          "source_claim": true
+        }
+      ],
+      "notes": "The source breaks down the best time to visit by specific seasonal preferences.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": 150.0,
+            "end": 159.0
+          },
+          "source_quote": "लेकिन अगर आप पहली बार जा रहे हैं तो अक्टूबर से अप्रैल का समय सबसे अच्छा माना जाता है। डॉकी की क्विस्ट क्लियर रिवर देखने के लिए नवंबर से फरवरी सबसे बेहतरीन समय है।"
+        },
+        {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp": {
+            "start": 201.0,
+            "end": 206.0
+          },
+          "source_quote": "मसून के दौरान जून से सितेंंबर का समय बेस्ट होता है।"
+        }
+      ]
+    },
+    {
+      "topic": "trek_planning",
+      "details": {
+        "recommended_time": "Keep a full day for the trek."
+      },
+      "notes": "The source recommends allocating a full day for the trek.",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 1321.0,
+          "end": 1324.0
+        },
+        "source_quote": "अगर आप यह ट्रैक करना चाहते हो तो उसके लिए फुल डे जरूर रखें"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "The transcript contains a corrupted statement that may refer to a total trip cost of approximately ₹20,000, but the amount cannot be reliably extracted.",
+      "claim_type": "source_claim",
+      "verification_status": "unverified",
+      "confidence": "low",
+      "subject": "budget",
+      "possible_budget_reference": true,
+      "reliable_amount": false,
+      "evidence": {
+        "data_origin": "explicit_transcription_uncertain",
+        "confidence": "low",
+        "source_timestamp": {
+          "start": 495.0,
+          "end": 504.0
+        },
+        "source_quote": "अगर हम अपनी बात करें तो हमारा टोटल खर्चा 2% का 20 के तक का रहा क्योंकि हमारा स्टे और व्हीकल का कोर्स बहुत कम था।"
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "Budget trip estimate provided by the speaker.",
+      "subject": "budget",
+      "budget_type": "source_estimate",
+      "travel_style": "budget",
+      "amount_min": 30000,
+      "amount_max": 35000,
+      "currency": "INR",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 1506.0,
+          "end": 1512.0
+        },
+        "source_quote": "और अगर आप बजट में ट्रैवल करते हैं तो आपकी पूरी ट्रिप लगभग 30 के टू 35 में हो जाएगी।"
+      }
+    },
+    {
+      "claim_id": "claim_003",
+      "statement": "Comfortable trip estimate provided by the speaker.",
+      "subject": "budget",
+      "budget_type": "source_estimate",
+      "travel_style": "comfortable",
+      "amount": 50000,
+      "currency": "INR",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 1512.0,
+          "end": 1519.0
+        },
+        "source_quote": "लेकिन अगर आप थोड़ा कंफर्ट के साथ ट्रैवल करना चाहते हैं तो यही बजट आपका थोड़ा सा बढ़ जाएगा अराउंड 50 के।"
+      }
+    },
+    {
+      "claim_id": "claim_004",
+      "statement": "The speaker describes Mawlynnong as Asia's cleanest village.",
+      "claim_type": "source_claim",
+      "verification_status": "unverified",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp": {
+          "start": 695.0,
+          "end": 698.0
+        },
+        "source_quote": "Mawlynnong को एशिया का सबसे स्वच्छ गांव कहा जाता है।"
+      }
+    }
+  ]
+}

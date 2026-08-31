@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.1.4",
+  "document_id": "meghalaya_travel_guide_007",
+  "metadata": {
+    "source_video_id": null,
+    "title": "मेघालय ट्रैवल गाइड - शिलॉन्ग, चेरापूंजी और अन्य स्थान",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-26T14:15:23Z"
+  },
+  "destinations": [
+    {
+      "name": "Meghalaya",
+      "country": "India",
+      "region": "Northeast India",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 0.0,
+        "source_quote": "Meghalaya is a beautiful state situated in the Northeast region of India, whose capital is Shillong."
+      }
+    },
+    {
+      "name": "Shillong",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 0.0,
+        "source_quote": "Meghalaya is a beautiful state situated in the Northeast region of India, whose capital is Shillong."
+      }
+    },
+    {
+      "name": "Guwahati",
+      "country": "India",
+      "region": "Assam",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 96.0,
+        "source_quote": "Guwahati is the capital of Assam and Assam is the neighbor of Meghalaya. In short Guwahati is the center of North East."
+      }
+    },
+    {
+      "name": "Cherrapunji",
+      "country": "India",
+      "region": "Meghalaya",
+      "related_destination": "Sohra",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 900.0,
+        "source_quote": "So my first destination was Cher Panji. If you also plan to go to Cher Panji then go to Cher Panji."
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": null,
+      "title": "Meghalaya Solo Trip",
+      "location": "Meghalaya",
+      "description": "A solo trip covering Shillong, Cherrapunji, Dawki, Mawlynnong, Pynursla Falls, Krangsuri Falls, Mawsynram, and Mawphlang Sacred Forest.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 465.0,
+        "source_quote": "so in Meghalaya you can cover Shillong Cherrapunji Dow Ki Molina PP Falls Krangsuri Falls Monson Ram Muff Lung Secret Forest and much more"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Shillong hostel stay",
+      "category": "accommodation",
+      "subcategory": "hostel",
+      "amount": null,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1600.0,
+        "source_quote": "shillong hostel ₹ 00 per day and I was there for total five ants and overall it cost me around ₹"
+      }
+    },
+    {
+      "item_description": "Cherrapunji homestay stay",
+      "category": "accommodation",
+      "subcategory": "homestay",
+      "amount": 800.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1615.0,
+        "source_quote": "Chachera Punji stay ₹ 800 per night Total for two nights and it cost me around 1600"
+      }
+    },
+    {
+      "item_description": "Mawlynnong homestay stay",
+      "category": "accommodation",
+      "subcategory": "homestay",
+      "amount": null,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1618.0,
+        "source_quote": "mall in just one night stay 00 so this was my stay overall stay"
+      }
+    },
+    {
+      "item_description": "Living root bridge guide fee",
+      "category": "activity_fee",
+      "subcategory": "guide",
+      "amount": 1200.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "total",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1675.0,
+        "source_quote": "and yes, I had also taken a guide in the living route whose Rs 1200"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "transportation_routes",
+      "details": {
+        "nearest_railway_station": "Guwahati Railway Station",
+        "nearest_airport": "Umrohi Airport"
+      },
+      "notes": "Distance from Shillong to Guwahati Railway Station is 105 km. Shillong Airport is 40 km from Shillong.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 110.0,
+        "source_quote": "There is no railway station and airport in Meghalaya. Nearest railway station is Guwahati Railway Station End: The distance from Shillong to Guwahati Railway Station is 105 km. The nearest airport to Shillong is Umrohi Airport."
+      }
+    },
+    {
+      "topic": "language_communication",
+      "details": {
+        "primary_languages": [
+          "English",
+          "Hindi"
+        ],
+        "hindi_usage": "Moderate"
+      },
+      "notes": "Generally people speak English and Hindi as well, and almost everyone knows English.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1300.0,
+        "source_quote": "The local language here is special but generally people speak English and Hindi also here but almost everyone knows English."
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "According to the source, Meghalaya is completely safe for a female solo traveler.",
+      "subject": "safety",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 39.0,
+        "source_quote": "Meghalaya is completely safe if you are a girl and planning solo then go for it"
+      }
+    }
+  ]
+}

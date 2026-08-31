@@ -1,0 +1,200 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "delhi_to_rishikesh_train_journey_01",
+  "metadata": {
+    "source_video_id": "DELHI_RISHIKESH_TRAIN_01",
+    "title": "दिल्ली से ऋषिकेश ट्रेन जर्नी | उज्जैनी एक्सप्रेस",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-16T18:43:03Z"
+  },
+  "destinations": [
+    {
+      "name": "हजरत निजामुद्दीन रेलवे स्टेशन",
+      "country": "India",
+      "region": "Delhi",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 31,
+        "source_quote": "हजरत निजामुद्दीन रेलवे स्टेशन से चलती है।"
+      }
+    },
+    {
+      "name": "गाजियाबाद",
+      "country": "India",
+      "region": "Uttar Pradesh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 45,
+        "source_quote": "गाजियाबाद मेरठ होते हुए मुजफ्फरनगर होते हुए हमारा हरिद्वार होते हुए ऋषिकेश पहुंचती है।"
+      }
+    },
+    {
+      "name": "मेरठ",
+      "country": "India",
+      "region": "Uttar Pradesh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 45,
+        "source_quote": "गाजियाबाद मेरठ होते हुए मुजफ्फरनगर होते हुए हमारा हरिद्वार होते हुए ऋषिकेश पहुंचती है।"
+      }
+    },
+    {
+      "name": "मुजफ्फरनगर",
+      "country": "India",
+      "region": "Uttar Pradesh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 45,
+        "source_quote": "गाजियाबाद मेरठ होते हुए मुजफ्फरनगर होते हुए हमारा हरिद्वार होते हुए ऋषिकेश पहुंचती है।"
+      }
+    },
+    {
+      "name": "हरिद्वार",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 45,
+        "source_quote": "गाजियाबाद मेरठ होते हुए मुजफ्फरनगर होते हुए हमारा हरिद्वार होते हुए ऋषिकेश पहुंचती है।"
+      }
+    },
+    {
+      "name": "ऋषिकेश",
+      "country": "India",
+      "region": "Uttarakhand",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 14,
+        "source_quote": "योग नगरी ऋषिकेश जा रहा हूं आज मैं"
+      }
+    },
+    {
+      "name": "रुड़की",
+      "country": "India",
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 422,
+        "source_quote": "हमारी ट्रेन है जो है वो रुड़की स्टेशन पहुंच चुकी है।"
+      }
+    },
+    {
+      "name": "सहारनपुर",
+      "country": "India",
+      "region": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 362,
+        "source_quote": "सहारनपुर रेलवे स्टेशन से चल पड़ी हमारी ट्रेन।"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": null,
+      "title": "Delhi to Rishikesh Train Journey via Ujjaini Express",
+      "location": "हजरत निजामुद्दीन रेलवे स्टेशन",
+      "description": "The creator starts the journey from Hazrat Nizamuddin Railway Station aboard Ujjaini Express (14309) towards Yog Nagari Rishikesh.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 22,
+        "source_quote": "ट्रेन की हम बात करें तो ट्रेन होगी उज्जैनी एक्सप्रेस 14309। यह हमारी हजरत निजामुद्दीन रेलवे स्टेशन से चलती है।"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Ticket to Yog Nagari Rishikesh",
+      "category": "transportation",
+      "subcategory": "train_ticket",
+      "amount": 115,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 90,
+        "source_quote": "यह मेरे को पड़ी है योग नगरी ऋषिकेश की ₹115 की।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "train_schedule",
+      "details": {
+        "train_name": "उज्जैनी एक्सप्रेस",
+        "train_number": "14309",
+        "departure_station": "हजरत निजामुद्दीन रेलवे स्टेशन",
+        "scheduled_departure_time": "9:50 AM",
+        "scheduled_arrival_time": "6:45 PM",
+        "actual_arrival_time": "6:00 PM"
+      },
+      "notes": "The creator states the route via Ghaziabad, Meerut, Muzaffarnagar, Haridwar, and Rishikesh. During the journey, the train is also shown/reported at Saharanpur and Roorkee. It was delayed by about 10 minutes departing Nizamuddin and arrived early before Rishikesh.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 22,
+          "source_quote": "ट्रेन होगी उज्जैनी एक्सप्रेस 14309। यह हमारी हजरत निजामुद्दीन रेलवे स्टेशन से चलती है। यह सुबह चलती है लगभग 9:50 पे और हमको ऋषिकेश पहुंचा देगी लगभग 6:45 पे शाम को"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 254,
+          "source_quote": "वॉश निकल चुकी है फ्रेंड्स निजामुद्दीन से हमारी ट्रेन 10:00 बजे निकली है 10 मिनट थोड़ा डिले निकली है"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 759,
+          "source_quote": "टाइम अभी हो रहा है 6:00 बज रहे हैं शाम के।"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 767,
+          "source_quote": "ट्रेन ने हमको बिल्कुल सही टाइम पे उतार दिया है। टाइम तो इसका 6:45 में था और इस ट्रेन ने हमको जल्दी ही ऋषिकेश उतार दिया था"
+        }
+      ]
+    },
+    {
+      "topic": "weather",
+      "details": {
+        "temperature_celsius": 29,
+        "location": "Delhi"
+      },
+      "notes": "Delhi temperature is 29 degrees with light drizzle on the way.",
+      "evidence": [
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 152,
+          "source_quote": "दिल्ली की वेदर की बात करें तो आज का जो हमारा टेंपरेचर है ये 29 डिग्री टेंपरेचर है हमारा दिल्ली का"
+        },
+        {
+          "data_origin": "explicit",
+          "source_timestamp_seconds": 161,
+          "source_quote": "बीच-बीच रास्ते में थोड़ी-थोड़ी बूंद बांध पड़ी थी बारिशों की"
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "The total distance from Delhi to Rishikesh is 280 kilometers.",
+      "subject": "Distance",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 513,
+        "source_quote": "हमारा टोटल डिस्टेंस है दिल्ली से उसी का 280 किलोमीटर 280 किलोमीटर"
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "The train top speed is around 110 kilometers per hour.",
+      "subject": "Train Speed",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 522,
+        "source_quote": "सही स्पीड से चल रही है लगभग इसकी टॉप स्पीड है 110 किलोमीटर पर आवर की"
+      }
+    }
+  ]
+}

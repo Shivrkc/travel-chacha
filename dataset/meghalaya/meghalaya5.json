@@ -1,0 +1,215 @@
+{
+  "schema_version": "1.1.4",
+  "document_id": "meghalaya_travel_guide_005",
+  "metadata": {
+    "source_video_id": null,
+    "title": "मेघालय शिलॉन्ग ट्रैवल गाइड",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-26T13:56:56Z"
+  },
+  "destinations": [
+    {
+      "name": "Cherrapunji",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 0.54,
+        "source_quote": "So, today we're in Cherrapunji. We arrived here yesterday."
+      }
+    },
+    {
+      "name": "Dawki",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 0.95,
+        "source_quote": "In this episode, we're exploring Dawki, Cherrapunji, Mawlynnong, and Jawai"
+      }
+    },
+    {
+      "name": "Mawlynnong",
+      "aliases": [
+        "Mawlynnyong"
+      ],
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 0.95,
+        "source_quote": "In this episode, we're exploring Dawki, Cherrapunji, Mawlynnong, and Jawai"
+      }
+    },
+    {
+      "name": "Jawai",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 0.95,
+        "source_quote": "In this episode, we're exploring Dawki, Cherrapunji, Mawlynnong, and Jawai"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": null,
+      "title": "Exploring Dawki, Cherrapunji, Mawlynnong, and Jawai",
+      "location": "Meghalaya",
+      "description": "A tour exploring Dawki, Cherrapunji, Mawlynnong, Jawai, and offbeat spots, following the first two days spent in Shillong.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 0.45,
+        "source_quote": "We spent the first two days in Shillong, covering all the tourist spots. We made a dedicated video on that, which I'll link above. In this episode, we're exploring Dawki, Cherrapunji, Mawlynnong, and Jawai, along with some offbeat and lesser-known spots in Meghalaya."
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Normal thali at lunch spot near Garden of Caves",
+      "category": "food",
+      "subcategory": "meal",
+      "listed_price": 150.0,
+      "paid_amount": 350.0,
+      "currency": "INR",
+      "unit": "per_plate",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3.49,
+        "source_quote": "So, for a normal thali (plate) that costs ₹150, we paid ₹350 here."
+      }
+    },
+    {
+      "item_description": "Life jackets at Krangsuri Waterfall",
+      "category": "activity_fee",
+      "subcategory": "life_jacket",
+      "amount": 100.0,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_item",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 17.03,
+        "source_quote": "Also, you can swim here. Okay? Life jackets are written for ₹100."
+      }
+    },
+    {
+      "item_description": "Cherrapunji homestay",
+      "category": "accommodation",
+      "subcategory": "homestay",
+      "amount": null,
+      "price_range": {
+        "min_amount": 2000.0,
+        "max_amount": 2500.0
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 13.12,
+        "source_quote": "And if you stay in Cherrapunji, a homestay will cost you between 2,000 and 2,500 rupees."
+      }
+    },
+    {
+      "item_description": "Cherrapunji hotel with breakfast",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": null,
+      "price_range": {
+        "min_amount": 3500.0,
+        "max_amount": 4000.0
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 13.23,
+        "source_quote": "Yes, there are plenty of hotels in Cherrapunji, but they can be expensive. So, if you prefer, you can stay in hotels. But they will be expensive, but hotels will cost between 3.5 and 4,000 rupees with breakfast."
+      }
+    },
+    {
+      "item_description": "Mawlynnong homestay",
+      "category": "accommodation",
+      "subcategory": "homestay",
+      "amount": null,
+      "price_range": {
+        "min_amount": 2500.0,
+        "max_amount": 3000.0
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 13.33,
+        "source_quote": "Homestays in Mawlynnyong also fluctuate between 2.5 and 3,000 rupees. They can even be a little more during peak season"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "transportation_routes",
+      "details": {
+        "train_arrival": "Guwahati Railway Station",
+        "flight_arrival": "Lokpriya Gopinath Bordoloi International Airport"
+      },
+      "notes": "Modes of arrival into Meghalaya via Guwahati.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1.07,
+        "source_quote": "If you want to come by train, you need to reach Guwahati Railway Station. From there, take a shared or reserved taxi to Shillong. If you're coming by flight, reach Guwahati's Lokpriya Gopinath Bordoloi Int Airport."
+      }
+    },
+    {
+      "topic": "road_closures",
+      "details": {
+        "affected_route": "Cherrapunji to Mawlynnong / Dawki",
+        "detour_distance_km": 70,
+        "reason": "Major landslide"
+      },
+      "notes": "According to the source at the time of recording, the main route was closed due to a major landslide, requiring a 70 km detour.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 12.16,
+        "source_quote": "The main route is currently closed because of a major landslide, and people have died in crashes during the landslide. It's quite risky, so that's why it's closed. But there's another route from Cherrapunji to Mawlynnyong It's 70 km long, and you'll have to take a detour."
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "According to the source, Mawsynram in Meghalaya has recorded the world's highest rainfall.",
+      "subject": "geography",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 4.09,
+        "source_quote": "If you know about Meghalaya, you'd definitely know that Mawsynram, a place in Meghalaya, has recorded the world's highest rainfall."
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "According to the source, the original name of Cherrapunji is Sohra, derived from U Soh and Ka Rah.",
+      "subject": "history",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 8.25,
+        "source_quote": "Cherrapunji's original name is Sohra, and locals call it Sohra... The boy's name was So, and here they use 'U' before the boy's name... and the girl's name was Ka Rah and that's how Sohra came to be."
+      }
+    },
+    {
+      "claim_id": "claim_003",
+      "statement": "According to the source, Mawlynnong is Asia's cleanest village.",
+      "subject": "tourism",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 9.48,
+        "source_quote": "Welcome to Asia's cleanest village, Mawlynnyong Mawlyngong is Asia's cleanest village, and it has held this record for many years."
+      }
+    }
+  ]
+}

@@ -1,0 +1,810 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "exp_goa_travel_guide_001",
+  "metadata": {
+    "source_video_id": "goa_travel_guide_video",
+    "title": null,
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-08-15T12:58:20Z"
+  },
+  "destinations": [
+    {
+      "name": "Goa",
+      "country": "India",
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 7,
+        "source_quote": "It has been made on the theme of Goa."
+      }
+    },
+    {
+      "name": "Mopa Airport",
+      "country": "India",
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 0,
+        "source_quote": "So I have reached at the new Mopa airport of Goa and it is very beautiful."
+      }
+    },
+    {
+      "name": "Querim Beach",
+      "country": "India",
+      "region": "North Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 62,
+        "source_quote": "I am going to an untouched place in Goa which is Querim beach and it is said that it is the last part of North Goa."
+      }
+    },
+    {
+      "name": "Candolim Beach",
+      "country": "India",
+      "region": "North Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 123,
+        "source_quote": "The stay I have booked in Goa is near Candolim beach and here is the room."
+      }
+    },
+    {
+      "name": "Calangute Beach",
+      "country": "India",
+      "region": "North Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 330,
+        "source_quote": "This is Calangute beach, you can see people's hustle and bustle"
+      }
+    },
+    {
+      "name": "Baga Beach",
+      "country": "India",
+      "region": "North Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1200,
+        "source_quote": "By the way I have come to the Baga beach and this is the top beach of entire Goa"
+      }
+    },
+    {
+      "name": "Arambol Beach",
+      "country": "India",
+      "region": "North Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 512,
+        "source_quote": "So now I have come to the Arambol beach and it is known for foreigner beach because a lot of foreigner comes here."
+      }
+    },
+    {
+      "name": "Ashwem Beach",
+      "country": "India",
+      "region": "North Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 701,
+        "source_quote": "Right now I am at the Ashvem beach and this is the Kolesco - Lounge & Bar cafe I am sitting at."
+      }
+    },
+    {
+      "name": "Panjim",
+      "country": "India",
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 717,
+        "source_quote": "Goa's capital is Panji and there is a lot to see in Panji."
+      }
+    },
+    {
+      "name": "Reis Magos Fort",
+      "country": "India",
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 727,
+        "source_quote": "And right here, on the banks of the Mandovi river, is the Reis Magos Fort"
+      }
+    },
+    {
+      "name": "Aguada Fort",
+      "country": "India",
+      "region": "North Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 750,
+        "source_quote": "There are many other forts in Goa, including the most popular one, the Aguada Fort."
+      }
+    },
+    {
+      "name": "Chapora Fort",
+      "country": "India",
+      "region": "North Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 759,
+        "source_quote": "For sunset, you can go to the Chapora Fort."
+      }
+    },
+    {
+      "name": "Dona Paula",
+      "country": "India",
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 849,
+        "source_quote": "And in Panji, in the evening, you can go to the beautiful Dona Paula."
+      }
+    },
+    {
+      "name": "Dudh Sagar Waterfall",
+      "country": "India",
+      "region": "Goa",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1325,
+        "source_quote": "on the fifth day, you can go for a day trip to Dudh Sagar Waterfall."
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "North Goa Exploration",
+      "location": "North Goa",
+      "description": "Visit places of North Goa like Aguada Fort, Baga Beach, Candolim, Calangute, Arambol, Museum of Goa, and Chapora Fort. Enjoy club and beach nightlife in the evening.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1259,
+        "source_quote": "on the first day, you can go to places of north goa like Aguada Fort, Baga Beach, Candolim, Calangute, Arambol, Museum of Goa and Chapora Fort. And in the evening, you can enjoy the nightlife of clubs and beaches."
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Panjim Sightseeing & Casino",
+      "location": "Panjim",
+      "description": "Visit Reis Magos Fort, Basilica of Bom Jesus, Immaculate Conception Church, Miramar Beach, Dona Paula, and take a dolphin trip in the afternoon. Visit a casino in the evening.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1276,
+        "source_quote": "On the second day, you can go to Panji, where you can go to Reis Magos Fort, Basilica of Bom Jesus, Immaculate Conception Church, Miramar Beach, Dona Paula and in the afternoon, you can also go for a dolphin trip. In the evening, you can go to any casino according to your budget."
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "South Goa & Relaxation",
+      "location": "South Goa",
+      "description": "Visit Indian Naval Aviation Museum, Majroda Beach, Colva Beach, and Cabo De Rama Fort. Get a massage, fish spa, or relax at the beach in the evening.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1299,
+        "source_quote": "On the third day, you can go to South Goa. And here, you can go to Indian Naval Aviation Museum, Majroda Beach, Colva Beach and Cabo De Rama Fort. In the evening you can get a massage, fish spa here or just can sit at the beach and enjoy nightlife."
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Water Sports",
+      "location": "Goa",
+      "description": "Enjoy water sports activities.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1320,
+        "source_quote": "If you have two more days, then on the fourth day, you can enjoy water sports."
+      }
+    },
+    {
+      "day_number": 5,
+      "title": "Dudh Sagar Waterfall Day Trip",
+      "location": "Kulem / Dudh Sagar Waterfall",
+      "description": "Travel to Kulem (80 km from Goa) and take a jeep ride to Dudh Sagar Waterfall.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1325,
+        "source_quote": "And on the fifth day, you can go for a day trip to Dudh Sagar Waterfall. For which you have to reach Kulem which is 80 Km away from Goa."
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "One-way flight from Delhi",
+      "category": "transportation",
+      "subcategory": "flight",
+      "amount": null,
+      "price_range": {
+        "min_amount": 4000,
+        "max_amount": 5000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 38,
+        "source_quote": "Because from Delhi you can get a one-way flight for Rs 4,000 to 5,000."
+      }
+    },
+    {
+      "item_description": "Grand Island Day Trip (includes activities, snacks, lunch)",
+      "category": "activity_fee",
+      "subcategory": "water_sports",
+      "amount": null,
+      "price_range": {
+        "min_amount": 2000,
+        "max_amount": 2500
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 314,
+        "source_quote": "This whole day trip costs you around Rs 2,000-2,500 in which activites, snacks and lunch is included."
+      }
+    },
+    {
+      "item_description": "Taxi from airport to hotel",
+      "category": "transportation",
+      "subcategory": "taxi",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1500,
+        "max_amount": 2000
+      },
+      "currency": "INR",
+      "unit": "one_way",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 548,
+        "source_quote": "Due to which you have to pay around Rs 1500-2000 for a taxi from one side to reach the hotel."
+      }
+    },
+    {
+      "item_description": "Bus from airport to main areas",
+      "category": "transportation",
+      "subcategory": "bus",
+      "amount": 200,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 562,
+        "source_quote": "But the solution to this is a bus which you can get for Rs 200 from both the airports."
+      }
+    },
+    {
+      "item_description": "Scooter rental per day (creator's deal)",
+      "category": "transportation",
+      "subcategory": "scooter_rental",
+      "amount": 350,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 596,
+        "source_quote": "And I have got it for Rs 350, you should have the DL you can easily roam with this."
+      }
+    },
+    {
+      "item_description": "Car rental per day",
+      "category": "transportation",
+      "subcategory": "car_rental",
+      "amount": null,
+      "price_range": {
+        "min_amount": 800,
+        "max_amount": 1000
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 628,
+        "source_quote": "And according to Rs 800- 1,000 per day you will get a car on rent."
+      }
+    },
+    {
+      "item_description": "Club entry for boys (Baga beach clubs like Tito's/Mambo)",
+      "category": "nightlife",
+      "subcategory": "club_entry",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1000,
+        "max_amount": 2000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 665,
+        "source_quote": "And where entry is free for girls but for boys you have to between Rs 1000-2000."
+      }
+    },
+    {
+      "item_description": "Oreo Shake at Kolesco Lounge & Bar",
+      "category": "food_beverage",
+      "subcategory": "beverage",
+      "amount": 200,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 707,
+        "source_quote": "I ordered this Oreo shake fo RS 200 it is little bit costly"
+      }
+    },
+    {
+      "item_description": "Dolphin trip in Panjim (2 hours)",
+      "category": "activity_fee",
+      "subcategory": "boat_tour",
+      "amount": null,
+      "price_range": {
+        "min_amount": 300,
+        "max_amount": 400
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 765,
+        "source_quote": "In Panji, there is a dolphin trip for about Rs. 300-400 for 2 hours."
+      }
+    },
+    {
+      "item_description": "Strong beer can",
+      "category": "food_beverage",
+      "subcategory": "alcohol",
+      "amount": 90,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_can",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 933,
+        "source_quote": "This is for Rs 90, strong can."
+      }
+    },
+    {
+      "item_description": "Tuborg beer can",
+      "category": "food_beverage",
+      "subcategory": "alcohol",
+      "amount": 85,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_can",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 938,
+        "source_quote": "Tuborg is for Rs 85 a can."
+      }
+    },
+    {
+      "item_description": "Small beer can",
+      "category": "food_beverage",
+      "subcategory": "alcohol",
+      "amount": 60,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_can",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 938,
+        "source_quote": "Small one is for 60."
+      }
+    },
+    {
+      "item_description": "Dal fry at pure veg restaurant",
+      "category": "food_beverage",
+      "subcategory": "food",
+      "amount": 170,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_dish",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1023,
+        "source_quote": "So here, dal fry costs Rs 170"
+      }
+    },
+    {
+      "item_description": "Jain food item",
+      "category": "food_beverage",
+      "subcategory": "food",
+      "amount": 220,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_dish",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1023,
+        "source_quote": "by the way, you can also get jain food here. And it is of RS 220"
+      }
+    },
+    {
+      "item_description": "Cumin rice",
+      "category": "food_beverage",
+      "subcategory": "food",
+      "amount": 130,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_dish",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1041,
+        "source_quote": "Cumin rice is of Rs 130"
+      }
+    },
+    {
+      "item_description": "Potato cumin (Aloo Jeera)",
+      "category": "food_beverage",
+      "subcategory": "food",
+      "amount": 200,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_dish",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1041,
+        "source_quote": "Potato cumin is of Rs 200."
+      }
+    },
+    {
+      "item_description": "Casino entry fee (includes unlimited food & drinks)",
+      "category": "nightlife",
+      "subcategory": "casino_entry",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1500,
+        "max_amount": 10000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1065,
+        "source_quote": "For every casino, you have to pay an entry fee which is from Rs 1500 -8,000-10,000."
+      }
+    },
+    {
+      "item_description": "Shirt and shorts set (shopping at Calangute)",
+      "category": "shopping",
+      "subcategory": "clothing",
+      "amount": null,
+      "price_range": {
+        "min_amount": 250,
+        "max_amount": 300
+      },
+      "currency": "INR",
+      "unit": "per_set",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1165,
+        "source_quote": "In Rs 250-300 you will get shirt n shorts for both girl and boys."
+      }
+    },
+    {
+      "item_description": "Scooter parking fee per place",
+      "category": "parking",
+      "subcategory": "scooter_parking",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_location",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1179,
+        "source_quote": "You have to pay Rs 50 for scooty as parking in every place."
+      }
+    },
+    {
+      "item_description": "Jeep ride to Dudh Sagar Waterfall",
+      "category": "transportation",
+      "subcategory": "jeep_ride",
+      "amount": null,
+      "price_range": {
+        "min_amount": 1000,
+        "max_amount": 1500
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1343,
+        "source_quote": "And from here, you can go for a jeep ride to Dudh Sagar Waterfall for Rs 1000-1500."
+      }
+    },
+    {
+      "item_description": "Average hotel per night (for couple)",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": 2000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1356,
+        "source_quote": "In Goa, on normal days, an average hotel charges Rs 2000 per night for two adults."
+      }
+    },
+    {
+      "item_description": "Daily meals for two people",
+      "category": "food_beverage",
+      "subcategory": "food",
+      "amount": 1500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1361,
+        "source_quote": "And on meals, two people can spend Rs 1500 per day."
+      }
+    },
+    {
+      "item_description": "Scooter expenses for 3-day trip",
+      "category": "transportation",
+      "subcategory": "scooter_rental",
+      "amount": 2000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1366,
+        "source_quote": "On transportation, scooty expenses can be Rs 2000."
+      }
+    },
+    {
+      "item_description": "Round trip airport transfer by car",
+      "category": "transportation",
+      "subcategory": "taxi",
+      "amount": 3000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1373,
+        "source_quote": "And if you come or go by car from the airport, then it can cost Rs 3000."
+      }
+    },
+    {
+      "item_description": "Basic 3-day Goa trip cost for couple (excluding entries/activities)",
+      "category": "miscellaneous",
+      "subcategory": "trip_package",
+      "amount": 16000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_couple",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1377,
+        "source_quote": "Which means, for a couple expense can be Rs 16000, which is around Rs 8000 per person."
+      }
+    },
+    {
+      "item_description": "Tour package for couples (Fluto Holidays)",
+      "category": "miscellaneous",
+      "subcategory": "tour_package",
+      "amount": null,
+      "price_range": {
+        "min_amount": 17000,
+        "max_amount": 18000
+      },
+      "currency": "INR",
+      "unit": "per_couple",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1385,
+        "source_quote": "You can also get a package for couples for Rs 17,000-18,000."
+      }
+    },
+    {
+      "item_description": "Total estimated cost for 3-day trip for couple (including entries, casino, parking; excluding flights/train)",
+      "category": "miscellaneous",
+      "subcategory": "total_budget",
+      "amount": 25000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_couple",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1445,
+        "source_quote": "A three-day Goa trip will cost a couple around Rs 25,000. And the cost of train or flight to reach here will be saparate."
+      }
+    },
+    {
+      "item_description": "Budget solo trip cost for 3 days",
+      "category": "miscellaneous",
+      "subcategory": "budget_trip",
+      "amount": null,
+      "price_range": {
+        "min_amount": 5000,
+        "max_amount": 6000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1449,
+        "source_quote": "for solo travellers or in a budget trip, stays in cheap hotels and travel in bus and give less preference to comfort then one person can do a trip of here in RS 5000-6000."
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "recommended_months": "September to March",
+        "monsoon_exploration": "Can explore all day in monsoon season",
+        "offbeat_closures": "Caves and water sports closed during monsoon"
+      },
+      "notes": "Best time to visit is September to March. Monsoon allows all-day exploration, but water sports and Querim cave remain closed.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 366,
+        "source_quote": "You can come here between September to March... In between, it is monsoon, in which I have come now. So you can explore all day in this season."
+      }
+    },
+    {
+      "topic": "transportation_options",
+      "details": {
+        "ola_uber_available": false,
+        "scooter_rental_requirement": "Driving License",
+        "car_rental_requirement": "Driving License and Aadhaar Card",
+        "accident_concern": true,
+        "heat_exposure_concern": true
+      },
+      "notes": "Ola and Uber are not available. Scooters require a Driving License, while cars require a Driving License and Aadhaar Card. Scooter rides carry accident concerns and offer no heat protection.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 572,
+        "source_quote": "Ola and Uber facility is not available in Goa... Driving license is required to drive scooty... driving license and Aadhaar card is required for car... scooter is risky and doesn't save you from the heat."
+      }
+    },
+    {
+      "topic": "liquor_transport_flight_only",
+      "details": {
+        "allowed_transport": "Flight check-in luggage only"
+      },
+      "notes": "Liquor can only be taken out of Goa via flight.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 953,
+        "source_quote": "You can take Liquor only in flight from Goa."
+      }
+    },
+    {
+      "topic": "liquor_purchase_bill_requirement",
+      "details": {
+        "authorized_shop_requirement": "Proper bill required from authorized shops"
+      },
+      "notes": "Liquor carrying requires a proper bill from authorized vendors.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 959,
+        "source_quote": "And for this, some shops are authorized which give you with a proper bill."
+      }
+    },
+    {
+      "topic": "liquor_allowance_limit",
+      "details": {
+        "allowance_limit": "6 bottles of 750 ml in check-in luggage"
+      },
+      "notes": "Check-in luggage allowance limit is 6 bottles of 750 ml.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 990,
+        "source_quote": "you can carry 6 bottles of 750 ml in your check-in luggage."
+      }
+    },
+    {
+      "topic": "casino_rules",
+      "details": {
+        "dress_code": "Casual dress and shoes required",
+        "bags_allowed": false,
+        "photography_allowed": false,
+        "unlimited_food_drinks": true,
+        "weekend_surcharge": "Rs 500 to Rs 1000 extra on entry"
+      },
+      "notes": "Unlimited food and drinks are included with entry. Bags must be deposited. Photography prohibited in gaming areas.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1065,
+        "source_quote": "In which unlimited drinks and food are included... Entry starts from Rs 1500... There is a dress for casino and only go here by wearing casual dress and shoes."
+      }
+    },
+    {
+      "topic": "drink_and_drive_warning",
+      "details": {
+        "police_checking": "Strict police checking for scooter riders",
+        "recommendation": "Use cab when drinking"
+      },
+      "notes": "Avoid riding scooters after drinking due to police checks.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1119,
+        "source_quote": "If you come by scooty then there is checking of police then you can be in a problem."
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "c001",
+      "statement": "Mopa airport is built on the theme of Goa.",
+      "subject": "Mopa Airport",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 7,
+        "source_quote": "It has been made on the theme of Goa."
+      }
+    },
+    {
+      "claim_id": "c002",
+      "statement": "There are 2 airports in Goa.",
+      "subject": "Goa Airports",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 31,
+        "source_quote": "There are 2 airports in Goa"
+      }
+    },
+    {
+      "claim_id": "c003",
+      "statement": "Grand Island water sports day trip is closed during monsoon.",
+      "subject": "Grand Island Trip",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 321,
+        "source_quote": "But it is closed during monsoon."
+      }
+    },
+    {
+      "claim_id": "c004",
+      "statement": "Querim beach cave opens in November and remains closed during rain.",
+      "subject": "Querim Beach Cave",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 262,
+        "source_quote": "It is closed due to the rain but it opens in November."
+      }
+    },
+    {
+      "claim_id": "c005",
+      "statement": "Feni is the local drink of Goa.",
+      "subject": "Goa Local Liquor",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 981,
+        "source_quote": "And the local drink of Goa is Feni."
+      }
+    },
+    {
+      "claim_id": "c006",
+      "statement": "Train or flight cost to reach Goa is separate from the ₹25,000 estimated trip cost.",
+      "subject": "Goa Trip Budget",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1449,
+        "source_quote": "And the cost of train or flight to reach here will be saparate."
+      }
+    }
+  ]
+}

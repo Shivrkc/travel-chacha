@@ -1,0 +1,524 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_ladakh_travel_guide_06",
+  "metadata": {
+    "source_video_id": "unknown",
+    "title": "Ladakh Travel Guide",
+    "publisher": "Unknown",
+    "published_date": null,
+    "source_language": "Hindi",
+    "dataset_status": "review_required"
+  },
+  "destinations": [
+    {
+      "name": "Leh",
+      "transcribed_name": "लेह",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 123,
+        "source_quote": "लेह लद्दाख घूमने के लिए सबसे पहले आपको लेह पहुंचना होता है जो कि मेन टाउन है लद्दाख का।"
+      }
+    },
+    {
+      "name": "Shanti Stupa",
+      "transcribed_name": "शांति स्तूपा",
+      "country": "India",
+      "region": "Leh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 533,
+        "source_quote": "नेक्स्ट आप शांति स्तूपा घूमने जाएं। यह स्तूपा पीस को रिप्रेजेंट करता है।"
+      }
+    },
+    {
+      "name": "Leh Palace",
+      "transcribed_name": "ले पैलेस",
+      "country": "India",
+      "region": "Leh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 607,
+        "source_quote": "नेक्स्ट आप ले पैलेस जा सकते हैं जो कि लेह की रॉयल फैमिली का रेजिडेंशियल पैलेस था।"
+      }
+    },
+    {
+      "name": "Magnetic Hill",
+      "transcribed_name": "मैग्नेटिक हिल",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 737,
+        "source_quote": "डे टू पर आप श्याम वैली विजिट कर सकते हैं। जहां पर आप मैग्नेटिक हिल..."
+      }
+    },
+    {
+      "name": "Gurudwara Pathar Sahib",
+      "transcribed_name": "गुरुद्वारा पत्थर साहिब",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 742,
+        "source_quote": "...गुरुद्वारा पत्थर साहिब..."
+      }
+    },
+    {
+      "name": "Alchi Monastery",
+      "transcribed_name": "आलची मोनेस्ट्री",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 745,
+        "source_quote": "...आलची मोनेस्ट्री..."
+      }
+    },
+    {
+      "name": "Likir Monastery",
+      "transcribed_name": "लखीर मोनेस्ट्री",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 748,
+        "source_quote": "...लखीर मोनेस्ट्री..."
+      }
+    },
+    {
+      "name": "Sangam Point",
+      "transcribed_name": "संगम पॉइंट ऑफ जनस्कर एंड इंदस रिवर",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 752,
+        "source_quote": "...संगम पॉइंट ऑफ जनस्कर एंड इंदस रिवर एक्सप्लोर कर सकते हैं।"
+      }
+    },
+    {
+      "name": "Nubra Valley",
+      "transcribed_name": "नब्रा वैली",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 801,
+        "source_quote": "डे थ्री पे आप प्ले से नबरा वैली घूमने जाएं।"
+      }
+    },
+    {
+      "name": "Khardung La Pass",
+      "transcribed_name": "खरदंगला पास",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 812,
+        "source_quote": "नबरा पहुंचने के लिए आप खरदंगला पास से होते हुए जाएंगे।"
+      }
+    },
+    {
+      "name": "Diskit Monastery",
+      "transcribed_name": "दीक्षित मोनेस्टी",
+      "country": "India",
+      "region": "Nubra Valley, Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 833,
+        "source_quote": "दीक्षित में आप फेमस दीक्षित मोनेस्टी एक्सप्लोर कर सकते हैं..."
+      }
+    },
+    {
+      "name": "Hunder Village",
+      "transcribed_name": "हुंदर",
+      "country": "India",
+      "region": "Nubra Valley, Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 828,
+        "source_quote": "...हुंदर या दीक्षित विलेज में होम स्टे ले सकते हैं।"
+      }
+    },
+    {
+      "name": "Pangong Lake",
+      "transcribed_name": "पेंगुन लेक",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 945,
+        "source_quote": "डे फोर पर आप नब्रा वैली से पेंगुन लेक के लिए जा सकते हैं।"
+      }
+    },
+    {
+      "name": "Thiksey Monastery",
+      "transcribed_name": "थिक्सी मोनेस्ट्री",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1033,
+        "source_quote": "रास्ते में आप थिक्सी मोनेस्ट्री और शे पैलेस एक्सप्लोर कर सकते हैं।"
+      }
+    },
+    {
+      "name": "Shey Palace",
+      "transcribed_name": "शे पैलेस",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1036,
+        "source_quote": "...और शे पैलेस एक्सप्लोर कर सकते हैं।"
+      }
+    },
+    {
+      "name": "Tso Moriri",
+      "transcribed_name": "सोईमोरी लेक",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1046,
+        "source_quote": "डे सिक्स पर आप सोईमोरी लेक का डे ट्रिप कर सकते हैं।"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Leh Local Sightseeing",
+      "location": "Leh",
+      "description": "Explore Leh local market, visit Shanti Stupa, Polo Ground, and Leh Palace.",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 517,
+        "source_quote": "सो डे वन पर सबसे पहले आप लेह लोकल मार्केट एक्सप्लोर कर सकते हैं... नेक्स्ट आप शांति स्तूपा घूमने जाएं... नेक्स्ट आप पोलोवे जा सकते हैं... नेक्स्ट आप ले पैलेस जा सकते हैं..."
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Sham Valley Sightseeing",
+      "location": "Sham Valley",
+      "description": "Visit Magnetic Hill, Gurudwara Pathar Sahib, Alchi Monastery, Likir Monastery, and the Sangam Point of Zanskar and Indus River, returning to Leh for the night.",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 736,
+        "source_quote": "सो डे टू पर आप श्याम वैली विजिट कर सकते हैं। जहां पर आप मैग्नेटिक हिल, गुरुद्वारा पत्थर साहिब, आलची मोनेस्ट्री, लखीर मोनेस्ट्री, संगम पॉइंट ऑफ जनस्कर एंड इंदस रिवर एक्सप्लोर कर सकते हैं। और शाम को अपना स्टेल प्ले में कर सकते हैं।"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Nubra Valley via Khardung La",
+      "location": "Nubra Valley",
+      "description": "Travel from Leh to Nubra Valley via Khardung La pass, visit Diskit Monastery, explore Hunder sand dunes, and enjoy a double-humped camel safari.",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 801,
+        "source_quote": "डे थ्री पे आप प्ले से नबरा वैली घूमने जाएं... नबरा पहुंचने के लिए आप खरदंगला पास से होते हुए जाएंगे... दीक्षित में आप फेमस दीक्षित मोनेस्टी एक्सप्लोर कर सकते हैं... और शाम को आप हुंदर में सैंड्यूस एक्सप्लोर कर सकते हैं और डबल हम कैमल सफारी भी कर सकते हैं..."
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Nubra Valley to Pangong Lake",
+      "location": "Pangong Lake",
+      "description": "Travel from Nubra Valley to Pangong Lake, spend time by market/lake options, and stay overnight in camp options.",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 944,
+        "source_quote": "डे फोर पर आप नब्रा वैली से पेंगुन लेक के लिए जा सकते हैं... पेंगुन पहुंचकर आप ब्यूटीफुल पेंगुन लेक पर टाइम स्पेंड कर सकते हैं। और पेंगुन में आपको कैंपिंग के ऑप्शन भी मिल जाएंगे। वहां पर भी आप स्टे कर सकते हैं।"
+      }
+    },
+    {
+      "day_number": 5,
+      "title": "Return from Pangong to Leh",
+      "location": "Leh",
+      "description": "Return from Pangong Lake to Leh, exploring Thiksey Monastery and Shey Palace along the way, and stay in Leh.",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1031,
+        "source_quote": "डे फाइव पर आप पगोन से लेह वापस आ जाए और रास्ते में आप थिक्सी मोनेस्ट्री और शे पैलेस एक्सप्लोर कर सकते हैं। डे फाइव पर आप लेह में स्टे करें।"
+      }
+    },
+    {
+      "day_number": 6,
+      "title": "Day Trip to Tso Moriri Lake",
+      "location": "Tso Moriri",
+      "description": "Take a day trip to Tso Moriri Lake.",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1046,
+        "source_quote": "डे सिक्स पर आप सोईमोरी लेक का डे ट्रिप कर सकते हैं। जो कि एक बहुत ही सुंदर और शांत लेक है।"
+      }
+    },
+    {
+      "day_number": 7,
+      "title": "Return Journey",
+      "location": "Leh",
+      "description": "Begin the return journey.",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1109,
+        "source_quote": "और डे सेवन पर आप अपनी रिटर्न जर्नी कर सकते हैं।"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Bike rental from Manali",
+      "category": "equipment_rental",
+      "subcategory": "bike rental",
+      "amount": null,
+      "min_amount": 1000,
+      "max_amount": 1500,
+      "currency": "INR",
+      "unit": "per_day",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 242,
+        "source_quote": "मनाली से आप बाइक रैंक पर भी ले सकते हैं। जो कि आपको 1000 से ₹1500 पर डे के हिसाब से मिल जाएगी।"
+      }
+    },
+    {
+      "item_description": "Delhi to Leh one-way flight fare",
+      "category": "transportation",
+      "subcategory": "flight",
+      "amount": null,
+      "min_amount": 5000,
+      "max_amount": 6000,
+      "currency": "INR",
+      "unit": "per_ticket",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 315,
+        "source_quote": "दिल्ली से 5 से 6000 की वन साइड की फ्लाइट आपको ले के लिए मिल जाएगी।"
+      }
+    },
+    {
+      "item_description": "Hostel or homestay accommodation in Leh",
+      "category": "accommodation",
+      "subcategory": "homestay",
+      "amount": null,
+      "min_amount": 1000,
+      "max_amount": 1500,
+      "currency": "INR",
+      "unit": "per_night",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 506,
+        "source_quote": "अगर आप नॉमिनल बजट में स्टे करना चाहते हैं तो हॉस्टल या होम स्टे बेटर रहेगा जो कि आपको 1000 से 1500 के अंदर मिल जाएगा।"
+      }
+    },
+    {
+      "item_description": "Hotel accommodation in Leh",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": null,
+      "min_amount": 1500,
+      "max_amount": 2500,
+      "currency": "INR",
+      "unit": "per_night",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 511,
+        "source_quote": "वहीं होटल आपको 1500 से 2500 के बीच में मिल जाएगा।"
+      }
+    },
+    {
+      "item_description": "Inner Line Permit (ILP) fee",
+      "category": "permit",
+      "subcategory": "permit",
+      "amount": null,
+      "min_amount": 400,
+      "max_amount": 500,
+      "currency": "INR",
+      "unit": "per_trip",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 699,
+        "source_quote": "परमिट की फीस 400 से ₹500 रहती है।"
+      }
+    },
+    {
+      "item_description": "Bike rental in Leh",
+      "category": "equipment_rental",
+      "subcategory": "bike rental",
+      "amount": null,
+      "min_amount": 1000,
+      "max_amount": 1500,
+      "currency": "INR",
+      "unit": "per_day",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 724,
+        "source_quote": "फर्स्टली आप बाइक रेंट पर ले सकते हैं जो कि 24 आवर के लिए आपको 1000 से 1500 की रेंज में मिल जाएगी"
+      }
+    },
+    {
+      "item_description": "Double-humped camel safari in Hunder",
+      "category": "activities",
+      "subcategory": "safari",
+      "amount": 300,
+      "currency": "INR",
+      "unit": "per_person",
+      "notes": "Includes 15 minutes of safari.",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 904,
+        "source_quote": "और डबल हम कैमल सफारी भी कर सकते हैं जिसकी कॉस्ट ₹300 पर पर्सन रहती है जिसमें आप 15 मिनट सफारी कर सकते हैं"
+      }
+    },
+    {
+      "item_description": "Photo click on double-humped camel",
+      "category": "activities",
+      "subcategory": "photography",
+      "amount": 50,
+      "currency": "INR",
+      "unit": "per_photo",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 913,
+        "source_quote": "और ₹50 में आप डबल हम कैमल पर फोटो क्लिक करवा सकते हैं।"
+      }
+    },
+    {
+      "item_description": "Average meal cost per meal",
+      "category": "food_beverage",
+      "subcategory": "meal",
+      "amount": null,
+      "min_amount": 200,
+      "max_amount": 300,
+      "currency": "INR",
+      "unit": "per_meal",
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1118,
+        "source_quote": "एक मील की बात करें तो एवरेज कॉस्ट आपकी ₹200 से ₹300 तक की रह सकती है।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "season": "Mid-May to Mid-October",
+        "reason": "Best time for road trips; after mid-October, heavy snowfall closes the roads to Leh."
+      },
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 406,
+        "source_quote": "बेस्ट टाइम की बात करें तो अगर आप बाय रोड आ रहे हैं तो मिड में से मिड अक्टूबर बेस्ट टाइम रहता है रोड ट्रिप का। आफ्टर मिड अक्टूबर स्नोफॉल ज्यादा हो जाती है और ले जाने वाली रोड बंद हो जाती है।"
+      }
+    },
+    {
+      "topic": "permits",
+      "details": {
+        "requirement": "Inner Line Permit required for Nubra Valley, Khardung La, Chang La, Pangong Lake, and Tso Moriri.",
+        "website": "www.lahdclehpermit.in"
+      },
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 632,
+        "source_quote": "डे टू पर अगर आपके पास परमिट नहीं है तो सबसे पहले आपको नब्रा वैली, खरदंगला पास, चांगला पास, पेंगुन लेक, सोईमोरी लेक घूमने के लिए परमिट लेना होगा... ऑनलाइन www.lahdclehpermit.in से परमिट ईली अप्लाई कर सकते हैं।"
+      }
+    },
+    {
+      "topic": "connectivity",
+      "details": {
+        "recommendation": "BSNL offers the best mobile network in Ladakh, followed by Airtel as second best."
+      },
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1134,
+        "source_quote": "मोबाइल नेटवर्क की बात करें तो बेस्ट नेटवर्क आपको BSNL का मिलेगा और सेकंड नंबर पर Airtel का।"
+      }
+    },
+    {
+      "topic": "health_and_safety",
+      "details": {
+        "recommendations": "Allow 1-2 days to rest/acclimatize in Leh, carry warm clothes, avoid alcohol and smoking, and stay hydrated."
+      },
+      "source_status": "explicit",
+      "fact_check_status": "not_verified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 387,
+        "source_quote": "एक से दो दिन आपको लेह में ही रेस्ट करना होगा... जिससे कि आपको हाई ऑल्टीट्यूड सिकनेस ना हो... वार्म क्लोथ्स अपने साथ जरूर कैरी करें। अल्कोहल स्मोकिंग अवॉइड करें... पानी पीते रहें।"
+      }
+    }
+  ],
+  "claims": []
+}

@@ -1,0 +1,488 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_ladakh_travel_guide_03",
+  "metadata": {
+    "source_video_id": "unknown",
+    "title": "लद्दाख ट्रेवल गाइड",
+    "publisher": "Unknown",
+    "published_date": null,
+    "source_language": "Hindi",
+    "dataset_status": "review_required"
+  },
+  "destinations": [
+    {
+      "name": "Pangong Lake",
+      "transcribed_name": "पंगोंग लेक",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 6,
+        "source_quote": "पंगोंग लेक के लिए।"
+      }
+    },
+    {
+      "name": "Nubra Valley",
+      "transcribed_name": "नब्रा वैली",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 9,
+        "source_quote": "नुब्रा वैली से काफी लंबा होगा आज का।"
+      }
+    },
+    {
+      "name": "Durbuk",
+      "transcribed_name": "दुर्बुक",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 307,
+        "source_quote": "दुर्बुक नाम की जगह पर।"
+      }
+    },
+    {
+      "name": "Chang La Pass",
+      "transcribed_name": "चांगला पास",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 924,
+        "source_quote": "चांगला पास।"
+      }
+    },
+    {
+      "name": "Hemis Monastery",
+      "transcribed_name": "हेमिस मोनेस्ट्री",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1304,
+        "source_quote": "हेमिस मोनेस्ट्री का भी रास्ता जाता है।"
+      }
+    },
+    {
+      "name": "Thiksey Monastery",
+      "transcribed_name": "ठीक से मोनेस्ट्री",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "ambiguous_normalization",
+      "fact_check_status": "ambiguous_transcription",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1314,
+        "source_quote": "ठीक से मोनेस्ट्री जाना चाहिए।"
+      }
+    },
+    {
+      "name": "Leh Market",
+      "transcribed_name": "लेह की मार्केट",
+      "country": "India",
+      "region": "Leh",
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1436,
+        "source_quote": "लेह में अगर मार्केट ढूंढ रहे हैं"
+      }
+    },
+    {
+      "name": "Leh Palace",
+      "transcribed_name": "लेह पैलेस",
+      "country": "India",
+      "region": "Leh",
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1555,
+        "source_quote": "लेह पैलेस"
+      }
+    },
+    {
+      "name": "Shanti Stupa",
+      "transcribed_name": "विश्व शांति स्तूप",
+      "country": "India",
+      "region": "Leh",
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1730,
+        "source_quote": "विश्व शांति स्तूप"
+      }
+    },
+    {
+      "name": "Turtuk Village",
+      "transcribed_name": "तुरतुक विलेज",
+      "country": "India",
+      "region": "Nubra Valley, Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1852,
+        "source_quote": "तुरतुक विलेज"
+      }
+    },
+    {
+      "name": "Diskit Monastery",
+      "transcribed_name": "डिकसित मोनेस्ट्री",
+      "country": "India",
+      "region": "Nubra Valley, Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1843,
+        "source_quote": "तीसरे दिन खरदंगला पास जाएं और डिकसित मोनेस्ट्री होते हुए सैंड डों्स विजिट करके नब्रा वैली में रुके।"
+      }
+    },
+    {
+      "name": "Hall of Fame",
+      "transcribed_name": "हॉल ऑफ फेम",
+      "country": "India",
+      "region": "Leh, Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1830,
+        "source_quote": "दूसरे दिन हॉल ऑफ फेम, संगम पॉइंट, पत्थर साहिब गुरुद्वारा..."
+      }
+    },
+    {
+      "name": "Sangam Point",
+      "transcribed_name": "संगम पॉइंट",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1830,
+        "source_quote": "दूसरे दिन हॉल ऑफ फेम, संगम पॉइंट, पत्थर साहिब गुरुद्वारा..."
+      }
+    },
+    {
+      "name": "Gurdwara Pathar Sahib",
+      "transcribed_name": "पत्थर साहिब गुरुद्वारा",
+      "country": "India",
+      "region": "Ladakh",
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1830,
+        "source_quote": "दूसरे दिन हॉल ऑफ फेम, संगम पॉइंट, पत्थर साहिब गुरुद्वारा..."
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Arrival and Acclimatization",
+      "location": "Leh",
+      "description": "Arrive in Leh and spend the day acclimatizing to the high altitude.",
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1824,
+        "source_quote": "पहले दिन यहां पहुंचने के बाद बॉडी को एक्लमेटाइज करें।"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Local Sightseeing in Leh",
+      "location": "Leh",
+      "description": "Visit Hall of Fame, Sangam Point, Gurdwara Pathar Sahib, and a monastery on the return route. Then visit Leh Palace and Shanti Stupa, followed by Leh Market in the evening.",
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1830,
+        "source_quote": "दूसरे दिन हॉल ऑफ फेम, संगम पॉइंट, पत्थर साहिब गुरुद्वारा और रिटर्न में स्थित मोनेस्ट्री को जाएं। इसके बाद लेह पैलेस और विश्व शांति स्तूप जाएं। इवनिंग में लेह मार्केट घूम सकते हैं।"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Nubra Valley via Khardung La",
+      "location": "Nubra Valley",
+      "description": "Visit Khardung La Pass, travel via Diskit Monastery, visit the sand dunes, and stay overnight in Nubra Valley.",
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1843,
+        "source_quote": "तीसरे दिन खरदंगला पास जाएं और डिकसित मोनेस्ट्री होते हुए सैंड डों्स विजिट करके नब्रा वैली में रुके।"
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Day Trip to Turtuk Village",
+      "location": "Nubra Valley / Turtuk Village",
+      "description": "Take a day trip to Turtuk Village and stay overnight in Nubra Valley.",
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1850,
+        "source_quote": "Fourth डे तुरतुक विलेज की डे ट्रिप करें और नब्रा में ही स्टे करें।"
+      }
+    },
+    {
+      "day_number": 5,
+      "title": "Nubra Valley to Pangong Lake",
+      "location": "Pangong Lake / Durbuk",
+      "description": "Travel from Nubra Valley to Pangong Lake, explore the lake, and stay overnight either at Pangong Lake or in Durbuk.",
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1855,
+        "source_quote": "फिफ्थ डे नुब्रा से पगोंग लेक जाएं और लेक घूम के वहीं स्टे करें या फिर दुर्गुक में।"
+      }
+    },
+    {
+      "day_number": 6,
+      "title": "Return to Leh via Chang La Pass",
+      "location": "Leh",
+      "description": "Travel back to Leh via Chang La Pass and visit Hemis Monastery and the monastery referred to in the transcript as 'ठीक से मोनेस्ट्री' before staying in Leh.",
+      "source_status": "ambiguous_normalization",
+      "fact_check_status": "ambiguous_transcription",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1901,
+        "source_quote": "सिक्स्थ डे चांगला पास घूमते हुए हेमिस मोनेस्ट्री और ठीक से मोनेस्ट्री घूमकर लेह में स्टे करें"
+      }
+    },
+    {
+      "day_number": 7,
+      "title": "Return Journey",
+      "location": null,
+      "description": "Return home on the seventh day.",
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1910,
+        "source_quote": "और सेवंथ डे घर के लिए रिटर्न करें।"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Hotel stay in Ladakh for car-trip budget",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": 2500,
+      "currency": "INR",
+      "unit": "per_night",
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1923,
+        "source_quote": "होटल आपको एवरेज ₹2500 पर नाइट के हिसाब से"
+      }
+    },
+    {
+      "item_description": "Meals for car trip",
+      "category": "food_beverage",
+      "subcategory": "meal",
+      "amount": 5600,
+      "currency": "INR",
+      "unit": "per_trip",
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1930,
+        "source_quote": "मील्स का 800 पर डे के हिसाब से 7 डेज का ₹5600"
+      }
+    },
+    {
+      "item_description": "Car transportation for the trip",
+      "category": "transportation",
+      "subcategory": "car package",
+      "amount": 50000,
+      "currency": "INR",
+      "unit": "per_trip",
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1936,
+        "source_quote": "ट्रांसपोर्टेशन का कार का लगभग ₹50000"
+      }
+    },
+    {
+      "item_description": "Permit and other expenses for car trip",
+      "category": "permit",
+      "subcategory": "permit_and_other",
+      "amount": 1400,
+      "currency": "INR",
+      "unit": "unspecified",
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1941,
+        "source_quote": "परमिट एंड अदर खर्चे लगभग ₹1400"
+      }
+    },
+    {
+      "item_description": "Hotel stay for bike trip",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": 1500,
+      "currency": "INR",
+      "unit": "per_night",
+      "duration_nights": 6,
+      "total_amount": 9000,
+      "per_person_amount": 4500,
+      "derived_occupancy": 2,
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "derived",
+        "source_timestamp_seconds": 2008,
+        "source_quote": "होटल पर एवरेज ₹1500 रख सकते हैं और सिक्स नाइट का ₹9000 और एक पर्सन पर ₹4500।"
+      }
+    },
+    {
+      "item_description": "Meals for bike trip",
+      "category": "food_beverage",
+      "subcategory": "meal",
+      "amount": 4200,
+      "currency": "INR",
+      "unit": "per_trip",
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2016,
+        "source_quote": "मील्स पर 600 पर डे के हिसाब से सेवन डेज का ₹4200।"
+      }
+    },
+    {
+      "item_description": "Bike rental fee",
+      "category": "equipment_rental",
+      "subcategory": "bike rental",
+      "amount": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "source_status": "ambiguous",
+      "fact_check_status": "ambiguous_transcription",
+      "data_quality": "ambiguous_transcription",
+      "notes": "The transcript is garbled at this timestamp. Bike model names and corresponding prices cannot be reliably determined. No normalized price has been inferred.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1243,
+        "source_quote": "ये 1800 में 450 और जो 41 11 है वो 1200 1300 में है और बुलेट वगैरह 1000 में मिल जाती है।"
+      }
+    },
+    {
+      "item_description": "Recovery car service in case of bike breakdown",
+      "category": "transportation",
+      "subcategory": "recovery_vehicle",
+      "amount": null,
+      "currency": "INR",
+      "unit": "per_trip",
+      "source_status": "ambiguous",
+      "fact_check_status": "ambiguous_transcription",
+      "data_quality": "ambiguous_transcription",
+      "notes": "The transcript appears to contain a range around ₹5,000–₹7,000, but the wording is not sufficiently clear to determine whether that is exactly the intended range or what service/unit it applies to.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1047,
+        "source_quote": "तो वो कार्स 5 से 6000 7000 लेते हैं"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "season": "April to October"
+      },
+      "notes": "The source states that April to October is the best time to visit Ladakh.",
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1658,
+        "source_quote": "लद्दाख घूमने का बेस्ट टाइम अप्रैल से अक्टूबर तक का होता है।"
+      }
+    },
+    {
+      "topic": "health_and_safety",
+      "details": {
+        "recommendation": "Drink water regularly.",
+        "reason_given_by_source": "The source associates inadequate water intake with headache and dizziness at high altitude."
+      },
+      "notes": "This is preserved as the source's travel advice.",
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1229,
+        "source_quote": "पानी पूरा पीते रहो हम लोग ने स्टार्टिंग में नहीं पिया पानी पीते रहो नहीं तो सर दर्द बहुत होगा क्योंकि हाइट से नीचे जाते ना तो सर घूमता है चक्कर आता है सर"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_01",
+      "statement": "The source states that Pangong Lake is approximately 4,350 meters above sea level, 134 km long, and that approximately 40% lies in India.",
+      "subject": "Pangong Lake dimensions and altitude",
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 538,
+        "source_quote": "लगभग 4350 मीटर की ऊंचाई पर और 134 कि.मी. की लेंथ में यह पूरी पंगोंग लेक फैली हुई है। जिसमें से लगभग 40% के आसपास अपने भारत के हिस्से में है।"
+      }
+    },
+    {
+      "claim_id": "claim_02",
+      "statement": "The source states that Chang La Pass is approximately 17,688 feet above sea level, or approximately 18,000 feet.",
+      "subject": "Chang La Pass altitude",
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1012,
+        "source_quote": "लगभग 18,000 फीट की ऊंचाई पर। समुद्र तल से 17,688 फुट की ऊंचाई पर आ चुका हूं मैं चांगला दर्रे पर"
+      }
+    },
+    {
+      "claim_id": "claim_03",
+      "statement": "The source states that Leh Palace is 400 years old, has nine storeys, and was built in the 17th century by Sengge Namgyal.",
+      "subject": "Leh Palace details",
+      "source_status": "explicit",
+      "fact_check_status": "source_derived",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1558,
+        "source_quote": "400 साल पुराना यह पैलेस नौ फ्लोर का है। ... 17th सेंचुरी में सेंगे नामगयाल ने इसको बनवाया था"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1065 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "travel_creature_meghalaya_one_week_tour",
+  "metadata": {
+    "source_video_id": "unknown_meghalaya_tour_001",
+    "title": "वन वीक मेघालय टूर",
+    "publisher": "Traveling Creature",
+    "published_date": null,
+    "processed_at": "2026-08-26T13:00:43Z"
+  },
+  "destinations": [
+    {
+      "name": "Howrah Railway Station",
+      "country": "India",
+      "region": "West Bengal",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 43,
+        "source_quote": "और अभी हम है हावड़ा रेलवे स्टेशन में और यहां से हमारी जर्नी शुरू होगी मेघालय के लिए।"
+      }
+    },
+    {
+      "name": "Guwahati",
+      "country": "India",
+      "region": "Assam",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 53,
+        "source_quote": "कल लगभग 10:00 से 11:00 बजे तक हमें गुवाहाटी पहुंचा देगी।"
+      }
+    },
+    {
+      "name": "Umiam Lake",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 150,
+        "source_quote": "रास्ते में आपको उमयाम लेक भी देखने मिलेगा जो कि एक मैनमेड लेक है।"
+      }
+    },
+    {
+      "name": "Shillong",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 218,
+        "source_quote": "ओमीम लेक के बाद हम सीधा पहुंचे शिलॉन्ग।"
+      }
+    },
+    {
+      "name": "Laitlum Canyons",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 316,
+        "source_quote": "हमारा लोकल साइड सिंग में हमने लाइटम कैनियन को भी इंक्लूड करवाया था"
+      }
+    },
+    {
+      "name": "Shillong Peak",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 353,
+        "source_quote": "लाइटलूम कैनियन के बाद हम पहुंच गए शिलॉन्ग पीक पे।"
+      }
+    },
+    {
+      "name": "Shillong Tea Garden",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 412,
+        "source_quote": "उसे घूमने के बाद हम पहुंच गए शिलॉन्ग टी गार्डन में"
+      }
+    },
+    {
+      "name": "Air Force Museum",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 424,
+        "source_quote": "पहुंचेंगे एयरफोर्स म्यूजियम में।"
+      }
+    },
+    {
+      "name": "Elephant Falls",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 441,
+        "source_quote": "उसे घूमने के बाद हम पहुंच गए एलीिफेंट फॉल्स में।"
+      }
+    },
+    {
+      "name": "Don Bosco Museum",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 507,
+        "source_quote": "और वहां घूमने के बाद हम पहुंच गए डॉन बॉस्को म्यूजियम में।"
+      }
+    },
+    {
+      "name": "Wards Lake",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 526,
+        "source_quote": "इसे घूमने के बाद हम पहुंच गए वॉट्स लेक में।"
+      }
+    },
+    {
+      "name": "Cathedral Church",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 535,
+        "source_quote": "उसके बाद हम पहुंच गए कैथेड्रल चर्च में।"
+      }
+    },
+    {
+      "name": "Mawphlang Sacred Forest",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 615,
+        "source_quote": "अभी हम कर चुके हैं मॉफलांग सेक्रेट फॉरेस्ट में एंटर।"
+      }
+    },
+    {
+      "name": "Mawjymbuin Cave",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 745,
+        "source_quote": "और फिर हम पहुंच गए मजीब केव में। मजीबन केव में..."
+      }
+    },
+    {
+      "name": "Mawlyngbna",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 800,
+        "source_quote": "Mawlyngbna"
+      }
+    },
+    {
+      "name": "Split Rock",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 818,
+        "source_quote": "इसकी एंट्री टिकट है ₹100 पर पर्सन।"
+      }
+    },
+    {
+      "name": "Mawkdok Dympep Valley View Point",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 945,
+        "source_quote": "तो सबसे पहले जो हमारा स्टॉप था वो था मॉकडग वैली व्यू पॉइंट"
+      }
+    },
+    {
+      "name": "Wakaba Falls",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 997,
+        "source_quote": "फिर हम पहुंच गए वकाबा फॉल्स में।"
+      }
+    },
+    {
+      "name": "Garden of Caves",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1017,
+        "source_quote": "इसे घूमने के बाद हम पहुंच गए हैं गार्डन ऑफ केव्स में।"
+      }
+    },
+    {
+      "name": "Mawsmai Cave",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1056,
+        "source_quote": "हम पहुंच गए मौसमाई केव में।"
+      }
+    },
+    {
+      "name": "Seven Sisters Falls",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1122,
+        "source_quote": "मौसमाई केव घूमने के बाद हम वहां से निकले और पहुंच गया सेवन सिस्टर्स फॉल्स में।"
+      }
+    },
+    {
+      "name": "Eco Park",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1136,
+        "source_quote": "हमने सेवन सिस्टर फॉल को देखा और फिर हम पहुंच गए बगल में स्थित इको पार्क में।"
+      }
+    },
+    {
+      "name": "Nohkalikai Falls",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1150,
+        "source_quote": "उसके बाद हमने वहीं पर लंच कर लिया और फिर हम पहुंच गए नो कालिका फॉल्स में।"
+      }
+    },
+    {
+      "name": "Ramakrishna Mission Museum",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1184,
+        "source_quote": "और उस फॉल के बाद हम पहुंच गए रामकृष्ण म्यूजियम में।"
+      }
+    },
+    {
+      "name": "Nongriat",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1223,
+        "source_quote": "और पांचवें दिन हम निकल चलते हैं नोंगियार्ड के डबल डेकर लिविंग रूट ब्रिज का ट्रैक करने के लिए।"
+      }
+    },
+    {
+      "name": "Mawlynnong",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1445,
+        "source_quote": "और अब यह घूमने के बाद अब हम डायरेक्ट चलेंगे अपने मोलिनोंग में"
+      }
+    },
+    {
+      "name": "Dawki",
+      "country": "India",
+      "region": "Meghalaya",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1700,
+        "source_quote": "और उसके बाद हम पहुंच गए हैं तौकी।"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Journey from Howrah to Guwahati and Transfer to Shillong",
+      "location": "Guwahati to Shillong",
+      "description": "Started from Howrah Railway Station via Saraighat Express, reached Guwahati, and traveled toward Shillong with a stop at Umiam Lake.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 43,
+        "source_quote": "और अभी हम है हावड़ा रेलवे स्टेशन में और यहां से हमारी जर्नी शुरू होगी मेघालय के लिए।"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Shillong Local Sightseeing",
+      "location": "Shillong",
+      "description": "Covered Laitlum Canyons, Shillong Peak, Shillong Tea Garden, Air Force Museum, Elephant Falls, Don Bosco Museum, Wards Lake, and Cathedral Church.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 313,
+        "source_quote": "डे टू में हमने किया शिलांग लोकल साइड सिंह।"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Mawphlang and Mawsynram Circuit",
+      "location": "Mawphlang and Mawsynram",
+      "description": "Visited Mawphlang Sacred Forest, Mawjymbuin Cave, Mawlyngbna, and Split Rock.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 547,
+        "source_quote": "आज के इस वीडियो में हम करने वाले हैं वन डे मौसिमराम टूर फ्रॉम शिमला।"
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Cherrapunji Sightseeing",
+      "location": "Cherrapunji",
+      "description": "Visited Mawkdok Dympep Valley View Point, Wakaba Falls, Garden of Caves, Mawsmai Cave, Seven Sisters Falls, Eco Park, Nohkalikai Falls, and Ramakrishna Mission Museum.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 914,
+        "source_quote": "और डे फोर की शुरुआत की हमने सुबह 7:00 बजे और हम निकल गए चेरापूंजी के साइड सीन के लिए।"
+      }
+    },
+    {
+      "day_number": 5,
+      "title": "Nongriat Living Root Bridge Trek and Travel to Mawlynnong",
+      "location": "Nongriat to Mawlynnong",
+      "description": "Trek to Nongriat to visit the Single Decker and Double Decker Living Root Bridges, then traveled to Mawlynnong.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1222,
+        "source_quote": "और पांचवें दिन हम निकल चलते हैं नोंगियार्ड के डबल डेकर लिविंग रूट ब्रिज का ट्रैक करने के लिए।"
+      }
+    },
+    {
+      "day_number": 6,
+      "title": "Mawlynnong, Riwai, Dawki, and Border Zero Point",
+      "location": "Mawlynnong and Dawki",
+      "description": "Explored Mawlynnong, visited the Riwai Living Root Bridge, went boating at Dawki on the Umngot River, and visited the India-Bangladesh border zero point.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1535,
+        "source_quote": "और डे सिक्स में हम मोलिनोंग दौकी और उस सर्किट में जितने भी चीजें हैं उनका टूर करने वाले हैं।"
+      }
+    },
+    {
+      "day_number": 7,
+      "title": "Return Journey",
+      "location": "Guwahati to Kolkata",
+      "description": "Returned from Guwahati to Kolkata via Vande Bharat Express.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1934,
+        "source_quote": "और डे सेवन में हम वापस अपने सिटी के लिए रवाना हो जाएंगे। मैंने भी स्लीपर वंदे भारत एक्सप्रेस से मैं वापस कोलकाता आ गया"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Guwahati to Shillong Non-AC Bus",
+      "category": "transportation",
+      "subcategory": "bus",
+      "amount": 200,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 135,
+        "source_quote": "नॉन एसी बसेस के प्राइसेस हैं ₹200।"
+      }
+    },
+    {
+      "item_description": "Guwahati to Shillong AC Bus",
+      "category": "transportation",
+      "subcategory": "bus",
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 138,
+        "source_quote": "एसी बसेस के प्राइसेस हैं ₹500।"
+      }
+    },
+    {
+      "item_description": "Guwahati to Shillong Shared Cab",
+      "category": "transportation",
+      "subcategory": "shared_cab",
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 141,
+        "source_quote": "शेयर्ड कैप्स के प्राइसेस हैं ₹500।"
+      }
+    },
+    {
+      "item_description": "Guwahati to Shillong Shared Sumo",
+      "category": "transportation",
+      "subcategory": "shared_sumo",
+      "amount": 300,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 143,
+        "source_quote": "शेयर्ड सुमो के प्राइस है ₹300"
+      }
+    },
+    {
+      "item_description": "Guwahati to Shillong Reserved Dzire Cab",
+      "category": "transportation",
+      "subcategory": "private_cab",
+      "amount": 2000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 147,
+        "source_quote": "अगर आप एक डिजायर कैब रिजर्व करते हैं तो लगभग ₹2000 आपको देना पड़ेगा।"
+      }
+    },
+    {
+      "item_description": "Hotel SRS Residency in Laban, Shillong",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": 1600,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 234,
+        "source_quote": "हमारा जो होटल था उसका नाम था एसआरएस रेजिडेंसी और उसके लिए हमें ₹1600 देना पड़ा था"
+      }
+    },
+    {
+      "item_description": "Day 2 Shillong Local Sightseeing Cab including Laitlum",
+      "category": "transportation",
+      "subcategory": "sightseeing_cab",
+      "amount": 2500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 326,
+        "source_quote": "ओवरऑल हमें ₹2500 इस कैब के लिए देना पड़ा।"
+      }
+    },
+    {
+      "item_description": "Meghalaya Tourism Bus Service (Shillong Local)",
+      "category": "transportation",
+      "subcategory": "tourism_bus",
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 333,
+        "source_quote": "मेघालय टूरिज्म के बस सर्विस को ले सकते हैं। जिसके लिए ₹500 पर पर्सन देना पड़ता है।"
+      }
+    },
+    {
+      "item_description": "Shillong Peak Entry Ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 398,
+        "source_quote": "₹50 की एंट्री टिकट"
+      }
+    },
+    {
+      "item_description": "Shillong Peak Internal Cab Reservation",
+      "category": "transportation",
+      "subcategory": "internal_cab",
+      "amount": 200,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 403,
+        "source_quote": "एक कैब रिजर्व करना पड़ेगा जिसके लिए आपको ₹200 देना पड़ेगा।"
+      }
+    },
+    {
+      "item_description": "Shillong Tea Garden Entry Ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 30,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 416,
+        "source_quote": "₹30 का एंट्री टिकट लेना पड़ा।"
+      }
+    },
+    {
+      "item_description": "Air Force Museum Entry Ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 40,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 428,
+        "source_quote": "₹40 का एंट्री टिकट लेना पड़ेगा"
+      }
+    },
+    {
+      "item_description": "Elephant Falls Entry Ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 100,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 444,
+        "source_quote": "पर पर्सन एंट्री ₹100 की लगी"
+      }
+    },
+    {
+      "item_description": "Elephant Falls Parking",
+      "category": "parking",
+      "subcategory": "parking_fee",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 447,
+        "source_quote": "₹50 का पार्किंग भी हमें देना पड़ा।"
+      }
+    },
+    {
+      "item_description": "Don Bosco Museum Entry Ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 100,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 512,
+        "source_quote": "₹100 का एंट्री टिकट लेना पड़ता है"
+      }
+    },
+    {
+      "item_description": "Don Bosco Museum Camera Ticket",
+      "category": "attraction_fee",
+      "subcategory": "camera_fee",
+      "amount": 100,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 524,
+        "source_quote": "आपको ₹100 की अलग से टिकट लेनी पड़ेगी।"
+      }
+    },
+    {
+      "item_description": "Wards Lake Entry Ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 30,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 528,
+        "source_quote": "वॉट्स लेक में ₹30 का एंट्री टिकट है।"
+      }
+    },
+    {
+      "item_description": "Mawphlang Sacred Forest Mandatory Guide",
+      "category": "permit",
+      "subcategory": "guide_fee",
+      "amount": 350,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 631,
+        "source_quote": "एक गाइड लेना पड़ेगा जिसका कॉस्ट है ₹350।"
+      }
+    },
+    {
+      "item_description": "Mawphlang Sacred Forest Two-Wheeler Parking",
+      "category": "parking",
+      "subcategory": "parking_fee",
+      "amount": 20,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 638,
+        "source_quote": "आपका टू व्हीलर है तो आपको ₹20 की पार्किंग देनी पड़ेगी।"
+      }
+    },
+    {
+      "item_description": "Mawphlang Sacred Forest Four-Wheeler Parking",
+      "category": "parking",
+      "subcategory": "parking_fee",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 641,
+        "source_quote": "फोर व्हीलर है तो ₹50 की पार्किंग देनी पड़ेगी।"
+      }
+    },
+    {
+      "item_description": "Mawphlang Sacred Forest Entry Fee",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 30,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 644,
+        "source_quote": "पर हेड ₹30 एंट्री फीस है।"
+      }
+    },
+    {
+      "item_description": "Mawjymbuin Cave Entry Ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 748,
+        "source_quote": "हमें ₹50 का एंट्री टिकट देना पड़ा।"
+      }
+    },
+    {
+      "item_description": "Split Rock Trail Entry Ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 100,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 818,
+        "source_quote": "इसकी एंट्री टिकट है ₹100 पर पर्सन।"
+      }
+    },
+    {
+      "item_description": "Mawsynram Circuit Cab Charges",
+      "category": "transportation",
+      "subcategory": "sightseeing_cab",
+      "amount": 3500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 833,
+        "source_quote": "इस दिन के कैब के लिए हमें ₹3500 देना पड़ा था।"
+      }
+    },
+    {
+      "item_description": "Meghalaya Tourism Bus Service (Mawlyngbna/Mawsynram Circuit)",
+      "category": "transportation",
+      "subcategory": "tourism_bus",
+      "amount": 1250,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 844,
+        "source_quote": "पर पर्सन ₹1250 का कॉस्ट पड़ता है।"
+      }
+    },
+    {
+      "item_description": "Cherrapunji Sightseeing Cab (Without Garden of Caves)",
+      "category": "transportation",
+      "subcategory": "sightseeing_cab",
+      "amount": 3000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 926,
+        "source_quote": "कैप के लिए आपको ₹3000 तक देना पड़ सकता है।"
+      }
+    },
+    {
+      "item_description": "Cherrapunji Sightseeing Cab (With Garden of Caves)",
+      "category": "transportation",
+      "subcategory": "sightseeing_cab",
+      "amount": 3500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 932,
+        "source_quote": "अगर आप गार्डन ऑफ केव्स भी इंक्लूड कराते हैं जो कि हमने कराया था तो वह ₹3500 का कॉस्ट पड़ जाएगा।"
+      }
+    },
+    {
+      "item_description": "Meghalaya Tourism Bus Service (Cherrapunji Circuit)",
+      "category": "transportation",
+      "subcategory": "tourism_bus",
+      "amount": 1000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 938,
+        "source_quote": "आप अगर मेघालय की टूरिज्म बस से जाते हैं तो आपको ₹1000 में आप चिरापूंजी साइट सिंग कर सकते हैं।"
+      }
+    },
+    {
+      "item_description": "Wakaba Falls Entry Ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 30,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 999,
+        "source_quote": "आपको ₹30 का एंट्री टिकट लेना पड़ता है"
+      }
+    },
+    {
+      "item_description": "Mawsmai Cave Entry Ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": null,
+      "price_range": {
+        "min_amount": 40,
+        "max_amount": 50
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1102,
+        "source_quote": "जो कि लगभग 40 से ₹50 पर पर्सन का था"
+      }
+    },
+    {
+      "item_description": "Cherrapunji to Nongriat Drop, Wait, and Return Cab",
+      "category": "transportation",
+      "subcategory": "sightseeing_cab",
+      "amount": 1500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1245,
+        "source_quote": "वो है ₹1500।"
+      }
+    },
+    {
+      "item_description": "Single Decker Living Root Bridge Entry Ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 30,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1329,
+        "source_quote": "जिसके लिए हमें ₹30 की टिकट लेनी पड़ी।"
+      }
+    },
+    {
+      "item_description": "Double Decker Living Root Bridge Entry Ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1409,
+        "source_quote": "तो हमें ₹50 की एंट्री टिकट लेनी पड़ी।"
+      }
+    },
+    {
+      "item_description": "Homestay in Mawlynnong (Odyssey Stays)",
+      "category": "accommodation",
+      "subcategory": "homestay",
+      "amount": 1600,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1532,
+        "source_quote": "जिसके लिए हमें ₹1600 देना पड़ा।"
+      }
+    },
+    {
+      "item_description": "Mawlynnong Tree House Access Fee",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 20,
+      "price_range": null,
+      "currency": "INR",
+      "unit": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1598,
+        "source_quote": "जिसके लिए हमें ₹20 देना पड़ा इस ट्री हाउस में उठने के लिए।"
+      }
+    },
+    {
+      "item_description": "Mawlynnong Village Entry Fee",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 100,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_cab",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1607,
+        "source_quote": "आपसे ₹100 लिया जाएगा नॉट पर पर्सन बट पर कैब।"
+      }
+    },
+    {
+      "item_description": "Dawki Boating Charge per Boat",
+      "category": "activity_fee",
+      "subcategory": "boating",
+      "amount": 800,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_boat",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1712,
+        "source_quote": "बोट के चार्जेस हैं ₹800।"
+      }
+    },
+    {
+      "item_description": "Total Overall Tour Cost per Person",
+      "category": "miscellaneous",
+      "subcategory": "total_cost",
+      "amount": 18000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1950,
+        "source_quote": "ओवरऑल कॉस्ट लगभग पर पर्सन ₹1K यानी ₹18,000 तक पड़ गया।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "transport_timings",
+      "details": {
+        "bus_availability_cutoff": "12:00 PM"
+      },
+      "notes": "The video states that buses from Guwahati to Shillong are available until 12:00 PM.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 132,
+        "source_quote": "बसेस दोपहर 12:00 बजे तक ही मिलते हैं"
+      }
+    },
+    {
+      "topic": "security_regulations",
+      "details": {
+        "restricted_area": "Shillong Peak",
+        "outside_cabs_allowed": false
+      },
+      "notes": "The video states that Shillong Peak is inside an Air Force base, so outside cabs are not allowed and an internal cab must be reserved.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 405,
+        "source_quote": "क्योंकि यह शिलॉन्ग पीक एयरफोर्स के बेस के अंदर पड़ता है। इसीलिए बाहर की कैब इसके अंदर अलाउड नहीं है।"
+      }
+    },
+    {
+      "topic": "photography_rules",
+      "details": {
+        "museum": "Don Bosco Museum",
+        "video_allowed": false,
+        "photo_ticket_required": true
+      },
+      "notes": "The video states that video recording is not allowed inside Don Bosco Museum and that photography requires a separate ticket.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 517,
+        "source_quote": "इसके अंदर वीडियो करना अलाउड नहीं है और अंदर अगर आप फोटो भी लेना चाहते हैं तो आपको ₹100 की अलग से टिकट लेनी पड़ेगी।"
+      }
+    },
+    {
+      "topic": "local_regulations",
+      "details": {
+        "location": "Mawphlang Sacred Forest",
+        "mandatory_guide": true,
+        "removal_prohibited": "Any leaf, stone, or piece of wood"
+      },
+      "notes": "The video states that a local guide is mandatory regardless of group size and that nothing can be taken out of the sacred forest.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 623,
+        "source_quote": "इसके अंदर आपको एक मैंडेटरी लोकल गाइड लेना पड़ेगा... इसी वजह से यहां से एक पत्ता, एक पत्थर या एक लकड़ी का टुकड़ा भी आप बाहर नहीं ले जा सकते हैं।"
+      }
+    },
+    {
+      "topic": "swimming_restrictions",
+      "details": {
+        "location": "Nongriat Double Decker Living Root Bridge",
+        "season": "monsoon",
+        "swimming_allowed": false
+      },
+      "notes": "The video states that swimming is not allowed during the rainy season because the water flow is very fast.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1420,
+        "source_quote": "लेकिन रेनी सीजन में पानी का जो फ्लो का स्पीड रहता है वह काफी तेज रहता है। इसीलिए रेनी सीजन में स्विमिंग अलाउड नहीं रहती है"
+      }
+    },
+    {
+      "topic": "boating_rules",
+      "details": {
+        "location": "Dawki",
+        "max_capacity": 3,
+        "duration_minutes": 45
+      },
+      "notes": "The video states that the maximum capacity per boat is 3 people and the total boating time is 45 minutes.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1726,
+        "source_quote": "max capacity three people and total time is 45 minutes."
+      }
+    },
+    {
+      "topic": "river_condition",
+      "details": {
+        "location": "Umngot River, Dawki",
+        "winter": "crystal clear",
+        "monsoon": "muddy due to sediments"
+      },
+      "notes": "The video states that the Umngot River is crystal clear during winter but becomes muddy during the monsoon because of sediments coming from the mountains.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1794,
+        "source_quote": "कि यह क्रिस्टल क्लियर रिवर है और ऐसा रहता भी है विंटर के समय। मसून के समय पहाड़ों से सेडिमेंट्स आता है इसलिए मटमैला हो जाता है।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "The journey started from Howrah Railway Station via Saraighat Express.",
+      "subject": "Travel start point",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 43,
+        "source_quote": "और अभी हम है हावड़ा रेलवे स्टेशन में और यहां से हमारी जर्नी शुरू होगी मेघालय के लिए। अभी मैं पकडूंगा सराई घाट एक्सप्रेस"
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "Mawphlang Sacred Forest has been protected by local Khasi tribes for about 800 years.",
+      "subject": "Mawphlang Sacred Forest",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 705,
+        "source_quote": "यह एक ऐसा जंगल है जिसे लोकल खासी ट्राइब्स ने लगभग 800 साल से प्रोटेक्ट करके रखा है।"
+      }
+    },
+    {
+      "claim_id": "claim_003",
+      "statement": "Nohkalikai Falls is the largest unbroken waterfall in India.",
+      "subject": "Nohkalikai Falls",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1152,
+        "source_quote": "यह लार्जेस्ट अनब्रोकन वाटरफॉल है भारत का"
+      }
+    },
+    {
+      "claim_id": "claim_004",
+      "statement": "Mawlynnong is recognized as the cleanest village in Asia.",
+      "subject": "Mawlynnong village",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1546,
+        "source_quote": "यह एशिया का क्लीनेस्ट विलेज है"
+      }
+    }
+  ]
+}
