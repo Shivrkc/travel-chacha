@@ -462,6 +462,19 @@ function calculateSelectedHotelCost(
    CALCULATE SELECTED FOOD COST
    ============================================================ */
 
+function calculateSelectedActivityCost(
+  activities: AnyRecord[]
+): number {
+  return activities.reduce((total, activity) => {
+    const price = Number(activity?.price ?? activity?.pricePerPerson ?? activity?.price_per_person_inr ?? 0);
+    return total + (Number.isFinite(price) && price > 0 ? price : 0);
+  }, 0);
+}
+
+/* ============================================================
+   CALCULATE SELECTED FOOD COST
+   ============================================================ */
+
 function calculateSelectedFoodCost(
   foods: AnyRecord[],
   trip: AnyRecord
@@ -520,7 +533,8 @@ function calculateSelectedFoodCost(
 function updateCostSummary(
   trip: AnyRecord,
   selectedHotelCost: number,
-  selectedFoodCost: number
+  selectedFoodCost: number,
+  selectedActivityCost?: number
 ) {
   const existing =
     trip.costSummary &&
@@ -542,10 +556,12 @@ function updateCostSummary(
     );
 
   const activities =
-    numberOrZero(
-      existing.activities ??
-        existing.activitiesCost
-    );
+    selectedActivityCost === undefined
+      ? numberOrZero(
+          existing.activities ??
+            existing.activitiesCost
+        )
+      : selectedActivityCost;
 
   const attractions =
     numberOrZero(
@@ -795,6 +811,9 @@ export async function updateTrip(
   let foodSelectionChanged =
     false;
 
+  let activitySelectionChanged =
+    false;
+
   if (
     Object.prototype.hasOwnProperty.call(
       body,
@@ -852,6 +871,17 @@ export async function updateTrip(
   }
 
   /* ==========================================================
+     ACTIVITY SELECTION
+     ========================================================== */
+
+  if (Object.prototype.hasOwnProperty.call(body, "selectedActivityIds")) {
+    activitySelectionChanged = true;
+    trip.selectedActivityIds = uniqueIds(body.selectedActivityIds);
+  } else if (!Array.isArray(trip.selectedActivityIds)) {
+    trip.selectedActivityIds = [];
+  }
+
+  /* ==========================================================
      RESOLVE DATASET RECOMMENDATIONS
      ========================================================== */
 
@@ -871,6 +901,11 @@ export async function updateTrip(
       ? (
           trip.foodSuggestions as unknown as AnyRecord[]
         )
+      : [];
+
+  const activities =
+    Array.isArray(trip.activitySuggestions)
+      ? (trip.activitySuggestions as unknown as AnyRecord[])
       : [];
 
   /* ==========================================================
@@ -958,6 +993,17 @@ export async function updateTrip(
   trip.selectedFood =
     selectedFoods;
 
+  const selectedActivities: AnyRecord[] = [];
+  if (trip.selectedActivityIds.length > 0) {
+    for (const activityId of trip.selectedActivityIds) {
+      const activity = findByIdOrName(activities, activityId);
+      if (!activity) {
+        return res.status(400).json({ error: `Selected activity "${activityId}" was not found in this trip's dataset recommendations.` });
+      }
+      selectedActivities.push(activity);
+    }
+  }
+
   /* ==========================================================
      COST RECALCULATION
      ========================================================== */
@@ -972,7 +1018,8 @@ export async function updateTrip(
 
   if (
     hotelSelectionChanged ||
-    foodSelectionChanged
+    foodSelectionChanged ||
+    activitySelectionChanged
   ) {
     const selectedHotelCost =
       calculateSelectedHotelCost(
@@ -986,11 +1033,17 @@ export async function updateTrip(
         trip
       );
 
+    const selectedActivityCost =
+      calculateSelectedActivityCost(selectedActivities);
+
     trip.costSummary =
       updateCostSummary(
         trip,
         selectedHotelCost,
-        selectedFoodCost
+        selectedFoodCost,
+        activitySelectionChanged
+          ? selectedActivityCost
+          : undefined
       );
 
     /*
@@ -1035,7 +1088,8 @@ export async function updateTrip(
 
   if (
     hotelSelectionChanged ||
-    foodSelectionChanged
+    foodSelectionChanged ||
+    activitySelectionChanged
   ) {
     delete body.costSummary;
   }
