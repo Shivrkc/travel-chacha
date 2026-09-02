@@ -93,6 +93,7 @@ export const TripPlannerPage: React.FC = () => {
   const [saveError, setSaveError] = useState("");
   const [generatedTrip, setGeneratedTrip] = useState<any | null>(null);
   const [selectionStage, setSelectionStage] = useState<"selection" | "final">("selection");
+  const [generatedProfileKey, setGeneratedProfileKey] = useState("");
 
   type Tab = "itinerary" | "hotels" | "checklist" | "gems" | "extras" | "costs";
   const [activeTab, setActiveTab] = useState<Tab>("itinerary");
@@ -108,7 +109,24 @@ export const TripPlannerPage: React.FC = () => {
   const [foodPeopleCount, setFoodPeopleCount] = useState<number>(1);
   const [visitedHiddenGems, setVisitedHiddenGems] = useState<Set<string>>(new Set());
 
-  const trackingKey = generatedTrip ? `trip_tracking_${destination}_${startDate}_${endDate}` : "";
+  const currentProfileKey = [
+    startingCity,
+    destination,
+    startDate,
+    endDate,
+    budget,
+    travelStyle,
+    groupType,
+    transport,
+    [...selectedInterests].sort().join(","),
+  ].map((value) => String(value ?? "").trim().toLowerCase()).join("|");
+
+  // Tracking belongs to the exact generated trip profile, not the live form.
+  // This prevents a previous Goa/Leh selection or itinerary from leaking into
+  // a newly edited Manali trip before the user generates it.
+  const trackingKey = generatedTrip && generatedProfileKey
+    ? `trip_tracking_${generatedProfileKey}`
+    : "";
   const stableId = (item: any, prefix: string, index: number) => String(item?.id ?? item?._id ?? item?.slug ?? item?.name ?? item?.foodName ?? `${prefix}_${index}`);
 
   const toggleStringSet = (setter: React.Dispatch<React.SetStateAction<Set<string>>>, value: string) => {
@@ -165,15 +183,49 @@ export const TripPlannerPage: React.FC = () => {
   };
 
   useEffect(() => {
+    if (!generatedTrip || !generatedProfileKey) return;
+    if (generatedProfileKey === currentProfileKey) return;
+
+    // The user edited the trip profile after generation. The displayed
+    // itinerary and all selections are now stale and must not be reused.
+    setGeneratedTrip(null);
+    setGeneratedProfileKey("");
+    setSelectionStage("selection");
+    setSelectedHotels(new Set());
+    setSelectedFood(new Set());
+    setSelectedActivities(new Set());
+    setCompletedDays(new Set());
+    setVisitedHiddenGems(new Set());
+    setPreviewChecked(new Set());
+    setSaveError("");
+  }, [currentProfileKey, generatedProfileKey, generatedTrip]);
+
+  useEffect(() => {
     if (!generatedTrip || !trackingKey) return;
     try {
       const saved = JSON.parse(localStorage.getItem(trackingKey) || "null");
       if (!saved) return;
       setTrackingMode(saved.trackingMode === "manual" ? "manual" : "automatic");
       setCompletedDays(new Set(saved.completedDays || []));
-      setSelectedHotels(new Set(saved.selectedHotels || []));
-      setSelectedFood(new Set(saved.selectedFood || []));
-      setSelectedActivities(new Set(saved.selectedActivities || []));
+      const validIds = (items: any[], prefix: string) =>
+        new Set((items || []).map((item: any, index: number) => stableId(item, prefix, index)));
+
+      // A fresh selection-stage response must always start with clean choices.
+      // Persisted selections are restored only for a final/generated trip, and
+      // even then they are validated against that trip's own dataset options.
+      if (generatedTrip.selectionStage === "final") {
+        const validHotelIds = validIds(generatedTrip.hotelSuggestions || [], "hotel");
+        const validFoodIds = validIds(generatedTrip.foodSuggestions || [], "food");
+        const validActivityIds = validIds(generatedTrip.activitySuggestions || [], "activity");
+
+        setSelectedHotels(new Set((saved.selectedHotels || []).filter((id: any) => validHotelIds.has(String(id)))));
+        setSelectedFood(new Set((saved.selectedFood || []).filter((id: any) => validFoodIds.has(String(id)))));
+        setSelectedActivities(new Set((saved.selectedActivities || []).filter((id: any) => validActivityIds.has(String(id)))));
+      } else {
+        setSelectedHotels(new Set());
+        setSelectedFood(new Set());
+        setSelectedActivities(new Set());
+      }
       setFoodPeopleCount(Math.max(1, Number(saved.foodPeopleCount || 1)));
       setVisitedHiddenGems(new Set(saved.visitedHiddenGems || []));
     } catch { /* ignore invalid old tracking state */ }
@@ -409,6 +461,7 @@ export const TripPlannerPage: React.FC = () => {
     setLoading(true);
     setSaveError("");
     setGeneratedTrip(null);
+    setGeneratedProfileKey("");
     setSelectionStage("selection");
     setActiveTab("hotels");
 
@@ -438,6 +491,7 @@ export const TripPlannerPage: React.FC = () => {
       if (res.ok) {
         const data = await res.json();
         setGeneratedTrip(data);
+        setGeneratedProfileKey(currentProfileKey);
         setSelectionStage("selection");
         setPreviewChecked(new Set());
         setCompletedDays(new Set());
@@ -485,9 +539,15 @@ export const TripPlannerPage: React.FC = () => {
           interests: selectedInterests,
           transport,
           selectionMode: "final",
-          selectedHotelIds: [...selectedHotels],
-          selectedFoodIds: [...selectedFood],
-          selectedActivityIds: [...selectedActivities],
+          selectedHotelIds: [...selectedHotels].filter((id) =>
+            (generatedTrip.hotelSuggestions || []).some((item: any, index: number) => stableId(item, "hotel", index) === id)
+          ),
+          selectedFoodIds: [...selectedFood].filter((id) =>
+            (generatedTrip.foodSuggestions || []).some((item: any, index: number) => stableId(item, "food", index) === id)
+          ),
+          selectedActivityIds: [...selectedActivities].filter((id) =>
+            (generatedTrip.activitySuggestions || []).some((item: any, index: number) => stableId(item, "activity", index) === id)
+          ),
           foodPeopleCount,
         }),
       });
@@ -500,6 +560,7 @@ export const TripPlannerPage: React.FC = () => {
       }
 
       setGeneratedTrip(data);
+      setGeneratedProfileKey(currentProfileKey);
       setSelectionStage("final");
       setActiveTab("itinerary");
       setCompletedDays(new Set());
