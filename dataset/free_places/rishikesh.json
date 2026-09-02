@@ -1,0 +1,552 @@
+{
+  "destination": "Rishikesh",
+  "destinationId": "rishikesh",
+  "version": 1,
+  "currency": "INR",
+  "datasetPurpose": "Free-access itinerary fillers. Free means no normal visitor entry ticket for the listed basic experience; this does not mean the complete trip to the place costs zero.",
+  "verification": {
+    "verifiedOn": "2026-09-02",
+    "verificationLevel": "conservative",
+    "primarySources": [
+      "Uttarakhand Tourism"
+    ],
+    "method": "Popular public-access places and basic experiences were selected; known ticketed attractions were excluded where identified.",
+    "importantRule": "Only the basic free-access experience is represented by entryFee=0. Transport, parking, food, activities, rentals, guides, permits, donations and destination-level charges are never included in the zero entry fee."
+  },
+  "places": [
+    {
+      "id": "rishikesh-free-001",
+      "name": "Triveni Ghat",
+      "area": "Rishikesh",
+      "category": "ghat",
+      "description": "Walk along the sacred riverfront and experience the atmosphere around the ghat.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "evening",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "ghat",
+        "river",
+        "spiritual",
+        "sunset"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "rishikesh-free-002",
+      "name": "Swargashram Riverside Area",
+      "area": "Swargashram",
+      "category": "river",
+      "description": "Explore the riverside and nearby public lanes.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "river",
+        "walking",
+        "spiritual",
+        "local_exploration"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "rishikesh-free-003",
+      "name": "Ganga Riverside Walk",
+      "area": "Rishikesh",
+      "category": "river",
+      "description": "Take a relaxed walk along suitable public riverfront sections.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "evening",
+        "day_filler"
+      ],
+      "tags": [
+        "river",
+        "walking",
+        "nature",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "rishikesh-free-004",
+      "name": "Tapovan Local Streets",
+      "area": "Tapovan",
+      "category": "local_exploration",
+      "description": "Explore local lanes and the foothill-town atmosphere.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "day_filler"
+      ],
+      "tags": [
+        "walking",
+        "local_exploration",
+        "shopping"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "rishikesh-free-005",
+      "name": "Swargashram Local Lanes",
+      "area": "Swargashram",
+      "category": "walking",
+      "description": "Walk through the spiritual neighborhood around the ashrams.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "day_filler"
+      ],
+      "tags": [
+        "walking",
+        "spiritual",
+        "local_exploration"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "rishikesh-free-006",
+      "name": "Ganga Ghat Sunrise Walk",
+      "area": "Rishikesh",
+      "category": "sunrise",
+      "description": "Enjoy an early riverside walk and sunrise from a safe public ghat area.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "sunrise",
+        "day_filler"
+      ],
+      "tags": [
+        "sunrise",
+        "river",
+        "photography",
+        "walking"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "rishikesh-free-007",
+      "name": "Ganga Ghat Sunset Walk",
+      "area": "Rishikesh",
+      "category": "sunset",
+      "description": "Enjoy sunset and a peaceful riverside walk from a public ghat area.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "evening",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "sunset",
+        "river",
+        "photography",
+        "walking"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "rishikesh-free-008",
+      "name": "Gita Bhawan Riverside Area",
+      "area": "Swargashram",
+      "category": "heritage",
+      "description": "Explore the riverside surroundings; accommodation and paid services are excluded.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "day_filler"
+      ],
+      "tags": [
+        "river",
+        "heritage",
+        "spiritual",
+        "walking"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "rishikesh-free-009",
+      "name": "Rishikesh Local Market Walk",
+      "area": "Rishikesh",
+      "category": "market",
+      "description": "Explore public market streets without including purchases in itinerary cost.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "day_filler"
+      ],
+      "tags": [
+        "market",
+        "walking",
+        "local_exploration"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "rishikesh-free-010",
+      "name": "Muni Ki Reti Local Exploration",
+      "area": "Muni Ki Reti",
+      "category": "local_exploration",
+      "description": "Explore local streets and riverside atmosphere.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "afternoon",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "day_filler"
+      ],
+      "tags": [
+        "walking",
+        "local_exploration",
+        "river"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "rishikesh-free-011",
+      "name": "Parmarth Niketan Riverside Area",
+      "area": "Swargashram",
+      "category": "river",
+      "description": "Enjoy the public-facing riverside atmosphere around the ashram; private/paid services are excluded.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening"
+      ],
+      "tags": [
+        "river",
+        "spiritual",
+        "sunset"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "rishikesh-free-012",
+      "name": "Bharat Mandir Area",
+      "area": "Rishikesh",
+      "category": "heritage",
+      "description": "Explore the surroundings of this historic temple area; donations/services are excluded.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon"
+      ],
+      "tags": [
+        "temple",
+        "heritage",
+        "spiritual"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "rishikesh-free-013",
+      "name": "Rishikesh Old Town Walk",
+      "area": "Rishikesh",
+      "category": "old_town",
+      "description": "Walk through older public streets and local neighborhoods.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "day_filler"
+      ],
+      "tags": [
+        "old_town",
+        "walking",
+        "local_exploration"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "rishikesh-free-014",
+      "name": "Ganga Beach Public Walk",
+      "area": "Rishikesh",
+      "category": "beach",
+      "description": "Enjoy a safe, designated riverside/beach walk; swimming and adventure activities are excluded.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "afternoon",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "river",
+        "walking",
+        "sunset",
+        "nature"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "rishikesh-free-015",
+      "name": "Ram Jhula Riverside View Area",
+      "area": "Swargashram",
+      "category": "viewpoint",
+      "description": "Enjoy views around the bridge and river from suitable public-access areas; bridge status/access may change.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "day_filler"
+      ],
+      "tags": [
+        "river",
+        "viewpoint",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "rishikesh-free-016",
+      "name": "Lakshman Jhula Riverside View Area",
+      "area": "Tapovan",
+      "category": "viewpoint",
+      "description": "Enjoy river and bridge views from suitable public-access areas; bridge status/access may change.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "day_filler"
+      ],
+      "tags": [
+        "river",
+        "viewpoint",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "rishikesh-free-017",
+      "name": "Rishikesh Ghat Evening Walk",
+      "area": "Rishikesh",
+      "category": "ghat",
+      "description": "Explore suitable public ghats and riverfront areas during the evening.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "evening",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "ghat",
+        "river",
+        "walking",
+        "sunset"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "rishikesh-free-018",
+      "name": "Tapovan Sunset View Area",
+      "area": "Tapovan",
+      "category": "sunset",
+      "description": "Enjoy evening mountain and river-region views from suitable public-access areas.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "evening",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "sunset",
+        "viewpoint",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "rishikesh-free-019",
+      "name": "Ganga Aarti Riverside Atmosphere",
+      "area": "Rishikesh",
+      "category": "spiritual",
+      "description": "Experience the public atmosphere around a riverside aarti area; donations and purchases are excluded.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "evening",
+        "sunset"
+      ],
+      "tags": [
+        "spiritual",
+        "river",
+        "culture"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "rishikesh-free-020",
+      "name": "Rishikesh Morning Riverside Walk",
+      "area": "Rishikesh",
+      "category": "walking",
+      "description": "Take a calm morning walk beside the Ganga from a safe public-access section.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "sunrise",
+        "day_filler"
+      ],
+      "tags": [
+        "river",
+        "walking",
+        "sunrise",
+        "nature"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "rishikesh-free-021",
+      "name": "Swargashram Sunset Riverside",
+      "area": "Swargashram",
+      "category": "sunset",
+      "description": "Enjoy sunset over the Ganga from a suitable public-access riverside location.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "evening",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "sunset",
+        "river",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    }
+  ]
+}

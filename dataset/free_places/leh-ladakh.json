@@ -1,0 +1,541 @@
+{
+  "destination": "Leh-Ladakh",
+  "destinationId": "leh-ladakh",
+  "version": 1,
+  "currency": "INR",
+  "datasetPurpose": "Free-access itinerary fillers. Free means no normal visitor entry ticket for the listed basic experience; this does not mean the complete trip to the place costs zero.",
+  "verification": {
+    "verifiedOn": "2026-09-02",
+    "verificationLevel": "conservative",
+    "primarySources": [
+      "Administration of Union Territory of Ladakh",
+      "Ladakh Tourism"
+    ],
+    "method": "Popular public-access places and basic experiences were selected; known ticketed attractions were excluded where identified.",
+    "importantRule": "Only the basic free-access experience is represented by entryFee=0. Transport, parking, food, activities, rentals, guides, permits, donations and destination-level charges are never included in the zero entry fee."
+  },
+  "places": [
+    {
+      "id": "leh-ladakh-free-001",
+      "name": "Shanti Stupa",
+      "area": "Leh",
+      "category": "heritage",
+      "description": "Visit the stupa area and enjoy panoramic views over Leh and the mountains.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "heritage",
+        "viewpoint",
+        "photography",
+        "sunset"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "leh-ladakh-free-002",
+      "name": "Leh Main Bazaar",
+      "area": "Leh",
+      "category": "market",
+      "description": "Explore the market streets and local atmosphere without counting purchases as itinerary costs.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "day_filler"
+      ],
+      "tags": [
+        "market",
+        "walking",
+        "local_exploration"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "leh-ladakh-free-003",
+      "name": "Leh Old Town Walking Area",
+      "area": "Leh",
+      "category": "old_town",
+      "description": "Explore traditional lanes and the historic urban fabric of Leh.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "day_filler"
+      ],
+      "tags": [
+        "old_town",
+        "heritage",
+        "walking",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "leh-ladakh-free-004",
+      "name": "Leh Polo Ground",
+      "area": "Leh",
+      "category": "park",
+      "description": "Enjoy an open public-space stop and mountain views.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "afternoon",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "day_filler"
+      ],
+      "tags": [
+        "park",
+        "walking",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "leh-ladakh-free-005",
+      "name": "Changspa Walking Area",
+      "area": "Leh",
+      "category": "walking",
+      "description": "Explore quieter lanes and mountain views around Changspa.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "day_filler"
+      ],
+      "tags": [
+        "walking",
+        "local_exploration",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "leh-ladakh-free-006",
+      "name": "Leh Local Streets",
+      "area": "Leh",
+      "category": "walking",
+      "description": "Take a relaxed walk through central Leh and observe local life.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "day_filler"
+      ],
+      "tags": [
+        "walking",
+        "local_exploration"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "leh-ladakh-free-007",
+      "name": "Leh Sunset View Area",
+      "area": "Leh",
+      "category": "sunset",
+      "description": "Use a suitable public-access viewpoint around Leh for sunset photography.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "evening",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "sunset",
+        "viewpoint",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "leh-ladakh-free-008",
+      "name": "Leh Morning Mountain View",
+      "area": "Leh",
+      "category": "viewpoint",
+      "description": "Enjoy early mountain light from a suitable public-access viewpoint.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "sunrise",
+        "day_filler"
+      ],
+      "tags": [
+        "sunrise",
+        "viewpoint",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "leh-ladakh-free-009",
+      "name": "Indus Riverside Public Viewpoint",
+      "area": "Leh region",
+      "category": "viewpoint",
+      "description": "Stop at a suitable public-access river viewpoint for scenery and photography.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "afternoon",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "day_filler"
+      ],
+      "tags": [
+        "river",
+        "viewpoint",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "leh-ladakh-free-010",
+      "name": "Choglamsar Local Exploration Area",
+      "area": "Choglamsar",
+      "category": "local_exploration",
+      "description": "Explore local public surroundings; protected-area rules and any applicable charges must be followed.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "afternoon",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "day_filler"
+      ],
+      "tags": [
+        "local_exploration",
+        "walking",
+        "nature"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "leh-ladakh-free-011",
+      "name": "Leh Palace Viewpoint Area",
+      "area": "Leh",
+      "category": "viewpoint",
+      "description": "Enjoy views toward Leh Palace from public-access areas without entering the ticketed monument.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "sunset"
+      ],
+      "tags": [
+        "viewpoint",
+        "heritage",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "leh-ladakh-free-012",
+      "name": "Namgyal Tsemo View Area",
+      "area": "Leh",
+      "category": "viewpoint",
+      "description": "Enjoy mountain and town views from suitable public-access surroundings; paid monument entry is excluded.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "sunrise",
+        "day_filler"
+      ],
+      "tags": [
+        "viewpoint",
+        "mountains",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "leh-ladakh-free-013",
+      "name": "Skara Local Streets",
+      "area": "Leh",
+      "category": "walking",
+      "description": "Explore local residential streets and views around Skara.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon"
+      ],
+      "tags": [
+        "walking",
+        "local_exploration"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "leh-ladakh-free-014",
+      "name": "Sankar Local Walking Area",
+      "area": "Leh",
+      "category": "walking",
+      "description": "Take a relaxed walk through the quieter Sankar area.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "day_filler"
+      ],
+      "tags": [
+        "walking",
+        "local_exploration",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "leh-ladakh-free-015",
+      "name": "Leh Shanti Stupa Sunset Walk",
+      "area": "Leh",
+      "category": "sunset",
+      "description": "Walk around the public-access approach and enjoy sunset views near Shanti Stupa.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "evening",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "sunset",
+        "walking",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "leh-ladakh-free-016",
+      "name": "Leh Market Morning Walk",
+      "area": "Leh",
+      "category": "market",
+      "description": "Explore the market area in the morning before the busiest hours.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "day_filler"
+      ],
+      "tags": [
+        "market",
+        "walking",
+        "local_exploration"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "leh-ladakh-free-017",
+      "name": "Leh City View Area",
+      "area": "Leh",
+      "category": "viewpoint",
+      "description": "Enjoy broad views over Leh from a suitable public-access city viewpoint.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "sunset"
+      ],
+      "tags": [
+        "viewpoint",
+        "photography",
+        "sunset"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "leh-ladakh-free-018",
+      "name": "Leh Local Photography Walk",
+      "area": "Leh",
+      "category": "photography",
+      "description": "Use a relaxed walk through public streets and viewpoints for architecture and mountain photography.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "afternoon",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "day_filler"
+      ],
+      "tags": [
+        "photography",
+        "walking",
+        "heritage"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "leh-ladakh-free-019",
+      "name": "Indus Valley Scenic Roadside View",
+      "area": "Leh region",
+      "category": "viewpoint",
+      "description": "Enjoy mountain and valley scenery from a safe public roadside viewpoint.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "afternoon",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "day_filler"
+      ],
+      "tags": [
+        "viewpoint",
+        "roadtrip",
+        "nature",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "leh-ladakh-free-020",
+      "name": "Leh Local Sunset Walk",
+      "area": "Leh",
+      "category": "walking",
+      "description": "Take an evening walk through suitable public-access areas and enjoy mountain light.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "evening",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "walking",
+        "sunset",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "leh-ladakh-free-021",
+      "name": "Leh Public Open-Space Walk",
+      "area": "Leh",
+      "category": "walking",
+      "description": "Use suitable public open areas for a short acclimatization-friendly walk.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "afternoon",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "day_filler"
+      ],
+      "tags": [
+        "walking",
+        "nature",
+        "relaxation"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    }
+  ]
+}

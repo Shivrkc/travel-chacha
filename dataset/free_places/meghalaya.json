@@ -1,0 +1,545 @@
+{
+  "destination": "Meghalaya",
+  "destinationId": "meghalaya",
+  "version": 1,
+  "currency": "INR",
+  "datasetPurpose": "Free-access itinerary fillers. Free means no normal visitor entry ticket for the listed basic experience; this does not mean the complete trip to the place costs zero.",
+  "verification": {
+    "verifiedOn": "2026-09-02",
+    "verificationLevel": "conservative",
+    "primarySources": [
+      "Meghalaya Tourism"
+    ],
+    "method": "Popular public-access places and basic experiences were selected; known ticketed attractions were excluded where identified.",
+    "importantRule": "Only the basic free-access experience is represented by entryFee=0. Transport, parking, food, activities, rentals, guides, permits, donations and destination-level charges are never included in the zero entry fee."
+  },
+  "places": [
+    {
+      "id": "meghalaya-free-001",
+      "name": "Shillong Golf Course",
+      "area": "Shillong",
+      "category": "park",
+      "description": "Enjoy the scenic open surroundings of Shillong Golf Course when public access is available.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "day_filler"
+      ],
+      "tags": [
+        "park",
+        "nature",
+        "photography",
+        "walking"
+      ],
+      "notes": "Meghalaya Tourism currently lists the golf course as having no entry fee; access can depend on local use/membership conditions."
+    },
+    {
+      "id": "meghalaya-free-002",
+      "name": "Laitkor Peak Viewing Point",
+      "area": "Shillong",
+      "category": "viewpoint",
+      "description": "Enjoy panoramic views, birdwatching and photography.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "day_filler"
+      ],
+      "tags": [
+        "viewpoint",
+        "photography",
+        "nature"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "meghalaya-free-003",
+      "name": "Laitlum Canyons",
+      "area": "East Khasi Hills",
+      "category": "viewpoint",
+      "description": "Walk around the canyon viewpoint and enjoy broad valley scenery.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 2,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "viewpoint",
+        "nature",
+        "photography",
+        "walking"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "meghalaya-free-004",
+      "name": "Shillong Peak View Area",
+      "area": "Shillong",
+      "category": "viewpoint",
+      "description": "Enjoy panoramic views of Shillong from suitable public-access viewing areas.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "viewpoint",
+        "photography",
+        "sunrise"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "meghalaya-free-005",
+      "name": "Mawkdok Dympep Valley Viewpoint",
+      "area": "Sohra route",
+      "category": "viewpoint",
+      "description": "Enjoy the dramatic valley landscape and photography; paid zipline is excluded.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "day_filler"
+      ],
+      "tags": [
+        "viewpoint",
+        "valley",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "meghalaya-free-006",
+      "name": "Police Bazaar Walking Area",
+      "area": "Shillong",
+      "category": "market",
+      "description": "Explore central Shillong's public commercial streets and local atmosphere.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "day_filler"
+      ],
+      "tags": [
+        "market",
+        "walking",
+        "local_exploration"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "meghalaya-free-007",
+      "name": "Shillong Local Heritage Streets",
+      "area": "Shillong",
+      "category": "walking",
+      "description": "Take a relaxed walk through central streets and observe local architecture.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "afternoon",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "day_filler"
+      ],
+      "tags": [
+        "walking",
+        "heritage",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "meghalaya-free-008",
+      "name": "Laitlum Smit Village Approach",
+      "area": "Smit",
+      "category": "village",
+      "description": "Explore the village surroundings near Laitlum and experience Khasi rural scenery.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "afternoon",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "day_filler"
+      ],
+      "tags": [
+        "village",
+        "walking",
+        "local_exploration"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "meghalaya-free-009",
+      "name": "Smit Local Village Walk",
+      "area": "Smit",
+      "category": "village",
+      "description": "Walk through public village areas and observe traditional surroundings.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "day_filler"
+      ],
+      "tags": [
+        "village",
+        "walking",
+        "culture"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "meghalaya-free-010",
+      "name": "Kongthong Village Public Area",
+      "area": "Kongthong",
+      "category": "village",
+      "description": "Explore the village setting and surrounding landscape; organized cultural experiences may cost extra.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "afternoon",
+      "recommendedDurationHours": 2,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "day_filler"
+      ],
+      "tags": [
+        "village",
+        "culture",
+        "nature",
+        "walking"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "meghalaya-free-011",
+      "name": "Mawphlang Village Public Area",
+      "area": "Mawphlang",
+      "category": "village",
+      "description": "Explore the village surroundings; paid/guide-led experiences are excluded.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon"
+      ],
+      "tags": [
+        "village",
+        "local_exploration",
+        "culture"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "meghalaya-free-012",
+      "name": "Mawlynnong Village Public Streets",
+      "area": "Mawlynnong",
+      "category": "village",
+      "description": "Walk through public village streets and enjoy the rural landscape.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "day_filler"
+      ],
+      "tags": [
+        "village",
+        "walking",
+        "nature",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "meghalaya-free-013",
+      "name": "Umiam Lake Roadside Viewpoint",
+      "area": "Umiam",
+      "category": "viewpoint",
+      "description": "Enjoy a roadside lake view; ticketed lake facilities and recreation are excluded.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "viewpoint",
+        "lake",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "meghalaya-free-014",
+      "name": "Shillong Sunset View Area",
+      "area": "Shillong",
+      "category": "sunset",
+      "description": "Use a suitable public-access hillside/viewpoint for sunset photography.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "evening",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "sunset",
+        "viewpoint",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "meghalaya-free-015",
+      "name": "Shillong Morning Viewpoint",
+      "area": "Shillong",
+      "category": "sunrise",
+      "description": "Enjoy morning light and city views from a suitable public-access viewpoint.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "sunrise",
+        "day_filler"
+      ],
+      "tags": [
+        "sunrise",
+        "viewpoint",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "meghalaya-free-016",
+      "name": "Sohra Scenic Road Viewpoints",
+      "area": "Sohra",
+      "category": "viewpoint",
+      "description": "Stop at suitable public roadside viewpoints for valley and cloud scenery.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "afternoon",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "day_filler"
+      ],
+      "tags": [
+        "viewpoint",
+        "roadtrip",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "meghalaya-free-017",
+      "name": "Cherrapunji Local Walking Area",
+      "area": "Sohra",
+      "category": "walking",
+      "description": "Explore public town streets and local surroundings.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "afternoon",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "day_filler"
+      ],
+      "tags": [
+        "walking",
+        "local_exploration",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "meghalaya-free-018",
+      "name": "Sohra Sunset View Area",
+      "area": "Sohra",
+      "category": "sunset",
+      "description": "Enjoy sunset from a safe public-access scenic area.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "evening",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "sunset",
+        "viewpoint",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "meghalaya-free-019",
+      "name": "Shillong Local Market Walk",
+      "area": "Shillong",
+      "category": "market",
+      "description": "Explore public market streets without counting purchases as itinerary costs.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "day_filler"
+      ],
+      "tags": [
+        "market",
+        "walking",
+        "local_exploration"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "meghalaya-free-020",
+      "name": "Shillong Public Green Space Walk",
+      "area": "Shillong",
+      "category": "park",
+      "description": "Use suitable public-access green spaces for a relaxed walk.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "afternoon",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "day_filler"
+      ],
+      "tags": [
+        "park",
+        "walking",
+        "nature"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "meghalaya-free-021",
+      "name": "Laitkor Hills Public View Areas",
+      "area": "Shillong",
+      "category": "viewpoint",
+      "description": "Enjoy hillside scenery from suitable public-access viewpoints.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "afternoon",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "viewpoint",
+        "nature",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    }
+  ]
+}

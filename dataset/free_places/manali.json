@@ -1,0 +1,544 @@
+{
+  "destination": "Manali",
+  "destinationId": "manali",
+  "version": 1,
+  "currency": "INR",
+  "datasetPurpose": "Free-access itinerary fillers. Free means no normal visitor entry ticket for the listed basic experience; this does not mean the complete trip to the place costs zero.",
+  "verification": {
+    "verifiedOn": "2026-09-02",
+    "verificationLevel": "conservative",
+    "primarySources": [
+      "Himachal Tourism"
+    ],
+    "method": "Popular public-access places and basic experiences were selected; known ticketed attractions were excluded where identified.",
+    "importantRule": "Only the basic free-access experience is represented by entryFee=0. Transport, parking, food, activities, rentals, guides, permits, donations and destination-level charges are never included in the zero entry fee."
+  },
+  "places": [
+    {
+      "id": "manali-free-001",
+      "name": "Mall Road",
+      "area": "Manali",
+      "category": "street",
+      "description": "Walk through central Manali, browse local shops and enjoy the town atmosphere.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "day_filler"
+      ],
+      "tags": [
+        "walking",
+        "local_exploration",
+        "shopping"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "manali-free-002",
+      "name": "Old Manali Village",
+      "area": "Old Manali",
+      "category": "village",
+      "description": "Explore village lanes and mountain-town surroundings.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "afternoon",
+      "recommendedDurationHours": 2,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "evening",
+        "day_filler"
+      ],
+      "tags": [
+        "village",
+        "walking",
+        "local_exploration",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "manali-free-003",
+      "name": "Hidimba Devi Temple Grounds",
+      "area": "Dhungri",
+      "category": "temple",
+      "description": "Visit the temple and surrounding deodar forest area; donations and services are excluded.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "day_filler"
+      ],
+      "tags": [
+        "temple",
+        "forest",
+        "heritage",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "manali-free-004",
+      "name": "Manu Temple",
+      "area": "Old Manali",
+      "category": "temple",
+      "description": "Visit the historic temple and explore nearby Old Manali lanes.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "day_filler"
+      ],
+      "tags": [
+        "temple",
+        "heritage",
+        "walking"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "manali-free-005",
+      "name": "Vashisht Village",
+      "area": "Vashisht",
+      "category": "village",
+      "description": "Explore village lanes and the traditional surroundings; paid baths/services are excluded.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "afternoon",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "day_filler"
+      ],
+      "tags": [
+        "village",
+        "walking",
+        "local_exploration"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "manali-free-006",
+      "name": "Nehru Kund",
+      "area": "Manali",
+      "category": "nature",
+      "description": "Stop by the natural spring and enjoy the mountain setting.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "day_filler"
+      ],
+      "tags": [
+        "nature",
+        "spring",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "manali-free-007",
+      "name": "Jagatsukh Village",
+      "area": "Jagatsukh",
+      "category": "village",
+      "description": "Explore a quieter village setting and mountain scenery.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "afternoon",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "day_filler"
+      ],
+      "tags": [
+        "village",
+        "nature",
+        "walking",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "manali-free-008",
+      "name": "Beas River Riverside Walk",
+      "area": "Manali",
+      "category": "river",
+      "description": "Enjoy a safe public-access riverside walk or viewpoint.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "evening",
+        "day_filler"
+      ],
+      "tags": [
+        "river",
+        "walking",
+        "nature",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "manali-free-009",
+      "name": "Dhungri Forest Area",
+      "area": "Dhungri",
+      "category": "forest",
+      "description": "Enjoy a short walk through the deodar-forest surroundings on established safe paths.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "day_filler"
+      ],
+      "tags": [
+        "forest",
+        "walking",
+        "nature"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "manali-free-010",
+      "name": "Hadimba Temple Forest Walk",
+      "area": "Dhungri",
+      "category": "walking",
+      "description": "Take a relaxed walk around the forested temple surroundings.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "day_filler"
+      ],
+      "tags": [
+        "forest",
+        "walking",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "manali-free-011",
+      "name": "Old Manali Bridge Area",
+      "area": "Old Manali",
+      "category": "viewpoint",
+      "description": "Enjoy local scenery around the river crossing and surrounding lanes.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "afternoon",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening"
+      ],
+      "tags": [
+        "river",
+        "walking",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "manali-free-012",
+      "name": "Manali Local Market Walk",
+      "area": "Manali",
+      "category": "market",
+      "description": "Explore public market streets without counting purchases as itinerary costs.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "day_filler"
+      ],
+      "tags": [
+        "market",
+        "walking",
+        "local_exploration"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "manali-free-013",
+      "name": "Manali Nature Park Outer Walk",
+      "area": "Manali",
+      "category": "nature",
+      "description": "Use suitable public-access surroundings for a short nature walk; paid entry areas are excluded.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon"
+      ],
+      "tags": [
+        "nature",
+        "walking",
+        "forest"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "manali-free-014",
+      "name": "Vashisht Village Viewpoint",
+      "area": "Vashisht",
+      "category": "viewpoint",
+      "description": "Enjoy mountain views from suitable public-access village areas.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "sunrise",
+        "day_filler"
+      ],
+      "tags": [
+        "viewpoint",
+        "mountains",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "manali-free-015",
+      "name": "Beas River Sunset View",
+      "area": "Manali",
+      "category": "sunset",
+      "description": "Watch sunset from a safe public-access riverside location.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "evening",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "sunset",
+        "river",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "manali-free-016",
+      "name": "Old Manali Sunset Walk",
+      "area": "Old Manali",
+      "category": "sunset",
+      "description": "Walk through Old Manali and enjoy evening mountain light.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "evening",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "sunset",
+        "walking",
+        "village"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "manali-free-017",
+      "name": "Manali Town Morning Walk",
+      "area": "Manali",
+      "category": "walking",
+      "description": "Enjoy a relaxed morning walk through central public areas.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "day_filler"
+      ],
+      "tags": [
+        "walking",
+        "local_exploration"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "manali-free-018",
+      "name": "Solang Valley Scenic View Area",
+      "area": "Solang Valley",
+      "category": "viewpoint",
+      "description": "Enjoy the valley landscape from suitable public-access areas; paid adventure activities are excluded.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "day_filler"
+      ],
+      "tags": [
+        "valley",
+        "viewpoint",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "manali-free-019",
+      "name": "Solang Valley Walking Area",
+      "area": "Solang Valley",
+      "category": "walking",
+      "description": "Take a short scenic walk around suitable public-access sections of the valley.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon"
+      ],
+      "tags": [
+        "valley",
+        "walking",
+        "nature"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "manali-free-020",
+      "name": "Manali Local Village Exploration",
+      "area": "Manali",
+      "category": "local_exploration",
+      "description": "Use free time for a relaxed walk through local neighborhoods and public streets.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "afternoon",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "day_filler"
+      ],
+      "tags": [
+        "walking",
+        "local_exploration",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "manali-free-021",
+      "name": "Beas River Morning View",
+      "area": "Manali",
+      "category": "river",
+      "description": "Enjoy early mountain light and river scenery from a safe public-access point.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "sunrise",
+        "day_filler"
+      ],
+      "tags": [
+        "river",
+        "sunrise",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    }
+  ]
+}

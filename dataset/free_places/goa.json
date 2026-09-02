@@ -1,0 +1,603 @@
+{
+  "destination": "Goa",
+  "destinationId": "goa",
+  "version": 1,
+  "currency": "INR",
+  "datasetPurpose": "Free-access itinerary fillers. Free means no normal visitor entry ticket for the listed basic experience; this does not mean the complete trip to the place costs zero.",
+  "verification": {
+    "verifiedOn": "2026-09-02",
+    "verificationLevel": "conservative",
+    "primarySources": [
+      "Government of Goa",
+      "Department of Tourism, Government of Goa"
+    ],
+    "method": "Popular public-access places and basic experiences were selected; known ticketed attractions were excluded where identified.",
+    "importantRule": "Only the basic free-access experience is represented by entryFee=0. Transport, parking, food, activities, rentals, guides, permits, donations and destination-level charges are never included in the zero entry fee."
+  },
+  "places": [
+    {
+      "id": "goa-free-001",
+      "name": "Baga Beach",
+      "area": "North Goa",
+      "category": "beach",
+      "description": "Relax on the shoreline, take a coastal walk and enjoy sunset.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 2,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "beach",
+        "sunset",
+        "walking",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "goa-free-002",
+      "name": "Calangute Beach",
+      "area": "North Goa",
+      "category": "beach",
+      "description": "Enjoy the broad public beach and a relaxed shoreline walk.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 2,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "beach",
+        "walking",
+        "sunset",
+        "relaxation"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "goa-free-003",
+      "name": "Anjuna Beach",
+      "area": "North Goa",
+      "category": "beach",
+      "description": "Explore the shoreline and rocky coastal scenery.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 2,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "beach",
+        "photography",
+        "sunset",
+        "walking"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "goa-free-004",
+      "name": "Vagator Beach",
+      "area": "North Goa",
+      "category": "beach",
+      "description": "Enjoy coastal views, beach time and sunset.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 2,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "beach",
+        "sunset",
+        "photography",
+        "relaxation"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "goa-free-005",
+      "name": "Candolim Beach",
+      "area": "North Goa",
+      "category": "beach",
+      "description": "Take a relaxed walk along the Arabian Sea.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 2,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "evening",
+        "day_filler"
+      ],
+      "tags": [
+        "beach",
+        "walking",
+        "relaxation"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "goa-free-006",
+      "name": "Sinquerim Beach",
+      "area": "North Goa",
+      "category": "beach",
+      "description": "Enjoy a quieter shoreline stop and coastal views.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "beach",
+        "walking",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "goa-free-007",
+      "name": "Palolem Beach",
+      "area": "South Goa",
+      "category": "beach",
+      "description": "Relax around the bay and enjoy the sunset.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 2,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "beach",
+        "sunset",
+        "relaxation",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "goa-free-008",
+      "name": "Agonda Beach",
+      "area": "South Goa",
+      "category": "beach",
+      "description": "Enjoy a peaceful beach walk and coastal scenery.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 2,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "beach",
+        "walking",
+        "nature",
+        "relaxation"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "goa-free-009",
+      "name": "Colva Beach",
+      "area": "South Goa",
+      "category": "beach",
+      "description": "Walk the shoreline and enjoy the coastal atmosphere.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 2,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "beach",
+        "walking",
+        "sunset"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "goa-free-010",
+      "name": "Miramar Beach",
+      "area": "Panaji",
+      "category": "beach",
+      "description": "Enjoy an easy beach walk and sunset near Panaji.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "beach",
+        "sunset",
+        "walking",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "goa-free-011",
+      "name": "Arambol Beach",
+      "area": "North Goa",
+      "category": "beach",
+      "description": "Explore the beach and coastal landscape.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 2,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "beach",
+        "sunset",
+        "walking",
+        "relaxation"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "goa-free-012",
+      "name": "Morjim Beach",
+      "area": "North Goa",
+      "category": "beach",
+      "description": "Enjoy a long shoreline walk and quiet coastal scenery.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 2,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "beach",
+        "walking",
+        "nature",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "goa-free-013",
+      "name": "Ashwem Beach",
+      "area": "North Goa",
+      "category": "beach",
+      "description": "Relax on the shoreline and enjoy a less urban beach setting.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 2,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "beach",
+        "relaxation",
+        "walking",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "goa-free-014",
+      "name": "Mandrem Beach",
+      "area": "North Goa",
+      "category": "beach",
+      "description": "Enjoy a calm beach walk and coastal views.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 2,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "beach",
+        "walking",
+        "relaxation",
+        "sunset"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "goa-free-015",
+      "name": "Betalbatim Beach",
+      "area": "South Goa",
+      "category": "beach",
+      "description": "Take a peaceful shoreline walk and enjoy sunset.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "beach",
+        "sunset",
+        "walking"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "goa-free-016",
+      "name": "Majorda Beach",
+      "area": "South Goa",
+      "category": "beach",
+      "description": "Enjoy the open shoreline and relaxed coastal scenery.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "beach",
+        "walking",
+        "relaxation"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "goa-free-017",
+      "name": "Varca Beach",
+      "area": "South Goa",
+      "category": "beach",
+      "description": "Walk the broad shoreline and enjoy the coastal landscape.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 2,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "beach",
+        "walking",
+        "sunset"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "goa-free-018",
+      "name": "Cavelossim Beach",
+      "area": "South Goa",
+      "category": "beach",
+      "description": "Enjoy a scenic coastal walk and sunset.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "beach",
+        "sunset",
+        "walking",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "goa-free-019",
+      "name": "Fontainhas Heritage Quarter",
+      "area": "Panaji",
+      "category": "old_town",
+      "description": "Walk through the colorful Latin Quarter streets and photograph the architecture.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "day_filler"
+      ],
+      "tags": [
+        "heritage",
+        "old_town",
+        "walking",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "goa-free-020",
+      "name": "Panaji Latin Quarter Walking Area",
+      "area": "Panaji",
+      "category": "walking",
+      "description": "Explore public lanes and historic streets around Fontainhas.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "afternoon",
+        "day_filler"
+      ],
+      "tags": [
+        "heritage",
+        "walking",
+        "local_exploration"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "goa-free-021",
+      "name": "Dona Paula Viewpoint Area",
+      "area": "Panaji",
+      "category": "viewpoint",
+      "description": "Enjoy the coastal viewpoint and surrounding scenery from public-access areas.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "sunset",
+        "day_filler"
+      ],
+      "tags": [
+        "viewpoint",
+        "sea",
+        "sunset",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    },
+    {
+      "id": "goa-free-022",
+      "name": "Campal Promenade",
+      "area": "Panaji",
+      "category": "promenade",
+      "description": "Take a relaxed waterfront and city walk.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "day_filler"
+      ],
+      "tags": [
+        "promenade",
+        "walking",
+        "river",
+        "photography"
+      ],
+      "notes": "Basic access/experience is treated as free; transport, parking, food, rentals, guides, permits, donations and optional paid services are excluded."
+    }
+  ]
+}
