@@ -103,6 +103,25 @@ const HotelSuggestionSchema = new Schema(
    FOOD / RESTAURANT SUGGESTION
    ============================================================ */
 
+const ActivitySuggestionSchema = new Schema(
+  {
+    name: String,
+    category: String,
+    price: Number,
+    duration: Number,
+    rating: Number,
+    description: String,
+    id: String,
+    sourceFile: String,
+    source: String,
+  },
+  { _id: false, strict: false }
+);
+
+/* ============================================================
+ * FOOD / RESTAURANT SUGGESTION
+ * ============================================================ */
+
 const FoodSuggestionSchema = new Schema(
   {
     name: String,
@@ -184,6 +203,8 @@ export interface ITrip extends Document {
 
   foodSuggestions: Record<string, unknown>[];
 
+  activitySuggestions: Record<string, unknown>[];
+
   /*
    * ==========================================================
    * USER SELECTIONS
@@ -202,6 +223,9 @@ export interface ITrip extends Document {
   selectedHotelIds: string[];
 
   selectedFoodIds: string[];
+
+  /** Multiple activity selections. */
+  selectedActivityIds: string[];
 
   /** Number of people used for per-person restaurant cost calculations. */
   foodPeopleCount: number;
@@ -341,6 +365,11 @@ const TripSchema = new Schema<ITrip>(
       FoodSuggestionSchema,
     ],
 
+    activitySuggestions: {
+      type: [ActivitySuggestionSchema],
+      default: [],
+    },
+
     /* ========================================================
        SELECTED HOTEL
        ========================================================
@@ -387,6 +416,11 @@ const TripSchema = new Schema<ITrip>(
 
        All selected restaurants can contribute to food cost.
        */
+
+    selectedActivityIds: {
+      type: [String],
+      default: [],
+    },
 
     selectedFoodIds: {
       type: [String],
@@ -594,6 +628,18 @@ TripSchema.pre("save", function (next) {
    *
    * Remove duplicates but preserve selection order.
    */
+
+  if (
+    Array.isArray(this.selectedActivityIds)
+  ) {
+    this.selectedActivityIds = [
+      ...new Set(
+        this.selectedActivityIds
+          .map((id) => String(id).trim())
+          .filter(Boolean)
+      ),
+    ];
+  }
 
   if (
     Array.isArray(this.selectedFoodIds)
