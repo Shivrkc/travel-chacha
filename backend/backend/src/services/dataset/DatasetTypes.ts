@@ -208,6 +208,27 @@ export interface HiddenGem {
 
 // ─── Local Food ─────────────────────────────────────────────────────────────
 
+export interface FreePlace {
+  id: string;
+  destination: string;
+  destinationId: string;
+  name: string;
+  area?: string;
+  category?: string;
+  description?: string;
+  freeAccess: boolean;
+  entryFee: number;
+  currency?: string;
+  paidOptionsAvailable?: boolean;
+  bestTime?: string;
+  recommendedDurationHours?: number;
+  repeatable?: boolean;
+  planningRole?: string[];
+  tags?: string[];
+  notes?: string;
+  sourceFile?: string;
+}
+
 export interface LocalFood {
   destination_id: string;
   traditional_dishes?: unknown[];
@@ -233,4 +254,5 @@ export interface DatasetCache {
   faqs: FAQ[];
   hiddenGems: HiddenGem[];
   localFood: LocalFood[];
+  freePlaces: FreePlace[];
 }
