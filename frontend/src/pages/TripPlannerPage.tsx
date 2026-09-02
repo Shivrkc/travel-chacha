@@ -3,6 +3,7 @@ import React, { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import {
   Sparkles,
+  Activity,
   Loader2,
   Calendar,
   Wallet,
@@ -91,6 +92,7 @@ export const TripPlannerPage: React.FC = () => {
   const [activatingPlan, setActivatingPlan] = useState(false);
   const [saveError, setSaveError] = useState("");
   const [generatedTrip, setGeneratedTrip] = useState<any | null>(null);
+  const [selectionStage, setSelectionStage] = useState<"selection" | "final">("selection");
 
   type Tab = "itinerary" | "hotels" | "checklist" | "gems" | "extras" | "costs";
   const [activeTab, setActiveTab] = useState<Tab>("itinerary");
@@ -102,6 +104,7 @@ export const TripPlannerPage: React.FC = () => {
   const [completedDays, setCompletedDays] = useState<Set<number>>(new Set());
   const [selectedHotels, setSelectedHotels] = useState<Set<string>>(new Set());
   const [selectedFood, setSelectedFood] = useState<Set<string>>(new Set());
+  const [selectedActivities, setSelectedActivities] = useState<Set<string>>(new Set());
   const [foodPeopleCount, setFoodPeopleCount] = useState<number>(1);
   const [visitedHiddenGems, setVisitedHiddenGems] = useState<Set<string>>(new Set());
 
@@ -133,20 +136,31 @@ export const TripPlannerPage: React.FC = () => {
     });
   };
 
-  const selectSingleFood = (
-    id: string,
-    food?: any
-  ) => {
+  const toggleActivity = (id: string, activity?: any) => {
+    setSelectedActivities(prev => {
+      const next = new Set(prev);
+      if (next.has(id)) {
+        next.delete(id);
+        return next;
+      }
+      const tripDayCount = Math.max(1, Number(generatedTrip?.tripSummary?.days ?? 0));
+      if (next.size >= tripDayCount) return prev;
+      if (activity && activityWouldExceedBudget(activity)) return prev;
+      next.add(id);
+      return next;
+    });
+  };
+
+  const toggleFood = (id: string, food?: any) => {
     setSelectedFood(prev => {
-      if (prev.has(id)) {
-        return new Set<string>();
+      const next = new Set(prev);
+      if (next.has(id)) {
+        next.delete(id);
+        return next;
       }
-
-      if (food && foodWouldExceedBudget(food)) {
-        return prev;
-      }
-
-      return new Set<string>([id]);
+      if (food && foodWouldExceedBudget(food)) return prev;
+      next.add(id);
+      return next;
     });
   };
 
@@ -159,6 +173,7 @@ export const TripPlannerPage: React.FC = () => {
       setCompletedDays(new Set(saved.completedDays || []));
       setSelectedHotels(new Set(saved.selectedHotels || []));
       setSelectedFood(new Set(saved.selectedFood || []));
+      setSelectedActivities(new Set(saved.selectedActivities || []));
       setFoodPeopleCount(Math.max(1, Number(saved.foodPeopleCount || 1)));
       setVisitedHiddenGems(new Set(saved.visitedHiddenGems || []));
     } catch { /* ignore invalid old tracking state */ }
@@ -171,10 +186,11 @@ export const TripPlannerPage: React.FC = () => {
       completedDays: [...completedDays],
       selectedHotels: [...selectedHotels],
       selectedFood: [...selectedFood],
+      selectedActivities: [...selectedActivities],
       foodPeopleCount,
       visitedHiddenGems: [...visitedHiddenGems],
     }));
-  }, [generatedTrip, trackingKey, trackingMode, completedDays, selectedHotels, selectedFood, foodPeopleCount, visitedHiddenGems]);
+  }, [generatedTrip, trackingKey, trackingMode, completedDays, selectedHotels, selectedFood, selectedActivities, foodPeopleCount, visitedHiddenGems]);
 
   useEffect(() => {
     if (!generatedTrip || trackingMode !== "automatic") return;
@@ -244,6 +260,12 @@ export const TripPlannerPage: React.FC = () => {
     );
   }, 0);
 
+  const selectedActivityCost = (generatedTrip?.activitySuggestions || []).reduce((sum: number, a: any, i: number) => {
+    if (!selectedActivities.has(stableId(a, "activity", i))) return sum;
+    const price = Number(a?.price ?? a?.pricePerPerson ?? a?.price_per_person_inr ?? 0);
+    return sum + (Number.isFinite(price) ? Math.max(0, price) : 0);
+  }, 0);
+
   const baseCost =
     generatedTrip?.costSummary as CostSummary | undefined;
 
@@ -251,7 +273,7 @@ export const TripPlannerPage: React.FC = () => {
     ? Number(baseCost.transport || 0) +
       selectedHotelCost +
       selectedFoodCost +
-      Number(baseCost.activities || 0) +
+      selectedActivityCost +
       Number(baseCost.attractions || 0) +
       Number(baseCost.localTransport || 0)
     : 0;
@@ -280,6 +302,7 @@ export const TripPlannerPage: React.FC = () => {
     ...baseCost,
     hotel: selectedHotelCost,
     food: selectedFoodCost,
+    activities: selectedActivityCost,
     essentialTotal: selectedEssentialTotal,
     totalWithOptionalShopping: selectedEssentialTotal,
     remainingBudget: selectedRemainingBudget,
@@ -294,10 +317,14 @@ export const TripPlannerPage: React.FC = () => {
   const fixedEssentialCost =
     baseCost
       ? Number(baseCost.transport || 0) +
-        Number(baseCost.activities || 0) +
         Number(baseCost.attractions || 0) +
         Number(baseCost.localTransport || 0)
       : 0;
+
+  const activityWouldExceedBudget = (activity: any) => {
+    const activityPrice = Number(activity?.price ?? activity?.pricePerPerson ?? activity?.price_per_person_inr ?? 0);
+    return fixedEssentialCost + selectedHotelCost + selectedFoodCost + selectedActivityCost + Math.max(0, activityPrice) > selectedBudgetLimit;
+  };
 
   const hotelWouldExceedBudget = (
     hotel: any
@@ -320,6 +347,7 @@ export const TripPlannerPage: React.FC = () => {
 
     return (
       fixedEssentialCost +
+      selectedActivityCost +
       hotelTotal +
       selectedFoodCost >
       selectedBudgetLimit
@@ -341,6 +369,7 @@ export const TripPlannerPage: React.FC = () => {
 
     return (
       fixedEssentialCost +
+      selectedActivityCost +
       selectedHotelCost +
       totalFoodPrice >
       selectedBudgetLimit
@@ -378,8 +407,10 @@ export const TripPlannerPage: React.FC = () => {
   const handleGenerate = async (e: React.FormEvent) => {
     e.preventDefault();
     setLoading(true);
+    setSaveError("");
     setGeneratedTrip(null);
-    setActiveTab("itinerary");
+    setSelectionStage("selection");
+    setActiveTab("hotels");
 
     const destObj = destinationsList.find((d) => d.id === destination);
     const destName = destObj ? destObj.name : "Goa";
@@ -400,16 +431,19 @@ export const TripPlannerPage: React.FC = () => {
           groupType,
           interests: selectedInterests,
           transport,
+          selectionMode: "selection",
         }),
       });
 
       if (res.ok) {
         const data = await res.json();
         setGeneratedTrip(data);
+        setSelectionStage("selection");
         setPreviewChecked(new Set());
         setCompletedDays(new Set());
         setSelectedHotels(new Set());
         setSelectedFood(new Set());
+        setSelectedActivities(new Set());
         setFoodPeopleCount(1);
         setVisitedHiddenGems(new Set());
         setTrackingMode("automatic");
@@ -421,8 +455,66 @@ export const TripPlannerPage: React.FC = () => {
     }
   };
 
+  const handleGenerateFinalItinerary = async () => {
+    if (!generatedTrip || loading) return;
+
+    if (selectedHotels.size !== 1) {
+      setSaveError("Please select exactly one hotel before generating your final itinerary.");
+      return;
+    }
+
+    setSaveError("");
+    setLoading(true);
+
+    const destObj = destinationsList.find((d) => d.id === destination);
+    const destName = destObj ? destObj.name : destinationName;
+
+    try {
+      const res = await apiFetch("/api/trips/generate", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          startingCity,
+          destinationId: destination,
+          destinationName: destName,
+          budget: Number(budget),
+          startDate,
+          endDate,
+          travelStyle,
+          groupType,
+          interests: selectedInterests,
+          transport,
+          selectionMode: "final",
+          selectedHotelIds: [...selectedHotels],
+          selectedFoodIds: [...selectedFood],
+          selectedActivityIds: [...selectedActivities],
+          foodPeopleCount,
+        }),
+      });
+
+      const data = await res.json().catch(() => null);
+
+      if (!res.ok) {
+        setSaveError(data?.error || `Unable to build the final itinerary (${res.status}).`);
+        return;
+      }
+
+      setGeneratedTrip(data);
+      setSelectionStage("final");
+      setActiveTab("itinerary");
+      setCompletedDays(new Set());
+      setVisitedHiddenGems(new Set());
+      setTrackingMode("automatic");
+    } catch (err) {
+      console.error("Failed to generate final itinerary:", err);
+      setSaveError("Unable to build the final itinerary. Please check your connection and try again.");
+    } finally {
+      setLoading(false);
+    }
+  };
+
   const handleSaveTrip = async () => {
-    if (!generatedTrip || activatingPlan) return;
+    if (!generatedTrip || activatingPlan || selectionStage !== "final") return;
 
     setSaveError("");
 
@@ -457,8 +549,10 @@ export const TripPlannerPage: React.FC = () => {
         // reducing them to a smaller shape.
         hotelSuggestions: generatedTrip.hotelSuggestions || [],
         foodSuggestions: generatedTrip.foodSuggestions || [],
+        activitySuggestions: generatedTrip.activitySuggestions || [],
         selectedHotelIds: [...selectedHotels],
         selectedFoodIds: [...selectedFood],
+        selectedActivityIds: [...selectedActivities],
         foodPeopleCount,
         localFood: generatedTrip.localFood || [],
         hiddenGems: generatedTrip.hiddenGems || [],
@@ -696,10 +790,12 @@ export const TripPlannerPage: React.FC = () => {
                 <div className="bg-gray-900 text-white p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
                   <div>
                     <span className="text-[9px] bg-amber-500 text-white font-extrabold px-2 py-0.5 rounded-full uppercase tracking-widest font-mono">
-                      Generated Master Plan
+                      {selectionStage === "selection" ? "Choose Your Trip" : "Generated Master Plan"}
                     </span>
                     <h3 className="font-display font-extrabold text-xl mt-1.5 capitalize">
-                      {startingCity} to {destinationName} Itinerary
+                      {selectionStage === "selection"
+                        ? `Personalize ${startingCity} to ${destinationName}`
+                        : `${startingCity} to ${destinationName} Itinerary`}
                     </h3>
                     {generatedTrip.tripSummary && (
                       <p className="text-gray-400 text-[11px] mt-0.5">
@@ -707,24 +803,26 @@ export const TripPlannerPage: React.FC = () => {
                       </p>
                     )}
                   </div>
-                  <button
-                    type="button"
-                    onClick={handleSaveTrip}
-                    disabled={activatingPlan}
-                    className="px-4 py-2.5 bg-gradient-to-r from-amber-500 to-rose-500 hover:from-amber-600 hover:to-rose-600 disabled:from-gray-300 disabled:to-gray-400 disabled:cursor-not-allowed rounded-xl text-xs font-bold shadow-lg shadow-rose-500/10 hover:scale-[1.02] disabled:hover:scale-100 transition-transform flex items-center space-x-1"
-                  >
-                    {activatingPlan ? (
-                      <>
-                        <Loader2 className="h-4 w-4 animate-spin" />
-                        <span>Activating Plan...</span>
-                      </>
-                    ) : (
-                      <>
-                        <CheckCircle className="h-4 w-4" />
-                        <span>Activate Plan</span>
-                      </>
-                    )}
-                  </button>
+                  {selectionStage === "final" && (
+                    <button
+                      type="button"
+                      onClick={handleSaveTrip}
+                      disabled={activatingPlan}
+                      className="px-4 py-2.5 bg-gradient-to-r from-amber-500 to-rose-500 hover:from-amber-600 hover:to-rose-600 disabled:from-gray-300 disabled:to-gray-400 disabled:cursor-not-allowed rounded-xl text-xs font-bold shadow-lg shadow-rose-500/10 hover:scale-[1.02] disabled:hover:scale-100 transition-transform flex items-center space-x-1"
+                    >
+                      {activatingPlan ? (
+                        <>
+                          <Loader2 className="h-4 w-4 animate-spin" />
+                          <span>Activating Plan...</span>
+                        </>
+                      ) : (
+                        <>
+                          <CheckCircle className="h-4 w-4" />
+                          <span>Activate Plan</span>
+                        </>
+                      )}
+                    </button>
+                  )}
                 </div>
 
                 {saveError && (
@@ -756,6 +854,8 @@ export const TripPlannerPage: React.FC = () => {
                   </div>
                 )}
 
+                {selectionStage === "final" && (
+                <>
                 {/* Trip tracking */}
                 <div className="px-6 py-4 border-b border-gray-100 bg-white">
                   <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
@@ -771,8 +871,10 @@ export const TripPlannerPage: React.FC = () => {
                   </div>
                   <div className="mt-3 h-2 bg-gray-100 rounded-full overflow-hidden"><div className="h-full bg-gradient-to-r from-amber-400 to-rose-500 rounded-full transition-all duration-700" style={{width:`${progress}%`}} /></div>
                 </div>
+                </>
+                )}
 
-                {/* Tab controls */}
+                {selectionStage === "final" && (
                 <div className="flex border-b border-gray-100 overflow-x-auto">
                   {TABS.map((tab) => (
                     <button
@@ -788,12 +890,13 @@ export const TripPlannerPage: React.FC = () => {
                     </button>
                   ))}
                 </div>
+                )}
 
                 {/* Tab Contents */}
                 <div className="flex-1 p-6 overflow-y-auto">
 
                   {/* ── ITINERARY TAB ── */}
-                  {activeTab === "itinerary" && (
+                  {selectionStage === "final" && activeTab === "itinerary" && (
                     <div className="space-y-4">
                       {generatedTrip.itinerary.map((day: any) => (
                         <div key={day.day} className="bg-gray-50 rounded-2xl p-4 border border-gray-100">
@@ -933,6 +1036,40 @@ export const TripPlannerPage: React.FC = () => {
                         </div>
                       </div>
 
+                      {/* Activities */}
+                      <div className="space-y-3">
+                        <h4 className="font-display font-bold text-xs text-gray-500 uppercase tracking-widest flex items-center gap-1.5">
+                          <Activity className="h-4 w-4 text-blue-500" />
+                          <span>Activities & Experiences</span>
+                        </h4>
+                        <p className="text-[10px] text-gray-500">Select any activities you actually want. Only selected activities are counted in your estimate.</p>
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                          {(generatedTrip.activitySuggestions || []).map((a: any, idx: number) => {
+                            const id = stableId(a, "activity", idx);
+                            const selected = selectedActivities.has(id);
+                            const price = Number(a?.price ?? a?.pricePerPerson ?? a?.price_per_person_inr ?? 0);
+                            const blocked = !selected && activityWouldExceedBudget(a);
+                            return (
+                              <button key={id} type="button" onClick={() => toggleActivity(id, a)} disabled={blocked}
+                                className={`relative w-full bg-gray-50 rounded-2xl p-4 border text-left transition-all ${selected ? "border-blue-500 ring-2 ring-blue-100 bg-blue-50/30" : blocked ? "border-gray-100 bg-gray-100 opacity-60 cursor-not-allowed" : "border-gray-100 hover:border-blue-300 hover:bg-white"}`}>
+                                <span className={`absolute top-3 right-3 h-6 w-6 rounded-full border flex items-center justify-center ${selected ? "bg-blue-500 border-blue-500 text-white" : "bg-white border-gray-300 text-transparent"}`}>
+                                  <CheckCheck className="h-4 w-4" />
+                                </span>
+                                <p className="text-[10px] text-blue-600 font-bold uppercase tracking-wider pr-8">{a.category || "Activity"}</p>
+                                <h5 className="font-semibold text-sm text-gray-900 mt-1 pr-8">{a.name}</h5>
+                                {a.rating > 0 && <p className="text-[10px] text-yellow-500 font-bold mt-0.5">★ {a.rating}</p>}
+                                {a.description && <p className="text-[10px] text-gray-500 mt-1 line-clamp-2">{a.description}</p>}
+                                <p className="font-mono text-xs text-gray-500 mt-2 font-bold">{price > 0 ? `${fmt(price)} / person` : "Price unavailable"}</p>
+                                {a.duration > 0 && <p className="text-[9px] text-gray-400 mt-1">Duration: {a.duration} hrs</p>}
+                                <p className={`text-[9px] mt-2 font-bold ${selected ? "text-blue-600" : "text-gray-400"}`}>
+                                  {selected ? `Selected · ${fmt(price)} counted` : blocked ? "Exceeds remaining budget" : "Tap to select"}
+                                </p>
+                              </button>
+                            );
+                          })}
+                        </div>
+                      </div>
+
                       {/* Restaurants */}
                       <div className="space-y-3">
                         <h4 className="font-display font-bold text-xs text-gray-500 uppercase tracking-widest flex items-center gap-1.5">
@@ -974,7 +1111,7 @@ export const TripPlannerPage: React.FC = () => {
                               <button
                                 key={id}
                                 type="button"
-                                onClick={() => selectSingleFood(id, f)}
+                                onClick={() => toggleFood(id, f)}
                                 disabled={!selected && foodWouldExceedBudget(f)}
                                 className={`relative w-full bg-gray-50 rounded-2xl p-4 border text-left transition-all ${
                                   selected
@@ -1062,7 +1199,7 @@ export const TripPlannerPage: React.FC = () => {
                             Actual Selected Cost
                           </p>
                           <p className="text-[9px] text-gray-500 mt-1">
-                            Hotel and food are counted only after you select them.
+                            Hotel, activities and food are counted only after you select them.
                           </p>
                         </div>
 
@@ -1074,6 +1211,12 @@ export const TripPlannerPage: React.FC = () => {
                             </p>
                           </div>
                           <div>
+                            <p className="text-[9px] text-gray-500">Activities</p>
+                            <p className="font-mono font-bold text-sm">
+                              {fmt(selectedActivityCost)}
+                            </p>
+                          </div>
+                          <div>
                             <p className="text-[9px] text-gray-500">Food</p>
                             <p className="font-mono font-bold text-sm">
                               {fmt(selectedFoodCost)}
@@ -1081,6 +1224,32 @@ export const TripPlannerPage: React.FC = () => {
                           </div>
                         </div>
                       </div>
+
+                      {selectionStage === "selection" && (
+                        <div className="mt-2 bg-gray-900 text-white rounded-2xl p-5 border border-gray-800">
+                          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+                            <div>
+                              <p className="text-sm font-extrabold">Your choices are ready?</p>
+                              <p className="text-[10px] text-gray-400 mt-1 max-w-xl">
+                                Chacha will now build the real day-by-day itinerary using only your selected hotel, restaurants and paid activities, then fill the remaining time with verified free places.
+                              </p>
+                              <p className="text-[10px] text-gray-500 mt-2">
+                                {selectedHotels.size} hotel · {selectedFood.size} restaurant{selectedFood.size === 1 ? "" : "s"} · {selectedActivities.size} paid activit{selectedActivities.size === 1 ? "y" : "ies"}
+                                {selectedActivities.size >= Math.max(1, Number(generatedTrip?.tripSummary?.days ?? 1)) ? " · activity limit reached" : ""}
+                              </p>
+                            </div>
+                            <button
+                              type="button"
+                              onClick={handleGenerateFinalItinerary}
+                              disabled={loading || selectedHotels.size !== 1}
+                              className="flex-shrink-0 px-5 py-3 bg-gradient-to-r from-amber-500 to-rose-500 hover:from-amber-600 hover:to-rose-600 disabled:from-gray-500 disabled:to-gray-600 disabled:cursor-not-allowed rounded-xl text-xs font-extrabold flex items-center justify-center gap-2 shadow-lg"
+                            >
+                              {loading ? <Loader2 className="h-4 w-4 animate-spin" /> : <Sparkles className="h-4 w-4" />}
+                              {loading ? "Building itinerary..." : "Generate Final Itinerary"}
+                            </button>
+                          </div>
+                        </div>
+                      )}
 
                       {/* Local Food */}
                       {generatedTrip.localFood && generatedTrip.localFood.length > 0 && (
@@ -1110,7 +1279,7 @@ export const TripPlannerPage: React.FC = () => {
                   )}
 
                   {/* ── PACKING CHECKLIST TAB ── */}
-                  {activeTab === "checklist" && (
+                  {selectionStage === "final" && activeTab === "checklist" && (
                     <div className="space-y-3">
                       <h4 className="font-display font-bold text-xs text-gray-500 uppercase tracking-widest flex items-center gap-1.5">
                         <ShoppingBag className="h-4 w-4 text-amber-500" />
@@ -1156,7 +1325,7 @@ export const TripPlannerPage: React.FC = () => {
                   )}
 
                   {/* ── HIDDEN GEMS TAB ── */}
-                  {activeTab === "gems" && (
+                  {selectionStage === "final" && activeTab === "gems" && (
                     <div className="space-y-4">
                       <div className="flex items-center justify-between"><div><h4 className="font-display font-bold text-sm text-gray-800 flex items-center gap-1.5"><Gem className="h-5 w-5 text-purple-500" />Hidden Gems</h4><p className="text-[10px] text-gray-400 mt-1">Only hidden gems from your destination dataset.</p></div><span className="text-[9px] bg-purple-50 text-purple-600 px-2 py-1 rounded-full font-bold">{visitedHiddenGems.size}/{(generatedTrip.hiddenGems||[]).length} visited</span></div>
                       {(generatedTrip.hiddenGems||[]).map((g:any,idx:number)=>{ const id=stableId(g,"gem",idx); const visited=visitedHiddenGems.has(id); return <button type="button" key={id} onClick={()=>toggleStringSet(setVisitedHiddenGems,id)} className={`w-full text-left rounded-2xl p-4 border transition-all ${visited ? "bg-purple-100 border-purple-300" : "bg-purple-50/50 border-purple-100 hover:bg-white"}`}><div className="flex justify-between gap-3"><div><div className="flex gap-2 mb-1"><span className="text-[9px] bg-purple-100 text-purple-600 font-bold px-2 py-0.5 rounded-full">HIDDEN GEM</span>{visited&&<span className="text-[9px] bg-green-100 text-green-600 font-bold px-2 py-0.5 rounded-full">VISITED</span>}</div><h5 className="font-bold text-sm text-gray-800">{g.name}</h5>{g.description&&<p className="text-[11px] text-gray-600 mt-1">{g.description}</p>}<div className="flex gap-3 mt-2">{g.bestTime&&<span className="text-[10px] text-gray-400">Best time: {g.bestTime}</span>}{g.approximateCost&&<span className="text-[10px] font-mono text-amber-600 font-semibold">{g.approximateCost}</span>}</div></div><CheckCircle className={`h-5 w-5 flex-shrink-0 ${visited?"text-purple-500":"text-purple-200"}`} /></div></button> })}
@@ -1164,7 +1333,7 @@ export const TripPlannerPage: React.FC = () => {
                   )}
 
                   {/* ── EXTRAS TAB — Shopping, Festivals, FAQs ── */}
-                  {activeTab === "extras" && (
+                  {selectionStage === "final" && activeTab === "extras" && (
                     <div className="space-y-6">
                       {/* Shopping */}
                       {generatedTrip.shoppingGuide && generatedTrip.shoppingGuide.recommended && generatedTrip.shoppingGuide.recommended.length > 0 && (
@@ -1255,7 +1424,7 @@ export const TripPlannerPage: React.FC = () => {
                   )}
 
                   {/* ── COST SUMMARY TAB ── */}
-                  {activeTab === "costs" && liveCost && (
+                  {selectionStage === "final" && activeTab === "costs" && liveCost && (
                     <div className="space-y-5">
                       <div className="flex items-center gap-2">
                         <TrendingUp className="h-5 w-5 text-amber-500" />
