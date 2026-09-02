@@ -74,6 +74,17 @@ export interface HotelSuggestion {
   [key: string]: unknown;
 }
 
+export interface ActivitySuggestion {
+  id?: string;
+  name: string;
+  category?: string;
+  price?: number;
+  duration?: number;
+  rating?: number;
+  description?: string;
+  [key: string]: unknown;
+}
+
 export interface FoodSuggestion {
   name: string;
   cuisine: string;
@@ -175,6 +186,7 @@ export interface Trip {
   }[];
   hotelSuggestions: HotelSuggestion[];
   foodSuggestions: FoodSuggestion[];
+  activitySuggestions?: ActivitySuggestion[];
   localFood?: LocalFoodItem[];
   hiddenGems?: HiddenGem[];
   shoppingGuide?: ShoppingGuide | null;
