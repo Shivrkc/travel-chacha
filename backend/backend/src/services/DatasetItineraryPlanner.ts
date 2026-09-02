@@ -4,6 +4,7 @@ import {
 import { DestinationKnowledgeService } from "./DestinationKnowledgeService.js";
 import { RouteService } from "./dataset/RouteService.js";
 import { DestinationService } from "./dataset/DestinationService.js";
+import { DatasetService } from "./dataset/DatasetService.js";
 
 /* ============================================================
    INPUT
@@ -11,6 +12,7 @@ import { DestinationService } from "./dataset/DestinationService.js";
 
 export interface DatasetTripInput {
   destination: string;
+  destinationId?: string;
   budget: number;
   totalDays: number;
   nights: number;
@@ -25,6 +27,14 @@ export interface DatasetTripInput {
   // Optional: used only for day labels/date-aware filtering.
   startDate?: string;
   endDate?: string;
+
+  // Two-stage planner flow. "selection" returns options only; "final"
+  // builds the actual itinerary from the user's explicit selections.
+  selectionMode?: "selection" | "final";
+  selectedHotelIds?: string[];
+  selectedFoodIds?: string[];
+  selectedActivityIds?: string[];
+  foodPeopleCount?: number;
 }
 
 /* ============================================================
@@ -134,6 +144,7 @@ export interface DatasetTripPlan {
    */
   selectedHotelIds?: string[];
   selectedFoodIds?: string[];
+  selectedActivityIds?: string[];
 
   selectedExpenses: any[];
 
@@ -921,6 +932,126 @@ function expenseKey(expense: any): string {
   ]
     .join("|")
     .toLowerCase();
+}
+
+/* ============================================================
+   ACTIVITY IDENTITY / DUPLICATE PREVENTION
+   ============================================================ */
+
+const ACTIVITY_STOP_WORDS = new Set([
+  "a",
+  "an",
+  "and",
+  "at",
+  "by",
+  "for",
+  "from",
+  "in",
+  "near",
+  "of",
+  "on",
+  "the",
+  "to",
+  "outside",
+  "visit",
+  "visiting",
+  "experience",
+  "experiences",
+  "activity",
+  "activities",
+]);
+
+const ACTIVITY_ALIASES: Record<string, string> = {
+  riding: "ride",
+  rides: "ride",
+  trekking: "trek",
+  treks: "trek",
+  hiking: "hike",
+  hikes: "hike",
+  rafting: "raft",
+  snorkelling: "snorkel",
+  snorkeling: "snorkel",
+  paragliding: "paraglide",
+  skiing: "ski",
+  cycling: "cycle",
+  biking: "bike",
+  boating: "boat",
+  kayaking: "kayak",
+  sightseeing: "sightsee",
+};
+
+function activityTokens(value: any): string[] {
+  const cleaned = cleanText(value)
+    .replace(/[’']/g, "")
+    .split(/\s+/)
+    .map((token) => ACTIVITY_ALIASES[token] ?? token)
+    .filter((token) => token && !ACTIVITY_STOP_WORDS.has(token));
+
+  return Array.from(new Set(cleaned));
+}
+
+function activityFamily(expense: any): "activity" | "attraction" | null {
+  const category = normalize(expense?.category ?? "");
+
+  if (isActivity(category)) return "activity";
+  if (isAttraction(category) && !category.includes("parking")) {
+    return "attraction";
+  }
+
+  return null;
+}
+
+function canonicalActivityKey(expense: any): string {
+  const family = activityFamily(expense) ?? "other";
+  const tokens = activityTokens(
+    [expense?.name, expense?.subcategory].filter(Boolean).join(" ")
+  ).sort();
+
+  return `${family}|${tokens.join("_")}`;
+}
+
+function activityKeysMatch(a: any, b: any): boolean {
+  if (!a || !b) return false;
+
+  const familyA = activityFamily(a);
+  const familyB = activityFamily(b);
+
+  if (!familyA || familyA !== familyB) return false;
+
+  const aTokens = new Set(
+    activityTokens([a?.name, a?.subcategory].filter(Boolean).join(" "))
+  );
+  const bTokens = new Set(
+    activityTokens([b?.name, b?.subcategory].filter(Boolean).join(" "))
+  );
+
+  if (!aTokens.size || !bTokens.size) return false;
+
+  const intersection = Array.from(aTokens).filter((token) =>
+    bTokens.has(token)
+  ).length;
+
+  const union = new Set([...aTokens, ...bTokens]).size;
+  const similarity = intersection / union;
+
+  // Exact token-set match or a strong semantic name match.
+  return (
+    similarity >= 0.75 ||
+    (intersection >= 2 &&
+      (aTokens.size === intersection || bTokens.size === intersection))
+  );
+}
+
+function isDedupableActivity(expense: any): boolean {
+  const category = normalize(expense?.category ?? "");
+
+  // Paid activities and attractions are single-use within one itinerary.
+  // Parking is deliberately excluded because it is a transport expense,
+  // not an activity.
+  return (
+    isActivity(category) ||
+    (isAttraction(category) && !category.includes("parking"))
+  );
 }
 
 /* ============================================================
@@ -2105,6 +2236,13 @@ export async function buildDatasetItinerary(
   const usedExpenseKeys =
     new Set<string>();
 
+  // One activity may be selected only once in the entire generated trip.
+  // This is intentionally separate from expenseKey(), because the same
+  // activity can exist in multiple verified source files with slightly
+  // different wording.
+  const usedActivityExpenses: any[] = [];
+  const usedActivityKeys = new Set<string>();
+
   function addExpenseToDay(
     day: DatasetDay,
     expense: any,
@@ -2150,6 +2288,20 @@ export async function buildDatasetItinerary(
       return false;
     }
 
+    if (isDedupableActivity(expense)) {
+      const canonicalKey = canonicalActivityKey(expense);
+
+      if (usedActivityKeys.has(canonicalKey)) {
+        return false;
+      }
+
+      if (usedActivityExpenses.some((used) =>
+        activityKeysMatch(used, expense)
+      )) {
+        return false;
+      }
+    }
+
     const selectedItem = {
       name: String(
         expense?.name ?? ""
@@ -2176,6 +2328,11 @@ export async function buildDatasetItinerary(
     };
 
     usedExpenseKeys.add(key);
+
+    if (isDedupableActivity(expense)) {
+      usedActivityKeys.add(canonicalActivityKey(expense));
+      usedActivityExpenses.push(expense);
+    }
 
     selectedExpenses.push(
       selectedItem
@@ -2539,225 +2696,246 @@ export async function buildDatasetItinerary(
    */
 
   /* ==========================================================
-     9. DATASET-BACKED PAID RENTALS + OPTIONAL ACTIVITIES
+     9. PAID ACTIVITIES / ATTRACTIONS
+     ==========================================================
+
+   * Paid activities and attractions are intentionally NOT selected here.
+   * They are added only from selectedActivityIds during final generation.
+   */
+
+  /* ==========================================================
+     10. USER SELECTIONS + FREE PLACE FILLERS
      ========================================================== */
 
-  /*
-   * IMPORTANT GENERAL RULE:
-   *
-   * If an itinerary record says that something is rented / hired, the
-   * planner MUST look for the corresponding verified priced dataset
-   * expense. It must never display that rental as Free and must never
-   * invent a price.
-   *
-   * This is generic and is NOT limited to scooters. It covers any rental
-   * represented in the dataset: scooter, bike, car, equipment, water-sport
-   * gear, camera, boat, etc.
-   */
-  for (const day of itinerary) {
-    if (!dayRequiresRentalPrice(day)) {
-      continue;
+  const selectionMode = input.selectionMode ?? "selection";
+
+  if (selectionMode === "final") {
+    // Never surface a source-day narrative that may mention an unselected
+    // paid activity. The final schedule is composed only from explicit user
+    // selections plus free-place fillers.
+    for (const day of itinerary) {
+      day.description = "";
     }
 
-    const rentalCandidates = validExpenses
-      .filter((expense) => isRentalExpense(expense))
-      .filter((expense) => isValidExpense(expense))
-      .filter(
-        (expense) => !usedExpenseKeys.has(expenseKey(expense))
-      )
-      .map((expense) => ({
-        expense,
-        score: rentalMatchScore(expense, day),
-      }))
-      .filter((item) => Number.isFinite(item.score))
-      .sort(
-        (a, b) =>
-          b.score - a.score ||
-          numberOrZero(a.expense.cost) - numberOrZero(b.expense.cost)
-      );
+    const selectedHotelIds = Array.from(
+      new Set((input.selectedHotelIds ?? []).map((id) => String(id).trim()).filter(Boolean))
+    );
+    const selectedFoodIds = Array.from(
+      new Set((input.selectedFoodIds ?? []).map((id) => String(id).trim()).filter(Boolean))
+    );
+    const selectedActivityIds = Array.from(
+      new Set((input.selectedActivityIds ?? []).map((id) => String(id).trim()).filter(Boolean))
+    );
 
-    const bestRental = rentalCandidates[0];
-
-    if (!bestRental) {
-      throw new Error(
-        `A paid rental is mentioned for Day ${day.day}, but no verified priced rental record was found in the dataset for ${destination}.`
-      );
+    if (selectedHotelIds.length !== 1) {
+      throw new Error("Please select exactly one hotel before generating the final itinerary.");
     }
 
-    const rentalAdded = addExpenseToDay(
-      day,
-      bestRental.expense,
-      1,
+    if (selectedActivityIds.length > totalDays) {
+      throw new Error(`You selected ${selectedActivityIds.length} paid activities for a ${totalDays}-day trip. Select at most ${totalDays} so there can be a maximum of one paid activity per day.`);
+    }
+
+    const destinationId = String(input.destinationId ?? destination).trim().toLowerCase();
+    const destinationName = text(input.destination);
+    const matchesDestination = (item: any) => {
+      const itemDestinationId = text(item?.destination_id ?? item?.destinationId ?? item?.destination);
+      const itemDestinationName = text(item?.destination ?? item?.destination_name ?? "");
+      return (
+        (!!destinationId && itemDestinationId === destinationId) ||
+        (!!destinationName && itemDestinationName === destinationName) ||
+        (!!destinationName && itemDestinationId === destinationName)
+      );
+    };
+
+    const hotels = Array.from(DatasetService.hotels).filter(matchesDestination) as any[];
+    const restaurants = Array.from(DatasetService.restaurants).filter(matchesDestination) as any[];
+    const activities = Array.from(DatasetService.activities).filter(matchesDestination) as any[];
+
+    const findById = (items: any[], id: string) =>
+      items.find((item) => String(item?.id ?? item?._id ?? item?.slug ?? "").trim() === id);
+
+    const selectedHotel = findById(hotels, selectedHotelIds[0]);
+    if (!selectedHotel) {
+      throw new Error(`Selected hotel "${selectedHotelIds[0]}" was not found in the verified hotel dataset.`);
+    }
+
+    const hotelPricePerNight = numberOrZero(
+      selectedHotel?.price_per_night_inr ?? selectedHotel?.pricePerNight ?? selectedHotel?.price
+    );
+    const hotelTotal = hotelPricePerNight * nights;
+    if (nights > 0 && hotelTotal <= 0) {
+      throw new Error(`Selected hotel "${String(selectedHotel?.name ?? selectedHotelIds[0])}" has no verified nightly price.`);
+    }
+
+    if (hotelTotal > 0 && !addExpenseToDay(
+      itinerary[0],
+      {
+        name: `${String(selectedHotel?.name ?? "Selected hotel")} — ${nights} night stay`,
+        category: "accommodation",
+        cost: hotelPricePerNight,
+        quantity: nights,
+        totalCost: hotelTotal,
+        required: true,
+        sourceFile: String(selectedHotel?.sourceFile ?? "hotels.csv"),
+        evidence: selectedHotel?.evidence ?? null,
+      },
+      nights,
       true
-    );
+    )) {
+      throw new Error(`The selected hotel does not fit within the remaining budget of ₹${Math.max(0, budget - totalCost)}.`);
+    }
 
-    if (!rentalAdded) {
-      throw new Error(
-        `The verified rental "${String(
-          bestRental.expense?.name ?? "rental"
-        )}" costs ₹${numberOrZero(
-          bestRental.expense?.cost
-        )} and does not fit within the remaining budget of ₹${Math.max(
-          0,
-          budget - totalCost
-        )}.`
+    const foodPeopleCount = Math.max(1, Math.min(50, Math.floor(Number(input.foodPeopleCount ?? 1))));
+    const selectedRestaurants = selectedFoodIds.map((id) => {
+      const restaurant = findById(restaurants, id);
+      if (!restaurant) {
+        throw new Error(`Selected restaurant "${id}" was not found in the verified restaurant dataset.`);
+      }
+      return restaurant;
+    });
+
+    selectedRestaurants.forEach((restaurant, index) => {
+      const pricePerPerson = numberOrZero(
+        restaurant?.avg_cost_per_person_inr ?? restaurant?.avgCostPerPerson ?? restaurant?.price
       );
-    }
-  }
+      if (pricePerPerson <= 0) {
+        throw new Error(`Selected restaurant "${String(restaurant?.name ?? selectedFoodIds[index])}" has no verified per-person price.`);
+      }
 
-  const preferenceTokens =
-    getPreferenceTokens(
-      interests,
-      travelStyle,
-      groupType
-    );
-
-  function candidateScore(
-    expense: any,
-    day: DatasetDay
-  ): number {
-    const remaining = budget - totalCost;
-    const cost = numberOrZero(expense.cost);
-
-    if (cost <= 0 || cost > remaining) {
-      return Number.NEGATIVE_INFINITY;
-    }
-
-    const dayText = [
-      day.title,
-      day.location,
-      day.description,
-      day.sourceFile,
-    ].join(" ");
-
-    const relevance =
-      preferenceScore(
-        [getExpenseText(expense), dayText].join(" "),
-        preferenceTokens
+      const day = itinerary[index % itinerary.length];
+      const added = addExpenseToDay(
+        day,
+        {
+          name: `Dining at ${String(restaurant?.name ?? "Selected restaurant")}`,
+          category: "food",
+          cost: pricePerPerson,
+          quantity: foodPeopleCount,
+          totalCost: pricePerPerson * foodPeopleCount,
+          required: false,
+          sourceFile: String(restaurant?.sourceFile ?? "restaurants.csv"),
+          evidence: restaurant?.evidence ?? null,
+        },
+        foodPeopleCount,
+        false
       );
 
-    const dayRelation =
-      preferenceScore(
-        getExpenseText(expense),
-        cleanText(dayText)
-          .split(/\s+/)
-          .filter((x) => x.length >= 5)
+      if (!added) {
+        throw new Error(`The selected restaurant "${String(restaurant?.name ?? selectedFoodIds[index])}" does not fit within the remaining budget of ₹${Math.max(0, budget - totalCost)}.`);
+      }
+    });
+
+    const selectedActivities = selectedActivityIds.map((id) => {
+      const activity = findById(activities, id);
+      if (!activity) {
+        throw new Error(`Selected activity "${id}" was not found in the verified activity dataset.`);
+      }
+      return activity;
+    });
+
+    // One selected paid activity per day. Day 1 is used last so arrival stays
+    // the primary Day 1 event whenever the trip has more than one day.
+    const activityDayOrder = [
+      ...itinerary.slice(1),
+      ...itinerary.slice(0, 1),
+    ];
+
+    selectedActivities.forEach((activity, index) => {
+      const price = numberOrZero(
+        activity?.price_per_person_inr ?? activity?.pricePerPerson ?? activity?.price
       );
+      if (price <= 0) {
+        throw new Error(`Selected activity "${String(activity?.name ?? selectedActivityIds[index])}" has no verified price.`);
+      }
 
-    let score =
-      relevance * 10 +
-      dayRelation * 2;
+      const day = activityDayOrder[index];
+      if (!day) return;
 
-    if (
-      String(expense?.sourceFile ?? "").toLowerCase() ===
-      String(day.sourceFile ?? "").toLowerCase()
-    ) {
-      score += 25;
-    }
+      if (!addExpenseToDay(
+        day,
+        {
+          name: String(activity?.name ?? "Selected activity"),
+          category: "activity",
+          cost: price,
+          quantity: 1,
+          totalCost: price,
+          required: false,
+          sourceFile: String(activity?.sourceFile ?? "activities.csv"),
+          evidence: activity?.evidence ?? null,
+          subcategory: String(activity?.category ?? "activity"),
+        },
+        1,
+        false
+      )) {
+        throw new Error(`The selected activity "${String(activity?.name ?? selectedActivityIds[index])}" does not fit within the remaining budget of ₹${Math.max(0, budget - totalCost)}.`);
+      }
+    });
 
-    /* Rental records are preferred when the day itself mentions renting. */
-    if (dayRequiresRentalPrice(day) && isRentalExpense(expense)) {
-      score += 100;
-    }
+    // Free places are itinerary fillers only. They never add to cost and are
+    // selected from the dedicated dataset/free_places files loaded above.
+    const freePlaces = Array.from((DatasetService as any).freePlaces ?? [])
+      .filter((place: any) =>
+        place?.freeAccess === true &&
+        numberOrZero(place?.entryFee) === 0 &&
+        (
+          text(place?.destinationId) === destinationId ||
+          text(place?.destination) === destinationName
+        )
+      )
+      .filter((place: any) => String(place?.id ?? "").trim() && String(place?.name ?? "").trim());
 
-    score += affordabilityScore(cost, remaining);
+    const interestTokens = interests.flatMap((interest) => activityTokens(interest));
+    const scoredFreePlaces = freePlaces
+      .map((place: any) => {
+        const placeText = cleanText([
+          place?.name,
+          place?.area,
+          place?.category,
+          ...(Array.isArray(place?.tags) ? place.tags : []),
+          ...(Array.isArray(place?.planningRole) ? place.planningRole : []),
+        ].join(" "));
+        const relevance = interestTokens.reduce(
+          (score, token) => score + (token && placeText.includes(token) ? 10 : 0),
+          0
+        );
+        const eveningBonus = text(place?.bestTime).includes("evening") ? 2 : 0;
+        return { place, score: relevance + eveningBonus };
+      })
+      .sort((a, b) => b.score - a.score || String(a.place.name).localeCompare(String(b.place.name)));
 
-    if (relevance >= 30) {
-      score += 40;
-    }
-
-    return score;
-  }
-
-  /*
-   * Keep the existing anti-overpopulation rule for ordinary optional
-   * activities, but rental items selected above are NOT counted against
-   * this limit. This means a required rental can never disappear simply
-   * because two other optional activities were selected first.
-   */
-  const optionalPerDay =
-    new Map<number, number>();
-
-  for (const day of itinerary) {
-    optionalPerDay.set(day.day, 0);
-  }
-
-  while (true) {
-    let best:
-      | {
-          expense: any;
-          day: DatasetDay;
-          score: number;
-        }
-      | undefined;
+    const usedFreePlaceIds = new Set<string>();
+    let freeCursor = 0;
 
     for (const day of itinerary) {
-      const currentCount =
-        optionalPerDay.get(day.day) ?? 0;
+      const hasPaidActivity = (day.costItems ?? []).some((item: any) =>
+        normalize(item?.category) === "activity"
+      );
+      const targetCount = hasPaidActivity ? 1 : 2;
+      let addedForDay = 0;
 
-      if (currentCount >= 2) {
-        continue;
-      }
+      while (addedForDay < targetCount && freeCursor < scoredFreePlaces.length) {
+        const candidate = scoredFreePlaces[freeCursor++].place;
+        const id = String(candidate?.id ?? "").trim();
+        if (!id || usedFreePlaceIds.has(id)) continue;
+        usedFreePlaceIds.add(id);
 
-      const candidates =
-        validExpenses
-          .filter((expense) =>
-            isActivity(
-              String(expense?.category ?? "")
-            ) ||
-            isAttraction(
-              String(expense?.category ?? "")
-            )
-          )
-          .filter(
-            (expense) =>
-              !usedExpenseKeys.has(
-                expenseKey(expense)
-              )
-          )
-          /* Required rentals have already been selected above. */
-          .filter((expense) => !isRentalExpense(expense))
-          .map((expense) => ({
-            expense,
-            day,
-            score: candidateScore(expense, day),
-          }))
-          .filter((x) => Number.isFinite(x.score))
-          .sort((a, b) => b.score - a.score);
-
-      const candidate = candidates[0];
-
-      if (
-        candidate &&
-        (!best || candidate.score > best.score)
-      ) {
-        best = candidate;
+        day.costItems = day.costItems ?? [];
+        day.costItems.push({
+          name: `Visit ${String(candidate.name)}`,
+          category: "sightseeing",
+          cost: 0,
+          quantity: 1,
+          totalCost: 0,
+          required: false,
+          sourceFile: String(candidate.sourceFile ?? "free_places/unknown.json"),
+          evidence: candidate?.verification ?? null,
+          freePlaceId: id,
+          freeAccess: true,
+          description: String(candidate.description ?? ""),
+          area: String(candidate.area ?? ""),
+        });
+        addedForDay += 1;
       }
     }
-
-    if (!best) {
-      break;
-    }
-
-    if (best.score < 30) {
-      break;
-    }
-
-    const added = addExpenseToDay(
-      best.day,
-      best.expense,
-      1,
-      false
-    );
-
-    if (!added) {
-      break;
-    }
-
-    optionalPerDay.set(
-      best.day.day,
-      (optionalPerDay.get(best.day.day) ?? 0) + 1
-    );
   }
 
   /* ==========================================================
@@ -2852,8 +3030,14 @@ export async function buildDatasetItinerary(
     travelTips:
       datasetSections.travelTips,
 
-    selectedHotelIds: [],
-    selectedFoodIds: [],
+    selectedHotelIds:
+      selectionMode === "final" ? Array.from(new Set((input.selectedHotelIds ?? []).map(String))) : [],
+
+    selectedFoodIds:
+      selectionMode === "final" ? Array.from(new Set((input.selectedFoodIds ?? []).map(String))) : [],
+
+    selectedActivityIds:
+      selectionMode === "final" ? Array.from(new Set((input.selectedActivityIds ?? []).map(String))) : [],
 
     selectedExpenses,
 
@@ -2883,8 +3067,10 @@ export async function buildDatasetItinerary(
     tracking: {
       mode: "automatic" as const,
       completedDays: [] as number[],
-      selectedHotels: [] as string[],
-      selectedFood: [] as string[],
+      selectedHotels:
+        selectionMode === "final" ? Array.from(new Set((input.selectedHotelIds ?? []).map(String))) : [],
+      selectedFood:
+        selectionMode === "final" ? Array.from(new Set((input.selectedFoodIds ?? []).map(String))) : [],
       visitedHiddenGems: [] as string[],
     },
 
