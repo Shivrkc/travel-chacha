@@ -44,7 +44,7 @@ const TRIP_CACHE_TTL_MS =
   60 * 60 * 1000;
 
 const TRIP_CACHE_VERSION =
-  "festival-fix-v2";
+  "selection-flow-v1";
 
 /* ============================================================================
  * BASIC HELPERS
@@ -103,6 +103,11 @@ function buildTripCacheKey(
     groupType,
     interests,
     transport,
+    selectionMode,
+    selectedHotelIds,
+    selectedFoodIds,
+    selectedActivityIds,
+    foodPeopleCount,
   } = body;
 
   return JSON.stringify({
@@ -122,6 +127,11 @@ function buildTripCacheKey(
       ? [...interests].sort()
       : [],
     transport,
+    selectionMode: selectionMode ?? "selection",
+    selectedHotelIds: Array.isArray(selectedHotelIds) ? [...selectedHotelIds].map(String).sort() : [],
+    selectedFoodIds: Array.isArray(selectedFoodIds) ? [...selectedFoodIds].map(String).sort() : [],
+    selectedActivityIds: Array.isArray(selectedActivityIds) ? [...selectedActivityIds].map(String).sort() : [],
+    foodPeopleCount: Number(foodPeopleCount ?? 1),
   });
 }
 
@@ -840,6 +850,7 @@ function getActivitySuggestions(
   );
 
   return scored
+    .filter(({ activity }) => safeNumber(activity?.price_per_person_inr) > 0)
     .sort(
       (
         a: {
@@ -853,7 +864,6 @@ function getActivitySuggestions(
       ) =>
         b.score - a.score
     )
-    .slice(0, 8)
     .map(
       ({
         activity,
@@ -1546,6 +1556,11 @@ async function buildStrictDatasetPlan(
     transport: string;
     totalDays: number;
     nights: number;
+    selectionMode?: "selection" | "final";
+    selectedHotelIds?: string[];
+    selectedFoodIds?: string[];
+    selectedActivityIds?: string[];
+    foodPeopleCount?: number;
   }
 ): Promise<any> {
   const destination =
@@ -1596,6 +1611,24 @@ async function buildStrictDatasetPlan(
 
       endDate:
         input.endDate,
+
+      destinationId:
+        input.destinationId,
+
+      selectionMode:
+        input.selectionMode ?? "selection",
+
+      selectedHotelIds:
+        input.selectedHotelIds ?? [],
+
+      selectedFoodIds:
+        input.selectedFoodIds ?? [],
+
+      selectedActivityIds:
+        input.selectedActivityIds ?? [],
+
+      foodPeopleCount:
+        input.foodPeopleCount ?? 1,
     });
 
   /*
@@ -2046,6 +2079,11 @@ async function buildStrictDatasetPlan(
    */
 
   return {
+    selectionStage:
+      input.selectionMode === "final"
+        ? "final"
+        : "selection",
+
     tripSummary: {
       startingCity:
         input.startingCity,
@@ -2288,6 +2326,11 @@ export async function generateTrip(
       groupType,
       interests,
       transport,
+      selectionMode,
+      selectedHotelIds,
+      selectedFoodIds,
+      selectedActivityIds,
+      foodPeopleCount,
     } = req.body;
 
     /*
@@ -2413,6 +2456,38 @@ export async function generateTrip(
           ""
       ).trim();
 
+    const requestedSelectionMode =
+      selectionMode === "final"
+        ? "final"
+        : "selection";
+
+    const requestedHotelIds =
+      Array.isArray(selectedHotelIds)
+        ? selectedHotelIds.map(String).filter(Boolean)
+        : [];
+
+    const requestedFoodIds =
+      Array.isArray(selectedFoodIds)
+        ? selectedFoodIds.map(String).filter(Boolean)
+        : [];
+
+    const requestedActivityIds =
+      Array.isArray(selectedActivityIds)
+        ? selectedActivityIds.map(String).filter(Boolean)
+        : [];
+
+    const requestedFoodPeopleCount =
+      Math.max(
+        1,
+        Math.min(50, Math.floor(safeNumber(foodPeopleCount, 1)))
+      );
+
+    if (requestedSelectionMode === "final" && requestedHotelIds.length !== 1) {
+      return res.status(400).json({
+        error: "Please select exactly one hotel before generating the final itinerary.",
+      });
+    }
+
     console.log(
       "[TripGenerator] Dataset-only request:",
       {
@@ -2459,6 +2534,16 @@ export async function generateTrip(
           interestsList,
         transport:
           selectedTransport,
+        selectionMode:
+          requestedSelectionMode,
+        selectedHotelIds:
+          requestedHotelIds,
+        selectedFoodIds:
+          requestedFoodIds,
+        selectedActivityIds:
+          requestedActivityIds,
+        foodPeopleCount:
+          requestedFoodPeopleCount,
       });
 
     const cached =
@@ -2530,6 +2615,21 @@ export async function generateTrip(
         totalDays,
 
         nights,
+
+        selectionMode:
+          requestedSelectionMode,
+
+        selectedHotelIds:
+          requestedHotelIds,
+
+        selectedFoodIds:
+          requestedFoodIds,
+
+        selectedActivityIds:
+          requestedActivityIds,
+
+        foodPeopleCount:
+          requestedFoodPeopleCount,
       });
 
     /*
