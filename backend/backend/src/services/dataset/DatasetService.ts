@@ -28,6 +28,7 @@ import type {
   FAQ,
   HiddenGem,
   LocalFood,
+  FreePlace,
 } from "./DatasetTypes.js";
 
 // ── Internal state ───────────────────────────────────────────────────────────
@@ -47,6 +48,7 @@ let _cache: DatasetCache = {
   faqs: [],
   hiddenGems: [],
   localFood: [],
+  freePlaces: [],
 };
 
 // ── File loaders ─────────────────────────────────────────────────────────────
@@ -63,6 +65,43 @@ function loadJSON<T>(filename: string): T[] {
     return Array.isArray(parsed) ? (parsed as T[]) : [];
   } catch (err) {
     console.error(`[DatasetService] Failed to parse JSON "${filename}":`, err);
+    return [];
+  }
+}
+
+function loadFreePlaces(filename: string): FreePlace[] {
+  const filePath = path.join(
+    DatasetConfig.datasetPath,
+    "free_places",
+    filename
+  );
+
+  if (!fs.existsSync(filePath)) {
+    console.error(`[DatasetService] Missing free-place JSON file: ${filePath}`);
+    return [];
+  }
+
+  try {
+    const parsed = JSON.parse(fs.readFileSync(filePath, "utf8"));
+    if (!parsed || !Array.isArray(parsed.places)) return [];
+
+    return parsed.places
+      .filter((place: any) =>
+        place &&
+        String(place.id ?? "").trim() &&
+        String(place.name ?? "").trim() &&
+        place.freeAccess === true &&
+        Number(place.entryFee ?? 0) === 0
+      )
+      .map((place: any) => ({
+        ...place,
+        destination: String(parsed.destination ?? place.destination ?? ""),
+        destinationId: String(parsed.destinationId ?? place.destinationId ?? ""),
+        entryFee: 0,
+        sourceFile: `free_places/${filename}`,
+      }));
+  } catch (err) {
+    console.error(`[DatasetService] Failed to parse free-place JSON "${filename}":`, err);
     return [];
   }
 }
@@ -113,6 +152,16 @@ export const DatasetService = {
     _cache.hiddenGems    = loadJSON<HiddenGem>("hidden_gems.json");
     _cache.localFood     = loadJSON<LocalFood>("local_food.json");
 
+    // Free-place fillers live in their own folder and are intentionally
+    // loaded separately because each file contains a { places: [] } object.
+    _cache.freePlaces = [
+      ...loadFreePlaces("goa.json"),
+      ...loadFreePlaces("manali.json"),
+      ...loadFreePlaces("meghalaya.json"),
+      ...loadFreePlaces("rishikesh.json"),
+      ...loadFreePlaces("leh-ladakh.json"),
+    ];
+
     // ── CSV files ───────────────────────────────────────────────────────
     _cache.hotels      = loadCSV<Hotel & Record<string, string>>("hotels.csv");
     _cache.restaurants = loadCSV<Restaurant & Record<string, string>>("restaurants.csv");
@@ -143,6 +192,7 @@ export const DatasetService = {
     console.log(`  faqs: ${_cache.faqs.length}`);
     console.log(`  hiddenGems: ${_cache.hiddenGems.length}`);
     console.log(`  localFood: ${_cache.localFood.length}`);
+    console.log(`  freePlaces: ${_cache.freePlaces.length}`);
   },
 
   isLoaded(): boolean {
@@ -189,5 +239,8 @@ export const DatasetService = {
   },
   get localFood(): ReadonlyArray<LocalFood> {
     return _cache.localFood;
+  },
+  get freePlaces(): ReadonlyArray<FreePlace> {
+    return _cache.freePlaces;
   },
 };
