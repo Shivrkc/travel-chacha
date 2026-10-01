@@ -1,11 +1,22 @@
 import { DestinationKnowledge } from "../models/DestinationKnowledge.js";
 
 function normalizeDestinationKey(destination: string): string {
-  return String(destination ?? "")
+  const normalized = String(destination ?? "")
     .trim()
     .toLowerCase()
+    .replace(/&/g, "and")
+    .replace(/[’'.,()]/g, "")
     .replace(/[\s_]+/g, "-")
-    .replace(/-+/g, "-");
+    .replace(/-+/g, "-")
+    .replace(/^-|-$/g, "");
+
+  // Keep the legacy `andaman` destination id compatible with the
+  // canonical knowledge-folder name used by the expanded dataset.
+  if (normalized === "andaman" || normalized === "andaman-islands") {
+    return "andaman-and-nicobar-islands";
+  }
+
+  return normalized;
 }
 
 export const DestinationKnowledgeService = {
