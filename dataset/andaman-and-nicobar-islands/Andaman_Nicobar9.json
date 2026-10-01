@@ -1,0 +1,238 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_andaman_travel_guide_09",
+  "metadata": {
+    "source_video_id": "transcript_9",
+    "title": "Andaman Travel Guide Transcript 9",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-06-06T00:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Port Blair",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 128,
+        "source_quote": "Port Blair"
+      }
+    },
+    {
+      "name": "Havelock Island",
+      "country": "India",
+      "region": "Swaraj Dweep",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 535,
+        "source_quote": "Havelock Island. Andaman ka sabse famous island jise ab Swaraj Dweep kaha jata hai"
+      }
+    },
+    {
+      "name": "Neil Island",
+      "country": "India",
+      "region": "Shaheed Dweep",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 834,
+        "source_quote": "Neil Island... Isko Shaheed Dweep bhi kehte hain"
+      }
+    },
+    {
+      "name": "Ross Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 389,
+        "source_quote": "Ross Island"
+      }
+    },
+    {
+      "name": "North Bay Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 506,
+        "source_quote": "North Bay Island"
+      }
+    },
+    {
+      "name": "Chidiya Tapu",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 521,
+        "source_quote": "Chidiyatapu"
+      }
+    },
+    {
+      "name": "Baratang Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1347,
+        "source_quote": "Baratang Island"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Port Blair Arrival, Ross Island, Cellular Jail & Light/Sound Show",
+      "location": "Port Blair & Ross Island",
+      "description": "Follow the Day 1 Port Blair itinerary covering Ross Island, Cellular Jail, and the light and sound show.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 333,
+        "source_quote": "Day 1 Portblair itinerary"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Havelock Island Guide / Swaraj Dweep",
+      "location": "Havelock Island",
+      "description": "Follow the Day 2 Havelock Island guide and Swaraj Dweep itinerary.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 532,
+        "source_quote": "Day 2 Havelock Island Guide / Swaraj Dweep"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Neil Island Sightseeing / Shaheed Dweep",
+      "location": "Neil Island",
+      "description": "Follow the Day 3 Neil Island sightseeing and Shaheed Dweep itinerary.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 828,
+        "source_quote": "Day 3 Neil Island Sightseeing / Shaheed Dweep"
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Return to Port Blair & Flexible Options",
+      "location": "Port Blair",
+      "description": "Return to Port Blair and choose from flexible afternoon options.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1122,
+        "source_quote": "डे फोर, बैक टू फोर्ट प्लेयर"
+      }
+    },
+    {
+      "day_number": 5,
+      "title": "Baratang Island Day Trip",
+      "location": "Baratang Island",
+      "description": "Take the Baratang Island day trip.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1344,
+        "source_quote": "डे फाइव, बारातांग आइलैंड डे ट्रिप।"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Scooty rental on Neil Island / Havelock",
+      "category": "transportation",
+      "subcategory": "scooty_rental",
+      "price_range": {
+        "min_amount": 400,
+        "max_amount": 600
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 214,
+        "source_quote": "जो 400 से ₹600 पर डे के हिसाब से मिल जाती है।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "ferry_booking",
+      "details": {
+        "operators": "Mac Cruze, Green Ocean, Nautica",
+        "booking_method": "Online through their websites or trusted tour operators"
+      },
+      "notes": "Avoid last-minute bookings especially in peak season.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 223,
+        "source_quote": "इंटर आइलैंड फेरी बुकिंग प्राइवेट फेरीज जैसे मैक्रोस, ग्रीन ओशन, नॉटिका आर अवेलेबल फॉर हैवलॉक एंड नील आइलैंड। इसकी बुकिंग आप ऑनलाइन कर सकते हो थ्रू देर वेबसाइट या ट्रस्टेड टूर ऑपरेटर्स। अवॉयड लास्ट मिनट बुकिंग्स स्पेशली पीक सीजन में।"
+      }
+    },
+    {
+      "topic": "cellular_jail_show",
+      "details": {
+        "languages": "English and Hindi both available",
+        "timing": null
+      },
+      "notes": "Book show slot in advance.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 440,
+        "source_quote": "लाइट एंड साउंड शो एट सेलुलर जेल। बुक योर शो स्लॉट इन एडवांस। इंग्लिश और हिंदी बोथ आर अवेलेबल एंड बोथ आर वेल नरेटेड।"
+      }
+    },
+    {
+      "topic": "jarawa_tribal_reserve_rules",
+      "details": {
+        "photography": "Strictly banned",
+        "transport": "Convoy system with fixed police escorts"
+      },
+      "notes": "Must stick to strict timings and local rules.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1428,
+        "source_quote": "जरावा ट्राइबल रिजर्व के थ्रू ड्राइव करना पड़ता है। यहां फोटोग्राफी स्ट्रिक्टली बैंड है और लोकल रूल्स को फॉलो करना जरूरी है। एक कॉन्वे है जो फिक्स पुलिस एस्कॉट्स के साथ चलता है।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "Flights from Delhi to Port Blair take approximately 5 hours, while flights from Chennai or Kolkata take about 2 hours.",
+      "subject": "Flight duration",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 137,
+        "source_quote": "दिल्ली से फ्लाइट्स एप्रोक्समेटली 5 घंटे की होती है और चेन्नई या कोलकाता से लगभग 2 घंटे की।"
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "Ships from Chennai, Kolkata, and Vizag sail to Andaman two or three times a month.",
+      "subject": "Ship availability",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 153,
+        "source_quote": "Ships sell from Chennai, Kolkata and Vizag par mahine mein do ya teen baar."
+      }
+    },
+    {
+      "claim_id": "claim_003",
+      "statement": "The source describes Radhanagar Beach on Havelock Island as India's most iconic beach.",
+      "subject": "Radhanagar Beach reputation",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 701,
+        "source_quote": "राधागर बीच इंडियास मोस्ट आइकॉनिक बीच"
+      }
+    }
+  ]
+}

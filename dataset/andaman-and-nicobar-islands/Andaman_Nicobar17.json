@@ -1,0 +1,392 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_andaman_travel_guide_17",
+  "metadata": {
+    "source_video_id": "transcript_17",
+    "title": "Andaman Travel Guide Transcript 17",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-06-06T00:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Port Blair",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 131,
+        "source_quote": "Port Lahar [Port Blair]"
+      }
+    },
+    {
+      "name": "Hablock Island",
+      "country": "India",
+      "region": "Swaraj Island",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 252,
+        "source_quote": "Hablock [Havelock]"
+      }
+    },
+    {
+      "name": "Neil Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 298,
+        "source_quote": "Neil Island"
+      }
+    },
+    {
+      "name": "Veer Savarkar Airport",
+      "country": "India",
+      "region": "Port Blair",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 312,
+        "source_quote": "Veer Savarkar Airport"
+      }
+    },
+    {
+      "name": "Swaraj Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 341,
+        "source_quote": "Swaraj Island"
+      }
+    },
+    {
+      "name": "Radha Nagar Beach",
+      "country": "India",
+      "region": "Havelock",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 553,
+        "source_quote": "Radha Nagar Beach"
+      }
+    },
+    {
+      "name": "Kala Patthar Beach",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 605,
+        "source_quote": "Kala Patthar Beach"
+      }
+    },
+    {
+      "name": "Elephant Beach",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1227,
+        "source_quote": "Ephant Beach [Elephant Beach]"
+      }
+    },
+    {
+      "name": "Lalji Bay Beach",
+      "country": "India",
+      "region": "Lakshman Island",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 506,
+        "source_quote": "Lalji Bay Beach in Lakshman Island"
+      }
+    },
+    {
+      "name": "Lakshmanpur Beach",
+      "country": "India",
+      "region": "Neel Island",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 510,
+        "source_quote": "Lakshmanpur Beach in Neel Island"
+      }
+    },
+    {
+      "name": "Ross Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 515,
+        "source_quote": "Ross Island"
+      }
+    },
+    {
+      "name": "Cellular Jail",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 521,
+        "source_quote": "Cellular Jail"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Port Blair to Havelock",
+      "location": "Havelock Island",
+      "description": "Travel from Port Blair to Havelock by ferry and stay in Havelock for two days.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 252,
+        "source_quote": "On the first day, you 'll fly to Hablock by ferry directly from Port Blair and stay in Hablock for two days."
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Scuba Diving in Havelock",
+      "location": "Havelock Island",
+      "description": "Go scuba diving in Havelock.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 799,
+        "source_quote": "So, it's our second day on the boat, and we're going scuba diving."
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Havelock to Neil Island",
+      "location": "Neil Island",
+      "description": "Travel from Havelock to Neil Island on a 9:30 AM Nautica ferry.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1523,
+        "source_quote": "so now we will go to Neil Island, We've booked a 9:30 a.m. ferry with Nautica."
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Neil Island Check-out & Cellular Jail",
+      "location": "Neil Island / Cellular Jail",
+      "description": "Check out from the Neil Island hotel and visit Cellular Jail.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1928,
+        "source_quote": "We'll check out of the Neil Island hotel . We're here for breakfast... Now we're at the Cellular Jail"
+      }
+    },
+    {
+      "day_number": 5,
+      "title": "Ross Island & Departure",
+      "location": "Ross Island",
+      "description": "Visit Ross Island on the last day and depart on a flight scheduled for 3:00 PM.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2241,
+        "source_quote": "Today is our last day in Andaman... and have just come to Ross Island... today our flight is at 3:00 PM"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Rental scooter",
+      "category": "transportation",
+      "subcategory": "scooty_rental",
+      "price_range": {
+        "min_amount": 500,
+        "max_amount": 600
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 192,
+        "source_quote": "You can get a scooter for ₹500 to ₹600 daily"
+      }
+    },
+    {
+      "item_description": "Taxi cab rental",
+      "category": "transportation",
+      "subcategory": "taxi_rental",
+      "amount": 2000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 200,
+        "source_quote": "the per-day cost for a cab is approximately ₹2,000."
+      }
+    },
+    {
+      "item_description": "Hostel stay",
+      "category": "accommodation",
+      "subcategory": "hostel",
+      "price_range": {
+        "min_amount": 500,
+        "max_amount": 600
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 229,
+        "source_quote": "cost you between 500 and 600 rupees per day for a domestic stay."
+      }
+    },
+    {
+      "item_description": "Hotel stay",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "price_range": {
+        "min_amount": 2000,
+        "max_amount": 3000
+      },
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 237,
+        "source_quote": "you can easily find them within the 2,000 to 3,000 range."
+      }
+    },
+    {
+      "item_description": "Luxury traveler property budget",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "price_range": {
+        "min_amount": 5000,
+        "max_amount": 15000
+      },
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 244,
+        "source_quote": "you can plan your budget between 5,000 and 15,000 rupees."
+      }
+    },
+    {
+      "item_description": "Nautica ferry ticket",
+      "category": "transportation",
+      "subcategory": "ferry",
+      "amount": 2000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "medium",
+        "source_timestamp_seconds": 395,
+        "source_quote": "I think tickets cost ₹2,000."
+      }
+    },
+    {
+      "item_description": "Scuba diving activity",
+      "category": "activity_fee",
+      "subcategory": "scuba_diving",
+      "price_range": {
+        "min_amount": 3000,
+        "max_amount": 4000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 844,
+        "source_quote": "Prices range from ₹3,000 to ₹4,000"
+      }
+    },
+    {
+      "item_description": "Elephant Beach boat ride ticket",
+      "category": "transportation",
+      "subcategory": "boat_ride",
+      "amount": 1000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1301,
+        "source_quote": "it's ₹1,000 per person."
+      }
+    },
+    {
+      "item_description": "Ross Island battery car guide/tour",
+      "category": "transportation",
+      "subcategory": "golf_cart",
+      "amount": 150,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2439,
+        "source_quote": "a person will take you around the island for 150 rupees."
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "visa_requirements",
+      "details": {
+        "visa_needed": false,
+        "passport_needed": false
+      },
+      "notes": "No passport or any type of visa required to go to Andaman and Nicobar Islands.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 10,
+        "source_quote": "you don't need a passport or any type of visa to go there."
+      }
+    },
+    {
+      "topic": "how_to_reach",
+      "details": {
+        "air": "Direct flights from Bengaluru, Hyderabad, Chennai, and Kolkata to Port Blair"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 131,
+        "source_quote": "In Andaman, you'll find airports at Port Lahar, and you can fly directly from Bengaluru, Hyderabad, Chennai, and Kolkata."
+      }
+    },
+    {
+      "topic": "liquor_availability",
+      "details": {
+        "availability": "Scarce on Havelock Island; available in Port Blair"
+      },
+      "notes": "The source specifically describes alcohol as scarce on Havelock Island and says it is available in Port Blair.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1314,
+        "source_quote": "Beer and alcohol are very scarce, especially on Hablock Island. It's scarce on Hablock Island. You'll find availability in Port Blair."
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "The source states that Radhanagar Beach is a blue flag beach with very clean and world-class facilities.",
+      "subject": "Radhanagar beach description",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 495,
+        "source_quote": "Radha Nagar Beach, which is 10 kilometers from our hotel... Radhanagar beach, which is a blue flag beach, which is a very clean and world-class facility beach."
+      }
+    }
+  ]
+}

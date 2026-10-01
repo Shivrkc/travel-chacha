@@ -1,0 +1,326 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_andaman_travel_guide_15",
+  "metadata": {
+    "source_video_id": "transcript_15",
+    "title": "Andaman Travel Guide Transcript 15",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-06-06T00:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Port Blair",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 56,
+        "source_quote": "Port Blair"
+      }
+    },
+    {
+      "name": "Havelock",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 247,
+        "source_quote": "Havelock"
+      }
+    },
+    {
+      "name": "Radhanagar beach",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 498,
+        "source_quote": "Radhanagar beach"
+      }
+    },
+    {
+      "name": "Lalji Bay Beach",
+      "country": "India",
+      "region": "Lakshman Island",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 506,
+        "source_quote": "Lalji Bay Beach in Lakshman Island"
+      }
+    },
+    {
+      "name": "Lakshman Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 508,
+        "source_quote": "Lakshman Island"
+      }
+    },
+    {
+      "name": "Lakshmanpur Beach",
+      "country": "India",
+      "region": "Neel Island",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 510,
+        "source_quote": "Lakshmanpur Beach in Neel Island"
+      }
+    },
+    {
+      "name": "Neel Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 512,
+        "source_quote": "Neel Island"
+      }
+    },
+    {
+      "name": "Ross Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 516,
+        "source_quote": "Ross Island"
+      }
+    },
+    {
+      "name": "Cellular Jail",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 521,
+        "source_quote": "Cellular Jail"
+      }
+    }
+  ],
+  "itinerary": [],
+  "expenses": [
+    {
+      "item_description": "Mid-range traveller daily cost with stay",
+      "category": "miscellaneous",
+      "subcategory": "daily_budget",
+      "price_range": {
+        "min_amount": 3000,
+        "max_amount": 6000
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 211,
+        "source_quote": "you will get a good option of 3-6,000 per day within budget with stay."
+      }
+    },
+    {
+      "item_description": "Luxury segment daily cost all inclusive",
+      "category": "miscellaneous",
+      "subcategory": "daily_budget",
+      "amount": 7000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 225,
+        "source_quote": "you will get all the things all inclusive for 7,000 per day to cover everything in luxury."
+      }
+    },
+    {
+      "item_description": "Budget hotel room cost",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "price_range": {
+        "min_amount": 900,
+        "max_amount": 1200
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 247,
+        "source_quote": "you have a lot of options from 900 to 1,000-1,200 which you will get around Port Blair and Havelock."
+      }
+    },
+    {
+      "item_description": "Mid-range hotel room cost",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "price_range": {
+        "min_amount": 2000,
+        "max_amount": 4000
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 312,
+        "source_quote": "it starts from a range of 2,000rs all the way to 4,000rs."
+      }
+    },
+    {
+      "item_description": "Luxury hotel room cost starting price",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": 7000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 328,
+        "source_quote": "You will get all these hotels in a very good price starting from 7,000rs onwards"
+      }
+    },
+    {
+      "item_description": "Scuba diving activity",
+      "category": "activity_fee",
+      "subcategory": "scuba_diving",
+      "amount": 3500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 407,
+        "source_quote": "scuba diving, it will cost you 3,500rs per person."
+      }
+    },
+    {
+      "item_description": "Underwater sea walk activity",
+      "category": "activity_fee",
+      "subcategory": "sea_walk",
+      "amount": 3500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 414,
+        "source_quote": "underwater sea walk, it will cost you 3,500rs."
+      }
+    },
+    {
+      "item_description": "Banana boat or jet ski ride",
+      "category": "activity_fee",
+      "subcategory": "water_sports",
+      "amount": 600,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 414,
+        "source_quote": "banana boat or jet ski ride, it will cost you 600rs."
+      }
+    },
+    {
+      "item_description": "Semi-submarine ride",
+      "category": "activity_fee",
+      "subcategory": "semi_submarine",
+      "amount": 1800,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 421,
+        "source_quote": "semi-submarine, it will cost you 1,800rs per person."
+      }
+    },
+    {
+      "item_description": "Glass bottom boat ride",
+      "category": "activity_fee",
+      "subcategory": "glass_bottom_boat",
+      "amount": 750,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 431,
+        "source_quote": "glass bottom boat ride, it will cost you 750rs per person."
+      }
+    },
+    {
+      "item_description": "Two-wheeler (scooty) rental starting price",
+      "category": "transportation",
+      "subcategory": "scooty_rental",
+      "amount": 400,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 612,
+        "source_quote": "You will get a two-wheeler starting from 400 rupees"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "visa_requirements",
+      "details": {
+        "visa_needed": false,
+        "passport_needed": false
+      },
+      "notes": "Andaman and Nicobar Islands is part of India; no passport or visa required.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1,
+        "source_quote": "Andaman and Nicobar Islands is a part of India and you don't need a passport or any type of visa to go there."
+      }
+    },
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "recommended_months": "October to May"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 24,
+        "source_quote": "The best time of the year to visit Andaman is from October to May, where it doesn't rain."
+      }
+    },
+    {
+      "topic": "how_to_reach",
+      "details": {
+        "air": "Veer Savarkar Airport in Port Blair"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 53,
+        "source_quote": "When you reach Andaman, you will find the biggest and only airport in the capital Port Blair, which is Veer Savarkar Airport."
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "The source states that Radhanagar Beach is a blue flag beach with clean and world-class facilities.",
+      "subject": "Radhanagar beach description",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 498,
+        "source_quote": "Radhanagar beach, which is a blue flag beach, which is a very clean and world-class facility beach."
+      }
+    }
+  ]
+}

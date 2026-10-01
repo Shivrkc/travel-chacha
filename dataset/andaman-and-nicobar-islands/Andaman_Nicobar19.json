@@ -1,0 +1,370 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_andaman_travel_guide_19",
+  "metadata": {
+    "source_video_id": "transcript_19",
+    "title": "Andaman Travel Guide Transcript 19",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-06-06T00:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Port Blair",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 58,
+        "source_quote": "पोर्ट ब्लेयर"
+      }
+    },
+    {
+      "name": "Sri Vijaya Puram",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 101,
+        "source_quote": "श्री विजयपुरम"
+      }
+    },
+    {
+      "name": "Havelock Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 407,
+        "source_quote": "हैवलॉक आइलैंड"
+      }
+    },
+    {
+      "name": "Elephant Beach",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 956,
+        "source_quote": "एलीफेंट बीच"
+      }
+    },
+    {
+      "name": "Barren Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 700,
+        "source_quote": "बैरन आइलैंड"
+      }
+    },
+    {
+      "name": "Radhanagar Beach",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1308,
+        "source_quote": "राधानगर बीच"
+      }
+    },
+    {
+      "name": "Kalapathar Beach",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1394,
+        "source_quote": "काला पत्थर बीच"
+      }
+    },
+    {
+      "name": "Neil Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1409,
+        "source_quote": "नील आइलैंड"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Port Blair to Havelock & Elephant Beach",
+      "location": "Havelock Island",
+      "description": "Travel to Havelock Island and visit Elephant Beach on the first day.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 407,
+        "source_quote": "हैवलॉक आइलैंड के लिए... 2 घंटे के सफर के बाद पहुंच चुके हैं हैवलॉक आइलैंड पर... पहले दिन ही एलीफेंट बीच के लिए निकल जाए"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Radhanagar Beach",
+      "location": "Havelock Island",
+      "description": "Visit Radhanagar Beach, described by the source as a Blue Flag beach, and see the evening sunset.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1305,
+        "source_quote": "राधानगर बीच के लिए जा सकते हैं जो ब्लू फ्लैग बीच है और शाम का खूबसूरत सनसेट आप यहाँ से देख सकते हैं।"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Minimum one-way flight from Kolkata",
+      "category": "transportation",
+      "subcategory": "flight",
+      "amount": 6500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "one_way",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 115,
+        "source_quote": "कोलकाता से वनवे की मिनिमम 6500"
+      }
+    },
+    {
+      "item_description": "One-way flight from Chennai",
+      "category": "transportation",
+      "subcategory": "flight",
+      "amount": 6000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "one_way",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 120,
+        "source_quote": "तो चेन्नई से 6000 में ही फ्लाइट्स हैं"
+      }
+    },
+    {
+      "item_description": "One-way flight from Mumbai",
+      "category": "transportation",
+      "subcategory": "flight",
+      "amount": 8000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "one_way",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 123,
+        "source_quote": "जबकि मुंबई से 8000"
+      }
+    },
+    {
+      "item_description": "One-way flight from Delhi",
+      "category": "transportation",
+      "subcategory": "flight",
+      "price_range": {
+        "min_amount": 9000,
+        "max_amount": 10000
+      },
+      "currency": "INR",
+      "unit": "one_way",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 125,
+        "source_quote": "तो दिल्ली से 9 से 10000 की फ्लाइट्स पड़ती हैं।"
+      }
+    },
+    {
+      "item_description": "Airport to hotel auto or taxi transfer",
+      "category": "transportation",
+      "subcategory": "taxi_rental",
+      "price_range": {
+        "min_amount": 300,
+        "max_amount": 500
+      },
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 236,
+        "source_quote": "एयरपोर्ट से होटल के लिए ऑटो और टैक्सी दोनों ही मिल जाते हैं और जनरली 300 से 500 में आपकी होटल की लोकेशन की दूरी के अकॉर्डिंग फेयर होता है।"
+      }
+    },
+    {
+      "item_description": "Green Ocean cruise royal class ticket",
+      "category": "transportation",
+      "subcategory": "cruise",
+      "amount": 2200,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 630,
+        "source_quote": "इसके साथ ही इस जो क्लास का फेयर है उसके लिए आपको 2200 देने पड़ेंगे"
+      }
+    },
+    {
+      "item_description": "Green Ocean cruise luxury class ticket",
+      "category": "transportation",
+      "subcategory": "cruise",
+      "amount": 1550,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 706,
+        "source_quote": "वहीं लग्जरी क्लास के लिए आपको 1550"
+      }
+    },
+    {
+      "item_description": "Green Ocean cruise economy class ticket",
+      "category": "transportation",
+      "subcategory": "cruise",
+      "amount": 1100,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 709,
+        "source_quote": "तो इकोनॉमी क्लास के लिए 1100 पर पर्सन के देने होते हैं।"
+      }
+    },
+    {
+      "item_description": "Scooty rental in Havelock",
+      "category": "transportation",
+      "subcategory": "scooty_rental",
+      "price_range": {
+        "min_amount": 500,
+        "max_amount": 600
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 806,
+        "source_quote": "स्कूटी यहाँ 500 से ₹600 में पर डे बेसिस पर मिल जाती है"
+      }
+    },
+    {
+      "item_description": "Elephant Beach speedboat ride",
+      "category": "transportation",
+      "subcategory": "boat_ride",
+      "amount": 1000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1044,
+        "source_quote": "यहाँ से जो बोट का चार्ज होता है पर पर्सन 1000 करके होता है"
+      }
+    },
+    {
+      "item_description": "Submarine activity",
+      "category": "activity_fee",
+      "subcategory": "submarine",
+      "amount": 2500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1441,
+        "source_quote": "जिसके लिए आपको लगभग एक पर्सन के 2500 देने पड़ते हैं।"
+      }
+    },
+    {
+      "item_description": "Sea walk activity",
+      "category": "activity_fee",
+      "subcategory": "sea_walk",
+      "amount": 3800,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1603,
+        "source_quote": "इसके लिए एक पर्सन के 3800 स्पेंड करने होते हैं।"
+      }
+    },
+    {
+      "item_description": "Mango Tree restaurant vegetarian thali",
+      "category": "food_beverage",
+      "subcategory": "meal",
+      "amount": 150,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_meal",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1906,
+        "source_quote": "यहाँ पर थाली आपको 150 में मिल जाएगी"
+      }
+    },
+    {
+      "item_description": "Mango Tree restaurant dal fry",
+      "category": "food_beverage",
+      "subcategory": "meal",
+      "amount": 150,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_meal",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1909,
+        "source_quote": "और दाल फ्राई 150 में"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "how_to_reach_mainland_to_andaman",
+      "details": {
+        "flights": "Direct flights are available from several cities, with the source stating that Kolkata and Chennai have the most.",
+        "ships": "Ships can be used from Kolkata, Chennai, and Vizag."
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 107,
+        "source_quote": "यहाँ तक पहुँचने के लिए देश के कई सिटीज से डायरेक्ट फ्लाइट्स हैं लेकिन कोलकाता और चेन्नई से सबसे ज्यादा हैं... आप कोलकाता चेन्नई और वाइजक से शिप से भी अंडमान पहुँच सकते हैं"
+      }
+    },
+    {
+      "topic": "ferry_booking_terminal",
+      "details": {
+        "terminal": "Haddo Jetty Passenger Terminal",
+        "online_booking": "bookmybot.com"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 420,
+        "source_quote": "हैवलॉक आइलैंड के लिए अगर आप प्राइवेट क्रूज से जाते हैं तो आपको हड्डे जेटी पैसेंजर टर्मिनल पर पहुँचना होता है... बुकिंग जो मैंने करवाई है वो करवाई है bookmybot.com से"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": null,
+      "subject": "Island population and restricted areas",
+      "evidence": {
+        "data_origin": "not_stated",
+        "confidence": "low",
+        "source_timestamp_seconds": 351,
+        "source_quote": "836 आइलैंड्स का ग्रुप है जिनमें केवल 31 पर ही लोग रहते हैं इवन निकोबार में बिना लोकल्स की टेशन और परमिशन के कोई जा भी नहीं सकता"
+      }
+    }
+  ]
+}

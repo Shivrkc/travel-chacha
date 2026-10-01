@@ -1,0 +1,412 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_andaman_travel_guide_20",
+  "metadata": {
+    "source_video_id": "transcript_20",
+    "title": "Andaman Travel Guide Transcript 20",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-06-06T00:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Port Blair",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 15,
+        "source_quote": "Port Blair"
+      }
+    },
+    {
+      "name": "Sri Vijaya Puram",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 58,
+        "source_quote": "श्री विजयपुरम"
+      }
+    },
+    {
+      "name": "Havelock Island",
+      "country": "India",
+      "region": "Swaraj Dweep",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 407,
+        "source_quote": "हैवलॉक आइलैंड"
+      }
+    },
+    {
+      "name": "Elephant Beach",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 956,
+        "source_quote": "एलीफेंट बीच"
+      }
+    },
+    {
+      "name": "Barren Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1698,
+        "source_quote": "बैरन आइलैंड"
+      }
+    },
+    {
+      "name": "Radhanagar Beach",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2132,
+        "source_quote": "राधानगर बीच"
+      }
+    },
+    {
+      "name": "Kalapathar Beach",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2315,
+        "source_quote": "काला पत्थर बीच"
+      }
+    },
+    {
+      "name": "Neil Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2321,
+        "source_quote": "नील आइलैंड"
+      }
+    },
+    {
+      "name": "Cellular Jail",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2327,
+        "source_quote": "सेलुलर जेल"
+      }
+    },
+    {
+      "name": "Ross Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2541,
+        "source_quote": "रोस आइलैंड"
+      }
+    },
+    {
+      "name": "Netaji Subhash Chandra Bose Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2541,
+        "source_quote": "नेताजी सुभाष चंद्र बोस आइलैंड"
+      }
+    }
+  ],
+  "itinerary": [],
+  "expenses": [
+    {
+      "item_description": "One-way flight from Kolkata",
+      "category": "transportation",
+      "subcategory": "flight",
+      "price_range": {
+        "min_amount": 6500,
+        "max_amount": null
+      },
+      "currency": "INR",
+      "unit": "one_way",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 114,
+        "source_quote": "कोलकाता से वनवे की मिनिमम 6500"
+      }
+    },
+    {
+      "item_description": "One-way flight from Chennai",
+      "category": "transportation",
+      "subcategory": "flight",
+      "amount": 6000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "one_way",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 120,
+        "source_quote": "तो चेन्नई से 6000 में ही फ्लाइट्स हैं"
+      }
+    },
+    {
+      "item_description": "One-way flight from Mumbai",
+      "category": "transportation",
+      "subcategory": "flight",
+      "amount": 8000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "one_way",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 123,
+        "source_quote": "जबकि मुंबई से 8000"
+      }
+    },
+    {
+      "item_description": "One-way flight from Delhi",
+      "category": "transportation",
+      "subcategory": "flight",
+      "price_range": {
+        "min_amount": 9000,
+        "max_amount": 10000
+      },
+      "currency": "INR",
+      "unit": "one_way",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 125,
+        "source_quote": "तो दिल्ली से 9 से 10000 की फ्लाइट्स पड़ती हैं।"
+      }
+    },
+    {
+      "item_description": "Airport-area to hotel transfer",
+      "category": "transportation",
+      "subcategory": "taxi_rental",
+      "price_range": {
+        "min_amount": 230,
+        "max_amount": 255
+      },
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 903,
+        "source_quote": "और अपना होटल यहाँ से लगभग 2.5 किमी की रेंज में है और ₹255 लगे टोटल। जो डब्ल्यूटीआई कैप्स थे वह ₹230 बता रहे"
+      }
+    },
+    {
+      "item_description": "Royal class cruise ticket",
+      "category": "transportation",
+      "subcategory": "cruise",
+      "amount": 2200,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 630,
+        "source_quote": "इसके साथ ही इस जो क्लास का फेयर है उसके लिए आपको 2200 देने पड़ेंगे"
+      }
+    },
+    {
+      "item_description": "Luxury class cruise ticket",
+      "category": "transportation",
+      "subcategory": "cruise",
+      "amount": 1550,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 706,
+        "source_quote": "वहीं लग्जरी क्लास के लिए आपको 1550"
+      }
+    },
+    {
+      "item_description": "Economy class cruise ticket",
+      "category": "transportation",
+      "subcategory": "cruise",
+      "amount": 1100,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 709,
+        "source_quote": "तो इकोनॉमी क्लास के लिए 1100 पर पर्सन के देने होते हैं।"
+      }
+    },
+    {
+      "item_description": "Havelock hotel room cost starting price",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "price_range": {
+        "min_amount": 2000,
+        "max_amount": 2500
+      },
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 913,
+        "source_quote": "बाकी यहाँ पर जो रूम्स वगैरह अगर सस्ता आप देख रहे हैं तो आपको लगभग दो से 2500 तो खर्च करने पड़ेंगे"
+      }
+    },
+    {
+      "item_description": "Havelock AC hotel room cost in season",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "price_range": {
+        "min_amount": 7000,
+        "max_amount": 8000
+      },
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 922,
+        "source_quote": "ऐसी कैटेगरी का चाहिए तो 7 से 8000 सीजन में आपको खर्च करने पड़ेंगे"
+      }
+    },
+    {
+      "item_description": "Scooty rental per day",
+      "category": "transportation",
+      "subcategory": "scooty_rental",
+      "amount": 600,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 806,
+        "source_quote": "पर डे हमें ₹600 की पड़ रही है।"
+      }
+    },
+    {
+      "item_description": "Elephant Beach speedboat ride",
+      "category": "transportation",
+      "subcategory": "boat_ride",
+      "amount": 1000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1044,
+        "source_quote": "यहाँ से जो बोट का चार्ज होता है पर पर्सन 1000 करके होता है"
+      }
+    },
+    {
+      "item_description": "Submarine activity",
+      "category": "activity_fee",
+      "subcategory": "submarine",
+      "amount": 2500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1441,
+        "source_quote": "जिसके लिए आपको लगभग एक पर्सन के 2500 देने पड़ते हैं।"
+      }
+    },
+    {
+      "item_description": "Sea walk activity",
+      "category": "activity_fee",
+      "subcategory": "sea_walk",
+      "amount": 3800,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1603,
+        "source_quote": "इसके लिए एक पर्सन के 3800 स्पेंड करने होते हैं।"
+      }
+    },
+    {
+      "item_description": "Mango Tree restaurant vegetarian thali",
+      "category": "food_beverage",
+      "subcategory": "meal",
+      "amount": 150,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_meal",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1906,
+        "source_quote": "यहाँ पर थाली आपको 150 में मिल जाएगी"
+      }
+    },
+    {
+      "item_description": "Mango Tree restaurant dal fry",
+      "category": "food_beverage",
+      "subcategory": "meal",
+      "amount": 150,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_meal",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1909,
+        "source_quote": "और दाल फ्राई 150 में"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "visa_requirements",
+      "details": {
+        "visa_needed": false,
+        "passport_needed": false
+      },
+      "notes": "Indian citizens only need an ID proof like Aadhaar card to travel to Andaman and Nicobar.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 947,
+        "source_quote": "तो इसलिए इंडियन सिटीजंस को यहाँ पे सिर्फ एक आईडी प्रूफ चाहिए होता है। वह आपका आधार कार्ड होगा।"
+      }
+    },
+    {
+      "topic": "petrol_prices",
+      "details": {
+        "diesel_price_per_litre": 78,
+        "normal_petrol_price_per_litre": 82,
+        "extra_premium_petrol_price_per_litre": 88
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2221,
+        "source_quote": "भाई डीजल का तो प्राइस है सिर्फ ₹78 पर लीटर... जो नॉर्मल पेट्रोल है यहाँ पे वह है ₹82 पर लीटर। और जो ₹95 वाला एक्स्ट्रा प्रीमियम है वह है ₹88 पर लीटर।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "The source states that the Andaman and Nicobar group consists of 836 islands, of which people live on only 31 islands, and that entry to Nicobar requires local administration permission.",
+      "subject": "Island statistics",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 351,
+        "source_quote": "836 आइलैंड्स का ग्रुप है जिनमें केवल 31 पर ही लोग रहते हैं इवन निकोबार में बिना लोकल्स की टेशन और परमिशन के कोई जा भी नहीं सकता"
+      }
+    }
+  ]
+}

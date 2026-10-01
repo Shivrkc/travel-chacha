@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_andaman_travel_guide_18",
+  "metadata": {
+    "source_video_id": "transcript_18",
+    "title": "Andaman Travel Guide Transcript 18",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-06-06T00:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Guwahati",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 12,
+        "source_quote": "guwahati airport"
+      }
+    },
+    {
+      "name": "Kolkata",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 12,
+        "source_quote": "Kolkata"
+      }
+    },
+    {
+      "name": "Port Blair",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 16,
+        "source_quote": "Port Blair"
+      }
+    },
+    {
+      "name": "Chennai",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 32,
+        "source_quote": "Chennai"
+      }
+    },
+    {
+      "name": "Bangalore",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 32,
+        "source_quote": "Bangalore"
+      }
+    }
+  ],
+  "itinerary": [],
+  "expenses": [],
+  "practical_information": [
+    {
+      "topic": "flight_route",
+      "details": {
+        "itinerary": "Guwahati to Kolkata, then Kolkata to Port Blair"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 12,
+        "source_quote": "guwahati airport to Kolkata Kolkata to Port Blair that is our flight schedule"
+      }
+    },
+    {
+      "topic": "layover",
+      "details": {
+        "location": "Calcutta Airport",
+        "duration": "5 hours"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 204,
+        "source_quote": "Calcutta Airport and here is a layover for the five hours"
+      }
+    }
+  ],
+  "claims": []
+}

@@ -1,0 +1,288 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "andaman_itinerary_03",
+  "metadata": {
+    "title": "6 Nights 7 Days Andaman Itinerary",
+    "total_duration_minutes": 39,
+    "source_video_id": "transcript_3"
+  },
+  "summary": {
+    "trip_duration": {
+      "value": "6 Nights 7 Days",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp_seconds": 46,
+        "source_quote": "दिस इज माय सिक्स नाइट, सेवन डेज टूर ऑफ़ द एंड।"
+      }
+    },
+    "best_time_to_visit": {
+      "value": "October to approximately May",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp_seconds": 2311,
+        "source_quote": "और सीजन टाइम जो है ना वो अक्टूबर से लेके ऑलमोस्ट मई तक है।"
+      }
+    },
+    "estimated_budget": {
+      "value": "Starting from INR 20,000 to 25,000 per person (excluding flight tickets)",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp_seconds": 2341,
+        "source_quote": "20 टू 25,000 से बेसिक पैकेजेस शुरू होते हैं। ऑफ कोर्स एक्सक्लूडिंग द फ्लाइट टिकट्स।"
+      }
+    }
+  },
+  "itinerary_breakdown": [
+    {
+      "day": 1,
+      "activities": [
+        {
+          "activity": "Arrive at Port Blair airport and check in at hotel",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 43,
+            "source_quote": "हाई गाइज। आई हैव लैंडेड एट फोर्ट ब्लेयर... एयरपोर्ट पे महाराजा ट्रैवल की टीम ने मुझे वेलकम किया। उसके बाद मैं होटल गई जहाँ मैंने चेक इन किया"
+          }
+        },
+        {
+          "activity": "Visit Cellular Jail and hire a guide",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 108,
+            "source_quote": "चेंज करके मैं निकल गई सेलुलर जेल की तरफ... मैंने यहाँ गाइड हायर किया"
+          }
+        },
+        {
+          "activity": "Watch the Light and Sound Show at Cellular Jail",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 229,
+            "source_quote": "जेल टूर खत्म करने के बाद शाम को 5:30 बजे मैंने यहाँ का सबसे फेमस लाइट एंड साउंड शो देखा।"
+          }
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "activities": [
+        {
+          "activity": "Travel to Jolly Buoy Island via Wave Rider cruise (booked via bookmyboat.com)",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 305,
+            "source_quote": "अब मैं जा रही हूँ जॉली बॉय आइलैंड... जॉलीबॉय आइलैंड जाने के लिए ना आपको बुक माय बोट से टिकट बुक करना पड़ेगा ऑफ द वेव राइडर"
+          }
+        },
+        {
+          "activity": "Take a glass-bottom boat to Jolly Buoy Island and see starfish",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 437,
+            "source_quote": "आपको इस बड़ी वाली क्रूज से उतार के ग्लास बोट में ले जाया जाएगा टिल दी आइलैंड... स्टार फिश दिखेगी... ब्लू कलर की स्टार फिश"
+          }
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "activities": [
+        {
+          "activity": "Early morning journey towards Baratang Island passing through the Jarawa Tribal Reserve",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 599,
+            "source_quote": "आज मैं निकली हूँ एक बहुत ही एक्साइटिंग जर्नी पे टू बारांग आइलैंड। यहाँ जाने के लिए आपको सुबह कम से कम भी नहीं तो 4:00 बजे उठना पड़ेगा... पोर्ट ब्लेयर से बाराटंग आइलैंड का जो रास्ता है ना वो जरावा ट्राइब... उनके रिजर्व से होता हुआ जाता है।"
+          }
+        },
+        {
+          "activity": "Cross via a Ro-Ro ferry that carries buses",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 641,
+            "source_quote": "ये बारांग आइलैंड आने के लिए ना ये फेरी लेनी पड़ती है। विच इज़ एक्चुअली अ रोरो। इसके अंदर बसेस चढ़ाई गई है"
+          }
+        },
+        {
+          "activity": "Take a speedboat to visit the Limestone Caves",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 711,
+            "source_quote": "बाराटंग आइलैंड की जेट्टी पे उतर के लाइमस्टोन केव्स जाने के लिए आपको दोबारा से स्पीड बोट लेनी पड़ेगी।"
+          }
+        },
+        {
+          "activity": "Visit the Mud Volcanoes",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 801,
+            "source_quote": "टेक अ प्राइवेट टैक्सी एंड देन विजिट द मड वोल्केनो।"
+          }
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "activities": [
+        {
+          "activity": "Check out from Port Blair hotel and take a cruise (Makruzz) to Havelock Island (booked via bookmyboat.com)",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 907,
+            "source_quote": "इट्स माय डे फोर इन अंडमान। और आज यह सवारी निकली हैवलॉक आइलैंड की तरफ। मैंने होटल से चेक आउट कर लिया है... हमने बुक किया है मायक्रूज और ये जो वेसल्स है ना इनकी बुकिंग आप अपनी सीट की कर सकते हो बुक माय बोट के थ्रू।"
+          }
+        },
+        {
+          "activity": "Visit Elephant Beach for water activities (Parasailing, Jet Skiing, and Under Water Sea Walk)",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 1216,
+            "source_quote": "मैं जाने वाली हूँ एलीफेंट बीच टू डू ऑल द पॉसिबल सी एक्टिविटीज... पैरा सेलिंग... जेट स्की... अंडर वाटर सी वॉक"
+          }
+        },
+        {
+          "activity": "Experience scuba diving at Havelock Island",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 1332,
+            "source_quote": "हैवलॉक आइलैंड आके एक चीज आपको करना बहुत जरूरी है विच इज़ स्कूबा डाइविंग... आई डीड माय फर्स्ट ड्राइव।"
+          }
+        },
+        {
+          "activity": "Visit Radhanagar Beach for sunset and swimming",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 1521,
+            "source_quote": "राधानगर बीच... राधागर बीच इज़ द ओनली बीच जहाँ पर आप वेव्स को एंजॉय कर सकते हो और सी में बिना डरे स्विमिंग कर सकते हो... एंड ऑफ़ कोर्स दिस बीच हैज़ वन ऑफ़ द मोस्ट ब्यूटीफुल सनसेट्स।"
+          }
+        },
+        {
+          "activity": "Visit Kala Pathar Beach",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 1626,
+            "source_quote": "अनदर बीच इन हैवलॉक दैट इज़ नॉट टू बी मिस्ड इज़ काला पत्थर बीच।"
+          }
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "activities": [
+        {
+          "activity": "Travel from Havelock Island to Neil Island via ITT Majestic (booked via bookmyboat.com)",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 1728,
+            "source_quote": "मैं हैवलॉक आइलैंड से नील आइलैंड पहुँच गई हूँ। एंड आई ट्रेवल्ड बाय आईटीटी मैजेस्टिक... मैंने अपनी टिकट वापस से बुक माय बोट से बुक की थी।"
+          }
+        },
+        {
+          "activity": "Do snorkeling at Bharatpur Beach",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 1804,
+            "source_quote": "नील आइलैंड में ना आते ही सबसे पहले मैं आ गई हूँ भरतपुर बीच... मेरी ना स्नोकलिंग रह गई थी एलीफेंट बीच पे। तो वो मैं यहाँ पे करने जा रही हूँ।"
+          }
+        },
+        {
+          "activity": "Visit the Natural Bridge at Neil Island during low tide",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 1830,
+            "source_quote": "दिस इज द नेचुरल ब्रिज इन नील आइलैंड... यह पूरा कोरल से बना है। और एक और इंटरेस्टिंग चीज़ यहाँ पे आप सिर्फ लो टाइट के टाइम पे आ सकते हो।"
+          }
+        },
+        {
+          "activity": "Visit Lakshmanpur Beach for sunset",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 1905,
+            "source_quote": "लास्ट डेस्टिनेशन फॉर द डे इज़ लक्ष्मणपुर बीच इन नील आइलैंड जो कि अपने सनसेट के लिए बहुत पॉपुलर है।"
+          }
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "source_day_label": 7,
+      "day_label_note": "Source narration labels this segment as Day 7; source itinerary day numbering is internally inconsistent.",
+      "activities": [
+        {
+          "activity": "Return from Neil Island to Port Blair",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 1930,
+            "source_quote": "दिस इज माय डे सेवन इन एंडमान एंड नाउ इट्स टाइम टू से बाय बाय टू नील आइलैंड एंड गो... नीर आइलैंड से आई वेंट बैक टू पोर्ट ब्लेयर।"
+          }
+        },
+        {
+          "activity": "Take a ferry from Port Blair to Ross Island",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 1993,
+            "source_quote": "जहाँ से ली मैंने फेरी रॉस आइलैंड के लिए व्हिच इज़ हार्डली 57 मिनट्स राइड फ्रॉम पोर्ट ब्लेयर।"
+          }
+        },
+        {
+          "activity": "Explore Ross Island via electric car tour viewing ruins, deer, and peacocks",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 2023,
+            "source_quote": "इलेक्ट्रिक कार में बैठ के आप इस आइलैंड का टूर करते हो... आज दिस आइलैंड इज़ फिल्ड विद पिकॉक्स एंड डियर्स"
+          }
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "activities": [
+        {
+          "context": "trip_origin_mumbai",
+          "activity": "Take return flight from Port Blair to Mumbai",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 2109,
+            "source_quote": "सो फ्रेंड्स, इट्स टाइम टू गो बैक टू मुंबई। मैं हूँ पोर्ट ब्लेयर एयरपोर्ट पे।"
+          }
+        }
+      ]
+    }
+  ],
+  "additional_recommendations": [
+    {
+      "name": "Mango Tree Restaurant (Havelock Island)",
+      "details": "Recommended by the source for seafood; the source also says its vegetarian food is very good",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp_seconds": 1648,
+        "source_quote": "हैवलॉक [संगीत] आइलैंड। यहाँ पे मैंगो ट्री करके रेस्टोरेंट है। अगर आपको सी फूड एंजॉय करना है ना, दिस इज द प्लेस टू बी... यहाँ का वेज खाना भी बहुत अच्छा।"
+      }
+    }
+  ]
+}

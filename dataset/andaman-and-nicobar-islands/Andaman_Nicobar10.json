@@ -1,0 +1,457 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_andaman_travel_guide_10",
+  "metadata": {
+    "source_video_id": "transcript_10",
+    "title": "Andaman Travel Guide Transcript 10",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-06-06T00:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Port Blair",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 55,
+        "source_quote": "Port Blair"
+      }
+    },
+    {
+      "name": "Ross Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 315,
+        "source_quote": "Ross Island"
+      }
+    },
+    {
+      "name": "Chidiya Tapu",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 330,
+        "source_quote": "चिड़िया, टापू"
+      }
+    },
+    {
+      "name": "Havelock Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 344,
+        "source_quote": "Havelock Island"
+      }
+    },
+    {
+      "name": "Radhanagar Beach",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 418,
+        "source_quote": "Radhanagar Beach"
+      }
+    },
+    {
+      "name": "Kalapathar Beach",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 495,
+        "source_quote": "Kalapathar Beach"
+      }
+    },
+    {
+      "name": "Elephant Beach",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 540,
+        "source_quote": "Elephant Beach"
+      }
+    },
+    {
+      "name": "Neil Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 614,
+        "source_quote": "Neil Island"
+      }
+    },
+    {
+      "name": "Bharatpur Beach",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 645,
+        "source_quote": "Bharatpur Beach"
+      }
+    },
+    {
+      "name": "Laxmanpur Beach",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 729,
+        "source_quote": "Laxmanpur Beach"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Port Blair Arrival & Cellular Jail",
+      "location": "Port Blair",
+      "description": "Arrive in Port Blair, check in at the hotel, rest, and visit Cellular Jail.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 234,
+        "source_quote": "अंडमान की आपकी जैसे ही ट्रिप शुरू होगी आप पोर्ट ब्लेयर पे पहुंचोगे... होटल में चेक इन कर लीजिए। एक आध घंटा रेस्ट कर लीजिए। खाना ववाना खा के आप जो है सेल्यूलर जेल की टूर पे निकलिए।"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Havelock Island Itinerary",
+      "location": "Havelock Island",
+      "description": "Travel from Port Blair to Havelock Island in around 90 minutes and visit Radhanagar Beach and Kalapathar Beach.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 341,
+        "source_quote": "Havelock island itinerary... आपको पोर्ट ब्लेयर से हैवलॉक जाने 90 मिनट्स के आसपास लगेगा... राधागर बीच... काला पत्थर बीच"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Neil Island Itinerary",
+      "location": "Neil Island",
+      "description": "Travel to Neil Island by ferry in around 45 minutes to 1 hour and visit Bharatpur Beach and Laxmanpur Beach.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 608,
+        "source_quote": "Neil island itinerary... फेरी लेके जानी पड़ेगी। 45 मिनट्स टू वन ऑवर लग जाता है... भरतपुर बीच... लक्ष्मणपुर बीच"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Round trip flight from Chennai to Port Blair",
+      "category": "transportation",
+      "subcategory": "flight",
+      "amount": 12000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "round_trip",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 103,
+        "source_quote": "सबसे सस्ती फ्लाइट्स आपको चेन्नई से मिलती है। राउंड अबाउट 12,000 में राउंड ट्रिप हो जाती है।"
+      }
+    },
+    {
+      "item_description": "Private ferry services",
+      "category": "transportation",
+      "subcategory": "ferry",
+      "price_range": {
+        "min_amount": 1500,
+        "max_amount": 1700
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 406,
+        "source_quote": "फेरी प्राइसेस प्राइवेट सर्विसेस में 15 टू 1700 के बीच में हवर होती है"
+      }
+    },
+    {
+      "item_description": "Ferry to Neil Island",
+      "category": "transportation",
+      "subcategory": "ferry",
+      "price_range": {
+        "min_amount": 1400,
+        "max_amount": 1500
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 630,
+        "source_quote": "इसका जो फेरी का प्राइस है अराउंड अबाउट 1400 1500 रहता है।"
+      }
+    },
+    {
+      "item_description": "Glass bottom boat ride at Bharatpur Beach",
+      "category": "activity_fee",
+      "subcategory": "boat_ride",
+      "amount": null,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "not_stated",
+        "source_timestamp_seconds": 710,
+        "source_quote": "और प्राइस भी इसका 6800 के आसपास ही है।"
+      }
+    },
+    {
+      "item_description": "Guide at Laxmanpur Beach natural rock bridge",
+      "category": "attraction_fee",
+      "subcategory": "guide",
+      "amount": null,
+      "price_range": {
+        "min_amount": 600,
+        "max_amount": 800
+      },
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 755,
+        "source_quote": "गाइड भी बुक करना मैं हाइली एडवाइस करूंगा 6 तू 800 लेता है"
+      }
+    },
+    {
+      "item_description": "Government ferry fare per leg (price unclear in transcript)",
+      "category": "transportation",
+      "subcategory": "ferry",
+      "amount": null,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_leg",
+      "evidence": {
+        "data_origin": "not_stated",
+        "source_timestamp_seconds": 1035,
+        "source_quote": "आपको पर लेग जो है ₹4600 के अंदर में हो जाती है।"
+      }
+    },
+    {
+      "item_description": "Bike/scooty rental",
+      "category": "transportation",
+      "subcategory": "scooty_rental",
+      "price_range": {
+        "min_amount": 500,
+        "max_amount": 600
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1238,
+        "source_quote": "आपको ₹500 टू ₹600 पर डे में बाइक रेंटल सब जगह पे मिल जाती है।"
+      }
+    },
+    {
+      "item_description": "Private car rental for island legs (price unclear in transcript)",
+      "category": "transportation",
+      "subcategory": "car_rental",
+      "amount": null,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "not_stated",
+        "source_timestamp_seconds": 1293,
+        "source_quote": "आपको 78000 में ना पूरा-पूरा जो आपका लेग ऑफ द एनी आइलैंड के हिसाब से ना आपको प्राइवेट कार बुक हो जाता है।"
+      }
+    },
+    {
+      "item_description": "Budget hotel room",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "price_range": {
+        "min_amount": 1000,
+        "max_amount": 2000
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1322,
+        "source_quote": "राइट फ्रॉम 1000 टू 2000 में आपको बजट कैटेगरी वाली होटल मिल जाएगी।"
+      }
+    },
+    {
+      "item_description": "Three to four star hotel room",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "price_range": {
+        "min_amount": 3000,
+        "max_amount": 6000
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1327,
+        "source_quote": "एंड 3 टू 5000 इवन 6000 में आपको थ्री स्टार एंड फोर स्टार मिल जाती है।"
+      }
+    },
+    {
+      "item_description": "Five star hotel in Havelock",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "not_stated",
+        "source_timestamp_seconds": 1334,
+        "source_quote": "आपको ओनली हैवलॉक में जो है फाइव स्टार होटल्स मिलेंगे जो एनीवेयर बिटवीन 12 टू ₹2000 पर नाइट के रेंज में मिल जाते हैं।"
+      }
+    },
+    {
+      "item_description": "Total estimated budget for a 1-week trip",
+      "category": "miscellaneous",
+      "subcategory": "total_cost",
+      "amount": 40000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1398,
+        "source_quote": "तो मैं कहूंगा ऑल सडन डन ना आपको 40,000 में बहुत ही अच्छा वन वीक का ट्रिप हो जाता है विथ ऑल सॉर्ट्स ऑफ़ वाटर एक्टिविटीज।"
+      }
+    },
+    {
+      "item_description": "Package tour with breakfast and transfers",
+      "category": "miscellaneous",
+      "subcategory": "package_tour",
+      "price_range": {
+        "min_amount": 25000,
+        "max_amount": 28000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1431,
+        "source_quote": "अ पैकेज विथ ब्रेकफास्ट इंक्लूसिव आपको जो है सिक्स नाइट से डेज का विद ऑल योर ट्रांसफर्स हैंडल मैं कहूंगा एक 25,28,000 में बहुत अच्छी-अच्छी पैकेजेस मिल जाती है।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "visa_requirements",
+      "details": {
+        "visa_needed": false,
+        "passport_needed": null
+      },
+      "notes": "The source states that no visa is required and describes the trip as domestic.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1,
+        "source_quote": "नो यू डू नॉट नीड अ वीजा टू विजिट अंडमान एंड निकोबार आइलैंड्स। ये इंडिया का ही पार्ट है भाई... इट इज अ डोमेस्टिक फ्लाइट। आपको कोई भी टाइप की डॉक्यूमेंटेशन नहीं लगती है।"
+      }
+    },
+    {
+      "topic": "cellular_jail_show",
+      "details": {
+        "languages": "English and Hindi (and regional languages on certain days)"
+      },
+      "notes": "The show presents the history through projections on the walls.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 295,
+        "source_quote": "शाम को ना एक लाइट एंड साउंड शो होती है जो पूरी हिस्ट्री आपको ऑन द वॉल्स प्रोजेक्ट करके दिखाती है... इंग्लिश एंड हिंदी लैंग्वेज एंड सर्टेन डेज पे रीजनल लैंग्वेज की भी होती है ये।"
+      }
+    },
+    {
+      "topic": "ferry_timing_and_booking",
+      "details": {
+        "operating_hours": "8:00 AM to 1:00 PM (no evening ferries)",
+        "advance_booking": "Recommended to book in advance"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 348,
+        "source_quote": "सारी फेरीज जो है आपको 8:00 बजे से लेके 1:00 pm के बीच में ही चलती है। देयर इज नो इवनिंग फेरीज ओवर देयर। सो आपको फेरी सर्विज भी जो है एडवांस में बुकिंग करनी पड़ती है।"
+      }
+    },
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "avoid_season": "July to September (monsoon season with cyclones)"
+      },
+      "notes": "The source advises avoiding July to September because of the rainy season and cyclones.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1101,
+        "source_quote": "रेनी सीजन एट ऑल कॉस्ट अवॉयड कीजिए क्योंकि वहां पे साइक्लोंस भी आ जाते हैं... तो आप जुलाई से लेके सितंबर का महीना मैं कहूंगा मत जाइए।"
+      }
+    },
+    {
+      "topic": "connectivity",
+      "details": {
+        "port_blair": "Decent network from all providers",
+        "havelock": "Network becomes poorer and shaky",
+        "neil_island": "Network largely disappears; BSNL is stated to work"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1146,
+        "source_quote": "पोर्ट ब्लेयर में आपको डिसेंट नेटवर्क मिलता है ऑल प्रोवाइडर्स का। जैसे आप हैवलॉक जाओगे तो और भी थोड़ा आपका खराब और शेकी हो जाता है और नील आइलैंड जाते-जाते पूरा गायब हो जाता है। अभी जो एक यूनिवर्सल नेटवर्क है जो वहां पे चलता है वो BSNL है।"
+      }
+    },
+    {
+      "topic": "bike_rental_requirements",
+      "details": {
+        "license": "Indian driving license required",
+        "deposit": "Aadhaar card to be deposited"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1242,
+        "source_quote": "इंडियन लाइसेंस जो है हमको देना पड़ता है। आधार कार्ड वहां पे आपको डिपॉजिट करना पड़ता है एंड यू आर गुड टू गो।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "The source states that flights from Delhi to Port Blair take approximately 3 hours of flying time.",
+      "subject": "Flight duration",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 119,
+        "source_quote": "3 घंटे की फ्लाइंग टाइम है एंड पोर्ट ब्लर में आप दिन में ही पहुंच जाते हो।"
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "The source describes Radhanagar Beach on Havelock Island as having one of the most beautiful sunsets ever seen.",
+      "subject": "Radhanagar Beach sunset",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 428,
+        "source_quote": "और इसकी यूएसपी ये है कि एक तो क्लीन और वाइट सैंड होने के अलावा यहाँ पे जो आपको सनसेट देखने मिलता है। माय गॉड, इट इज वन ऑफ़ द मोस्ट ब्यूटीफुल सनसेट्स आई हैव एवर सीन इन माई लाइफ।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,689 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_andaman_travel_guide_08",
+  "metadata": {
+    "source_video_id": "transcript_8",
+    "title": "Andaman Travel Guide Transcript 8",
+    "publisher": "Deep",
+    "published_date": null,
+    "processed_at": "2026-06-06T00:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Port Blair",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 228,
+        "source_quote": "Port Blair"
+      }
+    },
+    {
+      "name": "Havelock Island",
+      "country": "India",
+      "region": "Swaraj Dweep",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 802,
+        "source_quote": "Havlock also known as the Swarzdeep"
+      }
+    },
+    {
+      "name": "Neil Island",
+      "country": "India",
+      "region": "Shaheed Dweep",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1699,
+        "source_quote": "Sahedep on Neil Island"
+      }
+    },
+    {
+      "name": "Baratang Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "inferred",
+        "source_timestamp_seconds": 2523,
+        "source_quote": "Vang Island"
+      }
+    },
+    {
+      "name": "Ross Island",
+      "country": "India",
+      "region": "Netaji Subhash Chandra Bose Island",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2211,
+        "source_quote": "Ross Island, now renamed as Natagi Subhasandra Boss Island"
+      }
+    },
+    {
+      "name": "North Bay Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2300,
+        "source_quote": "North Bay Island"
+      }
+    },
+    {
+      "name": "Chidiya Tapu",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2329,
+        "source_quote": "Chiratapu"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Port Blair Arrival, Cellular Jail & Light/Sound Show",
+      "location": "Port Blair",
+      "description": "Arrive at Port Blair, visit Cellular Jail, and attend the light and sound show.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 354,
+        "source_quote": "Day 1: Port Blair Arrival, Cellular Jail & Light/Sound Show"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Moving to Havelock Island & Radhanagar Beach Sunset",
+      "location": "Havelock Island",
+      "description": "Move to Havelock Island and watch the Radhanagar Beach sunset.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 802,
+        "source_quote": "Day 2: Moving to Havelock Island & Radhanagar Beach Sunset"
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Night Kayaking & Scuba Diving in Havelock",
+      "location": "Havelock Island",
+      "description": "Engage in night kayaking and scuba diving in Havelock.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1248,
+        "source_quote": "Day 3: Night Kayaking & Scuba Diving in Havelock"
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Neil Island (Shaheed Dweep) & Laxmanpur Sunset",
+      "location": "Neil Island",
+      "description": "Visit Neil Island and watch the Laxmanpur sunset.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1629,
+        "source_quote": "Day 4: Neil Island (Shaheed Dweep) & Laxmanpur Sunset"
+      }
+    },
+    {
+      "day_number": 5,
+      "title": "Natural Bridge & Return to Port Blair",
+      "location": "Neil Island & Port Blair",
+      "description": "Visit the Natural Bridge and return to Port Blair.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1944,
+        "source_quote": "Day 5: Natural Bridge & Return to Port Blair"
+      }
+    },
+    {
+      "day_number": 6,
+      "title": "Ross Island, North Bay Water Sports & Chidiya Tapu",
+      "location": "Port Blair & Chidiya Tapu",
+      "description": "Explore Ross Island, North Bay Water Sports, and Chidiya Tapu.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2206,
+        "source_quote": "Day 6: Ross Island, North Bay Water Sports & Chidiya Tapu"
+      }
+    },
+    {
+      "day_number": 7,
+      "title": "Baratang Island, Jarawa Reserve & Limestone Caves",
+      "location": "Baratang Island",
+      "description": "Visit Baratang Island, Jarawa Reserve, and Limestone Caves.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2521,
+        "source_quote": "Day 7: Baratang Island, Jarawa Reserve & Limestone Caves"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Airport cab to city",
+      "category": "transportation",
+      "subcategory": "cab",
+      "price_range": {
+        "min_amount": 200,
+        "max_amount": 250
+      },
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 402,
+        "source_quote": "From airport cabs cost around 200 to 250 rupees"
+      }
+    },
+    {
+      "item_description": "Airport auto to city",
+      "category": "transportation",
+      "subcategory": "auto",
+      "price_range": {
+        "min_amount": 100,
+        "max_amount": 150
+      },
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 406,
+        "source_quote": "and autos 100 to 150"
+      }
+    },
+    {
+      "item_description": "Seiso Residency stay",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": 1700,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 421,
+        "source_quote": "We stayed at Seiso Residency near Marina Park for 1,700 rupees per night."
+      }
+    },
+    {
+      "item_description": "Scooty rental",
+      "category": "transportation",
+      "subcategory": "scooty_rental",
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_24_hours",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 492,
+        "source_quote": "paying 500 rupees for 24 hours with a 2,000 rupees security deposit."
+      }
+    },
+    {
+      "item_description": "Scooty rental security deposit",
+      "category": "miscellaneous",
+      "subcategory": "deposit",
+      "amount": 2000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 496,
+        "source_quote": "with a 2,000 rupees security deposit."
+      }
+    },
+    {
+      "item_description": "Private ferry ticket",
+      "category": "transportation",
+      "subcategory": "ferry",
+      "price_range": {
+        "min_amount": 1500,
+        "max_amount": 2000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 909,
+        "source_quote": "private fairies like Nautica, Mac Cruz or Green Ocean, which cost around 1,500 rupees to 2,000 rupees per person."
+      }
+    },
+    {
+      "item_description": "Full day sightseeing taxi or auto in Havelock",
+      "category": "transportation",
+      "subcategory": "taxi_auto",
+      "price_range": {
+        "min_amount": 1500,
+        "max_amount": 2000
+      },
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 994,
+        "source_quote": "A full day of sightseeing in a reserved taxi or auto can cost you around 1,500 to 2,000 rupees."
+      }
+    },
+    {
+      "item_description": "Government STS bus from jetty to Radhanagar beach",
+      "category": "transportation",
+      "subcategory": "bus",
+      "price_range": {
+        "min_amount": 30,
+        "max_amount": 50
+      },
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1004,
+        "source_quote": "government STS buses run between the jetty and Rahanagar beach for just 30 to 50 rupees"
+      }
+    },
+    {
+      "item_description": "Scooty rental in Havelock",
+      "category": "transportation",
+      "subcategory": "scooty_rental",
+      "amount": 600,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1021,
+        "source_quote": "We hired ours for 600 rupees with a 2,000 rupees security deposit"
+      }
+    },
+    {
+      "item_description": "Paid lockers at Radhanagar beach",
+      "category": "miscellaneous",
+      "subcategory": "locker",
+      "amount": 40,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_hour",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1209,
+        "source_quote": "There are also paid lockers available for rupees 40 per hour."
+      }
+    },
+    {
+      "item_description": "Bioluminescence night kayaking",
+      "category": "activity_fee",
+      "subcategory": "kayaking",
+      "amount": 3500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1346,
+        "source_quote": "The cost is around 3,500 rupees per person for biom kayaking"
+      }
+    },
+    {
+      "item_description": "Shore diving at Nemo",
+      "category": "activity_fee",
+      "subcategory": "scuba_diving",
+      "amount": 3000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1431,
+        "source_quote": "So diving costs around 3,000 rupees and takes 2 hours."
+      }
+    },
+    {
+      "item_description": "Boat diving",
+      "category": "activity_fee",
+      "subcategory": "scuba_diving",
+      "price_range": {
+        "min_amount": 5000,
+        "max_amount": 5500
+      },
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1438,
+        "source_quote": "costs around 5,000 to 5,500 rupees depending on the season."
+      }
+    },
+    {
+      "item_description": "Elephant Beach jetty round trip",
+      "category": "transportation",
+      "subcategory": "ferry",
+      "amount": 1000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "round_trip",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1533,
+        "source_quote": "you can take a jetty which costs around 1,000 rupees for a round trip."
+      }
+    },
+    {
+      "item_description": "Public transport buses on Neil Island",
+      "category": "transportation",
+      "subcategory": "bus",
+      "price_range": {
+        "min_amount": 25,
+        "max_amount": 30
+      },
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1712,
+        "source_quote": "public transport buses to reach your hotel for just 25 to 30 rupees"
+      }
+    },
+    {
+      "item_description": "Full day sightseeing taxi or auto on Neil Island",
+      "category": "transportation",
+      "subcategory": "taxi_auto",
+      "amount": 1500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1717,
+        "source_quote": "hire autos and taxis outside the jetty for around 1,500 rupees for full day sightseeing."
+      }
+    },
+    {
+      "item_description": "Scooty rental on Neil Island",
+      "category": "transportation",
+      "subcategory": "scooty_rental",
+      "amount": 600,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1725,
+        "source_quote": "we hired Escorti for 600 rupees from Kalpana Bike Rentals"
+      }
+    },
+    {
+      "item_description": "Guide for Natural Bridge",
+      "category": "attraction_fee",
+      "subcategory": "guide",
+      "amount": 1500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_group",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2005,
+        "source_quote": "hire a guide for 1,500 rupees per group."
+      }
+    },
+    {
+      "category": "transportation",
+      "currency": "INR",
+      "item_description": "Government eco tourist bus day pass for Chidiya Tapu",
+      "amount": 100,
+      "price_range": null,
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2344,
+        "source_quote": "A day pass is just rupes 100"
+      }
+    },
+    {
+      "category": "transportation",
+      "currency": "INR",
+      "item_description": "Private taxi to Chidiya Tapu",
+      "price_range": {
+        "min_amount": 1200,
+        "max_amount": 1500
+      },
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2394,
+        "source_quote": "private taxi costs around 1,200 rupees or 1,500 rupees if you are tracking time for the mundapad track"
+      }
+    },
+    {
+      "category": "transportation",
+      "currency": "INR",
+      "item_description": "Private cab to Baratang Island",
+      "price_range": {
+        "min_amount": 4500,
+        "max_amount": 5000
+      },
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2603,
+        "source_quote": "private cab which is quite expensive costing around 4,500 rupees to 5,000 in peak season."
+      }
+    },
+    {
+      "category": "transportation",
+      "currency": "INR",
+      "item_description": "Government bus to Baratang Island",
+      "amount": 200,
+      "price_range": null,
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2611,
+        "source_quote": "book a government bus for just around 200 rupees using the NTS Pik app."
+      }
+    },
+    {
+      "category": "transportation",
+      "currency": "INR",
+      "item_description": "Taxi sharing service to Baratang Island limestone caves",
+      "amount": 2250,
+      "price_range": null,
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2623,
+        "source_quote": "taxi sharing service from Andaman Ocean to Sun Travels. They charge around 2,250 rupees per person for only the limestone caves"
+      }
+    },
+    {
+      "category": "transportation",
+      "currency": "INR",
+      "item_description": "Large vessel water crossing at Middle Strait jetty",
+      "amount": 15,
+      "price_range": null,
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2697,
+        "source_quote": "transferred across the water on a large vessel which costs around 15 rupees."
+      }
+    },
+    {
+      "category": "accommodation",
+      "currency": "INR",
+      "item_description": "Total hotel budget estimate for the trip",
+      "price_range": {
+        "min_amount": 10000,
+        "max_amount": 12000
+      },
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2820,
+        "source_quote": "Hotels 10,000 to 12,000 rupees on twin selling basis."
+      }
+    },
+    {
+      "category": "transportation",
+      "currency": "INR",
+      "item_description": "Total ferries and local transport estimate",
+      "price_range": {
+        "min_amount": 6000,
+        "max_amount": 8000
+      },
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2827,
+        "source_quote": "Fairies and local transport around 6,000 to 8,000 rupees."
+      }
+    },
+    {
+      "category": "activity_fee",
+      "currency": "INR",
+      "item_description": "Total activities estimate",
+      "price_range": {
+        "min_amount": 10000,
+        "max_amount": 12000
+      },
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2831,
+        "source_quote": "Activities should cost around 10,000 to 12,000"
+      }
+    },
+    {
+      "category": "food_beverage",
+      "currency": "INR",
+      "item_description": "Total food budget estimate",
+      "amount": 5000,
+      "price_range": null,
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2835,
+        "source_quote": "and food approx 5,000."
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "connectivity",
+      "details": {
+        "port_blair": "Jio, Airtel, and BSNL work fine",
+        "neil_and_havelock": "The source states one network offers better signal and speed, but the specific network name is unclear in the transcript"
+      },
+      "notes": "Network availability and speed vary by island.",
+      "evidence": {
+        "data_origin": "inferred",
+        "source_timestamp_seconds": 321,
+        "source_quote": "First, connectivity in port Jio atal and BSNL work fine, but for Neil and heavlock at definitely offers better signal and speed."
+      }
+    },
+    {
+      "topic": "packing_tips",
+      "details": {
+        "resort_pools": "Most resort pools strictly forbid cotton; bring synthetic swimming gear",
+        "sun_protection": "Hats and sunscreen are must-haves",
+        "cutlery": "Carry disposable plates and spoons as cutlery is often not provided with online food orders"
+      },
+      "notes": "Pack smart based on resort rules and weather conditions.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 330,
+        "source_quote": "Most resort pools strictly forbid cotton, so bring synthetic swimming gear. The sun is harsh, so hats and sunscreen are must haves. And if possible, carry disposable plates and spoons as cutlery is often not provided with online food orders."
+      }
+    },
+    {
+      "topic": "cellular_jail_rules",
+      "details": {
+        "museum_closing_time": "5:00 p.m.",
+        "last_ticket_time": "4:00 p.m.",
+        "closures": "Closed on Mondays and public holidays"
+      },
+      "notes": "Ensure timely arrival for tickets and entry.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 547,
+        "source_quote": "Though the museum closes by 5:00 p.m., the last ticket is issued only until 400 p.m. So, make sure you reach there on time. Also, remember it is closed on Mondays and public holidays."
+      }
+    },
+    {
+      "topic": "light_and_sound_show_booking",
+      "details": {
+        "booking_website": "unermanourism.gov.in",
+        "advance_opening": "Bookings open exactly 10 days before"
+      },
+      "notes": "Advanced booking is crucial to avoid missing out.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 649,
+        "source_quote": "To book your seats in advance, visit unermanourism.gov.in. A crucial tip here, bookings open exactly 10 days before."
+      }
+    },
+    {
+      "topic": "ferry_routing_advice",
+      "details": {
+        "route_2": "Visiting Havelock first and then Neil; the source highly recommends this route for 90% of travelers"
+      },
+      "notes": "Route 2 is recommended to lower risk.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 725,
+        "source_quote": "Route 2 is visiting Havlock first and then Neil. For 90% of you, we highly recommend this route."
+      }
+    },
+    {
+      "topic": "lunar_cycle_planning",
+      "details": {
+        "reason": "Bioluminescence night kayaking is most vividly visible on a new moon day or just before/after it"
+      },
+      "notes": "Plan the trip according to the lunar cycle for night kayaking.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 213,
+        "source_quote": "in winter to experience the best of Anderman, you need to follow the lunar cycle... because this bolonisense is most violently visible on a new moon day or just before or after it."
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "The Andaman and Nicobar archipelago consists of over 500 islands across north, middle, and south Andaman.",
+      "subject": "Archipelago structure",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 124,
+        "source_quote": "the Anderman and I kobar archipelago actually consists of over 500 islands across north middle and south under manan"
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "The best time to visit Andaman is from mid-October to March.",
+      "subject": "Best time to visit",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 199,
+        "source_quote": "the best time to visit Anderman is from mid-occtober to March."
+      }
+    },
+    {
+      "claim_id": "claim_003",
+      "statement": "Total estimated budget for the 7-day trip is approximately 31,000 to 37,000 rupees per person.",
+      "subject": "Trip budget",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2837,
+        "source_quote": "So the total budget comes to approximately 31,000 to 37,000 per person."
+      }
+    }
+  ]
+}

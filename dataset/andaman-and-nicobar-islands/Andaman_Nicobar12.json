@@ -1,0 +1,532 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_andaman_travel_guide_12",
+  "metadata": {
+    "source_video_id": "transcript_12",
+    "title": "Andaman Travel Guide Transcript 12",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-06-06T00:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Port Blair",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 133,
+        "source_quote": "पोर्ट ब्लेयर"
+      }
+    },
+    {
+      "name": "Corbyn's Cove Beach",
+      "country": "India",
+      "region": "Port Blair",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 346,
+        "source_quote": "कार्विन कोप बीच"
+      }
+    },
+    {
+      "name": "Snake Island",
+      "country": "India",
+      "region": "Port Blair",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 401,
+        "source_quote": "स्नेक आइलैंड"
+      }
+    },
+    {
+      "name": "Cellular Jail",
+      "country": "India",
+      "region": "Port Blair",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 417,
+        "source_quote": "सेल्यूलर जेल"
+      }
+    },
+    {
+      "name": "Havelock Island",
+      "country": "India",
+      "region": "Swaraj Dweep",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 535,
+        "source_quote": "हैवलॉक आइलैंड जिसे स्वराज द्वीप भी कहते हैं"
+      }
+    },
+    {
+      "name": "Elephant Beach",
+      "country": "India",
+      "region": "Havelock Island",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 623,
+        "source_quote": "एलीिफेंट बीच"
+      }
+    },
+    {
+      "name": "Kalapathar Beach",
+      "country": "India",
+      "region": "Havelock Island",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 738,
+        "source_quote": "काला पत्थर बीच"
+      }
+    },
+    {
+      "name": "Radhanagar Beach",
+      "country": "India",
+      "region": "Havelock Island",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 807,
+        "source_quote": "राधा नगर बीच"
+      }
+    },
+    {
+      "name": "Neil Island",
+      "country": "India",
+      "region": "Shaheed Dweep",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 842,
+        "source_quote": "नील आइलैंड जिसे शहीद द्वीप भी कहते हैं"
+      }
+    },
+    {
+      "name": "Laxmanpur 2 Beach",
+      "country": "India",
+      "region": "Neil Island",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 910,
+        "source_quote": "लक्ष्मणपुर टू बीच"
+      }
+    },
+    {
+      "name": "Bharatpur Beach",
+      "country": "India",
+      "region": "Neil Island",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 946,
+        "source_quote": "भरतपुर बीच"
+      }
+    },
+    {
+      "name": "Laxmanpur 1 Beach",
+      "country": "India",
+      "region": "Neil Island",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1020,
+        "source_quote": "लक्ष्मणपुर वन बीच"
+      }
+    },
+    {
+      "name": "Sitapur Beach",
+      "country": "India",
+      "region": "Neil Island",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1046,
+        "source_quote": "सीतापुर बीच"
+      }
+    },
+    {
+      "name": "Samudrika Marine Museum",
+      "country": "India",
+      "region": "Port Blair",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1121,
+        "source_quote": "नेवल मरीन म्यूजियम समुद्रिका"
+      }
+    },
+    {
+      "name": "Flag Point",
+      "country": "India",
+      "region": "Port Blair",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1147,
+        "source_quote": "फ्लैग पॉइंट"
+      }
+    },
+    {
+      "name": "Ross Island",
+      "country": "India",
+      "region": "Netaji Subhash Chandra Bose Island",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1228,
+        "source_quote": "रॉस आइलैंड... नेताजी सुभाष चंद्र बोस द्वीप"
+      }
+    },
+    {
+      "name": "North Bay Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "normalized",
+        "source_timestamp_seconds": 1331,
+        "source_quote": "नॉर्थ पे आइलैंड"
+      }
+    },
+    {
+      "name": "Chidiya Tapu",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1429,
+        "source_quote": "चिड़िया टापू"
+      }
+    },
+    {
+      "name": "Barren Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1430,
+        "source_quote": "वरन आइलैंड"
+      }
+    },
+    {
+      "name": "Diglipur",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1432,
+        "source_quote": "डिगलीपुर"
+      }
+    },
+    {
+      "name": "Little Andaman",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1433,
+        "source_quote": "लिटिल अंडमान"
+      }
+    }
+  ],
+  "itinerary": [],
+  "expenses": [
+    {
+      "item_description": "Port Blair hotel starting price range",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "price_range": {
+        "min_amount": 1500,
+        "max_amount": 2000
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 219,
+        "source_quote": "यहाँ पर होटल्स की स्टार्टिंग 1500 से ₹2000 में हो जाती है।"
+      }
+    },
+    {
+      "item_description": "Standard Port Blair hotel room",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "price_range": {
+        "min_amount": 3000,
+        "max_amount": 3500
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 224,
+        "source_quote": "ठीक-ठाक होटल आपको 3000 से ₹3500 में मिलते हैं।"
+      }
+    },
+    {
+      "item_description": "Scooty rental in Port Blair",
+      "category": "transportation",
+      "subcategory": "scooty_rental",
+      "price_range": {
+        "min_amount": 500,
+        "max_amount": 600
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 332,
+        "source_quote": "स्कूटी वाले 500 से ₹600 पर डे का चार्ज करते हैं।"
+      }
+    },
+    {
+      "item_description": "Auto rental in Port Blair",
+      "category": "transportation",
+      "subcategory": "auto_rental",
+      "price_range": {
+        "min_amount": 1000,
+        "max_amount": 1500
+      },
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "normalized",
+        "confidence": "medium",
+        "source_timestamp_seconds": 336,
+        "source_quote": "वहीं ऑटो वाले ₹10 से ₹1500 [1000 से 1500]"
+      }
+    },
+    {
+      "item_description": "Taxi rental in Port Blair",
+      "category": "transportation",
+      "subcategory": "taxi_rental",
+      "price_range": {
+        "min_amount": 2000,
+        "max_amount": 2500
+      },
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 340,
+        "source_quote": "और टैक्सी वाले ₹2000 से ₹2500 का चार्ज करते हैं।"
+      }
+    },
+    {
+      "item_description": "Cellular Jail entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 30,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 423,
+        "source_quote": "यहाँ पर आपको ₹30 का एंट्री टिकट लगता है"
+      }
+    },
+    {
+      "item_description": "Light and sound show ticket",
+      "category": "attraction_fee",
+      "subcategory": "show_ticket",
+      "amount": 200,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 522,
+        "source_quote": "जिसका ₹200 पर पर्सन चार्ज रहता है।"
+      }
+    },
+    {
+      "item_description": "Havelock Island hotel starting price range",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "price_range": {
+        "min_amount": 2000,
+        "max_amount": 2500
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 608,
+        "source_quote": "यहाँ पर होटल्स की स्टार्टिंग 2000 से 2500 में हो जाती है।"
+      }
+    },
+    {
+      "item_description": "Good hotel in Havelock",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "price_range": {
+        "min_amount": 3000,
+        "max_amount": 3500
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 612,
+        "source_quote": "अच्छे होटल आपको 3000 से 3500 के बजट में मिल जाएंगे।"
+      }
+    },
+    {
+      "item_description": "Elephant Beach boat round trip",
+      "category": "transportation",
+      "subcategory": "boat_ride",
+      "amount": 1000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "round_trip",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 643,
+        "source_quote": "जिसका आने और जाने का ₹1000 चार्ज करते हैं।"
+      }
+    },
+    {
+      "item_description": "Neil Island hotel starting price range",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "price_range": {
+        "min_amount": 2500,
+        "max_amount": 3000
+      },
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp_seconds": 856,
+        "source_quote": "होटल्स महंगे मिलते हैं। 2500 से 3000 से स्टार्टिंग हो जाती है।"
+      }
+    },
+    {
+      "item_description": "Boat ticket for Ross Island and North Bay Island",
+      "category": "transportation",
+      "subcategory": "ferry",
+      "amount": 870,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1221,
+        "source_quote": "दोनों ही प्लेसेस पर जाने के लिए बोट में ₹870 का टिकट रहता है।"
+      }
+    },
+    {
+      "item_description": "Ross Island electric cart ride",
+      "category": "transportation",
+      "subcategory": "golf_cart",
+      "amount": 100,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1256,
+        "source_quote": "या यहाँ पर ई कार्ट भी चलती है जिसमें ₹100 का चार्ज करते हैं।"
+      }
+    },
+    {
+      "item_description": "North Bay Island lighthouse entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 10,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1392,
+        "source_quote": "यहाँ पर ₹10 का एंट्री टिकट है।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "how_to_reach",
+      "details": {
+        "air": "Veer Savarkar International Airport in Port Blair with direct flights from Delhi, Chennai, Kolkata, and Mumbai",
+        "water": "Ships available from Chennai and Kolkata to Port Blair"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 144,
+        "source_quote": "पोर्टल्ट ब्लेयर में ही वेल कनेक्टेड वीर सावरकर इंटरनेशनल एयरपोर्ट है। दिल्ली, चेन्नई, कोलकाता, मुंबई जैसे शहरों से यहाँ तक डायरेक्ट फ्लाइट्स मिल जाती हैं। इसके अलावा चेन्नई और कोलकाता से आप शिप के माध्यम से भी यहाँ तक आ सकते हैं।"
+      }
+    },
+    {
+      "topic": "cellular_jail_timings",
+      "details": {
+        "opening_hours": "9:00 AM to 5:00 PM"
+      },
+      "notes": "Entry ticket is 30 INR.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 424,
+        "source_quote": "आप सुबह 9:00 बजे से शाम 5:00 बजे तक यहाँ पर घूम सकते हैं।"
+      }
+    },
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "months": "October to April"
+      },
+      "notes": "May and June have heat combined with rainy weather.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1442,
+        "source_quote": "आप यहाँ पर अक्टूबर से अप्रैल तक के बीच में कभी भी घूमने आ सकते हैं। इसके अलावा मई और जून में भी बहुत से लोग आते हैं, लेकिन उस टाइम पे गर्मी के साथ-साथ बारिश का मौसम भी रहता है।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "The source states that the Andaman and Nicobar archipelago consists of 572 islands, of which only a few can be visited.",
+      "subject": "Archipelago structure",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 125,
+        "source_quote": "अंडमान निकोबार 572 द्वीपों का समूह है जिसमें से कुछ ही द्वीपों पर जाना संभव है।"
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "The source states that Cellular Jail has 694 cells, including the cell where Veer Savarkar was imprisoned.",
+      "subject": "Cellular Jail cells",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 493,
+        "source_quote": "इस जेल के अंदर 694 कोठरियां हैं। इनमें से महान स्वतंत्रता सेनानी श्री वीर सावरकर जी की बंदी कोठरी भी स्थित है।"
+      }
+    },
+    {
+      "claim_id": "claim_003",
+      "statement": "The source states that Netaji Subhash Chandra Bose hoisted the Tricolour for the first time in India at Flag Point in 1943.",
+      "subject": "Flag Point history",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1147,
+        "source_quote": "फ्लैग पॉइंट पर 1943 में नेताजी सुभाष चंद्र बोस जी ने भारत में पहली बार तिरंगा फहराया था।"
+      }
+    }
+  ]
+}

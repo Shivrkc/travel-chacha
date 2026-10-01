@@ -1,0 +1,254 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "andaman_complete_guide_transcript_04",
+  "metadata": {
+    "title": "Andaman Complete Guide with Itinerary",
+    "total_duration_minutes": 26,
+    "source_video_id": "transcript_4"
+  },
+  "summary": {
+    "trip_duration": {
+      "value": "6 Days 5 Nights",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp_seconds": 903,
+        "source_quote": "five nights 6 days itinary in this video"
+      }
+    },
+    "best_time_to_visit": {
+      "value": "October to February; avoid May to mid-September",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp_seconds": 504,
+        "source_quote": "October to February is generally considered the best time to visit andman... avoid visiting andan between May to mid-september"
+      }
+    },
+    "estimated_budget": {
+      "value": "Approximately INR 87,540 for a couple for a 5-night 6-day tour",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp_seconds": 1500,
+        "source_quote": "In total it will cost around 87540 rupees for a couple for a five night Six Days Tour"
+      }
+    }
+  },
+  "itinerary_breakdown": [
+    {
+      "day": 1,
+      "activities": [
+        {
+          "activity": "Arrive in Andaman and check into hotel",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 934,
+            "source_quote": "on day one arrive in Andaman and check into your hotel"
+          }
+        },
+        {
+          "activity": "Visit Cellular Jail",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 937,
+            "source_quote": "visit cellular jail"
+          }
+        },
+        {
+          "activity": "Visit Flag Point",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 938,
+            "source_quote": "flago"
+          }
+        },
+        {
+          "activity": "Watch the light and sound show in the evening",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 939,
+            "source_quote": "and watch the light and sound show in the evening"
+          }
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "activities": [
+        {
+          "activity": "Transfer to Havelock Island",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 941,
+            "source_quote": "on day two transfer to havlock Island"
+          }
+        },
+        {
+          "activity": "Visit Elephant Beach and Radhanagar Beach",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 943,
+            "source_quote": "and visit elephant Beach and radan nagar Beach"
+          }
+        },
+        {
+          "activity": "End the day with seafood at Mango Tree Restaurant",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 946,
+            "source_quote": "end your day with a delicious seafood at Mango Tree Restaurant"
+          }
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "activities": [
+        {
+          "activity": "Catch a beautiful sunrise at Kalapathar Beach",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 950,
+            "source_quote": "on day three catch a beautiful sunrise at kalap beach"
+          }
+        },
+        {
+          "activity": "Go for scuba diving",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 953,
+            "source_quote": "then go for scuba diving"
+          }
+        },
+        {
+          "activity": "Have lunch at a cafe",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 955,
+            "source_quote": "and have lunch at any fancy cafe"
+          }
+        },
+        {
+          "activity": "Get a photoshoot done at Radhanagar Beach or have a romantic date night by the beach",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 1000,
+            "source_quote": "next you can get a photo shoot done at ranagar beach or have a romantic date night by the beach"
+          }
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "activities": [
+        {
+          "activity": "Transfer to Neil Island, check in, and have lunch",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 1005,
+            "source_quote": "on day four transfer to Neil Island after checking in and having lunch"
+          }
+        },
+        {
+          "activity": "Visit Natural Bridge at Lakshmanpur Beach 2",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 1009,
+            "source_quote": "visit Natural Bridge at lakshmanpur beach 2"
+          }
+        },
+        {
+          "activity": "End your day by watching the sunset at Lakshmanpur Beach 1",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 1013,
+            "source_quote": "and end your day by watching the sunset at lakshmanpur beach 1"
+          }
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "activities": [
+        {
+          "activity": "Visit Sitapur Beach for sunrise and Bharatpur Beach for water sports",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 1017,
+            "source_quote": "on day five visit sitapur Beach for Sunrise and batur Beach for water sports"
+          }
+        },
+        {
+          "activity": "Transfer back to Port Blair by second half",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 1022,
+            "source_quote": "transfer back to Port Blair by second half"
+          }
+        },
+        {
+          "activity": "Spend rest of the evening shopping at a local market or taking a stroll along the Marina Park",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 1025,
+            "source_quote": "spend rest of the evening shopping at a local market or taking a stroll along the marina Park"
+          }
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "activities": [
+        {
+          "activity": "Visit Ross Island in the morning depending on flight time before catching return flight",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 1031,
+            "source_quote": "on day 6 depending on your flight time visit Ross Island in the morning before catching your return flight"
+          }
+        }
+      ]
+    }
+  ],
+  "additional_recommendations": [
+    {
+      "name": "Mango Tree Restaurant",
+      "details": "Restaurant recommended by the source for seafood on Havelock Island",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp_seconds": 946,
+        "source_quote": "end your day with a delicious seafood at Mango Tree Restaurant"
+      }
+    },
+    {
+      "name": "Sagarika Emporium",
+      "details": "Government outlet in Port Blair recommended by the source for buying authentic local products",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp_seconds": 1346,
+        "source_quote": "One authentic place to buy these items is the government Outlet called sagarika Emporium in Port player"
+      }
+    }
+  ]
+}

@@ -1,0 +1,580 @@
+{
+"schema_version": "1.0.0",
+"document_id": "exp_andaman_shubham_01",
+"metadata": {
+"source_video_id": "andaman_trip_planning_shubham",
+"title": "अंडमान की पूरी ट्रिप की प्लानिंग | Andaman Complete Trip Planning",
+"publisher": "Distance Between",
+"published_date": null,
+"processed_at": "2026-09-07T19:32:34Z"
+},
+"destinations": [
+{
+"name": "Sri Vijaya Puram",
+"aliases": [
+"Port Blair"
+],
+"country": "India",
+"region": "Andaman and Nicobar Islands",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 66,
+"source_quote": "अंडमान की कैपिटल श्री विजयपुरम है और यहां पहुंचने के लिए आपको इसी एयरपोर्ट पर आना होगा।"
+}
+},
+{
+"name": "Swaraj Dweep",
+"aliases": [
+"Havelock Island"
+],
+"country": "India",
+"region": "Andaman and Nicobar Islands",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 322,
+"source_quote": "यह हैवलॉक पूरे अंडमान का चार्म है"
+}
+},
+{
+"name": "Shaheed Dweep",
+"aliases": [
+"Neil Island"
+],
+"country": "India",
+"region": "Andaman and Nicobar Islands",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 940,
+"source_quote": "सुबह करीब 9:00 बजे वाली क्रूज से आप नील आइलैंड के लिए निकलेंगे।"
+}
+},
+{
+"name": "Ross Island",
+"country": "India",
+"region": "Andaman and Nicobar Islands",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1215,
+"source_quote": "आप रॉस आइलैंड के लिए जाएंगे।"
+}
+},
+{
+"name": "North Bay Island",
+"country": "India",
+"region": "Andaman and Nicobar Islands",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1221,
+"source_quote": "रॉस आइलैंड एंड नॉर्थ वे आइलैंड के लिए"
+}
+},
+{
+"name": "Baratang",
+"country": "India",
+"region": "Andaman and Nicobar Islands",
+"coordinates": null,
+"evidence": {
+"data_origin": "inferred",
+"source_timestamp_seconds": 1502,
+"source_quote": "पोर्ट ब्लेयर से 12 टांग की डे ट्रिप पर भी जा सकते हैं।"
+}
+},
+{
+"name": "Diglipur",
+"country": "India",
+"region": "Andaman and Nicobar Islands",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1636,
+"source_quote": "डिगलीपुर तक भी जा सकते हैं।"
+}
+},
+{
+"name": "Little Andaman",
+"country": "India",
+"region": "Andaman and Nicobar Islands",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1650,
+"source_quote": "लिटिल अंडमान की भी ट्रिप कर सकते हैं"
+}
+},
+{
+"name": "Barren Island",
+"country": "India",
+"region": "Andaman and Nicobar Islands",
+"coordinates": null,
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 2036,
+"source_quote": "बैरन आइलैंड पर है"
+}
+}
+],
+"itinerary": [
+{
+"day_number": 1,
+"title": "Port Blair Sightseeing",
+"location": "Sri Vijaya Puram",
+"description": "Start trip at Cellular Jail around 9 to 10 AM.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 147,
+"source_quote": "डे वन में पोर्ट ब्लेयर में आप सबसे पहले सुबह 9:00 से 10:00 बजे सेलुलर जेल से अपनी ट्रिप की शुरुआत करेंगे"
+}
+},
+{
+"day_number": 2,
+"title": "Ferry to Swaraj Dweep (Havelock Island)",
+"location": "Swaraj Dweep",
+"description": "Depart early morning via jetty/ferry to Havelock.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 230,
+"source_quote": "सुबह के बज रहे हैं केवल 6:30 और मैं पहुंच चुका हूं यहां के हार्डो जेट्टी पर और यह है अपनी वो फरी जिससे मैं जाने वाला हूं हैवक के लिए।"
+}
+},
+{
+"day_number": 3,
+"title": "Elephant Beach Trip",
+"location": "Elephant Beach, Swaraj Dweep",
+"description": "Take a morning speedboat to Elephant Beach.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 703,
+"source_quote": "डे थ्री में आप सुबह 9:00 से 10:00 बजे के करीब एलीफेंट बीच के लिए बाय स्पीड बोट जाएंगे।"
+}
+},
+{
+"day_number": 4,
+"title": "Transfer to Shaheed Dweep (Neil Island)",
+"location": "Shaheed Dweep",
+"description": "Take a morning cruise to Neil Island.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 938,
+"source_quote": "डे फोर में सुबह करीब 9:00 बजे वाली क्रूज से आप नील आइलैंड के लिए निकलेंगे।"
+}
+},
+{
+"day_number": 5,
+"title": "Neil Island Sunrise and Return",
+"location": "Shaheed Dweep",
+"description": "Visit Sitapur Beach for sunrise.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1005,
+"source_quote": "डे फाइव में आज आप सुबह सनराइज देखने के लिए सीतापुर बीच को जाएंगे।"
+}
+},
+{
+"day_number": 6,
+"title": "Ross Island Excursion",
+"location": "Ross Island",
+"description": "If the Day 1 itinerary has already been completed, visit Ross Island; otherwise complete the remaining Day 1 sightseeing.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1206,
+"source_quote": "डे सिक्स में आप अगर आपकी डे वन की आइडनरी फॉलो नहीं हुई है तो आप उसे फॉलो करेंगे और पोर्ट ब्लेयर घूमेंगे। लेकिन अगर फॉलो हुई है तो आप रॉस आइलैंड के लिए जाएंगे।"
+}
+},
+{
+"day_number": 7,
+"title": "Return Journey",
+"location": "Sri Vijaya Puram",
+"description": "Return back home.",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1346,
+"source_quote": "डे सेवन में आप वापस अपने घर के लिए रिटर्न कर सकते हैं।"
+}
+}
+],
+"expenses": [
+{
+"item_description": "Flight from Kolkata, Bengaluru, or Chennai to Port Blair (one way)",
+"category": "transportation",
+"subcategory": "flight",
+"price_range": {
+"min_amount": 4000,
+"max_amount": 5000
+},
+"currency": "INR",
+"unit": "one_way",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 124,
+"source_quote": "कोलकाता, बेंगलुरु और चेन्नई से सबसे सस्ती 4 से ₹5,000 में ही वनवे की फ्लाइट"
+}
+},
+{
+"item_description": "Direct flight from Delhi to Port Blair (one way)",
+"category": "transportation",
+"subcategory": "flight",
+"price_range": {
+"min_amount": 12000,
+"max_amount": 13000
+},
+"currency": "INR",
+"unit": "one_way",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 129,
+"source_quote": "तो दिल्ली से लगभग 12 से ₹13,000 डायरेक्ट फ्लाइट के देने पड़ते हैं।"
+}
+},
+{
+"item_description": "Indirect flight from Delhi to Port Blair",
+"category": "transportation",
+"subcategory": "flight",
+"price_range": {
+"min_amount": 8000,
+"max_amount": 9000
+},
+"currency": "INR",
+"unit": "one_way",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 136,
+"source_quote": "लेकिन इनडायरेक्ट फ्लाइट्स 8 से ₹9,000 में ही दिल्ली से मिल जाती है।"
+}
+},
+{
+"item_description": "Cellular jail sound and light show booking",
+"category": "attraction_fee",
+"subcategory": "show",
+"amount": 300,
+"price_range": null,
+"currency": "INR",
+"unit": "unspecified",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 224,
+"source_quote": "जिसकी बुकिंग आप इस वेबसाइट से ₹300 में कर सकते हैं।"
+}
+},
+{
+"item_description": "Cruise starting prices",
+"category": "transportation",
+"subcategory": "cruise",
+"price_range": {
+"min_amount": 1200,
+"max_amount": 1300
+},
+"currency": "INR",
+"unit": "per_person",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 398,
+"source_quote": "क्रूज के प्राइसेस 1200 से ₹1300 से स्टार्ट हो जाते हैं"
+}
+},
+{
+"item_description": "Scuba diving activity",
+"category": "activity_fee",
+"subcategory": "scuba_diving",
+"price_range": {
+"min_amount": 3000,
+"max_amount": 6000
+},
+"currency": "INR",
+"unit": "per_activity",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 491,
+"source_quote": "जिसके लिए आपको लगभग 3 से ₹6000 एक्टिविटी की कैटेगरी के अकॉर्डिंग पे करना पड़ता है।"
+}
+},
+{
+"item_description": "Elephant beach speedboat round trip",
+"category": "transportation",
+"subcategory": "speedboat",
+"amount": 1000,
+"price_range": null,
+"currency": "INR",
+"unit": "round_trip",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 707,
+"source_quote": "जिसके राउंड ट्रिप के ₹1000 लगते हैं"
+}
+},
+{
+"item_description": "Ross Island and North Bay Island round trip by sharing speedboat",
+"category": "transportation",
+"subcategory": "speedboat",
+"amount": 870,
+"price_range": null,
+"currency": "INR",
+"unit": "per_person",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1230,
+"source_quote": "रॉस एंड नॉर्थ बे के राउंड ट्रिप के लिए ₹870 पर पर्सन के लेते हैं।"
+}
+},
+{
+"item_description": "Ross Island only speedboat trip",
+"category": "transportation",
+"subcategory": "speedboat",
+"amount": 470,
+"price_range": null,
+"currency": "INR",
+"unit": "per_person",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1235,
+"source_quote": "जबकि केवल रॉस आइलैंड जाना है तो ₹470"
+}
+},
+{
+"item_description": "North Bay only speedboat trip",
+"category": "transportation",
+"subcategory": "speedboat",
+"amount": 570,
+"price_range": null,
+"currency": "INR",
+"unit": "per_person",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1239,
+"source_quote": "और केवल नॉर्थ बे ही जाना है तो ₹570।"
+}
+},
+{
+"item_description": "Ross Island battery car rental",
+"category": "equipment_rental",
+"subcategory": "battery_car",
+"amount": 100,
+"price_range": null,
+"currency": "INR",
+"unit": "flat_fee",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1320,
+"source_quote": "आप पहुंचते ही यह बैटरी कार ₹100 में कर लें"
+}
+},
+{
+"item_description": "Baratang trip cab fee",
+"category": "transportation",
+"subcategory": "cab",
+"amount": 4500,
+"price_range": null,
+"currency": "INR",
+"unit": "per_vehicle_trip",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1533,
+"source_quote": "इस पूरी ट्रिप में कैप के ₹4500 देने पड़ते हैं। जिसमें एक से छह लोग बैठ सकते हैं।"
+}
+},
+{
+"item_description": "Baratang limestone cave fee with speedboat",
+"category": "attraction_fee",
+"subcategory": "cave_entry",
+"amount": 900,
+"price_range": null,
+"currency": "INR",
+"unit": "per_person",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1538,
+"source_quote": "₹900 पर पर्सन लाइमस्टोन केव की फीस स्पीड बोट के साथ"
+}
+},
+{
+"item_description": "Baratang mud volcano jeep fee",
+"category": "transportation",
+"subcategory": "jeep",
+"amount": 1000,
+"price_range": null,
+"currency": "INR",
+"unit": "per_vehicle_trip",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1542,
+"source_quote": "और मड वोल्केनो के ₹1000 जीप के जिसमें फोर पर्सन बैठ सकते हैं।"
+}
+},
+{
+"item_description": "Coconut water at tourist spots",
+"category": "food_beverage",
+"subcategory": "coconut_water",
+"amount": 40,
+"price_range": null,
+"currency": "INR",
+"unit": "per_piece",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1716,
+"source_quote": "इस साइज का यह यहां पर मिल जाता है आपको ₹40 में।"
+}
+},
+{
+"item_description": "Port Blair hotel stay",
+"category": "accommodation",
+"subcategory": "hotel",
+"amount": 4000,
+"price_range": null,
+"currency": "INR",
+"unit": "per_night",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1820,
+"source_quote": "होटल आपको पोर्ट ब्लेयर में टू नाइट्स का लगभग ₹4000 पर नाइट टू एडल्ट्स का पड़ेगा।"
+}
+},
+{
+"item_description": "Havelock and Neil resort stay",
+"category": "accommodation",
+"subcategory": "resort",
+"amount": 8000,
+"price_range": null,
+"currency": "INR",
+"unit": "per_night",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1830,
+"source_quote": "हैवलॉक और नील मिला के थ्री नाइट्स के लिए रिसोर्ट बुक करें जो ₹8000 पर नाइट टू एडल्ट्स का रखते हैं"
+}
+},
+{
+"item_description": "Scooty rental per day",
+"category": "equipment_rental",
+"subcategory": "scooty",
+"amount": 500,
+"price_range": null,
+"currency": "INR",
+"unit": "per_day",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1935,
+"source_quote": "स्कूटी का यूज करें तो ₹500 पर डे के हिसाब से"
+}
+},
+{
+"item_description": "Barren Island day trip ship ticket",
+"category": "transportation",
+"subcategory": "ship",
+"amount": 3500,
+"price_range": null,
+"currency": "INR",
+"unit": "per_person",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 2045,
+"source_quote": "फिलहाल वीक में एक शिप ₹3500 पर पर्सन के लेकर डे ट्रिप कराती है।"
+}
+}
+],
+"practical_information": [
+{
+"topic": "airport_transport",
+"details": {
+"options": "taxi only right outside the airport"
+},
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 40,
+"source_quote": "बाहर जाने के लिए आपको केवल एक ऑप्शन मिलता है टैक्सी का।"
+}
+},
+{
+"topic": "ferry_booking",
+"details": {
+"recommended_cruise": "Green Ocean 1",
+"reason": "open deck"
+},
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 332,
+"source_quote": "लेकिन आप ग्रीन ओशियन वन ही चूज़ करें क्योंकि इसमें ओपन डेक मिलता है"
+}
+},
+{
+"topic": "connectivity",
+"details": {
+"elephant_beach_network": "none",
+"online_payment": "unavailable"
+},
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 722,
+"source_quote": "क्योंकि यहां नेटवर्क नहीं होता तो ऑनलाइन पेमेंट नहीं कर सकते।"
+}
+},
+{
+"topic": "languages_spoken",
+"details": {
+"languages": "Hindi, Bengali, Tamil, Malayalam"
+},
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1029,
+"source_quote": "तो यहां हिंदी, बंगाली, तमिल, मलयालम सभी बोलने वाले मिल जाएंगे। इसलिए लैंग्वेज की प्रॉब्लम फेस नहीं करनी पड़ती।"
+}
+},
+{
+"topic": "photography_restrictions",
+"details": {
+"restriction": "strictly prohibited"
+},
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1152,
+"source_quote": "फोटोग्राफी वीडियोग्राफी अलाउ नहीं है।"
+}
+},
+{
+"topic": "best_time_to_visit",
+"details": {
+"months": "October to March"
+},
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 1424,
+"source_quote": "और यहां पर जो बेस्ट टाइम होता है घूमने के लिए वो होता है आपके लिए अक्टूबर से मार्च।"
+}
+}
+],
+"claims": [
+{
+"claim_id": "claim_001",
+"statement": "The source identifies the airport as the only airport serving as an entry point to Andaman.",
+"subject": "Andaman airport",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 31,
+"source_quote": "पहुंच चुका हूं मैं अंडमान के नए नवेले से इकलौते एयरपोर्ट पर।"
+}
+},
+{
+"claim_id": "claim_002",
+"statement": "Cellular jail offers a sound and light show bookable online for 300 INR.",
+"subject": "Cellular Jail",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 220,
+"source_quote": "सेलुलर जेल का साउंड एंड लाइट शो देखेंगे। जिसकी बुकिंग आप इस वेबसाइट से ₹300 में कर सकते हैं।"
+}
+},
+{
+"claim_id": "claim_003",
+"statement": "Barren Island is India's only active volcano.",
+"subject": "Barren Island Volcano",
+"evidence": {
+"data_origin": "explicit",
+"source_timestamp_seconds": 2033,
+"source_quote": "अंडमान में ही इंडिया का इकलौता एक्टिव वोल्केनो भी है जो बैरन आइलैंड पर है"
+}
+}
+]
+}

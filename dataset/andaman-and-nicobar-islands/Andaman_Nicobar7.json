@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_andaman_travel_guide_07",
+  "metadata": {
+    "source_video_id": "transcript_7",
+    "title": "Andaman Travel Guide Transcript 7",
+    "publisher": "Anuj Bucket",
+    "published_date": null,
+    "processed_at": "2026-06-06T00:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Port Blair",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 239,
+        "source_quote": "Port Blair"
+      }
+    },
+    {
+      "name": "Havelock Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 533,
+        "source_quote": "Havelock ko manjit Swaraj beta"
+      }
+    },
+    {
+      "name": "Neil Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 537,
+        "source_quote": "Neil beta hoti mujhe Shahid beta hoti"
+      }
+    },
+    {
+      "name": "Barren Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 518,
+        "source_quote": "Baren Island"
+      }
+    },
+    {
+      "name": "Elephant Beach",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 336,
+        "source_quote": "Elephant Beach"
+      }
+    }
+  ],
+  "itinerary": [],
+  "expenses": [
+    {
+      "item_description": "Return flight ticket — Mumbai route",
+      "category": "transportation",
+      "subcategory": "flight",
+      "amount": 15000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 132,
+        "source_quote": "15000 se rate matlab return flight ticket Mumbai"
+      }
+    }
+  ],
+  "practical_information": [],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "The source describes Barren Island as India's only active volcano center.",
+      "subject": "Volcano",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 518,
+        "source_quote": "Bharat ka til ekam aur sakriy jwalamukhi kendra manjhaj Baren Island"
+      }
+    }
+  ]
+}

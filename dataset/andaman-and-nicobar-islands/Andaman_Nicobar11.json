@@ -1,0 +1,425 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_andaman_travel_guide_11",
+  "metadata": {
+    "source_video_id": "transcript_11",
+    "title": "Andaman Travel Guide Transcript 11",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-06-06T00:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Port Blair",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 237,
+        "source_quote": "Port Blair"
+      }
+    },
+    {
+      "name": "Neil Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 246,
+        "source_quote": "Neil Island"
+      }
+    },
+    {
+      "name": "Ross Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 310,
+        "source_quote": "Ross Island"
+      }
+    },
+    {
+      "name": "Elephant Beach",
+      "country": "India",
+      "region": "Havelock Island",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 330,
+        "source_quote": "Elephant Beach is one of the attractions located on Havelock Island."
+      }
+    },
+    {
+      "name": "Havelock Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 332,
+        "source_quote": "Havelock Island"
+      }
+    },
+    {
+      "name": "North Bay",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 439,
+        "source_quote": "North Bay"
+      }
+    },
+    {
+      "name": "South Button",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 498,
+        "source_quote": "South Button"
+      }
+    },
+    {
+      "name": "Tamarind Camp",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 499,
+        "source_quote": "Tamarind Camp"
+      }
+    },
+    {
+      "name": "Kalipur",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 501,
+        "source_quote": "Kalipur"
+      }
+    },
+    {
+      "name": "North Bay Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 502,
+        "source_quote": "North Bay Island"
+      }
+    },
+    {
+      "name": "Chidiya Tapu",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 519,
+        "source_quote": "Chidiya Tapu"
+      }
+    },
+    {
+      "name": "Kala Pahaad",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 520,
+        "source_quote": "Kala Pahaad"
+      }
+    },
+    {
+      "name": "Mount Harriet National Park",
+      "country": "India",
+      "region": "Port Blair",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 538,
+        "source_quote": "Mount Harriet National Park is the tropical evergreen forest in Port Blair"
+      }
+    },
+    {
+      "name": "Parrot Island",
+      "country": "India",
+      "region": "Baratang",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 546,
+        "source_quote": "The Parrot Island near Baratang"
+      }
+    },
+    {
+      "name": "Sippi Ghat",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 555,
+        "source_quote": "Sippi Ghat"
+      }
+    },
+    {
+      "name": "Farar Ganj",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 559,
+        "source_quote": "Farar Ganj"
+      }
+    },
+    {
+      "name": "Cellular Jail",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 617,
+        "source_quote": "Cellular Jail"
+      }
+    },
+    {
+      "name": "Baratang",
+      "country": "India",
+      "region": "South and Middle Andaman",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 642,
+        "source_quote": "Baratang is a small island located between the South and Middle Andaman"
+      }
+    }
+  ],
+  "itinerary": [],
+  "expenses": [
+    {
+      "item_description": "Budget traveler cost including food and travel",
+      "category": "miscellaneous",
+      "subcategory": "daily_budget",
+      "amount": 2000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 736,
+        "source_quote": "The cost, including food and travel, would be somewhere around 2000 per day for budget travellers."
+      }
+    },
+    {
+      "item_description": "Mid-range traveler cost per day",
+      "category": "miscellaneous",
+      "subcategory": "daily_budget",
+      "price_range": {
+        "min_amount": 3500,
+        "max_amount": 6000
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 747,
+        "source_quote": "For mid-range travellers, who are comfortable in large decent rooms, eat in local restaurants and commute on public taxis, the cost can go up to INR 3500-6000 per day."
+      }
+    },
+    {
+      "item_description": "Luxury traveler cost per day",
+      "category": "miscellaneous",
+      "subcategory": "daily_budget",
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 800,
+        "source_quote": "For luxury travellers, who book rooms in five-star hotels and top-of-the-line resorts, eat in fine cafes and restaurants, and commute on privately hired vehicles, the cost would be above INR 7000 per day."
+      }
+    },
+    {
+      "item_description": "Sea Walk water sport",
+      "category": "activity_fee",
+      "subcategory": "sea_walk",
+      "amount": 3500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 823,
+        "source_quote": "Sea Walk - 3500 INR/Person;"
+      }
+    },
+    {
+      "item_description": "Scuba Diving water sport",
+      "category": "activity_fee",
+      "subcategory": "scuba_diving",
+      "amount": 3500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 823,
+        "source_quote": "Scuba Diving - 3500 INR/Person;"
+      }
+    },
+    {
+      "item_description": "Banana Boat Ride water sport",
+      "category": "activity_fee",
+      "subcategory": "banana_boat",
+      "amount": 600,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 831,
+        "source_quote": "Banana Boat Ride - 600 INR/Person;"
+      }
+    },
+    {
+      "item_description": "Jet Ski Ride water sport",
+      "category": "activity_fee",
+      "subcategory": "jet_ski",
+      "amount": 600,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 831,
+        "source_quote": "Jet Ski Ride- 600 INR/Person;"
+      }
+    },
+    {
+      "item_description": "Semi Submarine Ride water sport",
+      "category": "activity_fee",
+      "subcategory": "semi_submarine",
+      "amount": 1850,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 831,
+        "source_quote": "Semi Submarine Ride - 1850 INR/Person;"
+      }
+    },
+    {
+      "item_description": "Glass Bottom Boat Ride water sport",
+      "category": "activity_fee",
+      "subcategory": "glass_bottom_boat",
+      "amount": 700,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 831,
+        "source_quote": "Glass Bottom Boat Ride - 700 INR/Person."
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "territory_structure",
+      "details": {
+        "total_islands": 572
+      },
+      "notes": "Andaman and Nicobar Islands is a union territory of India.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 104,
+        "source_quote": "Andaman and Nicobar Islands is a union territory of India consisting of a total of 572 islands."
+      }
+    },
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "months": "October to May",
+        "temperature_range_celsius": "23° C to 35° C"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 141,
+        "source_quote": "The best season to visit the island group is from October to May. That's when the temperature is pleasant and ranges from 23° C to 35° C."
+      }
+    },
+    {
+      "topic": "how_to_reach",
+      "details": {
+        "air": "Accessible by air",
+        "water": "Accessible by boat"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 706,
+        "source_quote": "Andaman and Nicobar Islands are accessible by air and boat."
+      }
+    },
+    {
+      "topic": "food_and_diet",
+      "details": {
+        "staple_diet": "Rice, coconut, spices, and lots of seafood"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 846,
+        "source_quote": "The staple diet of Andaman includes rice, coconut, spices, and lots of seafood."
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "The source states that the Andaman and Nicobar Islands are a submerged extension of the Arakan Mountains.",
+      "subject": "Geological origin",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 127,
+        "source_quote": "Surprisingly, all of this is a submerged extension of the Arakan Mountains, which lay hidden underwater."
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "The source states that Ross Island is known as the 'Paris of the East' and was named after Daniel Ross.",
+      "subject": "Ross Island background",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 313,
+        "source_quote": "Also known as the ‘Paris of the East’, the island was named after Daniel Ross, a British marine surveyor."
+      }
+    },
+    {
+      "claim_id": "claim_003",
+      "statement": "The source states that Cellular Jail was used by the British to imprison political prisoners of India and Africa.",
+      "subject": "Cellular Jail history",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 624,
+        "source_quote": "Britishers used this jail to imprison the political prisoners of India and Africa."
+      }
+    }
+  ]
+}

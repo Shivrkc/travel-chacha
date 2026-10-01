@@ -1,0 +1,232 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_andaman_travel_guide_13",
+  "metadata": {
+    "source_video_id": "transcript_13",
+    "title": "Andaman Travel Guide Transcript 13",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-06-06T00:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Neil Island",
+      "country": "India",
+      "region": "Shaheed Dweep",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 3,
+        "source_quote": "नील आइलैंड जिसको अब कहा जाता है शहीद द्वीप"
+      }
+    },
+    {
+      "name": "Port Blair",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 23,
+        "source_quote": "पोर्ट ब्लर में"
+      }
+    },
+    {
+      "name": "Havelock Island",
+      "country": "India",
+      "region": "Swaraj Dweep",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 51,
+        "source_quote": "हैवलॉक आइलैंड में"
+      }
+    },
+    {
+      "name": "Bharatpur Beach",
+      "country": "India",
+      "region": "Neil Island",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 196,
+        "source_quote": "भरतपुर लक्ष्मणपुर बीची"
+      }
+    },
+    {
+      "name": "Laxmanpur Beach",
+      "country": "India",
+      "region": "Neil Island",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 196,
+        "source_quote": "भरतपुर लक्ष्मणपुर बीची"
+      }
+    },
+    {
+      "name": "Laxmanpur 2 Beach",
+      "country": "India",
+      "region": "Neil Island",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 998,
+        "source_quote": "लक्ष्मणपुर टू बीच"
+      }
+    }
+  ],
+  "itinerary": [],
+  "expenses": [
+    {
+      "item_description": "Makruzz ferry premium ticket from Havelock to Neil Island",
+      "category": "transportation",
+      "subcategory": "ferry",
+      "amount": 1650,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 110,
+        "source_quote": "चार्ज है 1650 प्रति पर्सन लक् प्रीमियम का"
+      }
+    },
+    {
+      "item_description": "Makruzz ferry luxury ticket from Havelock to Neil Island",
+      "category": "transportation",
+      "subcategory": "ferry",
+      "amount": 2200,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "medium",
+        "source_timestamp_seconds": 116,
+        "source_quote": "उसके बाद लक् 2200 के ऐसा कुछ रेट रहता है"
+      }
+    },
+    {
+      "item_description": "Royal class ferry ticket",
+      "category": "transportation",
+      "subcategory": "ferry",
+      "amount": 3000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "medium",
+        "source_timestamp_seconds": 293,
+        "source_quote": "रॉयल की टिकट क्या रहती है 3000 3000 की"
+      }
+    },
+    {
+      "item_description": "Luxury class ferry ticket",
+      "category": "transportation",
+      "subcategory": "ferry",
+      "amount": 2000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 297,
+        "source_quote": "और उसके बाद लक्स रहती है वो 2000 की"
+      }
+    },
+    {
+      "item_description": "Secondary/Deluxe class ferry ticket",
+      "category": "transportation",
+      "subcategory": "ferry",
+      "amount": 1600,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 298,
+        "source_quote": "और ये 16 1600 के आसपास है ना"
+      }
+    },
+    {
+      "item_description": "Scooty rental from Maharaja Travels",
+      "category": "transportation",
+      "subcategory": "scooty_rental",
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1819,
+        "source_quote": "ये टू व्हीलर भी रेंट पे देते हैं ₹500 के हिसाब से"
+      }
+    },
+    {
+      "item_description": "Scooty rental security deposit",
+      "category": "miscellaneous",
+      "subcategory": "deposit",
+      "amount": null,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "flat_fee",
+      "evidence": {
+        "data_origin": "not_stated",
+        "confidence": "low",
+        "source_timestamp_seconds": 1825,
+        "source_quote": "000 इनका सिक्योरिटी सेट रहता है जो कि रिफंडेबल रहता है"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "ferry_travel",
+      "details": {
+        "duration_havelock_to_neil": "1 hour",
+        "operators": "Nautica, Makruzz"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 107,
+        "source_quote": "एक घंटा लगाती है हैवलॉक से नील आइलैंड... चाहे फिर वो नटका हो कि मैक्रूज हो"
+      }
+    },
+    {
+      "topic": "temple_information",
+      "details": {
+        "founder": "Uttam Chand Singhi"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 21,
+        "source_quote": "बहुत सा भव्य सा खूबसूरत सा मंदिर बनाया है उत्तम चंद सिंघवी जी ने यहाँ पोर्ट ब्लर में"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "The source states that Havelock Island and Neil Island were originally named by Britishers.",
+      "subject": "Island naming history",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 348,
+        "source_quote": "जो भी ये नील आइलैंड है हैवलॉक आइलैंड है ये सब ब्रिटिशर के द्वारा नाम रखा गया था"
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "The source states that Havelock Island was renamed Swaraj Dweep and Neil Island was renamed Shaheed Dweep.",
+      "subject": "Island renaming",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 381,
+        "source_quote": "जैसे कि हैवलॉक आइलैंड का नाम चेंज होके स्वराज द्वीप है उसी तरीके से नील आइलैंड का भी नाम चेंज होके है शहीद द्वीप"
+      }
+    }
+  ]
+}

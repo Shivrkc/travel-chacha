@@ -1,0 +1,305 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_andaman_travel_guide_14",
+  "metadata": {
+    "source_video_id": "transcript_14",
+    "title": "Andaman Travel Guide Transcript 14",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-06-06T00:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Port Blair",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 133,
+        "source_quote": "पोर्ट ब्लेयर"
+      }
+    },
+    {
+      "name": "Chidiya Tapu",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 27,
+        "source_quote": "चिड़िया टापू"
+      }
+    },
+    {
+      "name": "Munda Pahar",
+      "country": "India",
+      "region": "Chidiya Tapu",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 27,
+        "source_quote": "मुंडा पहाड़"
+      }
+    },
+    {
+      "name": "Cellular Jail",
+      "country": "India",
+      "region": "Port Blair",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 527,
+        "source_quote": "सेलुलर जेल"
+      }
+    },
+    {
+      "name": "Ross Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 546,
+        "source_quote": "रोस आइलैंड"
+      }
+    },
+    {
+      "name": "Netaji Subhash Chandra Bose Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 550,
+        "source_quote": "नेताजी सुभाष चंद्र बोस आइलैंड"
+      }
+    },
+    {
+      "name": "Marina Park",
+      "country": "India",
+      "region": "Port Blair",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 595,
+        "source_quote": "मरीना पार्क"
+      }
+    },
+    {
+      "name": "Mahatma Gandhi Marine National Park",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 619,
+        "source_quote": "महात्मा गांधी राष्ट्रीय उद्यान"
+      }
+    },
+    {
+      "name": "Jolly Buoy Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 620,
+        "source_quote": "जोलीबॉय आइलैंड"
+      }
+    },
+    {
+      "name": "North Bay",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "normalized",
+        "source_timestamp_seconds": 626,
+        "source_quote": "नॉर्थ में बंबू प्लैट [नॉर्थ बे]"
+      }
+    },
+    {
+      "name": "Havelock Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 641,
+        "source_quote": "हैवलॉक आइलैंड"
+      }
+    },
+    {
+      "name": "Baratang",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 659,
+        "source_quote": "बारतांग"
+      }
+    },
+    {
+      "name": "Barren Volcano",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 709,
+        "source_quote": "बैरन एक्टिव वोल्केनो"
+      }
+    }
+  ],
+  "itinerary": [],
+  "expenses": [
+    {
+      "item_description": "Food expense per meal",
+      "category": "food_beverage",
+      "subcategory": "meal",
+      "price_range": {
+        "min_amount": 100,
+        "max_amount": 400
+      },
+      "currency": "INR",
+      "unit": "per_meal",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 229,
+        "source_quote": "लगभग आ जाता है आपका खाने का खर्चा 100 ₹150 से स्टार्ट हो जाता है... 150 ₹100 ₹200 ₹300 ₹400"
+      }
+    },
+    {
+      "item_description": "Hotel accommodation cost per person",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "price_range": {
+        "min_amount": 600,
+        "max_amount": 1000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 248,
+        "source_quote": "होटल के खर्चे में आपका आ जाता है 600, 700, 800, 900, 10 [1000] हर व्यक्ति के हिसाब से मैं बोल रहा हूँ।"
+      }
+    },
+    {
+      "item_description": "Scooty rental",
+      "category": "transportation",
+      "subcategory": "scooty_rental",
+      "price_range": {
+        "min_amount": 400,
+        "max_amount": 800
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 313,
+        "source_quote": "400 से ₹800 800 ऐसे"
+      }
+    },
+    {
+      "item_description": "Cellular Jail entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 30,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 529,
+        "source_quote": "उसका एंट्री चार्जेस है ₹30 लगते हैं।"
+      }
+    },
+    {
+      "item_description": "Cellular Jail night show ticket",
+      "category": "attraction_fee",
+      "subcategory": "show_ticket",
+      "price_range": {
+        "min_amount": 300,
+        "max_amount": 400
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 531,
+        "source_quote": "और नाइट शो वगैरह देखते हैं तो उसके ₹300 से ₹400 लगते हैं।"
+      }
+    },
+    {
+      "item_description": "Boat ride from Marina Park to Ross Island",
+      "category": "transportation",
+      "subcategory": "boat_ride",
+      "price_range": {
+        "min_amount": 400,
+        "max_amount": 500
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 597,
+        "source_quote": "मरीना पार्क से आपको 400 से 500 500 के करीब समझ लो पर्सन आपको एक नाव से ले जाया जाता है।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "recommended_months": "October to April",
+        "additional_months_mentioned": "January, February, and March"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 142,
+        "source_quote": "अक्टूबर से अप्रैल के बीच आप आ जाए। जनवरी, फरवरी, अक्टूबर से अप्रैल के बीच और जनवरी, फरवरी फरवरी या मार्च तक के अंदर आप यहाँ पे पोर्ट प्लेयर वगैरह घूम सकते हैं..."
+      }
+    },
+    {
+      "topic": "bike_rental_requirements",
+      "details": {
+        "license_required": true,
+        "helmet_required": true
+      },
+      "notes": "Driving license and helmet are compulsory for scooty rentals.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 317,
+        "source_quote": "आपके पास ड्राइविंग लाइसेंस वगैरह होना जरूरी है कंपलसरी और यहाँ पे हेलमेट वगैरह कंपलसरी है।"
+      }
+    },
+    {
+      "topic": "payment_methods",
+      "details": {
+        "upi_availability": "Does not work reliably everywhere"
+      },
+      "notes": "Carry physical cash instead of relying on UPI/PhonePe.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 819,
+        "source_quote": "कृपया करके यूपीआई फोन पे का यूज़ न करें। मतलब यूपीआई फोन पे उतना ज्यादा चलता नहीं है। तो कैश कैरी करके ही चलें।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "The source states that Ross Island was renamed to Netaji Subhash Chandra Bose Island.",
+      "subject": "Ross Island renaming",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 546,
+        "source_quote": "पहले रोस आइलैंड था। रोस आइलैंड से नाम चेंज करके उसका नेताजी सुभाष चंद्र बोस आइलैंड कर दिया गया।"
+      }
+    }
+  ]
+}

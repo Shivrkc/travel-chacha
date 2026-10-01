@@ -1,0 +1,387 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_andaman_travel_guide_16",
+  "metadata": {
+    "source_video_id": "transcript_16",
+    "title": "Andaman Travel Guide Transcript 16",
+    "publisher": null,
+    "published_date": null,
+    "processed_at": "2026-06-06T00:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Sri Vijaya Puram",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 110,
+        "source_quote": "अंडमान की कैपिटल श्री विजयपुरम है जिसे पहले पोर्ट ब्लेयर कहते थे"
+      }
+    },
+    {
+      "name": "Havelock",
+      "country": "India",
+      "region": "Swaraj Dweep",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 322,
+        "source_quote": "पोर्ट ब्लेयर से हैवलॉक और नील आइलैंड के लिए ही जाते हैं। हैवलॉक को अब स्वराज द्वीप कहते हैं"
+      }
+    },
+    {
+      "name": "Neil Island",
+      "country": "India",
+      "region": "Shaheed Dweep",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 323,
+        "source_quote": "हैवलॉक और नील आइलैंड के लिए ही जाते हैं... जबकि नील आइलैंड को शहीद द्वीप कहते हैं"
+      }
+    },
+    {
+      "name": "Ross Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 315,
+        "source_quote": "रॉस एंड नॉर्थ वे"
+      }
+    },
+    {
+      "name": "North Bay",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 316,
+        "source_quote": "रॉस एंड नॉर्थ वे"
+      }
+    },
+    {
+      "name": "Elephant Beach",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 318,
+        "source_quote": "एलीिफेंट बीच"
+      }
+    }
+  ],
+  "itinerary": [],
+  "expenses": [
+    {
+      "item_description": "Ship food / meal",
+      "category": "food_beverage",
+      "subcategory": "meal",
+      "price_range": {
+        "min_amount": 100,
+        "max_amount": 150
+      },
+      "currency": "INR",
+      "unit": "per_meal",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 56,
+        "source_quote": "शिप में फूड आपको अलग से बाय करना पड़ता है जो 100 से ₹150 में ही मिल जाता है।"
+      }
+    },
+    {
+      "item_description": "Mainland to Andaman government ship bunk class fare for non-islanders",
+      "category": "transportation",
+      "subcategory": "ship",
+      "amount": 4000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 141,
+        "source_quote": "और अगर नॉन आइलैंडर हैं यानी अंडमान के रहने वाले नहीं हैं तो आपको बंक क्लास के लिए लगभग ₹4000 देने होते हैं।"
+      }
+    },
+    {
+      "item_description": "Mainland to Andaman government ship second class fare for non-islanders",
+      "category": "transportation",
+      "subcategory": "ship",
+      "amount": 10000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 147,
+        "source_quote": "जबकि सेकंड क्लास के लिए लगभग ₹10,000।"
+      }
+    },
+    {
+      "item_description": "Mainland to Andaman government ship first class fare for non-islanders",
+      "category": "transportation",
+      "subcategory": "ship",
+      "amount": 1500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 150,
+        "source_quote": "फर्स्ट क्लास के लिए लगभग ₹1,500"
+      }
+    },
+    {
+      "item_description": "Mainland to Andaman government ship deluxe class fare for non-islanders (above ₹15,000)",
+      "category": "transportation",
+      "subcategory": "ship",
+      "amount": null,
+      "price_range": {
+        "min_amount": 15000,
+        "max_amount": null
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 154,
+        "source_quote": "और डीलक्स के लिए ₹15,000 से ज्यादा।"
+      }
+    },
+    {
+      "item_description": "Government ferry bunk class fare for non-islanders (Port Blair to Havelock/Neil)",
+      "category": "transportation",
+      "subcategory": "ferry",
+      "amount": 1140,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 409,
+        "source_quote": "पोर्ट ब्लेयर से हैवलॉक जाना हो या नील दोनों के लिए आपको बंक क्लास के लिए ₹1140"
+      }
+    },
+    {
+      "item_description": "Government ferry chair class fare for non-islanders",
+      "category": "transportation",
+      "subcategory": "ferry",
+      "amount": 920,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 412,
+        "source_quote": "तो चेयर के लिए ₹920"
+      }
+    },
+    {
+      "item_description": "Government ferry seat class fare for non-islanders",
+      "category": "transportation",
+      "subcategory": "ferry",
+      "amount": 665,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 415,
+        "source_quote": "और सीट के लिए ₹665 देने पड़ते हैं।"
+      }
+    },
+    {
+      "item_description": "Government ferry bunk class fare for islanders",
+      "category": "transportation",
+      "subcategory": "ferry",
+      "amount": 225,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 421,
+        "source_quote": "जबकि अंडमान के लोगों के लिए बंक क्लास के ₹225 ही लगते हैं।"
+      }
+    },
+    {
+      "item_description": "Government ferry chair class fare for islanders",
+      "category": "transportation",
+      "subcategory": "ferry",
+      "amount": 170,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 424,
+        "source_quote": "तो चेयर के ₹170"
+      }
+    },
+    {
+      "item_description": "Government ferry seat class fare for islanders",
+      "category": "transportation",
+      "subcategory": "ferry",
+      "amount": 95,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 426,
+        "source_quote": "और सीट के लिए तो ₹95 ही देने पड़ते हैं।"
+      }
+    },
+    {
+      "item_description": "Green Ocean 1 morning cruise ticket (Port Blair to Havelock)",
+      "category": "transportation",
+      "subcategory": "cruise",
+      "amount": 1400,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 553,
+        "source_quote": "जिसकी टिकट लगभग ₹1400 की एक पर्सन की पड़ती है।"
+      }
+    },
+    {
+      "item_description": "Green Ocean afternoon cruise ticket (cheapest private cruise)",
+      "category": "transportation",
+      "subcategory": "cruise",
+      "amount": 1000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 621,
+        "source_quote": "और सबसे सस्ता ग्रीन ओशियन वन की टिकट पड़ती है जो ₹1000 में ही मिल जाती है जो दोपहर के टाइमिंग वाली मिलती है।"
+      }
+    },
+    {
+      "item_description": "Notica cruise ticket",
+      "category": "transportation",
+      "subcategory": "cruise",
+      "amount": 1300,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 629,
+        "source_quote": "इसके बाद Notica की टिकट लगभग ₹1300 में मिलती है।"
+      }
+    },
+    {
+      "item_description": "ITT Majestic cruise ticket starting price",
+      "category": "transportation",
+      "subcategory": "cruise",
+      "amount": 1800,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 633,
+        "source_quote": "जबकि आईटी मैजेस्टिक की टिकट प्राइस ₹1800 से स्टार्ट हो जाती है"
+      }
+    },
+    {
+      "item_description": "Makruzz cruise ticket starting price",
+      "category": "transportation",
+      "subcategory": "cruise",
+      "amount": 1350,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 637,
+        "source_quote": "और मैक्रोज़ के टिकट ₹1350 से स्टार्ट होते हैं।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "mainland_ship_routes",
+      "details": {
+        "origins": "Kolkata, Chennai, and Vizag",
+        "duration_from_kolkata": "90 hours (~4 days)",
+        "duration_from_chennai_and_vizag": "66 hours (~3 days)"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 28,
+        "source_quote": "इंडिया के मेनलैंड से अंडमान तक जाने के लिए शिप कोलकाता, चेन्नई और वाइजेक से चलती है... कोलकाता से श्री विजयपुरम बाय शिप पहुंचने में 90 घंटे लगते हैं। यानी लगभग 4 दिन जबकि चेन्नई और वाइजेक से 66 आवर्स यानी लगभग 3 दिन।"
+      }
+    },
+    {
+      "topic": "government_ship_booking",
+      "details": {
+        "website": "stars website"
+      },
+      "notes": "The source refers to an online booking website as the 'STARS' website.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 214,
+        "source_quote": "गवर्नमेंट शिप या फेरी की बुकिंग आप ऑनलाइन ही कर सकते हैं। जिसके लिए आपको स्टार्स की इस वेबसाइट पर जाना होगा।"
+      }
+    },
+    {
+      "topic": "government_ferry_offline_booking",
+      "details": {
+        "office_name": "Directorate of Shipping Services (Phoenix Bay Jetty)"
+      },
+      "notes": "If online tickets are unavailable, morning queues at the offline ticket counter can be used.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 436,
+        "source_quote": "इसके लिए आपको डायरेक्टेट ऑफ शिपिंग सर्विज जाना होगा जिसे फोनिक्स बे जट्टी भी कहते हैं। जहाँ के टिकट काउंटर पर सुबह-सुबह पहुंच के भी आप टिकट करवा सकते हैं।"
+      }
+    },
+    {
+      "topic": "private_cruise_booking",
+      "details": {
+        "website": "bookmybott.com"
+      },
+      "notes": "The source describes this as the most authentic and reliable website for private cruise bookings.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 301,
+        "source_quote": "जबकि प्राइवेट क्रूज की बुकिंग आप bookmybott.com से कर सकते हैं। और अंडमान में प्राइवेट क्रूज बुकिंग के लिए यही सबसे ऑथेंटिक और रिलायबल वेबसाइट है।"
+      }
+    },
+    {
+      "topic": "private_cruise_operators",
+      "details": {
+        "operators": "Green Ocean, Notica, Makruzz, ITT Majestic"
+      },
+      "notes": "Green Ocean 1 features an open deck with music and dance.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 504,
+        "source_quote": "अंडमान में टोटल चार कंपनीज़ की क्रूज़ चलती हैं। ग्रीन ओशियन, Notica, मैक्रोज़ और आईटीT मैजेस्टिक।"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "The source states that Sri Vijaya Puram is the capital of Andaman and was formerly known as Port Blair.",
+      "subject": "Port Blair naming",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 109,
+        "source_quote": "अंडमान की कैपिटल श्री विजयपुरम है जिसे पहले पोर्ट ब्लेयर कहते थे"
+      }
+    }
+  ]
+}

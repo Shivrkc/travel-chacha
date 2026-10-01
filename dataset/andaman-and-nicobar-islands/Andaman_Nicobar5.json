@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "andaman_complete_guide_transcript_05",
+  "metadata": {
+    "title": "Andaman Complete Guide - Kunal ke Vlogs",
+    "total_duration_minutes": 51,
+    "source_video_id": "transcript_5"
+  },
+  "summary": {
+    "trip_duration": {
+      "value": "Multi-day Andaman tour covering Port Blair, Havelock Island, and Neil Island",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp_seconds": 130,
+        "source_quote": "हेवॉक आइलैंड, नील आइलैंड और पोर्ट ब्लेयर जैसी ब्यूटीफुल प्लेसेस है"
+      }
+    },
+    "best_time_to_visit": {
+      "value": "Not specified in this transcript",
+      "evidence": {
+        "data_origin": "not_stated",
+        "confidence": "high",
+        "source_timestamp_seconds": null,
+        "source_quote": null
+      }
+    },
+    "estimated_budget": {
+      "value": "Hotel costs of approximately INR 7,000 to 8,000 per day are mentioned in the transcript",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp_seconds": 240,
+        "source_quote": "7 से 8000 रुपये पर डे इसका किराया है"
+      }
+    }
+  },
+  "itinerary_breakdown": [
+    {
+      "day": 1,
+      "activities": [
+        {
+          "activity": "Arrive in Port Blair, rest, and visit Corbyn's Cove Beach in the evening",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 345,
+            "source_quote": "तो दोस्तों डे वन में जब आप पोर्ट ब्लेयर पहुंच जाओगे तो थोड़ा रेस्ट करके शाम तक निकल जाना है इस कॉरबिंस को बीच के लिए"
+          }
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "activities": [
+        {
+          "activity": "Travel from Port Blair to Havelock Island by ferry",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 548,
+            "source_quote": "तो दोस्तों डे टू में सुबह जल्दी उठकर... सीधा आ जाना है पोर्ट ब्लेयर सिटी के इस फेरी पॉइंट पर... और हैवलॉक आइलैंड हम आ चुके हैं"
+          }
+        },
+        {
+          "activity": "Visit Radhanagar Beach",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 917,
+            "source_quote": "सो फाइनली दोस्तों हम आ चुके हैं एशिया के टॉप सेवन बीचेस में से एक राधागर बीच पर"
+          }
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "activities": [
+        {
+          "activity": "Visit Kalapathar Beach in the morning",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 1202,
+            "source_quote": "तो दोस्तों डे थ्री में आपको सुबह निकल जाना हैवलॉक आइलैंड की एक और नई टूरिस्ट प्लेस पर और वो है यहां का यह काला पत्थर बीच"
+          }
+        },
+        {
+          "activity": "Visit Elephant Beach for water activities",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 1344,
+            "source_quote": "सीधा पहुंच जाओगे एलीिफेंटा बीच पर... सारी वाटर एक्टिविटीज जो है यहीं पर होती है"
+          }
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "activities": [
+        {
+          "activity": "Transfer from Havelock Island to Neil Island",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 1740,
+            "source_quote": "फिर से हम निकल चुके हैं आइलैंड से नील आइलैंड की तरफ... और पहुंच चुका हूं नील आइलैंड"
+          }
+        },
+        {
+          "activity": "Visit Bharatpur Beach and have lunch at Pawan Restaurant",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 1949,
+            "source_quote": "नील आइलैंड के भरतपुर बीच तक हम आ चुके हैं... पवन रेस्टोरेंट जहां पर हम दोनों ने खूब खाना खाया"
+          }
+        },
+        {
+          "activity": "Visit Lakshmanpur Beach 2 (Natural Bridge) and Lakshmanpur Beach 1 for sunset",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 2112,
+            "source_quote": "लक्ष्मणपुर टू बीच पर यानी नील आइलैंड की दूसरी फेमस टूरिस्ट प्लेस यानी नेचुरल ब्रिज पर... लक्ष्मणपुर वन बीच पर... स्पेशली फेमस है यहां के सनसेट के लिए"
+          }
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "activities": [
+        {
+          "activity": "Return to Port Blair from Neil Island; a day trip to North Bay Island and Ross Island is suggested",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 2418,
+            "source_quote": "डे फाइव में नील आइलैंड से फिर से आपको पोर्ट बेयर आना है... पोर्ट बेयर सिटी से आप नॉर्थवे आइलैंड और रोस आइलैंड की डे ट्रिप कर सकते हो"
+          }
+        }
+      ]
+    }
+  ],
+  "additional_recommendations": [
+    {
+      "name": "Lemon Tree Hotel",
+      "details": "Four-star hotel mentioned by the source",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp_seconds": 231,
+        "source_quote": "लेमन ट्री होटल का नाम है। फोर स्टार कैटेगरी का होटल है"
+      }
+    },
+    {
+      "name": "Symphony Palms Beach Resort",
+      "details": "Resort mentioned by the source",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp_seconds": 805,
+        "source_quote": "सिमफनी पाम्स बीच रिसोर्ट"
+      }
+    },
+    {
+      "name": "Cellular Jail",
+      "details": "Historical landmark in Port Blair associated with the Kala Pani punishment",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp_seconds": 3020,
+        "source_quote": "पोर्ट ब्लेयर की सबसे खास जगह है सेलुलर जेल. इस जेल को काला पानी की सजा के नाम से भी जाना जाता था"
+      }
+    }
+  ]
+}

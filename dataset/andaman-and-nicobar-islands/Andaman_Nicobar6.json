@@ -1,0 +1,592 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_andaman_travel_guide_06",
+  "metadata": {
+    "source_video_id": "transcript_6",
+    "title": "Andaman Nicobar Islands Complete Travel Guide",
+    "publisher": "Anuj Bucket",
+    "published_date": null,
+    "processed_at": "2026-06-06T00:00:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Andaman and Nicobar Islands",
+      "country": "India",
+      "region": "Extreme south of India",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 4,
+        "source_quote": "This island is situated in the extreme south of India."
+      }
+    },
+    {
+      "name": "Port Blair",
+      "country": "India",
+      "region": "South Andaman",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 239,
+        "source_quote": "South Andaman is the place where the capital of Andaman is, which is known as Port Blair or Shri Vijayapuram."
+      }
+    },
+    {
+      "name": "Havelock Island",
+      "country": "India",
+      "region": "South Andaman",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 243,
+        "source_quote": "Next to it, in South Andaman, there are Havelock and Neil Island, which are known as Swaraj and Shaheed Dweep."
+      }
+    },
+    {
+      "name": "Neil Island",
+      "country": "India",
+      "region": "South Andaman",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 243,
+        "source_quote": "Next to it, in South Andaman, there are Havelock and Neil Island, which are known as Swaraj and Shaheed Dweep."
+      }
+    },
+    {
+      "name": "Chidiya Tapu",
+      "country": "India",
+      "region": "Port Blair",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 528,
+        "source_quote": "After lunch, you can go to Andaman's first evening to see the sunset at Andaman's famous Chidiya Tapu."
+      }
+    },
+    {
+      "name": "North Bay Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 610,
+        "source_quote": "today you will cover North Bay Island and Ross Island."
+      }
+    },
+    {
+      "name": "Ross Island",
+      "country": "India",
+      "region": null,
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 610,
+        "source_quote": "today you will cover North Bay Island and Ross Island."
+      }
+    },
+    {
+      "name": "Corbyn's Cove Beach",
+      "country": "India",
+      "region": "Port Blair",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 741,
+        "source_quote": "spend the second evening of your trip at the famous Corbyn's Cove Beach of Port Blair."
+      }
+    },
+    {
+      "name": "Elephant Beach",
+      "country": "India",
+      "region": "Havelock Island",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1024,
+        "source_quote": "then we will go to Elephant Beach."
+      }
+    },
+    {
+      "name": "Radhanagar Beach",
+      "country": "India",
+      "region": "Havelock Island",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1127,
+        "source_quote": "the next place you will visit on Havelock Island is the famous Radhanagar Beach."
+      }
+    },
+    {
+      "name": "Bharatpur Beach",
+      "country": "India",
+      "region": "Neil Island",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1208,
+        "source_quote": "After going to Neil Island, the first place you will cover is Bharatpur Beach."
+      }
+    },
+    {
+      "name": "Lakshmanpur 2 Beach",
+      "country": "India",
+      "region": "Neil Island",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1248,
+        "source_quote": "you can cover Neil Island's famous Lakshmanpur 2 Beach where you will see the natural bridge."
+      }
+    },
+    {
+      "name": "Abardeen Bazaar",
+      "country": "India",
+      "region": "Port Blair",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1334,
+        "source_quote": "before catching the flight, you can cover Port Blair's famous Abardeen Bazaar."
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Day 1 Arrival",
+      "location": "Port Blair",
+      "description": "Reach Andaman by flight and go straight to your hotel for check-in.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 412,
+        "source_quote": "Now your day 1 itinerary will be like this, in which you will most probably reach Andaman by flight and from your airport, you will go straight to your hotel for check -in."
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "Day 1 Cellular Jail",
+      "location": "Port Blair",
+      "description": "Visit the famous cellular jail.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 421,
+        "source_quote": "after check-in, the first place you can visit in Andaman is the famous cellular jail of Andaman's capital Port Blair."
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "Day 1 Lunch",
+      "location": "Port Blair",
+      "description": "Go for lunch at the Icy spicy restaurant.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 498,
+        "source_quote": "After visiting the cellular jail, you can go for lunch at the famous Icy spicy restaurant of Port Blair in Andaman."
+      }
+    },
+    {
+      "day_number": 1,
+      "title": "Day 1 Chidiya Tapu Sunset",
+      "location": "Chidiya Tapu",
+      "description": "See the sunset at Chidiya Tapu.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 528,
+        "source_quote": "After lunch, you can go to Andaman's first evening to see the sunset at Andaman's famous Chidiya Tapu."
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Day 2 North Bay and Ross Island",
+      "location": "Port Blair",
+      "description": "Have breakfast at your hotel and cover North Bay Island and Ross Island.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 608,
+        "source_quote": "The itinerary of Andaman's Day 2 will look like this. In this, you will have breakfast at your hotel and today you will cover North Bay Island and Ross Island."
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Day 2 Motorboat Transport",
+      "location": "Port Blair",
+      "description": "Hire a motorboat to go to North Bay and Ross.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 617,
+        "source_quote": "To go there, you will have to hire a motorboat which you can book online from bookmyboat.com."
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Day 2 Corbyn's Cove Beach",
+      "location": "Port Blair",
+      "description": "Spend the second evening of your trip at Corbyn's Cove Beach.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 738,
+        "source_quote": "After visiting North and Ross Island, you will come back to Port Blair and you can spend the second evening of your trip at the famous Corbyn's Cove Beach of Port Blair."
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Day 3 Havelock Journey",
+      "location": "Havelock Island",
+      "description": "Travel onward from the Andaman capital to Havelock Island and Neil Island.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 821,
+        "source_quote": "After exploring the capital of Andaman, the next place we went to visit in Andaman was the Havelock Island and Neil Island."
+      }
+    },
+    {
+      "day_number": 3,
+      "title": "Day 3 Mangrove Kayaking",
+      "location": "Havelock Island",
+      "description": "Do mangrove kayaking in Havelock.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 899,
+        "source_quote": "We are going to do Mangroove Kayaking. The most special thing about this Kayaking is that we have to take out our kayak from the middle of the forest"
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Day 4 Elephant Beach",
+      "location": "Havelock Island",
+      "description": "Have breakfast and go to Elephant Beach.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1019,
+        "source_quote": "Day 4's itinerary will look like this. Today, we will visit Havelock Island. In the morning, we will have breakfast and then we will go to Elephant Beach."
+      }
+    },
+    {
+      "day_number": 4,
+      "title": "Day 4 Radhanagar Beach",
+      "location": "Havelock Island",
+      "description": "Visit Radhanagar Beach on Havelock Island.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1125,
+        "source_quote": "the next place you will visit on Havelock Island is the famous Radhanagar Beach."
+      }
+    },
+    {
+      "day_number": 5,
+      "title": "Day 5 Neil Island Cruise",
+      "location": "Neil Island",
+      "description": "Take a cruise boat from Havelock Island to Neil Island.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1201,
+        "source_quote": "Day 5 itinerary will look like this where we will take a cruise boat from Havelock Island to Neil Island."
+      }
+    },
+    {
+      "day_number": 5,
+      "title": "Day 5 Bharatpur Beach",
+      "location": "Neil Island",
+      "description": "Cover Bharatpur Beach first after coming to Neil Island.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1208,
+        "source_quote": "After going to Neil Island, the first place you will cover is Bharatpur Beach."
+      }
+    },
+    {
+      "day_number": 5,
+      "title": "Day 5 Lakshmanpur Beach 2",
+      "location": "Neil Island",
+      "description": "Cover Neil Island's Lakshmanpur 2 Beach to see the natural bridge.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1248,
+        "source_quote": "you can cover Neil Island's famous Lakshmanpur 2 Beach where you will see the natural bridge."
+      }
+    },
+    {
+      "day_number": 6,
+      "title": "Day 6 Abardeen Bazaar",
+      "location": "Port Blair",
+      "description": "Pack your stuff in the morning and cover Port Blair's Abardeen Bazaar before catching the flight.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1330,
+        "source_quote": "Day 6 itinerary will look like this where you will pack your stuff in the morning and before catching the flight, you can cover Port Blair's famous Abardeen Bazaar."
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Return flight ticket from Chennai to Andaman",
+      "category": "transportation",
+      "subcategory": "flight",
+      "amount": 6000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1494,
+        "source_quote": "The return ticket from Chennai to Andaman will cost you 6000, 7500 from Kolkata and 10,000 from New Delhi."
+      }
+    },
+    {
+      "item_description": "Return flight ticket from Kolkata to Andaman",
+      "category": "transportation",
+      "subcategory": "flight",
+      "amount": 7500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1494,
+        "source_quote": "The return ticket from Chennai to Andaman will cost you 6000, 7500 from Kolkata and 10,000 from New Delhi."
+      }
+    },
+    {
+      "item_description": "Return flight ticket from New Delhi to Andaman",
+      "category": "transportation",
+      "subcategory": "flight",
+      "amount": 10000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1494,
+        "source_quote": "The return ticket from Chennai to Andaman will cost you 6000, 7500 from Kolkata and 10,000 from New Delhi."
+      }
+    },
+    {
+      "item_description": "Two-wheeler rental (scooty)",
+      "category": "transportation",
+      "subcategory": "vehicle_rental",
+      "amount": null,
+      "price_range": {
+        "min_amount": 700,
+        "max_amount": 800
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1718,
+        "source_quote": "a two-wheeler which will give you a two-wheeler for Rs 700-800 per day"
+      }
+    },
+    {
+      "item_description": "Average hotel in Andaman for 5-6 nights",
+      "category": "accommodation",
+      "subcategory": "average_hotel",
+      "amount": 15000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "5-6_nights",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1846,
+        "source_quote": "An average hotel in Andaman for 5-6 nights will cost you Rs 15,000."
+      }
+    },
+    {
+      "item_description": "Luxury hotel in Andaman",
+      "category": "accommodation",
+      "subcategory": "luxury_hotel",
+      "amount": null,
+      "price_range": {
+        "min_amount": 40000,
+        "max_amount": 50000
+      },
+      "currency": "INR",
+      "unit": "5-6_nights",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1852,
+        "source_quote": "And a luxury hotel can cost you Rs 40,000-50,000."
+      }
+    },
+    {
+      "item_description": "All transportation in Andaman including taxi, scooty, boats, and cruises",
+      "category": "transportation",
+      "subcategory": "total_transportation",
+      "amount": 8000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1856,
+        "source_quote": "Including all the transportation in Andaman, which includes taxi, scooty and boats and cruises. Your expense can be Rs 8,000 per person."
+      }
+    },
+    {
+      "item_description": "Luxury transportation including luxury cruise or car",
+      "category": "transportation",
+      "subcategory": "luxury_transportation",
+      "amount": 11000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1901,
+        "source_quote": "in which, if you book a luxury cruise or car, then this expense can go up to Rs 11,000 per person."
+      }
+    },
+    {
+      "item_description": "Covering attractions and water sports in Andaman",
+      "category": "attraction_fee",
+      "subcategory": "sightseeing_activities",
+      "amount": null,
+      "price_range": {
+        "min_amount": 2000,
+        "max_amount": 5000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1908,
+        "source_quote": "The expense of covering attractions in Andaman can cost you Rs 2,000-5,000. It depends on whether you have opted for water sports."
+      }
+    },
+    {
+      "item_description": "Eating and drinking expense",
+      "category": "food_beverage",
+      "subcategory": "food",
+      "amount": null,
+      "price_range": {
+        "min_amount": 5000,
+        "max_amount": 8000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1914,
+        "source_quote": "In Andaman, your expense of eating and drinking can be Rs 5,000-8,000 per person."
+      }
+    },
+    {
+      "item_description": "Average trip to Andaman total cost",
+      "category": "miscellaneous",
+      "subcategory": "total_trip_cost",
+      "amount": null,
+      "price_range": {
+        "min_amount": 40000,
+        "max_amount": 45000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1918,
+        "source_quote": "Accordingly, an average trip to Andaman can cost you Rs 40,000-45,000 per person."
+      }
+    },
+    {
+      "item_description": "Luxury trip to Andaman total cost",
+      "category": "miscellaneous",
+      "subcategory": "total_trip_cost",
+      "amount": null,
+      "price_range": {
+        "min_amount": 80000,
+        "max_amount": 90000
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1923,
+        "source_quote": "And a luxury trip can cost you Rs 80,000-90,000."
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "best_months": "December to March",
+        "climate": "Tropical climate island, very hot most days of the year"
+      },
+      "notes": "That is why the best time to visit Andaman and Nicobar is from December to March.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 304,
+        "source_quote": "Andaman is a tropical climate island, which is very hot most days of the year. That is why the best time to visit Andaman and Nicobar is from December to March"
+      }
+    },
+    {
+      "topic": "transportation_methods",
+      "details": {
+        "methods": "by air or by ship"
+      },
+      "notes": "If you want to reach Andaman, you can reach it in two ways, by air or by ship.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1441,
+        "source_quote": "If you want to reach Andaman, you can reach it in two ways, by air or by ship."
+      }
+    },
+    {
+      "topic": "hotel_recommendations",
+      "details": {
+        "port_blair_hotels": "Hotel Honey Hive, The Pebble and Hotel Seahill"
+      },
+      "notes": "Hotels of Port Blair are Hotel Honey Hive, The Pebble and Hotel Seahill.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1818,
+        "source_quote": "In which, the hotels of Port Blair are Hotel Honey Hive, The Pebble and Hotel Seahill."
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "Andaman and Nicobar Islands is made up of 572 islands, with 37 islands where people live.",
+      "subject": "Geography",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 202,
+        "source_quote": "which is made up of 572 islands, in which there are 37 islands where people live."
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "Andaman is the only place in India where you can ride a semi-submarine.",
+      "subject": "Activities",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 224,
+        "source_quote": "Andaman is the only place in India where you will also get to ride a semi -submarine."
+      }
+    },
+    {
+      "claim_id": "claim_003",
+      "statement": "Cellular Jail in Port Blair is made in the shape of a starfish and contains 698 cells.",
+      "subject": "Cellular Jail",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 439,
+        "source_quote": "This jail is made in the shape of a starfish in which you will see 698 cells even today."
+      }
+    },
+    {
+      "claim_id": "claim_004",
+      "statement": "Ross Island is the only place in the world where animals and deer trust humans and do not run away from them.",
+      "subject": "Ross Island",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 721,
+        "source_quote": "it is the only place in the world where the animals and deer trust humans... and this is the only place in the world where deer do not run away from humans."
+      }
+    }
+  ]
+}

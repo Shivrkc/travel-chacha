@@ -1,0 +1,321 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "andaman_itinerary_02",
+  "metadata": {
+    "title": "5 Nights 6 Days Andaman Itinerary",
+    "total_duration_minutes": 19,
+    "source_video_id": "transcript_2"
+  },
+  "summary": {
+    "trip_duration": {
+      "value": "5 Nights 6 Days",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp_seconds": 4,
+        "source_quote": "FIVE NIGHT SIX DAYS अंडमान आइटनरी"
+      }
+    },
+    "best_time_to_visit": {
+      "value": "November to February",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp_seconds": 121,
+        "source_quote": "द बेस्ट टाइम इज़ नवंबर टू फेब।"
+      }
+    },
+    "estimated_budget": {
+      "value": "INR 40,000 to 50,000 per person",
+      "inclusions_specified_by_source": [
+        "3 to 4 star property stay",
+        "Average food/dining",
+        "Nautica or Makruzz ferry bookings",
+        "Selected water activities"
+      ],
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp_seconds": 1146,
+        "source_quote": "मेरे अकॉर्डिंग अगर आप थ्री टू फोर स्टार प्रॉपर्टी में स्टे कर रहे हो। एवरेज जगहों पर खा पी रहे हो। नोटिका या मैक्रोस फेरी बुक कर रहे हैं एंड कुछ वाटर एक्टिविटीज कर रहे हैं। 40 टू ₹50,000 पर पर्सन में आपका ट्रिप प्लान हो सकता है।"
+      }
+    }
+  },
+  "transportation": {
+    "flights": {
+      "value": "Direct flights available from Delhi and Mumbai; frequent direct flights from Kolkata and Chennai",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp_seconds": 64,
+        "source_quote": "दिल्ली और मुंबई से भी आपको डायरेक्ट फ्लाइट्स मिल जाएंगे। ऑप्शंस थोड़े से कम मिलेंगे... और कोलकाता और चेन्नई से काफी फ्रीक्वेंट आपको विदाउट लेओवर वाली फ्लाइट्स मिल जाएंगी।"
+      }
+    },
+    "ferries": {
+      "private_ferries": {
+        "value": ["Nautica", "Makruzz"],
+        "evidence": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp_seconds": 520,
+          "source_quote": "एक है नटिका और एक है मैक्रोस।"
+        }
+      },
+      "government_ferries": {
+        "value": "Available with ticket purchase requiring lines",
+        "evidence": {
+          "data_origin": "explicit",
+          "confidence": "high",
+          "source_timestamp_seconds": 526,
+          "source_quote": "और एक गवर्नमेंट फेरी भी चलती है... गवर्नमेंट फेरी की टिकट के लिए आपको लाइन में लग के टिकट लेनी पड़ती है।"
+        }
+      }
+    },
+    "local_commute": {
+      "value": "Scooty rental (INR 500-600/day) or cars (INR 1000-1200/day)",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp_seconds": 625,
+        "source_quote": "स्कूटी भी वहां पर रेंट कर सकते हो जो कि 500 से ₹600 पर डे के हिसाब से आपको स्कूटी मिल जाती है। 1000 से ₹1200 के हिसाब से आपको गाड़ी मिल जाती है"
+      }
+    }
+  },
+  "itinerary_breakdown": [
+    {
+      "day": 1,
+      "activities": [
+        {
+          "activity": "Arrive at Port Blair airport around 1:00 PM",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 367,
+            "source_quote": "1:00 बजे के आसपास स्पोर्ट ब्लेयर एयरपोर्ट पहुंच गए थे"
+          }
+        },
+        {
+          "activity": "Visit Cellular Jail before its 4:00 PM closing time",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 381,
+            "source_quote": "सीधा निकल गए सेलुलर जेल के लिए बिकॉज़ हमारा होटल काफी दूर था... क्योंकि सेलुलर जेल का जो विजिट टाइम है वो 4:00 बजे क्लोज हो जाता है।"
+          }
+        },
+        {
+          "activity": "Book a guide at Cellular Jail",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 410,
+            "source_quote": "सेलुलर जेल में हमने गाइड बुक किया था जिसका कि प्राइस होता है ₹200।"
+          }
+        },
+        {
+          "activity": "Visit Corbyn's Cove Beach",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 431,
+            "source_quote": "कॉर्बिन केव बीच के लिए जो कि सेल्यूलर जेल से 15 से 20 मिनट की दूरी पर है।"
+          }
+        },
+        {
+          "activity": "Visit Flag Point to view sunset",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 444,
+            "source_quote": "हम लोग निकल गए फ्लैग पॉइंट के लिए। 1943 में सुभाष चंद्र बोस जी ने पहली बार फ्लैग होस्ट किया था। वहां पर ब्यूटीफुल सा सनसेट एंजॉय करने के बाद"
+          }
+        },
+        {
+          "activity": "Watch Light and Sound Show at Cellular Jail",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 456,
+            "source_quote": "फिर से निकल गए सेलुलर जेल के लिए। वहां पर था लाइट एंड साउंड शो"
+          }
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "activities": [
+        {
+          "activity": "Take a ferry from Port Blair to Havelock Island (Swaraj Dweep)",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 519,
+            "source_quote": "डे टू पर हम लोग निकल गए पोर्ट ब्लेयर से हैवलॉक के लिए जो कि हमें जाना था फेरी से।"
+          }
+        },
+        {
+          "activity": "Check in at hotel and visit Radhanagar Beach for sunset",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 641,
+            "source_quote": "सनसेट जो सबसे अच्छा होता है वह राधागर बीच पर होता है। तो सनसेट एंजॉय करने के लिए आप राधागर बीच जा सकते हो।"
+          }
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "activities": [
+        {
+          "activity": "Early morning scuba diving slot at Havelock Island",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 671,
+            "source_quote": "डे थ्री पर हम लोग उठ गए थे सुबह 4:00 बजे क्योंकि 5 5:30 बजे का मेरा स्कूबा का स्लॉट था"
+          }
+        },
+        {
+          "activity": "Travel to Elephant Beach via ferry for water activities (Snorkeling, Sea Walk, Mini Submarine)",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 726,
+            "source_quote": "कैब से निकल गए थे एलीिफेंट आइलैंड के लिए। एलीफेंट आइलैंड पर सारी वाटर एक्टिविटीज होती हैं और वहां पर आपको जाना होता है फेरी से... हमने वहां पर जो एक्टिविटीज की थी वो थी स्नोकलिंग, सी वॉक, मिनी सबमरीन"
+          }
+        },
+        {
+          "activity": "Dinner at Moonlight Cafe",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 802,
+            "source_quote": "होटल में फ्रेश अप होकर हम एक अच्छा सा कैफे था मून लाइट कैफे। वहां पर खाना बहुत अच्छा था"
+          }
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "activities": [
+        {
+          "activity": "Check out from Havelock and take a ferry to Neil Island (Shaheed Dweep)",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 819,
+            "source_quote": "डे फोर पर हैवलॉक आइलैंड के होटल से चेक आउट करने के बाद हम लोग निकल गए नील आइलैंड के लिए जो कि हमें जाना था फेरी के थ्रू"
+          }
+        },
+        {
+          "activity": "Visit Lakshmanpur Beach for sunset",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 826,
+            "source_quote": "सीधा निकल गए लक्ष्मणपुर बीच के लिए। लक्ष्मणपुर बीच पर जो सनसेट होता है वह दुनिया के सबसे ज्यादा खूबसूरत सनसेट में से एक है।"
+          }
+        },
+        {
+          "activity": "Night star-gazing session at Lakshmanpur Beach",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 843,
+            "source_quote": "नाइट स्टार गेजिंग के लिए स्लॉट बुक कर सकते हो। स्टार गेजिंग बहुत अच्छी होती है लक्ष्मणपुर बीच पर।"
+          }
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "activities": [
+        {
+          "activity": "Visit Bharatpur Beach for jet skiing and relaxation",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 877,
+            "source_quote": "चेक आउट करके निकल गए भरतपुर बीच के लिए। तो भरतपुर बीच पर भी वाटर एक्टिविटीज होती हैं... हमने भरतपुर बीच पर जेट्स की थी"
+          }
+        },
+        {
+          "activity": "Visit Lakshmanpur Beach 2 to see the natural bridge and marine life with a guide",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 936,
+            "source_quote": "निकल गए सीधा लक्ष्मणपुर बीच टू के लिए... लक्ष्मणपुर बीच टू पर जो मरीन लाइफ है वो बहुत ही अच्छी है। ₹1500 में वहां पर आपको गाइड मिल जाएगा... लक्ष्मणपुर बीच टू पर एक नेचुरल ब्रिज बना हुआ है"
+          }
+        },
+        {
+          "activity": "Evening return ferry from Neil Island to Port Blair",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 995,
+            "source_quote": "फेरी लेने के लिए जो कि थी हमारी नील आइलैंड से पोर्ट ब्लेयर की फेरी। और पोर्ट ब्लेयर हम अप्रोक्समेटली शाम के 7 8:00 बजे पहुंचे।"
+          }
+        },
+        {
+          "context": "source_specific_personal_event",
+          "activity": "Special dinner / birthday celebration and explore local Port Blair market",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 1009,
+            "source_quote": "बिकॉज़ मेरा बर्थडे था तो हमने मेरा बर्थडे सेलिब्रेट किया। मैंने और एसी ने एक बहुत स्पेशल सा डिनर किया... हमने वहां की लोकल मार्केट भी एक्सप्लोर करी।"
+          }
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "activities": [
+        {
+          "context": "trip_origin_mumbai",
+          "activity": "Check out and take return flight to trip origin (Mumbai)",
+          "evidence": {
+            "data_origin": "explicit",
+            "confidence": "high",
+            "source_timestamp_seconds": 1035,
+            "source_quote": "बिकॉज़ नेक्स्ट डे हमारी फ्लाइट थी मुंबई के लिए। सो, डे सिक्स पर हम लोग निकल गए थे फ्लाइट लेकर मुंबई के लिए।"
+          }
+        }
+      ]
+    }
+  ],
+  "additional_recommendations": [
+    {
+      "name": "Ross Island",
+      "details": "Former capital of Andaman and Nicobar Islands",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp_seconds": 1045,
+        "source_quote": "मिस नहीं करना चाहिए रोज आइलैंड... रोज आइलैंड पहले अंडमान निकोबार आइलैंड्स का कैपिटल हुआ करता था।"
+      }
+    },
+    {
+      "name": "Baratang Day Tour",
+      "details": "Includes limestone caves, mangrove forest boating, and mud volcanoes",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp_seconds": 1058,
+        "source_quote": "एक और चीज एक्सप्लोर कर सकते हो वो है बारांग... वहां से होते हुए आपको लाइमस्टोन केव दिखाया जाता है। उसके बाद आपको मैंग्रोव फॉरेस्ट में बोटिंग... मड वोल्केनो भी दिखाया जाता है।"
+      }
+    },
+    {
+      "name": "Bio-luminescence kayaking",
+      "details": "Conducted via early morning kayaking (best planned between November and February)",
+      "evidence": {
+        "data_origin": "explicit",
+        "confidence": "high",
+        "source_timestamp_seconds": 1089,
+        "source_quote": "अगर आप अपना ट्रिप नवंबर से फ के बीच में प्लान कर रहे हो तो डू नॉट मिस बायोल्यूमिनस एक्टिविटी। जिसमें कि आपको सुबह 3:00 बजे कयाकिंग से बायोल्यूमिनेंस एक्सपीरियंस करने के लिए ले जाया जाता है"
+      }
+    }
+  ]
+}
