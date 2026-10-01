@@ -68,6 +68,7 @@ const normalizeDestination = (raw: any): Destination => {
 
   return {
     id: String(raw?.id ?? raw?.slug ?? raw?.name ?? ""),
+    slug: String(raw?.slug ?? raw?.id ?? ""),
     name: String(raw?.name ?? raw?.destination ?? "Unknown Destination"),
     tagline: String(raw?.tagline ?? raw?.short_description ?? ""),
     overview: String(raw?.overview ?? raw?.description ?? ""),
@@ -109,7 +110,20 @@ export const DestinationExplorerPage: React.FC = () => {
   useEffect(() => {
     const destParam = searchParams.get("dest");
     if (destParam) {
-      setSelectedDestId(destParam);
+      const normalizeLookup = (value: string) =>
+        String(value ?? "")
+          .trim()
+          .toLowerCase()
+          .replace(/&/g, "and")
+          .replace(/[’'.,()]/g, "")
+          .replace(/[\s_-]+/g, "-");
+      const match = destinations.find(
+        (destination) =>
+          destination.id === destParam ||
+          destination.slug === destParam ||
+          normalizeLookup(destination.name) === normalizeLookup(destParam)
+      );
+      setSelectedDestId(match?.id || destinations[0]?.id || "");
     } else if (destinations.length > 0) {
       setSelectedDestId(destinations[0].id);
     }
@@ -157,8 +171,19 @@ export const DestinationExplorerPage: React.FC = () => {
       setDestinations(normalizedDestinations);
 
       const destParam = searchParams.get("dest");
+      const normalizeLookup = (value: string) =>
+        String(value ?? "")
+          .trim()
+          .toLowerCase()
+          .replace(/&/g, "and")
+          .replace(/[’'.,()]/g, "")
+          .replace(/[\s_-]+/g, "-");
+
       const selectedFromUrl = normalizedDestinations.find(
-        (destination) => destination.id === destParam
+        (destination) =>
+          destination.id === destParam ||
+          destination.slug === destParam ||
+          normalizeLookup(destination.name) === normalizeLookup(destParam || "")
       );
 
       setSelectedDestId(

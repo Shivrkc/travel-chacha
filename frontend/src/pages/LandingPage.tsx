@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { Sparkles, Compass, Map, Users, ArrowRight, Star, Heart, CheckCircle, HelpCircle, Shield, Globe } from "lucide-react";
+import ScrollExpansionHero from "../components/ui/scroll-expansion-hero";
 
 export const LandingPage: React.FC = () => {
   const navigate = useNavigate();
@@ -15,7 +16,8 @@ export const LandingPage: React.FC = () => {
     { id: "goa", name: "Goa", image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=400&q=80", tagline: "Sun-kissed beaches & secret shacks", rating: 4.8 },
     { id: "kashmir", name: "Kashmir", image: "https://images.unsplash.com/photo-1566837945700-30057527ade0?auto=format&fit=crop&w=400&q=80", tagline: "Wondrous valleys & houseboats", rating: 4.9 },
     { id: "ladakh", name: "Ladakh", image: "https://images.unsplash.com/photo-1581791538302-03537b9c97bf?auto=format&fit=crop&w=400&q=80", tagline: "Azure salt lakes & stark mountain trails", rating: 4.9 },
-    { id: "bali", name: "Bali", image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=400&q=80", tagline: "Rice terraces, surfing, & ancient temples", rating: 4.7 }
+    { id: "bali", name: "Bali", image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=400&q=80", tagline: "Rice terraces, surfing, & ancient temples", rating: 4.7 },
+    { id: "andaman", name: "Andaman & Nicobar Islands", image: "https://images.unsplash.com/photo-1748857103774-f88064299793?fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE3fHx8ZW58MHx8fHx8&ixlib=rb-4.1.0&q=80&w=1200", tagline: "Emerald islands, coral reefs & island adventures", rating: 4.8 }
   ];
 
   const handleDemoChange = (destId: string) => {
@@ -44,73 +46,54 @@ export const LandingPage: React.FC = () => {
         day2: "🌋 Morning: Hike Mount Batur for sunrise. Afternoon: Unwind at a jungle infinity pool cafe.",
         day3: "🏄 Morning: Surf lesson at Kuta Beach. Night: Watch Kecak Fire Dance at cliffside Uluwatu."
       });
+    } else if (destId === "andaman") {
+      setDemoItinerary({
+        day1: "🏛️ Arrive in Sri Vijaya Puram, visit Cellular Jail and watch the evening light & sound show.",
+        day2: "🏝️ Ferry to Swaraj Dweep (Havelock), then explore Elephant Beach and Radhanagar Beach.",
+        day3: "🌊 Sunrise at Kalapathar Beach, optional scuba diving, then a relaxed island evening."
+      });
     }
   };
 
   return (
     <div className="bg-gray-50/50 min-h-screen">
-      {/* Hero Section */}
-      <section className="relative pt-24 pb-20 md:pt-32 md:pb-28 overflow-hidden bg-gradient-to-b from-amber-50/40 via-white to-gray-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
-          <div className="inline-flex items-center space-x-1.5 bg-amber-50 border border-amber-200/60 px-3.5 py-1.5 rounded-full text-xs font-semibold text-amber-700 mb-6 shadow-sm">
-            <Sparkles className="h-3.5 w-3.5 text-amber-500" />
-            <span>Chacha's AI is prepped & active for your next holiday!</span>
+      {/* Cinematic image-only scroll hero */}
+      <ScrollExpansionHero
+        imageSrc="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=2400&q=90"
+        backgroundImageSrc="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1800&q=90"
+        eyebrow="TRAVEL CHACHA • FEATURED DESTINATION"
+        title="Andaman & Nicobar Islands"
+        scrollHint="Scroll to discover the islands"
+      >
+        <div className="mx-auto grid max-w-5xl grid-cols-1 items-end gap-8 rounded-[2rem] border border-white/10 bg-black/35 p-6 backdrop-blur-xl sm:p-8 lg:grid-cols-[1fr_auto]">
+          <div>
+            <p className="text-[10px] font-bold uppercase tracking-[0.3em] text-amber-300">Emerald islands of India</p>
+            <h2 className="mt-2 font-display text-2xl font-extrabold tracking-tight text-white sm:text-4xl">
+              Plan the journey, not just the destination.
+            </h2>
+            <p className="mt-3 max-w-2xl text-sm leading-relaxed text-white/70 sm:text-base">
+              Discover beaches, coral reefs, island hopping, heritage and water adventures — then let Travel Chacha build the trip around your dates, budget and choices.
+            </p>
           </div>
-
-          <h1 className="font-display font-bold text-4xl sm:text-6xl text-gray-900 tracking-tight leading-[1.1] max-w-4xl mx-auto">
-            Plan your complete trip using AI,{" "}
-            <span className="bg-gradient-to-r from-amber-500 via-rose-500 to-amber-600 bg-clip-text text-transparent">
-              belong anywhere with community.
-            </span>
-          </h1>
-
-          <p className="mt-6 text-base sm:text-lg text-gray-500 max-w-2xl mx-auto leading-relaxed font-sans">
-            Travel Chacha is your clever, charming companion that handles your itineraries, budget calculations, checklists, and connects you instantly with verified locals and buddies on the ground Ji.
-          </p>
-
-          <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <div className="flex flex-col gap-3 sm:flex-row lg:flex-col">
             <Link
               to="/planner"
-              className="w-full sm:w-auto flex items-center justify-center space-x-2 px-8 py-4 bg-gradient-to-r from-amber-500 to-rose-500 text-white font-medium rounded-2xl shadow-lg shadow-rose-500/10 hover:shadow-rose-500/20 hover:scale-[1.02] active:scale-[0.98] transition-all"
+              className="inline-flex items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-amber-500 to-rose-500 px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-rose-500/20 transition-transform hover:scale-[1.02]"
             >
-              <Sparkles className="h-5 w-5" />
-              <span>Start Planning with AI</span>
+              <Sparkles className="h-4 w-4" />
+              Start Planning
               <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
-              to="/explore"
-              className="w-full sm:w-auto flex items-center justify-center space-x-2 px-8 py-4 bg-white border border-gray-200 text-gray-700 font-medium rounded-2xl hover:bg-gray-50 hover:border-gray-300 transition-all"
+              to="/explore?dest=andaman"
+              className="inline-flex items-center justify-center gap-2 rounded-2xl border border-white/15 bg-white/10 px-6 py-3.5 text-sm font-semibold text-white backdrop-blur-md transition-colors hover:bg-white/15"
             >
-              <Compass className="h-5 w-5 text-gray-500" />
-              <span>Explore Destinations</span>
+              <Compass className="h-4 w-4" />
+              Explore Andaman
             </Link>
           </div>
-
-          {/* Social Proof Stats */}
-          <div className="mt-16 pt-10 border-t border-gray-200/50 grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl mx-auto text-center">
-            <div>
-              <p className="font-display font-extrabold text-3xl text-gray-900">🤝</p>
-              <p className="text-xs text-gray-500">Connect with Travelers</p>
-            </div>
-            <div>
-              <p className="font-display font-extrabold text-3xl text-gray-900">🤖</p>
-              <p className="text-xs text-gray-500">AI Trip Planner</p>
-            </div>
-            <div>
-              <p className="font-display font-extrabold text-3xl text-gray-900">💰</p>
-              <p className="text-xs text-gray-500">Smart Budget Calculator</p>
-            </div>
-            <div>
-              <p className="font-display font-extrabold text-3xl text-gray-900">🌍</p>
-              <p className="text-xs text-gray-500">Explore Popular Destinations</p>
-            </div>
-          </div>
         </div>
-
-        {/* Decorative background vectors */}
-        <div className="absolute top-1/4 left-5 w-72 h-72 bg-amber-200/10 rounded-full blur-3xl -z-10"></div>
-        <div className="absolute bottom-10 right-10 w-96 h-96 bg-rose-200/10 rounded-full blur-3xl -z-10"></div>
-      </section>
+      </ScrollExpansionHero>
 
       {/* Popular Destinations */}
       <section className="py-20 bg-white">
