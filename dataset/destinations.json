@@ -1323,20 +1323,20 @@
   },
   {
     "id": "andaman",
-    "slug": "andaman",
-    "name": "Andaman Islands",
+    "slug": "andaman-nicobar-islands",
+    "name": "Andaman & Nicobar Islands",
     "state": "Andaman & Nicobar Islands",
     "district": "South Andaman",
     "country": "India",
-    "tagline": "Emerald Islands of the Bay of Bengal",
-    "description": "The Andaman Islands are a tropical archipelago of 572 islands in the Bay of Bengal, with turquoise water, coral reefs, white-sand beaches, and dense rainforest. Famous for Radhanagar Beach (Asia's best), scuba diving on pristine reefs, the historic Cellular Jail of British colonial times, and the bioluminescent beaches of Havelock Island.",
-    "history": "The Andamans were used as a British penal colony from 1858, housing political prisoners including Indian freedom fighters. The notorious Cellular Jail (Kala Pani) in Port Blair imprisoned thousands and became a symbol of colonial brutality — now a national memorial. Japan occupied the islands 1942–1945. India took possession in 1947.",
-    "why_visit": "Snorkel or dive on untouched reefs at Havelock and Neil Island, visit the haunting Cellular Jail and watch the sound-and-light show, see bioluminescent plankton at night, relax on Radhanagar Beach (voted Asia's best by Time magazine), and spot rare Andaman birds and sea turtles.",
-    "best_time_to_visit": "November to April",
-    "peak_season": "December–January",
-    "off_season": "May–September (monsoon, rough seas, some ferry routes suspended)",
+    "tagline": "Emerald islands, coral reefs, beaches & island adventures",
+    "description": "Andaman & Nicobar Islands are a tropical island destination in the Bay of Bengal, known for clear waters, coral reefs, rainforest, white-sand beaches, island hopping and important freedom-struggle heritage sites.",
+    "history": "The islands have a significant history connected with India's freedom struggle, including Cellular Jail in Sri Vijaya Puram (formerly Port Blair).",
+    "why_visit": "Explore Radhanagar Beach, Elephant Beach, Neil Island, Ross Island and North Bay; experience scuba diving, snorkelling and kayaking; and visit Cellular Jail and other heritage sites.",
+    "best_time_to_visit": "October to April",
+    "peak_season": "December to March",
+    "off_season": "May to September (monsoon and rougher seas can affect outdoor activities and ferry services)",
     "ideal_trip_duration": "5–8 days",
-    "climate": "Tropical. Temperatures 23–32°C year-round. Monsoon (May–September) brings heavy rain. Best sea conditions November–April.",
+    "climate": "Tropical maritime climate with warm temperatures year-round and a wetter monsoon period.",
     "languages": [
       "Hindi",
       "Bengali",
@@ -1344,11 +1344,11 @@
       "Telugu",
       "English"
     ],
-    "nearest_airport": "Veer Savarkar International Airport (IXZ), Port Blair — flights from Delhi (3 hrs), Kolkata (2 hrs), Chennai (2 hrs), Bengaluru (2.5 hrs).",
-    "nearest_railway_station": "No railway. Port Blair only accessible by air or ship (3-day voyage from Chennai/Kolkata).",
-    "nearest_bus_stand": "Port Blair Bus Stand — local buses on South Andaman. Ferries and speedboats to Havelock (Neil/Swaraj Dweep) and Neil (Shaheed Dweep) Island.",
-    "latitude": 11.7401,
-    "longitude": 92.6586,
+    "nearest_airport": "Veer Savarkar International Airport (IXZ), Sri Vijaya Puram (formerly Port Blair).",
+    "nearest_railway_station": "No railway connection; the islands are reached by air or sea.",
+    "nearest_bus_stand": "Sri Vijaya Puram (formerly Port Blair) bus network; inter-island travel is mainly by ferry and boat.",
+    "latitude": 11.664535,
+    "longitude": 92.739045,
     "safety_rating": 4.5,
     "family_friendly": true,
     "couple_friendly": true,
@@ -1361,16 +1361,13 @@
     "emergency_contacts": {
       "police": "100",
       "medical": "108",
+      "tourist_helpline": "1363",
       "coast_guard": "1554",
-      "port_blair_hospital": "03192-232102",
-      "andaman_tourism": "03192-232694"
+      "tourism": "03192-232694"
     },
-    "cover_image": "https://images.unsplash.com/photo-1559827291-72ee739d0d9a?auto=format&fit=crop&w=1200&q=80",
+    "cover_image": "https://images.unsplash.com/photo-1748857103774-f88064299793?fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE3fHx8ZW58MHx8fHx8&ixlib=rb-4.1.0&q=80&w=3000",
     "gallery_images": [
-      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=900&q=80",
-      "https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=900&q=80",
-      "https://images.unsplash.com/photo-1573790387438-4da905039392?auto=format&fit=crop&w=900&q=80",
-      "https://images.unsplash.com/photo-1576859958870-00e26e00e0d3?auto=format&fit=crop&w=900&q=80"
+      "https://images.unsplash.com/photo-1748857103774-f88064299793?fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE3fHx8ZW58MHx8fHx8&ixlib=rb-4.1.0&q=80&w=1800"
     ],
     "tags": [
       "Island",
@@ -1379,7 +1376,8 @@
       "Snorkeling",
       "Coral Reef",
       "Heritage",
-      "Bioluminescence"
+      "Island Hopping",
+      "Nature"
     ],
     "daily_costs": {
       "budget": {
@@ -1404,8 +1402,17 @@
         "suggested_shopping_per_day": 1500
       }
     },
-    "data_version": 1,
-    "last_updated": "2025-08"
+    "data_version": 2,
+    "last_updated": "2026-09",
+    "search_aliases": [
+      "andaman",
+      "andaman islands",
+      "andaman nicobar",
+      "andaman and nicobar",
+      "andaman and nicobar islands",
+      "andaman & nicobar islands",
+      "andaman nicobar islands"
+    ]
   },
   {
     "id": "ooty",

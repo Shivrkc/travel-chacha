@@ -471,24 +471,34 @@
   {
     "id": "route_del_andaman",
     "from_city": "Delhi",
-    "to_city": "Andaman Islands",
-    "flight_cost_estimate": 8500,
+    "to_city": "andaman",
+    "flight_cost_estimate": {
+      "min": 9000,
+      "max": 10000,
+      "currency": "INR",
+      "note": "One-way flight estimate from the supplied Andaman source."
+    },
     "train_cost_estimate": null,
     "bus_cost_estimate": null,
     "road_distance_km": null,
-    "approximate_travel_time": "3.5 hrs (flight to Port Blair)",
-    "last_updated": "2025-08"
+    "approximate_travel_time": "Flight to Sri Vijaya Puram (formerly Port Blair)",
+    "last_updated": "2026-09"
   },
   {
     "id": "route_chen_andaman",
     "from_city": "Chennai",
-    "to_city": "Andaman Islands",
-    "flight_cost_estimate": 6500,
+    "to_city": "andaman",
+    "flight_cost_estimate": {
+      "min": 6000,
+      "max": 6000,
+      "currency": "INR",
+      "note": "One-way flight estimate from the supplied Andaman source."
+    },
     "train_cost_estimate": null,
     "bus_cost_estimate": null,
     "road_distance_km": null,
-    "approximate_travel_time": "2 hrs (flight) | 60 hrs (ship)",
-    "last_updated": "2025-08"
+    "approximate_travel_time": "About 2 hrs by flight to Sri Vijaya Puram (formerly Port Blair)",
+    "last_updated": "2026-09"
   },
   {
     "id": "route_coim_ooty",
@@ -544,5 +554,37 @@
     "road_distance_km": 2100,
     "approximate_travel_time": "3 hrs (flight to Bagdogra) | 36 hrs (train to NJP)",
     "last_updated": "2025-08"
+  },
+  {
+    "id": "route_mumbai_andaman",
+    "from_city": "Mumbai",
+    "to_city": "andaman",
+    "flight_cost_estimate": {
+      "min": 8000,
+      "max": 8000,
+      "currency": "INR",
+      "note": "One-way flight estimate from the supplied Andaman source."
+    },
+    "train_cost_estimate": null,
+    "bus_cost_estimate": null,
+    "road_distance_km": null,
+    "approximate_travel_time": "Flight to Sri Vijaya Puram (formerly Port Blair)",
+    "last_updated": "2026-09"
+  },
+  {
+    "id": "route_kolkata_andaman",
+    "from_city": "Kolkata",
+    "to_city": "andaman",
+    "flight_cost_estimate": {
+      "min": 6500,
+      "max": 6500,
+      "currency": "INR",
+      "note": "One-way flight estimate from the supplied Andaman source."
+    },
+    "train_cost_estimate": null,
+    "bus_cost_estimate": null,
+    "road_distance_km": null,
+    "approximate_travel_time": "Flight to Sri Vijaya Puram (formerly Port Blair)",
+    "last_updated": "2026-09"
   }
 ]
