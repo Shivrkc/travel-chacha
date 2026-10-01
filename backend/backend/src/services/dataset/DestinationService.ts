@@ -1,6 +1,33 @@
 import { DatasetService } from "./DatasetService.js";
 import type { Destination } from "./DatasetTypes.js";
 
+function normalizeDestinationLookup(value: string): string {
+  return String(value ?? "")
+    .trim()
+    .toLowerCase()
+    .replace(/&/g, "and")
+    .replace(/[’'.,()]/g, "")
+    .replace(/[\s_-]+/g, "-")
+    .replace(/-+/g, "-")
+    .replace(/^-|-$/g, "");
+}
+
+function matchesDestinationLookup(destination: Destination, rawQuery: string): boolean {
+  const query = normalizeDestinationLookup(rawQuery);
+  if (!query) return false;
+
+  const candidates = [
+    destination.id,
+    destination.slug,
+    destination.name,
+    ...((destination as any).search_aliases ?? []),
+  ];
+
+  return candidates.some((candidate) =>
+    normalizeDestinationLookup(String(candidate ?? "")) === query
+  );
+}
+
 export const DestinationService = {
   findById(id: string): Destination | null {
     return DatasetService.destinations.find((d) => d.id === id) ?? null;
@@ -10,22 +37,17 @@ export const DestinationService = {
     return DatasetService.destinations.find((d) => d.slug === slug) ?? null;
   },
 
-  /** Find by id OR slug — convenience method used by controllers */
+  /** Find by id, slug, canonical name, or an explicitly declared search alias. */
   findByIdOrSlug(idOrSlug: string): Destination | null {
-    return (
-      DatasetService.destinations.find(
-        (d) => d.id === idOrSlug || d.slug === idOrSlug
-      ) ?? null
-    );
+    return DatasetService.destinations.find((d) =>
+      matchesDestinationLookup(d, idOrSlug)
+    ) ?? null;
   },
 
   findByName(name: string): Destination | null {
-    const lower = name.toLowerCase();
-    return (
-      DatasetService.destinations.find((d) =>
-        d.name.toLowerCase() === lower
-      ) ?? null
-    );
+    return DatasetService.destinations.find((d) =>
+      matchesDestinationLookup(d, name)
+    ) ?? null;
   },
 
   findByState(state: string): Destination[] {
@@ -36,14 +58,22 @@ export const DestinationService = {
   },
 
   search(query: string): Destination[] {
-    const lower = query.toLowerCase();
-    return DatasetService.destinations.filter(
-      (d) =>
-        d.name.toLowerCase().includes(lower) ||
+    const lower = String(query ?? "").trim().toLowerCase();
+    if (!lower) return [...DatasetService.destinations];
+    const normalizedQuery = normalizeDestinationLookup(query);
+
+    return DatasetService.destinations.filter((d) => {
+      const aliases = [d.name, d.id, d.slug, ...((d as any).search_aliases ?? [])]
+        .map((value) => String(value ?? "").toLowerCase());
+
+      return (
+        aliases.some((value) => value.includes(lower)) ||
+        aliases.some((value) => normalizeDestinationLookup(value).includes(normalizedQuery)) ||
         d.state?.toLowerCase().includes(lower) ||
         d.tagline?.toLowerCase().includes(lower) ||
         d.description?.toLowerCase().includes(lower)
-    );
+      );
+    });
   },
 
   getNearbyDestinations(destId: string, radiusKm = 500): Destination[] {

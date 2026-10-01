@@ -25,6 +25,7 @@ export interface Destination {
   safety_rating?: number;
   latitude?: number;
   longitude?: number;
+  search_aliases?: string[];
   nearest_airport?: string;
   nearest_railway_station?: string;
   languages?: string[];

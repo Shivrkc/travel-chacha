@@ -160,6 +160,7 @@ export const DatasetService = {
       ...loadFreePlaces("meghalaya.json"),
       ...loadFreePlaces("rishikesh.json"),
       ...loadFreePlaces("leh-ladakh.json"),
+      ...loadFreePlaces("andaman-nicobar-islands.json"),
     ];
 
     // ── CSV files ───────────────────────────────────────────────────────
