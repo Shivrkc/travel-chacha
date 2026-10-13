@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_agra_travel_13",
+  "metadata": {
+    "source_video_id": "missing_video_id",
+    "title": "Delhi to Agra Train Journey & Taj Mahal One Day Tour",
+    "publisher": "Distance Between",
+    "published_date": null,
+    "processed_at": "2026-03-19T09:41:38Z"
+  },
+  "destinations": [
+    {
+      "name": "Delhi",
+      "country": "India",
+      "region": "Delhi",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 16,
+        "source_quote": "तो अगर आप प्लान कर रहे हैं दिल्ली से आगरा ताजमहल देखने आने का"
+      }
+    },
+    {
+      "name": "New Delhi Railway Station",
+      "country": "India",
+      "region": "Delhi",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 23,
+        "source_quote": "और अभी मैं खड़ा हूं न्यू दिल्ली रेलवे स्टेशन पे जिसका स्टेशन कोड है एनडीएलएस"
+      }
+    },
+    {
+      "name": "Hazrat Nizamuddin Railway Station",
+      "country": "India",
+      "region": "Delhi",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 441,
+        "source_quote": "हजरत निजामुद्दीन रेलवे स्टेशन पे जिसका सशन कोड है एनजेडएम"
+      }
+    },
+    {
+      "name": "Mathura",
+      "country": "India",
+      "region": "Uttar Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 636,
+        "source_quote": "श्री कृष्ण की जन भूमी मथुरा पे"
+      }
+    },
+    {
+      "name": "Agra Cantt",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 821,
+        "source_quote": "5 मिनट अपने हल्ट के बाद हमारी गाड़ी ने डिपार्चर ले लिया है आगरा कैंट"
+      }
+    },
+    {
+      "name": "Agra Fort",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1048,
+        "source_quote": "ताजमहल से दो किलोमीटर पहले ही मुझे दिखा रेडफोर्ड जो कि ताजमहल जाने के रास्ते में ही पड़ता है"
+      }
+    },
+    {
+      "name": "Taj Mahal",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 16,
+        "source_quote": "तो अगर आप प्लान कर रहे हैं दिल्ली से आगरा ताजमहल देखने आने का"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Delhi to Agra Train and Taj Mahal Tour",
+      "location": "Agra",
+      "description": "Travel from Delhi to Agra to visit the Taj Mahal.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 16,
+        "source_quote": "तो अगर आप प्लान कर रहे हैं दिल्ली से आगरा ताजमहल देखने आने का"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Non-AC chair car train ticket",
+      "category": "transport",
+      "subcategory": "train",
+      "amount": 105,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 512,
+        "source_quote": "तो अगर आप चेयर का नन एसी से जाते हैं तो आपका 105 टिकट लगने वाला है"
+      }
+    },
+    {
+      "item_description": "AC train ticket",
+      "category": "transport",
+      "subcategory": "train",
+      "amount": 350,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 515,
+        "source_quote": "अगर एसी से जाते तो 350 करीब टिकट लगेगा"
+      }
+    },
+    {
+      "item_description": "General train ticket",
+      "category": "transport",
+      "subcategory": "train",
+      "amount": 70,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 518,
+        "source_quote": "बाकी जनरल से जाएंगे तो जनरल से आपका 70 टिकट लगेगा"
+      }
+    },
+    {
+      "item_description": "Sharing auto from Agra Cantt",
+      "category": "transport",
+      "subcategory": "auto_rickshaw",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1040,
+        "source_quote": "तो आगरा क एंड से ₹50 दे के शेरिंग ऑटो से में निकल पड़ा ताजमहल की तरफ"
+      }
+    },
+    {
+      "item_description": "Non-AC hotel room price range",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": null,
+      "price_range": "1000-1500",
+      "currency": "INR",
+      "unit": "night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1104,
+        "source_quote": "एक नॉन एसी रूम आपको 1000 से लेकर 1500 के बीच में मिल जाएगा"
+      }
+    },
+    {
+      "item_description": "AC hotel room price range",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": null,
+      "price_range": "1500-2000",
+      "currency": "INR",
+      "unit": "night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1111,
+        "source_quote": "और वही एक एसी रूम 1500 से लेकर 2000 के बीच में आराम से मिल जाएगा"
+      }
+    },
+    {
+      "item_description": "Taj Mahal standard entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1192,
+        "source_quote": "एंट्री टिकट जिसका शुल्क ₹50 है"
+      }
+    },
+    {
+      "item_description": "Taj Mahal main mausoleum entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 200,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1201,
+        "source_quote": "और ₹200 में आप ताजमहल के अंदर मुमताज का जो कवर है उसको भी देख पाएंगे"
+      }
+    },
+    {
+      "item_description": "Entry option",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 1100,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1221,
+        "source_quote": "in which you will have to pay 1100 per person"
+      }
+    },
+    {
+      "item_description": "Second entry option",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 1300,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1226,
+        "source_quote": "and the second in which you will have to pay 1300 per person"
+      }
+    },
+    {
+      "item_description": "Clock room bag storage fee",
+      "category": "service",
+      "subcategory": "storage",
+      "amount": null,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_bag",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1319,
+        "source_quote": "क्लोक रूम की फैसिलिटी मिल जाती है ₹ पर बैग के हिसाब से लेते हैं"
+      }
+    },
+    {
+      "item_description": "Ride booking charge",
+      "category": "unspecified",
+      "subcategory": "unspecified",
+      "amount": 20,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1332,
+        "source_quote": "और ये ₹20 में आपकी बुक होती है"
+      }
+    },
+    {
+      "item_description": "Taj Mahal ₹45 entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 45,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1742,
+        "source_quote": "अगर आप 45 की टिकट लेंगे तो आप सिर्फ इतना एरिया कर पाएंगे"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "Children Entry Policy",
+      "details": "Entry is completely free for children under 15 years of age.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1208,
+        "source_quote": "और 15 साल से कम आयु के बच्चों की टिकट यहाँ बिल्कुल फ्री है।"
+      }
+    }
+  ],
+  "claims": []
+}

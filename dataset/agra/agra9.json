@@ -1,0 +1,217 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_agra_travel_09",
+  "metadata": {
+    "source_video_id": "missing_video_id",
+    "title": "Agra One Day Tour Plan",
+    "publisher": "Distance Between",
+    "published_date": null,
+    "processed_at": "2026-03-19T09:21:36Z"
+  },
+  "destinations": [
+    {
+      "name": "Agra",
+      "country": "India",
+      "region": "Uttar Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 15,
+        "source_quote": "this time and in this video, I am going to take you around the whole of Agra"
+      }
+    },
+    {
+      "name": "Taj Mahal",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 12,
+        "source_quote": "Yes, I am Taj Mahal."
+      }
+    },
+    {
+      "name": "Agra Cantt",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 110,
+        "source_quote": "first is Agra Cantt"
+      }
+    },
+    {
+      "name": "Agra Fort",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 113,
+        "source_quote": "second is Agra Fort"
+      }
+    },
+    {
+      "name": "Atal Udyan",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 548,
+        "source_quote": "Atal Udyan is Atal Udyan."
+      }
+    },
+    {
+      "name": "Mehtab Bagh",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1014,
+        "source_quote": "you also get to see Mehtap Bagh here"
+      }
+    },
+    {
+      "name": "Itimad-ud-Daulah",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1111,
+        "source_quote": "Itam Ud Daula is two and a half kilometers away from it."
+      }
+    },
+    {
+      "name": "Fatehpur Sikri",
+      "country": "India",
+      "region": "Uttar Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1338,
+        "source_quote": "you can go to Fatehpur Sikri"
+      }
+    },
+    {
+      "name": "Sikandra",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1335,
+        "source_quote": "you can cover Sikandra etc. on the same day"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "One Day Agra Tour: Taj Mahal, Agra Fort, and Mehtab Bagh",
+      "location": "Agra",
+      "description": "Visit Taj Mahal on the first day, followed by Agra Fort and Mehtab Bagh.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1321,
+        "source_quote": "you can go here like Taj Mahal on the first day, then after that like here there is Red Fort, then you can come here and then you can come to Mehtap Bagh"
+      }
+    },
+    {
+      "day_number": null,
+      "title": "Additional Tour Options: Sikandra and Fatehpur Sikri",
+      "location": "Agra / Fatehpur Sikri",
+      "description": "Cover Sikandra on the same day, and if you have another day, you can go to Fatehpur Sikri.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1335,
+        "source_quote": "you can cover Sikandra etc. on the same day and if you have another day, you can go to Fatehpur Sikri"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Taj Mahal entry fee",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 206,
+        "source_quote": "there is an entry fee of Rs 50"
+      }
+    },
+    {
+      "item_description": "Food item purchase",
+      "category": "food",
+      "subcategory": "meal",
+      "amount": 1,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 625,
+        "source_quote": "Yes, I am taking it for ₹ 1"
+      }
+    },
+    {
+      "item_description": "Petha purchase price for half a kilogram",
+      "category": "food",
+      "subcategory": "sweet",
+      "amount": 10,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "half_kg",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 941,
+        "source_quote": "come and buy half a kilo for ₹10"
+      }
+    },
+    {
+      "item_description": "Hotel room price per night for adults",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": 1500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1409,
+        "source_quote": "Here you will get the hotel at Rs 1500 per night for adults."
+      }
+    }
+  ],
+  "practical_information": [],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "Taj Mahal construction was started in 1632 and completed in 1643.",
+      "subject": "Taj Mahal construction timeline",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 317,
+        "source_quote": "the construction of Taj Mahal was started in 1632 which was completed in 1643."
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "The total cost of Taj Mahal at that time was 20 crore rupees.",
+      "subject": "Taj Mahal total cost",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 331,
+        "source_quote": "The total cost of Taj Mahal at that time was ₹ 20 crores."
+      }
+    }
+  ]
+}

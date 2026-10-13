@@ -1,0 +1,266 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_agra_travel_12",
+  "metadata": {
+    "source_video_id": "missing_video_id",
+    "title": "Delhi to Taj Mahal One Day Budget Tour",
+    "publisher": "Distance Between",
+    "published_date": null,
+    "processed_at": "2026-03-19T09:36:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Delhi",
+      "country": "India",
+      "region": "Delhi",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 11,
+        "source_quote": "आज मैं आपको दिल्ली से ताजमल की एक बस जर्नी करवाने वाला हूं।"
+      }
+    },
+    {
+      "name": "Agra",
+      "country": "India",
+      "region": "Uttar Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 643,
+        "source_quote": "हमारी बस का रूट है दिल्ली से नोएडा वृंदावन मथुरा पहुंचते हुए पहुंचेगी हमारी बस आगरा"
+      }
+    },
+    {
+      "name": "Noida",
+      "country": "India",
+      "region": "Uttar Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 643,
+        "source_quote": "हमारी बस का रूट है दिल्ली से नोएडा वृंदावन मथुरा पहुंचते हुए पहुंचेगी हमारी बस आगरा"
+      }
+    },
+    {
+      "name": "Vrindavan",
+      "country": "India",
+      "region": "Uttar Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 644,
+        "source_quote": "दिल्ली से नोएडा वृंदावन मथुरा पहुंचते हुए पहुंचेगी हमारी बस आगरा"
+      }
+    },
+    {
+      "name": "Mathura",
+      "country": "India",
+      "region": "Uttar Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 644,
+        "source_quote": "दिल्ली से नोएडा वृंदावन मथुरा पहुंचते हुए पहुंचेगी हमारी बस आगरा"
+      }
+    },
+    {
+      "name": "Taj Mahal",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 15,
+        "source_quote": "दिल्ली से ताजमल बाय बस आने का कम से कम टिकट प्राइस में कंफर्टेबल जर्नी करके ताजमल कैसे पहुंच सकते हैं वो आपको इस वीडियो में बताऊंगा।"
+      }
+    },
+    {
+      "name": "Agra Fort",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1221,
+        "source_quote": "फाइनली भाई हमारी बस ने हमें उतार दिया है आगरा फोर्ट के जस्ट सामने ही"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Delhi to Taj Mahal One Day Bus Tour",
+      "location": "Agra",
+      "description": "Travel from Delhi to the Taj Mahal by bus.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 11,
+        "source_quote": "आज मैं आपको दिल्ली से ताजमल की एक बस जर्नी करवाने वाला हूं।"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Bus ticket price range",
+      "category": "transport",
+      "subcategory": "bus",
+      "amount": null,
+      "price_range": "280-450",
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1042,
+        "source_quote": "जो इसका टिकट प्राइस होता है स्टार्टिंग ₹280 से हो जाती है और 400 450 में आपको टिकट मिल जाएगा।"
+      }
+    },
+    {
+      "item_description": "Front seat bus ticket",
+      "category": "transport",
+      "subcategory": "bus",
+      "amount": 463,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1056,
+        "source_quote": "तो मैंने आगे वाली सीट ली है। जो मुझे अभी टिकट पड़ा है 463 का पड़ा है।"
+      }
+    },
+    {
+      "item_description": "Auto rickshaw fare",
+      "category": "transport",
+      "subcategory": "auto_rickshaw",
+      "amount": null,
+      "price_range": "10-20",
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1256,
+        "source_quote": "ऑटो कर सकते हैं। 10-20 लेंगे आपको छोड़ देंगे।"
+      }
+    },
+    {
+      "item_description": "Clock room bag storage fee",
+      "category": "service",
+      "subcategory": "storage",
+      "amount": 20,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_bag",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1533,
+        "source_quote": "पर बैग ₹20 चार्ज लिया जाता है यहाँ पे"
+      }
+    },
+    {
+      "item_description": "Golf cart / battery car ride charge",
+      "category": "transport",
+      "subcategory": "electric_vehicle",
+      "amount": 20,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1612,
+        "source_quote": "गोल्फ कार्ड करके मिल जाएगा और ₹20 चार्ज है भाई इसका पर व्यक्ति के हिसाब से"
+      }
+    },
+    {
+      "item_description": "Taj Mahal online entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 45,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1699,
+        "source_quote": "अगर आप टिकट खिड़की से लेते हैं तो ₹50 का है। अगर आप ऑनलाइन करते हैं तो ₹45 का।"
+      }
+    },
+    {
+      "item_description": "Taj Mahal window entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1697,
+        "source_quote": "अगर आप टिकट खिड़की से लेते हैं तो ₹50 का है।"
+      }
+    },
+    {
+      "item_description": "Lost ticket penalty",
+      "category": "penalty",
+      "subcategory": "fine",
+      "amount": 100,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1817,
+        "source_quote": "अगर खो जाएंगे तो ₹100 पेनल्टी आपकी लगने वाली है।"
+      }
+    },
+    {
+      "item_description": "Taj Mahal main mausoleum entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 200,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2131,
+        "source_quote": "जो ₹200 लग रहे थे ना वो आपको लोग दिख रहे होंगे जो ऊपर हैं वहां पे जाने के लिए आपको एक्स्ट्रा ₹200 पे करने पड़ते हैं।"
+      }
+    },
+    {
+      "item_description": "General train ticket from Agra to Delhi",
+      "category": "transport",
+      "subcategory": "train",
+      "amount": null,
+      "price_range": "60-80",
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2417,
+        "source_quote": "60 70 से ₹80 टिकट लगता है जनरल का।"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "Taj Mahal Timings and Closing Day",
+      "details": "Open from sunrise to sunset. Closed on Fridays.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1492,
+        "source_quote": "सनसेट से लेके सनराइज़ तक ओपन रहता है और यह फ्राइडे क्लोज रहता है।"
+      }
+    },
+    {
+      "topic": "Children Entry Policy",
+      "details": "Entry is free for children under 15 years of age. A birth date proof such as an Aadhaar card must be brought.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1515,
+        "source_quote": "और 15 साल से कम बच्चों का यहां पे टिकट फ्री है। कोई टिकट नहीं है। बाकी आपको एक आधार कार्ड लाना पड़ेगा डेट ऑफ़ बर्थ के लिए।"
+      }
+    }
+  ],
+  "claims": []
+}

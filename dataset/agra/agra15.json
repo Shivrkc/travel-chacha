@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_agra_travel_15",
+  "metadata": {
+    "source_video_id": "missing_video_id",
+    "title": "Taj Hotel Agra Suite Stay & Experience Tour",
+    "publisher": "Distance Between",
+    "published_date": null,
+    "processed_at": "2026-03-19T09:50:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Tajganj",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 21,
+        "source_quote": "हाय एवरीवन, ताज के शहर में आए हैं और मैंने स्टे किया है ताज आगरा में जो कि ताजगंज में ही है।"
+      }
+    },
+    {
+      "name": "Taj Hotel Agra",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 21,
+        "source_quote": "मैंने स्टे किया है ताज आगरा में जो कि ताजगंज में ही है। एंड लुक एट दिस फाइव स्टार होटल।"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Luxury Suite Stay at Taj Hotel Agra",
+      "location": "Tajganj, Agra",
+      "description": "Stay at Taj Hotel Agra in Tajganj, described by the source as a five-star hotel.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 21,
+        "source_quote": "हाय एवरीवन, ताज के शहर में आए हैं और मैंने स्टे किया है ताज आगरा में जो कि ताजगंज में ही है। एंड लुक एट दिस फाइव स्टार होटल।"
+      }
+    }
+  ],
+  "expenses": [],
+  "practical_information": [],
+  "claims": []
+}

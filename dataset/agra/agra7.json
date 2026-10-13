@@ -1,0 +1,431 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_agra_travel_07",
+  "metadata": {
+    "source_video_id": "missing_video_id",
+    "title": "Agra Tour Guide",
+    "publisher": "Travel For All",
+    "published_date": null,
+    "processed_at": "2026-03-19T09:14:22Z"
+  },
+  "destinations": [
+    {
+      "name": "Agra",
+      "country": "India",
+      "region": "Uttar Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 7,
+        "source_quote": "यमुना नदी के किनारे बसा आगरा शहर"
+      }
+    },
+    {
+      "name": "Taj Mahal",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 4,
+        "source_quote": "ताजमहल"
+      }
+    },
+    {
+      "name": "Agra Cantt Railway Station",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 41,
+        "source_quote": "आगरा कैंट"
+      }
+    },
+    {
+      "name": "Agra Fort Railway Station",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 46,
+        "source_quote": "आगरा फोर्ट"
+      }
+    },
+    {
+      "name": "Fatehpur Sikri",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 213,
+        "source_quote": "फतेहपुर सीकरी"
+      }
+    },
+    {
+      "name": "Sri Tirupati Balaji Temple",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 393,
+        "source_quote": "श्री तिरुपति बालाजी के मंदिर"
+      }
+    },
+    {
+      "name": "Agra Chowpatty",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 404,
+        "source_quote": "आगरा चौपाटी"
+      }
+    },
+    {
+      "name": "Agra Fort",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 604,
+        "source_quote": "रेड फोर्ट"
+      }
+    },
+    {
+      "name": "Mehtab Bagh",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 647,
+        "source_quote": "मेहताब बाग"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Fatehpur Sikri and Local Sights Exploration",
+      "location": "Fatehpur Sikri and Agra",
+      "description": "Visit Fatehpur Sikri and Sri Tirupati Balaji Temple, then visit Agra Chowpatty in the evening.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 222,
+        "source_quote": "اگر آپ पहले दिन फतेहपुर सीकड़ी को विजिट करना चाहते हैं... श्री तिरुपति बालाजी के मंदिर के दर्शन करने जा सकते हैं... शाम को आगरा चौपाटी को विजिट करने जा सकते हैं"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Taj Mahal, Agra Fort, and Mehtab Bagh Sightseeing",
+      "location": "Agra",
+      "description": "Visit Taj Mahal in the early morning, followed by Agra Fort and Mehtab Bagh.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 420,
+        "source_quote": "दूसरे दिन आप सुबह-सुबह ताजमहल के लिए निकल जाइए... रेड फोर्ट... मेहताब बाग"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Hotel room price range",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "price_range": {
+        "min_amount": 800,
+        "max_amount": 1000
+      },
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 194,
+        "source_quote": "₹800 से ₹1000 के बीच अच्छी सर्विस वाली होटल मिल जाएंगे"
+      }
+    },
+    {
+      "item_description": "Fatehpur Sikri auto charge",
+      "category": "transportation",
+      "subcategory": "auto",
+      "price_range": {
+        "min_amount": 700,
+        "max_amount": 800
+      },
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 236,
+        "source_quote": "ऑटो वाले आपसे 700 से 800 के बीच चार्ज करेंगे"
+      }
+    },
+    {
+      "item_description": "Fatehpur Sikri taxi charge",
+      "category": "transportation",
+      "subcategory": "taxi",
+      "price_range": {
+        "min_amount": 1500,
+        "max_amount": 1800
+      },
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 239,
+        "source_quote": "टैक्सी वाले आपसे 1500 से 1800 के बीच चार्ज करेंगे"
+      }
+    },
+    {
+      "item_description": "Fatehpur Sikri entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 307,
+        "source_quote": "₹50 पर पर्सन चार्ज करेंगे"
+      }
+    },
+    {
+      "item_description": "E-rickshaw fare",
+      "category": "transportation",
+      "subcategory": "e_rickshaw",
+      "price_range": {
+        "min_amount": 40,
+        "max_amount": 50
+      },
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 431,
+        "source_quote": "40 से ₹50 चार्ज करेंगे"
+      }
+    },
+    {
+      "item_description": "Day 2 sightseeing auto booking charge",
+      "category": "transportation",
+      "subcategory": "auto",
+      "price_range": {
+        "min_amount": 500,
+        "max_amount": 600
+      },
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 439,
+        "source_quote": "ऑटो वाले आपसे ₹500 से ₹600 के अराउंड चार्ज करेंगे"
+      }
+    },
+    {
+      "item_description": "Battery car transfer fare",
+      "category": "transportation",
+      "subcategory": "shuttle",
+      "amount": 20,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 497,
+        "source_quote": "इसका चार्ज ₹20 पर पर्सनल देने होंगे"
+      }
+    },
+    {
+      "item_description": "Taj Mahal basic entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 514,
+        "source_quote": "₹50 पर पर्सन की टिकट लेनी होती है"
+      }
+    },
+    {
+      "item_description": "Taj Mahal mausoleum entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 200,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 522,
+        "source_quote": "₹200 पर पर्सन देने होंगे"
+      }
+    },
+    {
+      "item_description": "Agra Fort entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 624,
+        "source_quote": "रेडफोर्ट की टिकट ₹50 पर पर्सन की रहती है"
+      }
+    },
+    {
+      "item_description": "Mehtab Bagh entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 25,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 651,
+        "source_quote": "एंट्री फी आपको ₹25 देने होंगे"
+      }
+    },
+    {
+      "item_description": "Food and meal cost range",
+      "category": "food",
+      "subcategory": "meal",
+      "price_range": {
+        "min_amount": 100,
+        "max_amount": 200
+      },
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 719,
+        "source_quote": "जो आपसे 100 से ₹200 के बीच चार्ज करेंगे"
+      }
+    },
+    {
+      "item_description": "Estimated 1-day trip budget per person",
+      "category": "miscellaneous",
+      "subcategory": "total_budget",
+      "amount": 2000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 727,
+        "source_quote": "₹2000 पर पर्सन खर्च करने होंगे"
+      }
+    },
+    {
+      "item_description": "Estimated 2-day trip budget per person",
+      "category": "miscellaneous",
+      "subcategory": "total_budget",
+      "amount": 3500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 734,
+        "source_quote": "₹3500 पर पर्सन खर्च करने पड़ेंगे"
+      }
+    },
+    {
+      "item_description": "Tour fare",
+      "category": "service_fee",
+      "subcategory": "unspecified",
+      "amount": 5000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 750,
+        "source_quote": "इसका फेयर आपको ₹5000 पर पर्सन देने होंगे"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "Fatehpur Sikri bus frequency",
+      "details": {
+        "frequency": "Every 10 minutes"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 254,
+        "source_quote": "हर 10 मिनट में बस फतेहपुर सीकरी के लिए खुलती है"
+      }
+    },
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "months": "October to March"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 711,
+        "source_quote": "बेस्ट मौसम अक्टूबर से मार्च के बीच का होता है"
+      }
+    },
+    {
+      "topic": "taj_mahal_timings",
+      "details": {
+        "opening_time": "Sunrise",
+        "closing_time": "Sunset"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 530,
+        "source_quote": "टाइमिंग सनराइज से लेकर सनसेट तक ही रहती है"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "Fatehpur Sikri was established in the 16th century by Mughal Emperor Akbar.",
+      "subject": "Fatehpur Sikri history",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 319,
+        "source_quote": "इसकी स्थापना 16वीं शताब्दी में मुगल सम्राट अकबर द्वारा की गई थी"
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "Taj Mahal was built by Mughal Emperor Shah Jahan for his wife Mumtaz and was completed in 1653 AD after taking about 16 years.",
+      "subject": "Taj Mahal history",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 548,
+        "source_quote": "ताजमहल को मुगल सम्राट शाहजहां ने अपनी पत्नी मुमताज के लिए बनवाया था। ताजमहल सन 1653 ईस्वी में बनकर तैयार हुआ था और इनको बनने में तकरीबन 16 साल का समय लगा था"
+      }
+    },
+    {
+      "claim_id": "claim_003",
+      "statement": "Agra Fort was built by Emperor Akbar in 1573 AD and is listed as a UNESCO World Heritage site.",
+      "subject": "Agra Fort history",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 612,
+        "source_quote": "जो यूनेस्को के वर्ल्ड हेरिटेज की लिस्ट में शामिल है। इस किले का निर्माण सन 1573 ईस्वी में बादशाह अकबर ने करवाया था"
+      }
+    }
+  ]
+}

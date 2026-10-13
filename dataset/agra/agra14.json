@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_agra_travel_14",
+  "metadata": {
+    "source_video_id": "missing_video_id",
+    "title": "Cheapest Hotel in Agra Tour",
+    "publisher": "Distance Between",
+    "published_date": null,
+    "processed_at": "2026-03-19T09:45:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Agra",
+      "country": "India",
+      "region": "Uttar Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 23,
+        "source_quote": "दोस्तों मैं आपका अकबर के ख्वाबों के शहर आगरा के अंदर और आगरा में अगर आप आते हैं"
+      }
+    },
+    {
+      "name": "Agra Fort",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 36,
+        "source_quote": "अभी मैं जो मौजूद हूं दोस्तों यह आगरा किले के सामने में हूं"
+      }
+    },
+    {
+      "name": "Bijli Ghar",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 49,
+        "source_quote": "बिजली घर और बिजली घर से हमें जाना है अब ताजनगरी"
+      }
+    },
+    {
+      "name": "Taj Nagri",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 51,
+        "source_quote": "बिजली घर से हमें जाना है अब ताजनगरी जहां पर वो होटल है"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Cheapest Hotel Tour in Agra",
+      "location": "Agra",
+      "description": "Travel from Agra railway station to Bijli Ghar and then toward Taj Nagri.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 44,
+        "source_quote": "तो आप अगर आगरा रेलवे स्टेशन पर उतरते हैं तो वहां से ₹1 का टिकट लेके आप उतर सकते हैं बिजली घर और बिजली घर से हमें जाना है अब ताजनगरी"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Ticket to Bijli Ghar",
+      "category": "transport",
+      "subcategory": "unspecified",
+      "amount": 1,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 45,
+        "source_quote": "तो वहां से ₹1 का टिकट लेके आप उतर सकते हैं बिजली घर"
+      }
+    },
+    {
+      "item_description": "Auto ride to Taj Nagri",
+      "category": "transport",
+      "subcategory": "auto_rickshaw",
+      "amount": null,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 134,
+        "source_quote": "जो 10 से ₹ में आपको ताजनगरी तक उतारती हैं"
+      }
+    },
+    {
+      "item_description": "Auto ride to Taj Nagri",
+      "category": "transport",
+      "subcategory": "auto_rickshaw",
+      "amount": 15,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 226,
+        "source_quote": "भाई यह मिल गया हमें ऑटो 15 का सवारी है ताजनगरी"
+      }
+    },
+    {
+      "item_description": "Budget hotel single room price",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": null,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 141,
+        "source_quote": "सिर्फ 00 उसका किराया है"
+      }
+    },
+    {
+      "item_description": "Budget hotel single room price",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": null,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 551,
+        "source_quote": "तो ये मुझे सिर्फ 00 में मिला है"
+      }
+    },
+    {
+      "item_description": "AC hotel room price range",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": null,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "night",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 901,
+        "source_quote": "इनका किराया सेम है 750 से 50 तक है"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "Hotel Check-in and Check-out Timings",
+      "details": "Check-in and check-out time is from 12:00 PM to 12:00 PM the next day.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 804,
+        "source_quote": "और यहां पे आप 12:00 बजे से अगले दिन 12:00 बजे तक का यहां का टाइम है चेक इन कर सकते हैं 12:00 बजे तक और अगले दिन 12:00 बजे चेक आउट आप कर सकते हैं"
+      }
+    }
+  ],
+  "claims": []
+}

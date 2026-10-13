@@ -1,0 +1,643 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_agra_travel_19",
+  "metadata": {
+    "source_video_id": "missing_video_id",
+    "title": "Complete Agra Tour Guide",
+    "publisher": "Swarnadev",
+    "published_date": null,
+    "processed_at": "2026-03-19T08:47:46Z"
+  },
+  "destinations": [
+    {
+      "name": "Agra Cantonment Station",
+      "country": "India",
+      "region": "Uttar Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 10,
+        "source_quote": "सो फिलहाल अभी मैं हूं आगरा छावनी मतलब आगरा कैंटोनमेंट स्टेशन में"
+      }
+    },
+    {
+      "name": "Taj Mahal",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 44,
+        "source_quote": "आगरा में आपको ताजमहल आगरा फोर्ट इतम दौला फतेहपुर सीकरी मेहता बैग और ताज भी पॉइंट"
+      }
+    },
+    {
+      "name": "Agra Fort",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 44,
+        "source_quote": "आगरा में आपको ताजमहल आगरा फोर्ट इतम दौला फतेहपुर सीकरी मेहता बैग और ताज भी पॉइंट"
+      }
+    },
+    {
+      "name": "Tomb of Itimad-ud-Daulah (Ittimad-ud-Daulah)",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 44,
+        "source_quote": "आगरा में आपको ताजमहल आगरा फोर्ट इतम दौला फतेहपुर सीकरी मेहता बैग और ताज भी पॉइंट"
+      }
+    },
+    {
+      "name": "Fatehpur Sikri",
+      "country": "India",
+      "region": "Uttar Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 44,
+        "source_quote": "आगरा में आपको ताजमहल आगरा फोर्ट इतम दौला फतेहपुर सीकरी मेहता बैग और ताज भी पॉइंट"
+      }
+    },
+    {
+      "name": "Mehtab Bagh",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 44,
+        "source_quote": "आगरा में आपको ताजमहल आगरा फोर्ट इतम दौला फतेहपुर सीकरी मेहता बैग और ताज भी पॉइंट"
+      }
+    },
+    {
+      "name": "Taj View Point",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 44,
+        "source_quote": "आगरा में आपको ताजमहल आगरा फोर्ट इतम दौला फतेहपुर सीकरी मेहता बैग और ताज भी पॉइंट"
+      }
+    },
+    {
+      "name": "Idgah Bus Stand",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 434,
+        "source_quote": "आपको ईदगाह बस स्टैंड देखने को मिलेगा"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Main Monuments Exploration",
+      "location": "Agra",
+      "description": "Visit Taj Mahal, Agra Fort, Ittimad-ud-Daulah, Mehtab Bagh, and Taj View Point.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 709,
+        "source_quote": "फर्स्ट दे में ताजमहल आगरा फोर्ट इतना तो दौला मेहता बैग और ताज भी वो पॉइंट ये सब घूम लीजिए"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Fatehpur Sikri Visit",
+      "location": "Fatehpur Sikri",
+      "description": "Leave early in the morning for Fatehpur Sikri and return by 11:00 AM.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 715,
+        "source_quote": "और नेक्स्ट दे अब सुबह 7:00 निकल जाए एफ फतेहपुर सीकरी के लिए सो डेट आप 11:00 बजे तक पूरा घूम गया वापस आ सकते हैं"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Auto from station to Taj Mahal on sharing basis",
+      "category": "transportation",
+      "subcategory": "auto",
+      "amount": 30,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 107,
+        "source_quote": "आगरा स्टेशन से आपको ₹30 शेयरिंग बेसिस पे या ₹100 पूरा कंप्लीट ऑटो बुक करके अब ताजमहल पहुंच सकते हैं"
+      }
+    },
+    {
+      "item_description": "Auto from station to Taj Mahal (full auto)",
+      "category": "transportation",
+      "subcategory": "auto",
+      "amount": 100,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 107,
+        "source_quote": "आगरा स्टेशन से आपको ₹30 शेयरिंग बेसिस पे या ₹100 पूरा कंप्लीट ऑटो बुक करके अब ताजमहल पहुंच सकते हैं"
+      }
+    },
+    {
+      "item_description": "Taj Mahal online entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 45,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 124,
+        "source_quote": "यहां का एंट्री फीस अगर आप ऑनलाइन टिकट लेते हैं तो 45 रुपीस केवल एंट्री का है"
+      }
+    },
+    {
+      "item_description": "Taj Mahal online ticket including mausoleum entry",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 245,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 129,
+        "source_quote": "और अगर आप ताजमहल के अंदर जाना चाहते हैं कब्र देखने के लिए तो 245 रुपीस है"
+      }
+    },
+    {
+      "item_description": "Taj Mahal offline entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 134,
+        "source_quote": "वैसे अगर आप ऑफलाइन टिकट लेते हैं तो ₹50 और 250 मतलब ₹50 अंदर जान का और 250 पूरा एकदम ताजमहल के अंदर जान का प्राइस है"
+      }
+    },
+    {
+      "item_description": "Taj Mahal offline ticket including mausoleum entry",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 250,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 134,
+        "source_quote": "वैसे अगर आप ऑफलाइन टिकट लेते हैं तो ₹50 और 250 मतलब ₹50 अंदर जान का और 250 पूरा एकदम ताजमहल के अंदर जान का प्राइस है"
+      }
+    },
+    {
+      "item_description": "Shoe cover for mausoleum entry (inferred from ASR context)",
+      "category": "miscellaneous",
+      "subcategory": "service",
+      "amount": 10,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "inferred",
+        "source_timestamp_seconds": 210,
+        "source_quote": "वैसे अगर आपको कब्र में एंट्री करना है तो आपको श कर लेना पड़ेगा जो की आपको बाहर में ₹10 का मिल जाएगा"
+      }
+    },
+    {
+      "item_description": "Sharing auto from Taj Mahal to Agra Fort",
+      "category": "transportation",
+      "subcategory": "auto",
+      "price_range": {
+        "min_amount": 20,
+        "max_amount": 30
+      },
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 221,
+        "source_quote": "ताजमहल से आगरा फोर्ट आपको 20 से ₹30 लगेगा शेयरिंग पे"
+      }
+    },
+    {
+      "item_description": "Agra Fort online entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 35,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 229,
+        "source_quote": "यहां का एंट्री फीस ऑनलाइन ₹35 है और ऑफलाइन ₹40"
+      }
+    },
+    {
+      "item_description": "Agra Fort offline entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 40,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 229,
+        "source_quote": "यहां का एंट्री फीस ऑनलाइन ₹35 है और ऑफलाइन ₹40"
+      }
+    },
+    {
+      "item_description": "Transport from Agra Fort to Itimad-ud-Daulah",
+      "category": "transportation",
+      "subcategory": "auto",
+      "amount": 20,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "inferred",
+        "source_timestamp_seconds": 256,
+        "source_quote": "फिर यहां से ₹20... पहुंच सकते हैं"
+      }
+    },
+    {
+      "item_description": "Itimad-ud-Daulah online entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 20,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 305,
+        "source_quote": "यहां का एंट्री फीस ऑनलाइन ₹20 [संगीत] और यह डेली खुला रहता है"
+      }
+    },
+    {
+      "item_description": "Transport to Mehtab Bagh",
+      "category": "transportation",
+      "subcategory": "auto",
+      "amount": 20,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 331,
+        "source_quote": "फिर यहां से आप ₹20 मेहता भाग जा सकते हैं"
+      }
+    },
+    {
+      "item_description": "Mehtab Bagh online entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 20,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 341,
+        "source_quote": "यहां का एंट्री टिकट ऑनलाइन ₹20 और ऑफलाइन ₹25 है"
+      }
+    },
+    {
+      "item_description": "Mehtab Bagh offline entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 25,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 341,
+        "source_quote": "यहां का एंट्री टिकट ऑनलाइन ₹20 और ऑफलाइन ₹25 है"
+      }
+    },
+    {
+      "item_description": "Taj View Point entry fee",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 15,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 402,
+        "source_quote": "आपसे ऑन द स्पॉट पर पहुंचे ₹15 दे के अब टिकट तुरंत ले सकते हैं"
+      }
+    },
+    {
+      "item_description": "Sharing auto back to Agra Station",
+      "category": "transportation",
+      "subcategory": "auto",
+      "amount": 40,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 427,
+        "source_quote": "फिर यहां से निकाल के आप आगरा स्टेशन वापस चले आइए इसमें आपको ऑटो पे ₹40 शेयरिंग बेसिस पे लगेगा"
+      }
+    },
+    {
+      "item_description": "Bus ticket from Idgah bus stand to Fatehpur Sikri",
+      "category": "transportation",
+      "subcategory": "bus",
+      "amount": 60,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 439,
+        "source_quote": "वहां से आपको फतेहपुर सीकरी के लिए डायरेक्ट बस मिल जाएगा बस का टिकट आपको ₹60 लगेगा"
+      }
+    },
+    {
+      "item_description": "Fatehpur Sikri online entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 35,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 495,
+        "source_quote": "यहां का ऑनलाइन 35 रुपीस है और ऑफलाइन ₹50 है"
+      }
+    },
+    {
+      "item_description": "Fatehpur Sikri offline entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 495,
+        "source_quote": "यहां का ऑनलाइन 35 रुपीस है और ऑफलाइन ₹50 है"
+      }
+    },
+    {
+      "item_description": "Hotel accommodation in Agra",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "price_range": {
+        "min_amount": 500,
+        "max_amount": 1200
+      },
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 547,
+        "source_quote": "वैसे तो आगरा में आपको 500 से 1000-1200 तक अच्छा खास होटल देखने को मिल जाएगा"
+      }
+    },
+    {
+      "item_description": "IRCTC retiring room or dormitory starting price",
+      "category": "accommodation",
+      "subcategory": "dormitory",
+      "amount": 460,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 595,
+        "source_quote": "या आप चाहें तो स्टेशन में आईआरसीटीसी का जो रिटायरिंग रूम ये दूर मटेरियल है वहां भी रह सकते हैं इसका प्राइस 460 स्टार्ट होता है"
+      }
+    },
+    {
+      "item_description": "Daily food expenses",
+      "category": "food_beverage",
+      "subcategory": "meals",
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 608,
+        "source_quote": "और दिन भर के खाने का अप्रॉक्स सबको 500 के अंदर सब कुछ हो जाएगा"
+      }
+    },
+    {
+      "item_description": "Hotel staying cost",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 724,
+        "source_quote": "आगरा में रहने के लिए परेड ₹500"
+      }
+    },
+    {
+      "item_description": "Food cost for one day",
+      "category": "food_beverage",
+      "subcategory": "meals",
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 726,
+        "source_quote": "खाने के एक दिन का परेड ₹500"
+      }
+    },
+    {
+      "item_description": "Entry fee per location",
+      "category": "attraction_fee",
+      "subcategory": "sightseeing_total",
+      "amount": 350,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_location",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 729,
+        "source_quote": "एंट्री फीस 350 रुपए हर एक जगह का"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "transportation_options",
+      "details": {
+        "options": "City bus, e-rickshaw, auto, and cab"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 57,
+        "source_quote": "वैसे आपको पूरा आगरा घूमने के लिए सिटी बस इरेक्षा ऑटो और कैप जैसे बहुत सारे ऑप्शंस मिल जाएंगे"
+      }
+    },
+    {
+      "topic": "taj_mahal_timings",
+      "details": {
+        "opening_time": "5:00 AM",
+        "closing_time": "6:30 PM",
+        "closed_day": "Friday"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 116,
+        "source_quote": "ताजमहल सुबह 5:00 बजे से शाम को 6:30 बजे तक खुला राहत है और ताजमहल बस फ्राईडे को बैंड राहत है"
+      }
+    },
+    {
+      "topic": "agra_fort_timings",
+      "details": {
+        "opening_time": "6:00 AM",
+        "closing_time": "6:00 PM",
+        "open_days": "Daily"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 224,
+        "source_quote": "आगरा फोर्ट सुबह 6:00 बजे से शाम को 6:00 बजे तक खुला राहत है... वैसा आगरा फोर्ट डेली खुला राहत है"
+      }
+    },
+    {
+      "topic": "itimad_ud_daulah_timings",
+      "details": {
+        "opening_time": "6:00 AM",
+        "closing_time": "6:00 PM",
+        "open_days": "Daily"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 300,
+        "source_quote": "6:00 बजे से शाम को 6:00 बजे तक खुला राहत है... और यह डेली खुला रहता है"
+      }
+    },
+    {
+      "topic": "mehtab_bagh_timings",
+      "details": {
+        "opening_time": "6:00 AM",
+        "closing_time": "6:00 PM"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 337,
+        "source_quote": "मेहताब बैग सुबह 6:00 बजे से शाम को 6:00 बजे तक खुला राहत है"
+      }
+    },
+    {
+      "topic": "fatehpur_sikri_timings",
+      "details": {
+        "opening_time": "6:00 AM",
+        "closing_time": "6:00 PM"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 487,
+        "source_quote": "फतेहपुर सीकरी सुबह 6:00 बजे से शाम को 6:00 बजे तक खुला राहत है"
+      }
+    },
+    {
+      "topic": "transportation_to_agra",
+      "details": {
+        "nearest_railway_station": "Agra Cantonment",
+        "nearest_airport": "Agra Airport",
+        "train_travel_time_from_delhi": "3 to 3.5 hours"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 630,
+        "source_quote": "आगरा ट्रेन प्लेन और रोड से वेल कनेक्ट है यहां का नेरिस्ट रेलवे स्टेशन आगरा कैंट्रोंट है... दिल्ली से अप्रॉक्स तीन 3:30 घंटे में आप आगरा पहुंच सकते हैं नियरेस्ट एयरपोर्ट है आगरा एयरपोर्ट"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "Taj Mahal is a world-famous monument built in the 17th century by Shah Jahan in memory of his wife Mumtaz Mahal.",
+      "subject": "Taj Mahal",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 196,
+        "source_quote": "ताजमहल एक वर्ल्ड फेमस स्मारक है जो की 17वीं शताब्दी में शाहजहां द्वारा अपने बीपी मुमताज महल की याद में बनवाया गया था"
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "Agra Fort was built in the 16th century by Mughal Emperor Akbar.",
+      "subject": "Agra Fort",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 235,
+        "source_quote": "आगरा फोर्ट को सॉल्व भी शताब्दी में मुगल बादशाह अकबर द्वारा बनाया गया था"
+      }
+    },
+    {
+      "claim_id": "claim_003",
+      "statement": "The source states that Itimad-ud-Daulah was built between 1622 and 1628 by Nur Jahan in memory of her father and is known as the Baby Taj.",
+      "subject": "Itimad-ud-Daulah",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 312,
+        "source_quote": "इसे 1622 से 16 28 के बीच नूरजहां के पिता मिर्च की आज ब्रेक की याद में बनाया गया था इसे बेबी ताज के नाम से भी जाना चाहता है क्योंकि ये बहुत ज्यादा ताजमहल जैसा दिखता है"
+      }
+    },
+    {
+      "claim_id": "claim_004",
+      "statement": "The source states that Mehtab Bagh is a Mughal-style garden built by Babur and later restored by Shah Jahan.",
+      "subject": "Mehtab Bagh",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 344,
+        "source_quote": "यह एक मुगल स्टाइल गार्डन है जिसको बाबर ने बनवाया था और शाहजहां ने फिर स्टोर किया था"
+      }
+    },
+    {
+      "claim_id": "claim_005",
+      "statement": "The source states that Fatehpur Sikri was discovered in the 16th century by Akbar and served as his capital for 15 years.",
+      "subject": "Fatehpur Sikri",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 506,
+        "source_quote": "फतेहपुर सीकरी की खोज 16वीं शताब्दी में अकबर द्वारा किया गया था और ये अकबर के कैपिटल 15 साल तक रहा"
+      }
+    }
+  ]
+}

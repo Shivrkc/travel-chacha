@@ -1,0 +1,275 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_agra_travel_17",
+  "metadata": {
+    "source_video_id": "missing_video_id",
+    "title": "Delhi to Taj Mahal One Day Budget Tour",
+    "publisher": "Distance Between",
+    "published_date": null,
+    "processed_at": "2026-03-19T09:33:00Z"
+  },
+  "destinations": [
+    {
+      "name": "Agra",
+      "country": "India",
+      "region": "Uttar Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 56,
+        "source_quote": "बेसिकली आज मैं आगरा के सारे फेमस प्लेसेस को इस वीडियो में कवर करूंगा"
+      }
+    },
+    {
+      "name": "Tundla Junction",
+      "country": "India",
+      "region": "Uttar Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 120,
+        "source_quote": "तो गाइस मैं अभी आ गया हूं टुंडला जंक्शन"
+      }
+    },
+    {
+      "name": "Bijli Ghar",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 234,
+        "source_quote": "तो गाइस मैं अभी आ गया हूं बिजली घर"
+      }
+    },
+    {
+      "name": "Taj Mahal",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 426,
+        "source_quote": "तो गाइस फाइनली मैं पहुंच ही गया हूँ ताज ताजमहल"
+      }
+    },
+    {
+      "name": "Shah Jahan Park",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1204,
+        "source_quote": "तो गाइज़ अभी मैं शाहजहां पार्क आया हूँ।"
+      }
+    },
+    {
+      "name": "Agra Fort",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1503,
+        "source_quote": "गाइज़ मैंने अभी आगरा फोर्ट में एंट्री कर ली है"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "One Day Agra Tour",
+      "location": "Agra",
+      "description": "Cover Agra's famous places during the day.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 56,
+        "source_quote": "बेसिकली आज मैं आगरा के सारे फेमस प्लेसेस को इस वीडियो में कवर करूंगा"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "AC bus fare",
+      "category": "transport",
+      "subcategory": "bus",
+      "amount": 45,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 194,
+        "source_quote": "एसी बस है ₹45 चार्जेस लेगा"
+      }
+    },
+    {
+      "item_description": "Auto rickshaw fare",
+      "category": "transport",
+      "subcategory": "auto_rickshaw",
+      "amount": 10,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 243,
+        "source_quote": "और ऑटो का फियर ₹10 है"
+      }
+    },
+    {
+      "item_description": "EV ride fare",
+      "category": "transport",
+      "subcategory": "electric_vehicle",
+      "amount": 20,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 298,
+        "source_quote": "वहाँ से ईवी का क्या है ₹20 चार्जेस है"
+      }
+    },
+    {
+      "item_description": "₹50 charge",
+      "category": "unspecified",
+      "subcategory": "unspecified",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 440,
+        "source_quote": "₹50 चार्जेस है।"
+      }
+    },
+    {
+      "item_description": "Taj Mahal standard entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 490,
+        "source_quote": "और अब मैं बता रहा हूँ ₹50 टिकट है"
+      }
+    },
+    {
+      "item_description": "Taj Mahal main mausoleum entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 200,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 693,
+        "source_quote": "मकबरा देखने के लिए है। ₹200 चार्जेस है"
+      }
+    },
+    {
+      "item_description": "Photography spot charge",
+      "category": "attraction_fee",
+      "subcategory": "activity_fee",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 727,
+        "source_quote": "₹50 चार्जेस है वहाँ पे जाके आप शाम के टाइम फोटो खिंचवा सकते हैं"
+      }
+    },
+    {
+      "item_description": "Petha price",
+      "category": "food",
+      "subcategory": "sweet",
+      "amount": 170,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1047,
+        "source_quote": "यह ₹200 वाला ₹170 का दे दिया"
+      }
+    },
+    {
+      "item_description": "Shah Jahan Park entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 20,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1216,
+        "source_quote": "तो यहाँ आने का सिर्फ ₹20 चार्जेस है।"
+      }
+    },
+    {
+      "item_description": "Lunch meal cost",
+      "category": "food",
+      "subcategory": "meal",
+      "amount": 225,
+      "price_range": "200-250",
+      "currency": "INR",
+      "unit": "meal",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1352,
+        "source_quote": "जो मेरा लंच का खर्चा है वो 2 से ₹250 खर्चा हुआ है।"
+      }
+    },
+    {
+      "item_description": "Agra Fort entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1508,
+        "source_quote": "एंट्री करने का सिर्फ ₹50 चार्ज है"
+      }
+    },
+    {
+      "item_description": "Agra Fort entry ticket for foreign nationals",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 650,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1511,
+        "source_quote": "अगर आप फॉरेनर हैं तो ₹650 चार्ज है।"
+      }
+    }
+  ],
+  "practical_information": [],
+  "claims": [
+    {
+      "claim_id": "claim_01",
+      "statement": "The source describes Shah Jahan Park as approximately 96 acres, or about 100 acres, with a 2-kilometer walking track.",
+      "subject": "Shah Jahan Park dimensions",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1225,
+        "source_quote": "बेसिकली ये 96 एकड़ में लगभग 100 एकड़ में ये पार्क है और 2 कि.मी. का सिर्फ सिर्फ वॉकिंग ट्रैक है।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,572 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_agra_travel_20",
+  "metadata": {
+    "source_video_id": "missing_video_id",
+    "title": "Agra Travel Guide & Itinerary",
+    "publisher": "Yogi",
+    "published_date": null,
+    "processed_at": "2026-03-19T08:43:15Z"
+  },
+  "destinations": [
+    {
+      "name": "Agra",
+      "country": "India",
+      "region": "Uttar Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 9,
+        "source_quote": "इस वक्त मैं हूं आगरा उत्तर प्रदेश में"
+      }
+    },
+    {
+      "name": "Taj Mahal",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 15,
+        "source_quote": "यह है वर्ल्ड फेमस हिस्टोरिकल मॉन्यूमेंट आगरा का ताजमहल"
+      }
+    },
+    {
+      "name": "Agra Fort",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 833,
+        "source_quote": "आगरा फोर्ट ताजमहल से आगरा का किला सिर्फ 2.5 किलोमीटर की दूरी पर है"
+      }
+    },
+    {
+      "name": "Tomb of Itimad-ud-Daulah (Baby Taj)",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1340,
+        "source_quote": "द टूम ऑफ इतम उद् दौला... जिसे बेबी ताज के नाम से जाना जाता है"
+      }
+    },
+    {
+      "name": "Mehtab Bagh",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1529,
+        "source_quote": "मेहताप बाग"
+      }
+    },
+    {
+      "name": "Sadar Bazaar",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1723,
+        "source_quote": "सदर बाजार"
+      }
+    },
+    {
+      "name": "Sikandra",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1934,
+        "source_quote": "सिकंदरा भी जा सकते हैं जहां बादशा अखबार का मकबरा है"
+      }
+    },
+    {
+      "name": "Fatehpur Sikri",
+      "country": "India",
+      "region": "Uttar Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1993,
+        "source_quote": "फतेहपुर सीकरी"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Agra City Exploration",
+      "location": "Agra",
+      "description": "Visit Taj Mahal, Agra Fort, Itimad-ud-Daulah (Baby Taj), Mehtab Bagh, Sikandra, and Sadar Bazaar.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2511,
+        "source_quote": "डे वन में आप जाएंगे ताजमहल रेड फोर्ट इतम त दौला मेहताब बाग सिकंदरा और सदर बाजार"
+      }
+    },
+    {
+      "day_number": 2,
+      "title": "Fatehpur Sikri and Agra Chowpatty",
+      "location": "Fatehpur Sikri",
+      "description": "Travel to Fatehpur Sikri for the day, return to Agra in the evening to visit Agra Chowpatty.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2518,
+        "source_quote": "डे टू में आप फुल डे बिताएंगे फतेहपुर सीकरी में और इवनिंग में आगरा वापस आके आप जाएंगे आगरा चौपाटी पर"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Battery rickshaw service",
+      "category": "transportation",
+      "subcategory": "battery_rickshaw",
+      "amount": 5,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 234,
+        "source_quote": "बैटरी रिक्शास अवेलेबल रहती हैं ₹5 पर पर्सन के हिसाब से"
+      }
+    },
+    {
+      "item_description": "Taj Mahal standard entry fee",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 294,
+        "source_quote": "पर हेड एंट्री फीस है ₹50 की अगर आप नॉर्मल प्रेमिसेस के अंदर घूमना चाहते हैं"
+      }
+    },
+    {
+      "item_description": "Taj Mahal main mausoleum platform access",
+      "category": "attraction_fee",
+      "subcategory": "extra_entry",
+      "amount": 200,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 302,
+        "source_quote": "ताजमहल के चबूतरे के ऊपर चढ़ना चाहते हैं ताज महल को अपने हाथों से टच करना चाहते हैं तो उसके लगते हैं ₹200 एक्स्ट्रा"
+      }
+    },
+    {
+      "item_description": "Souvenir",
+      "category": "shopping",
+      "subcategory": "souvenir",
+      "amount": 150,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 803,
+        "source_quote": "क्या दाम होता है इसका? ₹150 का"
+      }
+    },
+    {
+      "item_description": "Wheelchair service charge",
+      "category": "miscellaneous",
+      "subcategory": "service",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 819,
+        "source_quote": "भैया व्हीलचेयर का कितना चार्ज रहता है? ₹50"
+      }
+    },
+    {
+      "item_description": "E-rickshaw fare",
+      "category": "transportation",
+      "subcategory": "e_rickshaw",
+      "amount": 10,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 837,
+        "source_quote": "ई रिक्शा में आप ₹10 पर पर्सन देके यहां तक आसानी से आ सकते हैं"
+      }
+    },
+    {
+      "item_description": "Agra Fort entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 848,
+        "source_quote": "एंट्री टिकट है ₹50 पर पर्सन"
+      }
+    },
+    {
+      "item_description": "Itimad-ud-Daulah (Baby Taj) entry fee",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 25,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1409,
+        "source_quote": "वहीं पे एंट्री फी पे करनी होती है ₹25"
+      }
+    },
+    {
+      "item_description": "Mehtab Bagh entry fee",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 25,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1532,
+        "source_quote": "उसकी एंट्री टिकट है ₹25"
+      }
+    },
+    {
+      "item_description": "Dry Petha",
+      "category": "food_beverage",
+      "subcategory": "sweet",
+      "amount": 130,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1898,
+        "source_quote": "क्या रेट है ये? ₹130 का"
+      }
+    },
+    {
+      "item_description": "Dry Petha (1/2 kg)",
+      "category": "food_beverage",
+      "subcategory": "sweet",
+      "amount": 140,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "half_kg",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1928,
+        "source_quote": "यह कितना रेट है इसका? यह ₹140 का 1/2 kg"
+      }
+    },
+    {
+      "item_description": "Agra to Fatehpur Sikri round-trip transport",
+      "category": "transportation",
+      "subcategory": "local_transport",
+      "amount": 1200,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "round_trip",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2100,
+        "source_quote": "सिर्फ 35 किलोमीटर चलने के लिए ₹1200 आना और जाने का वो चार्ज ले रहे थे"
+      }
+    },
+    {
+      "item_description": "UP Roadways bus fare from Agra to Fatehpur Sikri",
+      "category": "transportation",
+      "subcategory": "bus",
+      "price_range": {
+        "min_amount": 70,
+        "max_amount": 80
+      },
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2107,
+        "source_quote": "बहुत ही मिनिमम प्राइस 70 टू 80 का चार्ज लगता है एक पर्सन का"
+      }
+    },
+    {
+      "item_description": "Fatehpur Sikri fort entry fee",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2202,
+        "source_quote": "एंट्री टिकट ले लेते हैं ₹50 पर पर्सन की"
+      }
+    },
+    {
+      "item_description": "Agra Chowpatty entry fee",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 20,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2442,
+        "source_quote": "यहां की एंट्री फीस है ₹20 पर पर्सन"
+      }
+    },
+    {
+      "item_description": "Hotel accommodation",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "price_range": {
+        "min_amount": 1000,
+        "max_amount": 2000
+      },
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2548,
+        "source_quote": "होटल्स में आपको ₹1000 से लेकर ₹2000 तक पे करना होगा"
+      }
+    },
+    {
+      "item_description": "Local transport for 2 people",
+      "category": "transportation",
+      "subcategory": "local_transport",
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2596,
+        "source_quote": "लोकल ट्रांसपोर्ट में दो लोग में लगभग ₹500 तक आपको लग जाएगा"
+      }
+    },
+    {
+      "item_description": "Food (breakfast, lunch, dinner) per day",
+      "category": "food_beverage",
+      "subcategory": "meals",
+      "amount": 1500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2603,
+        "source_quote": "फूड में ब्रेकफास्ट लंच और डिनर में ₹1500 पर डे का खर्चा आएगा"
+      }
+    },
+    {
+      "item_description": "Sightseeing entry tickets",
+      "category": "attraction_fee",
+      "subcategory": "sightseeing_total",
+      "amount": 500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2613,
+        "source_quote": "यहां लगभग सभी जगह घूमने के लिए एंट्री टिकट्स लगती हैं तो लगभग ₹500 एंट्री टिकट्स का खर्चा आएगा"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "transportation_to_agra",
+      "details": {
+        "train": "Trains can be booked to Agra Cantt or Agra Fort railway stations."
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 135,
+        "source_quote": "यहां तक ट्रेन से आने के लिए आप आगरा कैंट या आगरा फोर्ट रेलवे स्टेशन तक अपनी ट्रेन टिकट्स बुक कर सकते हैं"
+      }
+    },
+    {
+      "topic": "accommodation_recommendation",
+      "details": {
+        "recommended_area": "Tajnagri or Tajnagri Phase 2"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 204,
+        "source_quote": "आगरा में स्टे करने के लिए मैं सजेस्ट करूंगा कि आप ताजनगरी या ताजनगरी फेज टू में अपना होटल ले सकते हैं"
+      }
+    },
+    {
+      "topic": "security_and_restrictions",
+      "details": {
+        "strict_checking": true,
+        "allowed_items": "Cameras"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 328,
+        "source_quote": "बहुत ही स्ट्रिक्ट चेकिंग है किसी भी प्रकार से आप कैमरे के अलावा और कुछ चीज अंदर नहीं ला सकते हैं"
+      }
+    },
+    {
+      "topic": "taj_mahal_timings",
+      "details": {
+        "opening_time": "Sunrise",
+        "closing_time": "Sunset",
+        "closed_day": "Friday"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 733,
+        "source_quote": "ताजमहल के एंट्री टाइमिंग्स हैं सनराइज टू सनसेट लगभग सुबह 6:00 बजे से लेकर शाम के 6:00 बजे तक फ्राइडे के दिन ताजमहल टूरिस्ट के लिए बंद होता है"
+      }
+    },
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "season": "Winters",
+        "months": "October to February"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2533,
+        "source_quote": "पर यहां घूमने के लिए बेस्ट टाइम होता है विंटर्स का अक्टूबर से लेकर फरवरी के बीच में"
+      }
+    },
+    {
+      "topic": "agra_fort_timings",
+      "details": {
+        "open_days": "All 7 days a week",
+        "timings": "6:00 AM to 6:00 PM"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2013,
+        "source_quote": "आगरा का किला हफ्ते में सातों दिन खुला रहता है और इसके टाइमिंग्स है सुबह 6:00 बजे से शाम के 6:00 बजे तक"
+      }
+    },
+    {
+      "topic": "fatehpur_sikri_bus_travel",
+      "details": {
+        "departure_stand": "Idgah bus stand",
+        "direct_buses": true,
+        "travel_time": "1 to 1.5 hours"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2118,
+        "source_quote": "ईदगाह बस स्टैंड से आपको डायरेक्ट बसेस मिल जाएंगी और लगभग एक से डेढ़ घंटे का सफर तय करने के बाद आप पहुंच जाएंगे फतेहपुर सीकरी"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "Taj Mahal construction started in 1632 and was completed in 1653.",
+      "subject": "Taj Mahal",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 422,
+        "source_quote": "इसी दौरान 1632 में ताजमहल का कंस्ट्रक्शन शुरू हुआ था जो कि 1653 में कंप्लीट हुआ"
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "Taj Mahal was built by Shah Jahan in memory of his Begum Mumtaz Mahal.",
+      "subject": "Taj Mahal",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 429,
+        "source_quote": "ताजमहल को शाहजहा ने अपनी बेगम मुमताज महल की याद में बनवाया था और यह एक मकबरा है"
+      }
+    },
+    {
+      "claim_id": "claim_003",
+      "statement": "The source states that Rajasthan's Makrana marble was used for the Taj Mahal and that red sandstone used for the red buildings was brought from Fatehpur Sikri.",
+      "subject": "Taj Mahal",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 435,
+        "source_quote": "ताज महल को बनाने के लिए राजस्थान के फेमस मकराना मार्बल का इस्तेमाल किया गया था और यहां बने सभी लाल बिल्डिंग को रेड सैंड स्टोन... का इस्तेमाल करके बनाया गया था जो कि फतेहपुर सिकरी से लाए गए थे"
+      }
+    },
+    {
+      "claim_id": "claim_004",
+      "statement": "The source states that more than 20,000 artisans worked on the Taj Mahal, including 6,000 foreign artisans and 16,000 Indian artisans.",
+      "subject": "Taj Mahal",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 446,
+        "source_quote": "शाहजहा के जमाने में यहां 20000 से ज्यादा कारीगर काम करते थे जिसमें से 6000 कारीगर विदेशी थे और बाकी 16000 हमारे भारतीय थे"
+      }
+    },
+    {
+      "claim_id": "claim_005",
+      "statement": "The cost of building the Taj Mahal at that time was 3 crore 20 lakh rupees.",
+      "subject": "Taj Mahal",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 494,
+        "source_quote": "और इस ताजमहल को बनाने में उस जमाने में 3 करोड़ 20 लाख का खर्चा आया था"
+      }
+    },
+    {
+      "claim_id": "claim_006",
+      "statement": "Agra Fort was built in the 16th century by Mughal Emperor Akbar using red sandstone over 8 years.",
+      "subject": "Agra Fort",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 851,
+        "source_quote": "आगरा के लाल किले को 16th सेंचुरी में मुगल बादशाह अकबर ने बनवाया था ढाई किलोमीटर में फैले इस लाल किले को रेड सैंड स्टोन से बनवाया गया था और इसे पूरा बनने में लगभग 8 साल का वक्त लगा था"
+      }
+    },
+    {
+      "claim_id": "claim_007",
+      "statement": "The source states that the bathtub weighs 3000 kg, is 5 feet deep, and 3 feet wide.",
+      "subject": "Agra Fort",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1008,
+        "source_quote": "इसका जो वेट है वो 3000 केजी का वेट है 5 फीट डीप है और 3 फीट इसकी चौड़ाई है"
+      }
+    },
+    {
+      "claim_id": "claim_008",
+      "statement": "The source states that after his death in 1622, his daughter Nur Jahan built his tomb and it was given the title Itimad-ud-Daulah.",
+      "subject": "Itimad-ud-Daulah",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1430,
+        "source_quote": "आगरा में 1622 में उनकी मृत्यु के बाद उनकी बेटी नूर जहां ने उनके लिए यह कब्रगाह बनवाया था और इसे इतम तो दौला का टाइटल दिया और ताजमहल से भी काफी पहले वाइट मार्बल से बनाई जाने वाली यह पहली इमारत है"
+      }
+    }
+  ]
+}

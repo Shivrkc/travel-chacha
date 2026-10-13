@@ -1,0 +1,486 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_agra_travel_04",
+  "metadata": {
+    "source_video_id": "missing_video_id",
+    "title": "Complete Agra Travel Guide",
+    "publisher": "Travel For All",
+    "published_date": null,
+    "processed_at": "2026-03-19T08:51:42Z"
+  },
+  "destinations": [
+    {
+      "name": "Agra",
+      "country": "India",
+      "region": "Uttar Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1,
+        "source_quote": "यमुना नदी के किनारे पर स्थित आगरा सिटी पूरे वर्ल्ड में अपने वन ऑफ दी सेवन वंडर इन दी वर्ल्ड ताज महल के लिए फेमस है"
+      }
+    },
+    {
+      "name": "Taj Mahal",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 4,
+        "source_quote": "ताज महल के लिए फेमस है"
+      }
+    },
+    {
+      "name": "Agra Fort",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 695,
+        "source_quote": "नेक्स्ट आप घूमने जाएं आगरा फोर्ट"
+      }
+    },
+    {
+      "name": "Mehtab Bagh",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 936,
+        "source_quote": "नेक्स्ट आप मेहताप बाग जा सकते हैं"
+      }
+    },
+    {
+      "name": "Tomb of Itimad-ud-Daulah",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1010,
+        "source_quote": "नेक्स्ट आप इमत उदलाला के नाम से भी जाना जाता है"
+      }
+    },
+    {
+      "name": "Sadar Market",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1136,
+        "source_quote": "अगर आपको मार्केट घूमना है तो आप आगरा सदर मार्केट घूमने के लिए जा सकते हैं"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "Trip Duration and Stay",
+      "location": "Agra",
+      "description": "Plan a 1-2 day trip to Agra, with a one-day stay mentioned by the source.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1152,
+        "source_quote": "आगरा घूमने के लिए आपको एक से दो दिन चाहिए होते हैं जिसमें आपका स्टे एक दिन का रहेगा"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Average hotel cost",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "price_range": {
+        "min_amount": 700,
+        "max_amount": 1500
+      },
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 143,
+        "source_quote": "होटल की बात करें तो एवरेज होटल आपको 700 से 1500 की रेंज में मिल जाएगा"
+      }
+    },
+    {
+      "item_description": "Day tour by taxi covering 3 to 4 tourist places",
+      "category": "transportation",
+      "subcategory": "taxi",
+      "price_range": {
+        "min_amount": 1500,
+        "max_amount": 2000
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 204,
+        "source_quote": "टैक्सी से आप घूमना चाहें तो 1500 से 2000 में आप आगरा का डे टूर कर सकते हैं जिसमें तीन से चार टूरिस्ट प्लेसेस कवर होती हैं"
+      }
+    },
+    {
+      "item_description": "Day tour by CNG auto",
+      "category": "transportation",
+      "subcategory": "auto",
+      "price_range": {
+        "min_amount": 400,
+        "max_amount": 500
+      },
+      "currency": "INR",
+      "unit": "per_day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 213,
+        "source_quote": "या फिर आप सीएनजी ऑटो से 400 से ₹500 में आगरा घूम सकते हैं"
+      }
+    },
+    {
+      "item_description": "Taj Mahal internal mausoleum entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 231,
+        "source_quote": "और अगर आप ताजमहल को करीब से और अंदर से देखना चाहते हैं तो टिकट ₹50 की रहती है"
+      }
+    },
+    {
+      "item_description": "Shoe covers for Taj Mahal entry",
+      "category": "miscellaneous",
+      "subcategory": "service",
+      "amount": 10,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 303,
+        "source_quote": "ताजमहल के अंदर जाने के लिए आपको शू कवर लेने होते हैं जो कि आपको ताजमहल के बाहर से ही ₹10 में मिल जाएंगे"
+      }
+    },
+    {
+      "item_description": "Guide fee for Taj Mahal",
+      "category": "miscellaneous",
+      "subcategory": "guide",
+      "price_range": {
+        "min_amount": 200,
+        "max_amount": 300
+      },
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 635,
+        "source_quote": "गाइड आप नेगोशिएट करकर 200 से 300 के बीच में हायर कर सकते हैं"
+      }
+    },
+    {
+      "item_description": "Auto from Taj Mahal to Agra Fort",
+      "category": "transportation",
+      "subcategory": "auto",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 703,
+        "source_quote": "सीएनजी ऑटो से आप ₹50 में आगरा फोट पहुंच सकते हैं"
+      }
+    },
+    {
+      "item_description": "Agra Fort entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 715,
+        "source_quote": "आगरा फोट की एंट्री टिकट ₹50 की"
+      }
+    },
+    {
+      "item_description": "Guide fee for Agra Fort",
+      "category": "miscellaneous",
+      "subcategory": "guide",
+      "price_range": {
+        "min_amount": 300,
+        "max_amount": 400
+      },
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 914,
+        "source_quote": "गाइड हायर कर सकते हैं जो कि आपको नेगोशिएट करके 300 से 400 के बीच में मिल जाएगा"
+      }
+    },
+    {
+      "item_description": "Mehtab Bagh entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 25,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1000,
+        "source_quote": "मेहताप बाग की एंट्री टिकट ₹25"
+      }
+    },
+    {
+      "item_description": "Itimad-ud-Daulah entry fee",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 25,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1038,
+        "source_quote": "यहां की एंट्री फीस ₹25"
+      }
+    },
+    {
+      "item_description": "Cost per meal",
+      "category": "food_beverage",
+      "subcategory": "meals",
+      "price_range": {
+        "min_amount": 100,
+        "max_amount": 200
+      },
+      "currency": "INR",
+      "unit": "per_meal",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1145,
+        "source_quote": "एक मील की कॉस्ट की बात करें तो 100 से 200 आपकी 1 मील की कॉस्ट आएगी"
+      }
+    },
+    {
+      "item_description": "Estimated hotel cost per person (sharing for 2)",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "amount": 1000,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1200,
+        "source_quote": "अगर आप दो लोग आ रहे हैं और 2000 तक का भी होटल ले रहे हैं तो ₹1000 पर पर्सन होटल का खर्चा"
+      }
+    },
+    {
+      "item_description": "Estimated food cost per person",
+      "category": "food_beverage",
+      "subcategory": "meals",
+      "amount": 700,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1206,
+        "source_quote": "फूड का खर्चा ₹700 पर पर्सन"
+      }
+    },
+    {
+      "item_description": "Estimated sightseeing and transportation cost per person",
+      "category": "transportation",
+      "subcategory": "sightseeing_total",
+      "amount": 800,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1208,
+        "source_quote": "साइट सीइंग और ट्रांसपोर्टेशन का ₹800 पर पर्सन"
+      }
+    },
+    {
+      "item_description": "Total estimated trip cost per person",
+      "category": "miscellaneous",
+      "subcategory": "total_budget",
+      "amount": 2500,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1211,
+        "source_quote": "सो इस तरह से आप ₹2500 का खर्चा ऐड करकर अपना आगरा का ट्रिप प्लान कर सकते हैं"
+      }
+    }
+  ],
+  "practical_information": [
+    {
+      "topic": "distance_from_delhi",
+      "details": {
+        "distance": "230 km"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 49,
+        "source_quote": "दिल्ली से आगरा का डिस्टेंस 230 किमी है"
+      }
+    },
+    {
+      "topic": "train_travel_time",
+      "details": {
+        "duration": "3 to 4 hours"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 107,
+        "source_quote": "तीन से चार घंटे में ट्रेन आपको आगरा पहुंचा देगी"
+      }
+    },
+    {
+      "topic": "bus_travel_time_from_delhi",
+      "details": {
+        "duration": "4 hours"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 113,
+        "source_quote": "बस से आपको चार घंटे आगरा पहुंचने में लगेंगे"
+      }
+    },
+    {
+      "topic": "best_time_to_visit",
+      "details": {
+        "months": "November to March"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 134,
+        "source_quote": "बट नवंबर टू मार्च बेस्ट सीजन रहता है आगरा घूमने का"
+      }
+    },
+    {
+      "topic": "hotel_locations",
+      "details": {
+        "recommended_area": "Fatehabad Road"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 151,
+        "source_quote": "फतेहबाद रोड पर आपको अच्छे होटल्स देखने को मिल जाएंगे"
+      }
+    },
+    {
+      "topic": "taj_mahal_timings",
+      "details": {
+        "opening_time": "7:00 AM",
+        "closing_time": "5:00 PM"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 236,
+        "source_quote": "ताजमहल की टाइमिंग सुबह 7:00 बजे से शाम के 5:00 बजे तक की रहती है"
+      }
+    },
+    {
+      "topic": "agra_fort_timings",
+      "details": {
+        "opening_time": "7:00 AM",
+        "closing_time": "6:00 PM"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 717,
+        "source_quote": "और इसकी टाइमिंग सुबह 7:00 बजे से शाम के 6:00 बजे तक की रहती है"
+      }
+    },
+    {
+      "topic": "mehtab_bagh_timings",
+      "details": {
+        "opening_time": "6:00 AM",
+        "closing_time": "9:00 PM"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1003,
+        "source_quote": "और इसकी टाइमिंग सुबह 6 बजे से रात के 9 बजे तक की रहती है"
+      }
+    },
+    {
+      "topic": "itimad_ud_daulah_timings",
+      "details": {
+        "opening_time": "6:00 AM",
+        "closing_time": "6:00 PM"
+      },
+      "notes": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1040,
+        "source_quote": "और टाइमिंग सुबह 6 बजे से शाम के 6 बजे तक की रहती है"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "The Taj Mahal took 22 years to complete and was built by more than 20,000 artisans.",
+      "subject": "Taj Mahal construction",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 319,
+        "source_quote": "ताजमहल का स्ट्रक्चर कंप्लीट होने में 22 साल लगे थे और 20000 से भी ज्यादा कारीगरों ने इसे बनाने में काम किया था"
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "Taj Mahal construction started in 1632 and was completed in 1653, built by Shah Jahan in memory of his wife Mumtaz Mahal using Makrana marble from Rajasthan.",
+      "subject": "Taj Mahal history",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 394,
+        "source_quote": "और ताजमहल की कंस्ट्रक्शन 1632 में शुरू करवाई गई थी जो कि 1653 में कंप्लीट हुई थी ताजमहल को शाहजा ने अपनी बेगम मुमताज महल की याद में बनवाया था ताजमहल को बनाने के लिए राजस्थान का फेमस मकराना मार्बल का इस्तेमाल किया गया है"
+      }
+    },
+    {
+      "claim_id": "claim_003",
+      "statement": "Agra Fort was built by Mughal Emperor Akbar in 1573.",
+      "subject": "Agra Fort history",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 730,
+        "source_quote": "आगरा फोट को मुगल एंपरर अकबर ने 1573 में बनवाया था"
+      }
+    },
+    {
+      "claim_id": "claim_004",
+      "statement": "Itimad-ud-Daulah was built in 1628 and is the first building made of white marble before the Taj Mahal.",
+      "subject": "Itimad-ud-Daulah history",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1025,
+        "source_quote": "इस मकबरे को 1628 में बनवाया गया था ताजमहल से काफी पहले वाइट मार्बल से बनाने जाने वाली यह पहली इमारत है"
+      }
+    }
+  ]
+}

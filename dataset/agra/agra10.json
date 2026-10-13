@@ -1,0 +1,312 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_agra_travel_10",
+  "metadata": {
+    "source_video_id": "missing_video_id",
+    "title": "Delhi to Taj Mahal One Day Budget Tour",
+    "publisher": "Distance Between",
+    "published_date": null,
+    "processed_at": "2026-03-19T09:27:03Z"
+  },
+  "destinations": [
+    {
+      "name": "Agra",
+      "country": "India",
+      "region": "Uttar Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 328,
+        "source_quote": "ट्रेन हमें पहुंचाएगी आगरा के ताजमहल। आगरा कैंट तक।"
+      }
+    },
+    {
+      "name": "New Delhi Railway Station",
+      "country": "India",
+      "region": "Delhi",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 58,
+        "source_quote": "मैं इस समय पहुंच चुका हूं नई दिल्ली रेलवे स्टेशन।"
+      }
+    },
+    {
+      "name": "Agra Cantt Railway Station",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 328,
+        "source_quote": "ट्रेन हमें पहुंचाएगी आगरा के ताजमहल। आगरा कैंट तक।"
+      }
+    },
+    {
+      "name": "Nizamuddin Railway Station",
+      "country": "India",
+      "region": "Delhi",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 248,
+        "source_quote": "आप लोग निजामुद्दीन में भी ये ट्रेन पकड़ सकते हो।"
+      }
+    },
+    {
+      "name": "Faridabad",
+      "country": "India",
+      "region": "Haryana",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 336,
+        "source_quote": "पहला पड़ेगा निजामुद्दीन। उसके बाद पड़ेगा फरीदाबाद मथुरा"
+      }
+    },
+    {
+      "name": "Mathura",
+      "country": "India",
+      "region": "Uttar Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 337,
+        "source_quote": "फरीदाबाद मथुरा और उसके बाद पड़ेगा अपना"
+      }
+    },
+    {
+      "name": "Atal Chowk",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 952,
+        "source_quote": "यह अटल चौक है।"
+      }
+    },
+    {
+      "name": "Taj Mahal",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 12,
+        "source_quote": "Yes, I am Taj Mahal."
+      }
+    },
+    {
+      "name": "Siddheshwar Mahadev Temple",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1845,
+        "source_quote": "अति प्राचीन सिद्धेश्वर महादेव मंदिर मिलेगा।"
+      }
+    },
+    {
+      "name": "Meena Bazaar",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2244,
+        "source_quote": "ताजमहल से निकलते ही बाहर ना आपको मीना बाजार मिल जाएगा।"
+      }
+    },
+    {
+      "name": "Agra Fort",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2495,
+        "source_quote": "यही है अपना आगरा किला"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "One Day Agra Tour from Delhi",
+      "location": "Agra",
+      "description": "Explore the Taj Mahal and other places in Agra within a one-day trip.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 6,
+        "source_quote": "कितने पैसों में आप ताजमहल के साथ-साथ और भी जगह सिर्फ एक दिन में कैसे एक्सप्लोर कर सकते हैं"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Counter price",
+      "category": "transport",
+      "subcategory": "train",
+      "amount": 85,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 120,
+        "source_quote": "बाकी आप काउंटर पे लगा हुआ है तो ₹85 ले लेंगे वो लोग"
+      }
+    },
+    {
+      "item_description": "Local transport fare",
+      "category": "transport",
+      "subcategory": "auto_rickshaw",
+      "amount": 20,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1006,
+        "source_quote": "₹20 सवारी आपको पहुंचा देंगे।"
+      }
+    },
+    {
+      "item_description": "Battery cart ride for 500–700 meters",
+      "category": "transport",
+      "subcategory": "battery_cart",
+      "amount": 25,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1122,
+        "source_quote": "यह जो कार्ट होती है यह आपको छोड़िए 500 700 मीटर ₹25 लगेगा।"
+      }
+    },
+    {
+      "item_description": "Taj Mahal offline entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1222,
+        "source_quote": "ऑफलाइन 50 है और ऑनलाइन ₹45 की पड़ जाती है।"
+      }
+    },
+    {
+      "item_description": "Taj Mahal online entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 45,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1223,
+        "source_quote": "और ऑनलाइन ₹45 की पड़ जाती है।"
+      }
+    },
+    {
+      "item_description": "Taj Mahal upper-level entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 200,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1525,
+        "source_quote": "बट अगर आपको ऊपर जाना है ना तो ₹200 की एंट्री लगेगी।"
+      }
+    },
+    {
+      "item_description": "Cucumber plate snack",
+      "category": "food",
+      "subcategory": "snack",
+      "amount": 10,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "plate",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2222,
+        "source_quote": "₹10 प्लेट खीरा है यार खीरा तो बढ़िया है भाई"
+      }
+    },
+    {
+      "item_description": "Thali meal",
+      "category": "food",
+      "subcategory": "meal",
+      "amount": 100,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "meal",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2320,
+        "source_quote": "यह मैंने ऑर्डर किया है। ₹100 वाली थाली।"
+      }
+    },
+    {
+      "item_description": "Agra Fort entry ticket total cost",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 45,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2429,
+        "source_quote": "₹10 का वो ₹35 की वो टोटल मिलाके ₹45 की टिकट ये पड़ेगी।"
+      }
+    },
+    {
+      "item_description": "Agra Fort offline entry ticket",
+      "category": "attraction_fee",
+      "subcategory": "entry_ticket",
+      "amount": 50,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 2436,
+        "source_quote": "अगर आप ऑफलाइन लेते हो तो ₹50 की टिकट पड़ेगी।"
+      }
+    }
+  ],
+  "practical_information": [],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "Taj Mahal remains closed on Fridays.",
+      "subject": "Taj Mahal weekly closing day",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 237,
+        "source_quote": "लेकिन ताजमहल स्पेशली फ्राइडे को ऑफ रहता है।"
+      }
+    },
+    {
+      "claim_id": "claim_002",
+      "statement": "The train journey described by the source covers approximately 200 kilometers.",
+      "subject": "Train travel distance",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 325,
+        "source_quote": "200 कि.मी. का डिस्टेंस है जो पूरा ये कवर करेगी।"
+      }
+    }
+  ]
+}

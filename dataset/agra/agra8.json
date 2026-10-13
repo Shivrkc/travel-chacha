@@ -1,0 +1,307 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "doc_agra_travel_08",
+  "metadata": {
+    "source_video_id": "missing_video_id",
+    "title": "Agra One Day Tour Plan",
+    "publisher": "Aslam Multimate Box",
+    "published_date": null,
+    "processed_at": "2026-03-19T09:18:55Z"
+  },
+  "destinations": [
+    {
+      "name": "Agra",
+      "country": "India",
+      "region": "Uttar Pradesh",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 107,
+        "source_quote": "आगरा में हम लोगों को एक दिन का टूर पैकेज कैसे अरेंज करें"
+      }
+    },
+    {
+      "name": "Taj Mahal",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 0,
+        "source_quote": "ताजमहल"
+      }
+    },
+    {
+      "name": "Agra Cantt Railway Station",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 58,
+        "source_quote": "आगरा कैंट रेलवे स्टेशन"
+      }
+    },
+    {
+      "name": "ISBT Bus Station",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 200,
+        "source_quote": "आईएसबीटी स्टेशन"
+      }
+    },
+    {
+      "name": "Bijli Ghar",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 330,
+        "source_quote": "बिजली घर"
+      }
+    },
+    {
+      "name": "Mankameshwar Metro Station",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 416,
+        "source_quote": "मनकामेश्वर मेट्रो स्टेशन"
+      }
+    },
+    {
+      "name": "Taj Mahal Metro Station",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 951,
+        "source_quote": "ताजमहल मेट्रो स्टेशन"
+      }
+    },
+    {
+      "name": "Dr. Ambedkar Chowk Metro Station",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1023,
+        "source_quote": "डॉ अंबेडकर चौक मेट्रो स्टेशन"
+      }
+    },
+    {
+      "name": "Agra Fort",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 36,
+        "source_quote": "आगरा का रेड फोर्ट"
+      }
+    },
+    {
+      "name": "Itimad-ud-Daulah",
+      "country": "India",
+      "region": "Agra",
+      "coordinates": null,
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 339,
+        "source_quote": "अतमतुद्दौला"
+      }
+    }
+  ],
+  "itinerary": [
+    {
+      "day_number": 1,
+      "title": "One Day Agra Tour: Taj Mahal, Agra Fort, and Itimad-ud-Daulah",
+      "location": "Agra",
+      "description": "Visit Taj Mahal first, followed by Agra Fort, and then visit Itimad-ud-Daulah.",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 334,
+        "source_quote": "First हमारी जो मोन्यूमेंट रहेगा वो रहेगा ताजमहल। उसके बाद जाएंगे रेडफोर्ट। फिर उसके बाद जाएंगे अतमतुद्दौला।"
+      }
+    }
+  ],
+  "expenses": [
+    {
+      "item_description": "Ticket to Taj Mahal",
+      "category": "transportation",
+      "subcategory": "unspecified",
+      "amount": 15,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 7,
+        "source_quote": "हमने ले लिया है ये टिकट जो कि ताजमहल तक का ₹15 का मिला है।"
+      }
+    },
+    {
+      "item_description": "Large vehicle charge",
+      "category": "transportation",
+      "subcategory": "unspecified",
+      "amount": 1550,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 306,
+        "source_quote": "बड़ी गाड़ी जो है आपकी ₹1550 में"
+      }
+    },
+    {
+      "item_description": "Small four-seater vehicle charge",
+      "category": "transportation",
+      "subcategory": "unspecified",
+      "amount": 1200,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 312,
+        "source_quote": "छोटी गाड़ी जो है फोर सीटर वगैरह जो होती है ₹1200 में"
+      }
+    },
+    {
+      "item_description": "Auto charge",
+      "category": "transportation",
+      "subcategory": "auto",
+      "amount": 600,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 314,
+        "source_quote": "ऑटो का क्या प्राइस रहता है सर ₹600"
+      }
+    },
+    {
+      "item_description": "Auto fare from Agra Cantt to Bijli Ghar",
+      "category": "transportation",
+      "subcategory": "auto",
+      "amount": 15,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_person",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 344,
+        "source_quote": "₹15 लगते हैं स्टेशन से बिजली घर के ₹15 सवारी लगती है।"
+      }
+    },
+    {
+      "item_description": "Metro ticket from Mankameshwar to Taj Mahal",
+      "category": "transportation",
+      "subcategory": "metro",
+      "amount": 15,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 494,
+        "source_quote": "टिकट जो कि ताजमल तक का ₹15 का मिला है।"
+      }
+    },
+    {
+      "item_description": "Metro ticket to Dr. Ambedkar Chowk",
+      "category": "transportation",
+      "subcategory": "metro",
+      "amount": 10,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1006,
+        "source_quote": "डॉ. अंबेडकर चौक के लिए मिला है। जो कि ₹10 का टिकट मिला है।"
+      }
+    },
+    {
+      "item_description": "Thali meal price",
+      "category": "food",
+      "subcategory": "meal",
+      "amount": 70,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1295,
+        "source_quote": "थाली का प्राइस कितना है ₹70"
+      }
+    },
+    {
+      "item_description": "Auto fare from Bijli Ghar to Itimad-ud-Daulah",
+      "category": "transportation",
+      "subcategory": "auto",
+      "amount": 10,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1397,
+        "source_quote": "₹10 ₹10 में आपको एतमतुद्दौला छोड़ देंगे।"
+      }
+    },
+    {
+      "item_description": "AC room price range",
+      "category": "accommodation",
+      "subcategory": "hotel",
+      "price_range": {
+        "min_amount": 700,
+        "max_amount": 800
+      },
+      "currency": "INR",
+      "unit": "unspecified",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1797,
+        "source_quote": "एसी रूम आपको अवेलेबल हो जाएगा 700 से 800 की रेंज में"
+      }
+    },
+    {
+      "item_description": "Sada Petha price per kg",
+      "category": "food",
+      "subcategory": "sweet",
+      "amount": 120,
+      "price_range": null,
+      "currency": "INR",
+      "unit": "per_kg",
+      "evidence": {
+        "data_origin": "normalized",
+        "source_timestamp_seconds": 2100,
+        "source_quote": "सादा बेटा क्या भाव है भैया ₹120 केजी।"
+      }
+    }
+  ],
+  "practical_information": [],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "statement": "Itimad-ud-Daulah is also known as Baby Taj.",
+      "subject": "Itimad-ud-Daulah alternative name",
+      "evidence": {
+        "data_origin": "explicit",
+        "source_timestamp_seconds": 1407,
+        "source_quote": "एतमतुद्दौला जिसको कि बेबी ताजमहल भी कहा जाता है।"
+      }
+    }
+  ]
+}
