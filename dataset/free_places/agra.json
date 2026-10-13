@@ -1,0 +1,99 @@
+{
+  "destination": "Agra",
+  "destinationId": "agra",
+  "version": 1,
+  "currency": "INR",
+  "datasetPurpose": "Free-access itinerary fillers. Free means public access to the basic experience only; it excludes transport, shopping, food, paid guides, parking and optional services.",
+  "verification": {
+    "verifiedOn": "2026-10-13",
+    "verificationLevel": "conservative",
+    "primarySources": [
+      "Existing Agra destination dataset and supplied Agra knowledge files"
+    ],
+    "method": "Only public market streets and public-lane walks are included; ticketed monuments and attractions are excluded.",
+    "importantRule": "Entry fee is zero only for the public street/market walk. Purchases, food, transport, parking and optional guide services are not included."
+  },
+  "places": [
+    {
+      "id": "agra-free-001",
+      "name": "Sadar Bazaar Walk",
+      "area": "Sadar Bazaar",
+      "category": "market_walk",
+      "description": "Explore Agra's busy public market streets and local shopping lanes.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "evening",
+      "recommendedDurationHours": 1.5,
+      "repeatable": false,
+      "planningRole": [
+        "afternoon",
+        "evening",
+        "shopping",
+        "day_filler"
+      ],
+      "tags": [
+        "market",
+        "local_culture",
+        "walking",
+        "shopping"
+      ],
+      "notes": "Walking through public streets is free; purchases, food, transport and optional services cost extra."
+    },
+    {
+      "id": "agra-free-002",
+      "name": "Kinari Bazaar Heritage Lanes",
+      "area": "Old Agra",
+      "category": "market_walk",
+      "description": "Walk through the historic bazaar lanes known for traditional shops, textiles and wedding goods.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1.0,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "culture",
+        "walking",
+        "day_filler"
+      ],
+      "tags": [
+        "heritage",
+        "market",
+        "local_culture",
+        "photography"
+      ],
+      "notes": "The public-lane walk is free; purchases and transport are not included."
+    },
+    {
+      "id": "agra-free-003",
+      "name": "Taj Ganj Neighbourhood Walk",
+      "area": "Taj Ganj",
+      "category": "neighbourhood_walk",
+      "description": "Explore the public lanes around the Taj Ganj neighbourhood and observe local crafts and everyday life.",
+      "freeAccess": true,
+      "entryFee": 0,
+      "currency": "INR",
+      "paidOptionsAvailable": true,
+      "bestTime": "morning",
+      "recommendedDurationHours": 1.0,
+      "repeatable": false,
+      "planningRole": [
+        "morning",
+        "culture",
+        "walking",
+        "day_filler"
+      ],
+      "tags": [
+        "neighbourhood",
+        "local_culture",
+        "walking",
+        "photography"
+      ],
+      "notes": "This covers public neighbourhood streets only, not entry to the Taj Mahal or other ticketed sites."
+    }
+  ]
+}
