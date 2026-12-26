@@ -1,10 +1,48 @@
 # Travel Chacha
 
-> A travel planning platform designed to make trip discovery, itinerary planning, and travel management simple and accessible.
+> **Plan more. Spend less. Explore together.**
 
-Travel Chacha brings trip planning and travel discovery into one place. Explore destinations, build itineraries, keep track of trip expenses, compare booking options, and connect with other travellers.
+Travel Chacha is a travel planning platform built around a simple idea: travelling should not feel out of reach just because you're a student or young traveller on a tight budget.
 
-## Features
+The platform is designed to help school and college students, young people, and budget-conscious travellers discover places, plan affordable trips, and learn from people who know the destination. It also brings travellers and local people together, so useful local knowledge and guidance can come directly from the people who live there.
+
+## What makes Travel Chacha different?
+
+### 1. Budget-first travel planning for young travellers
+
+Travel Chacha puts affordability at the centre of trip planning. It aims to help students and young travellers plan trips that fit realistic budgets, rather than pushing expensive, one-size-fits-all itineraries.
+
+- Plan trips around a budget.
+- Discover destinations and travel options that fit the available spend.
+- Organise itineraries and keep track of trip expenses.
+- Make travel planning more accessible to students and young people.
+
+### 2. A destination-based travel community
+
+Think of a community space inspired by Reddit, organised around travel destinations and experiences. Travellers can join conversations about places they are visiting or have already explored.
+
+- Ask questions before visiting a destination.
+- Share first-hand experiences, itineraries, tips, and recommendations.
+- Post useful local information, travel updates, and relevant news.
+- Learn from people who have already made the trip.
+- Connect with other travellers who are planning to visit the same place.
+
+The goal is to make destination knowledge community-powered and useful, not just another collection of generic travel articles.
+
+### 3. Connect with local people and guides
+
+People who live in a destination often know things that generic travel guides miss. Travel Chacha aims to help travellers connect with local people who are willing to offer guidance or travel-related assistance.
+
+- Discover and connect with people from the destination.
+- Get practical local guidance and recommendations.
+- Help local individuals who want to offer guiding or other travel assistance connect with visitors.
+- Create opportunities for more authentic, locally informed travel experiences.
+
+Any paid guiding, bookings, or service arrangements should be agreed directly and transparently between the people involved. Local contributors and services should be verified before relying on them.
+
+## Platform Features
+
+The codebase currently includes or supports the following areas:
 
 - **Destination discovery** – Explore travel destinations and destination-related information.
 - **Trip planning** – Generate and manage itineraries using the project's travel dataset and planning workflows.
@@ -16,7 +54,7 @@ Travel Chacha brings trip planning and travel discovery into one place. Explore 
 - **Authentication** – Account registration and sign-in flows, including email/OTP-based verification.
 - **Admin tools** – Administrative functionality for managing parts of the platform.
 
-> Feature availability depends on the current application configuration and required third-party services.
+The budget-first student travel experience, destination-led community, and local guide connection are the product's central direction. Not every part of that vision should be assumed to be fully implemented or production-ready yet.
 
 ## Tech Stack
 
@@ -188,4 +226,4 @@ Travel Chacha is under active development. Features, APIs, and setup requirement
 
 ---
 
-Built to make every journey easier to plan and explore.
+**Travel should be accessible, local knowledge should be shared, and every traveller should have a place to ask.**
